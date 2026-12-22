@@ -1,0 +1,6 @@
+/build/
+/dist/
+/rec/
+*.cs16
+.DS_Store
+*.log

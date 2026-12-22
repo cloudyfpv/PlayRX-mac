@@ -1,0 +1,365 @@
+diff --git a/native/dsp/video.cpp b/native/dsp/video.cpp
+index 7f47dd2..ae910eb 100644
+--- a/native/dsp/video.cpp
++++ b/native/dsp/video.cpp
+@@ -6,6 +6,9 @@
+ #include <condition_variable>
+ #include <mutex>
+ #include <thread>
++#if defined(__SSE__) || defined(_M_X64) || defined(__x86_64__)
++#include <xmmintrin.h>  // AnalogRX: flush_denormals()
++#endif
+ 
+ #include <algorithm>
+ #include <cmath>
+@@ -79,10 +82,14 @@ class Decoder {
+   friend class FrontEnd;  // AnalogRX async frames
+ public:
+   Decoder(double fs, FrameSink sink, const DecoderOpts &o) : fs(fs), sink(std::move(sink)), o(o) {
+-    luma_ring.assign(8192, 0);
+-    bad_ring.assign(8192, 0);
+-    chroma_ring.assign(8192, cf{});
+-    ring_mask = 8191;
++    // AnalogRX: 64 Ki samples (3.3 ms at 20 MS/s): room for two-core decoding's filter half to run ahead (kLead)
++    // and for the track half to look back over the line before
++    luma_ring.assign(kRing, 0);
++    bad_ring.assign(kRing, 0);
++    chroma_ring.assign(kRing, cf{});
++    m_ring.assign(kRing, 0);
++    cin_ring.assign(kRing, 0);
++    ring_mask = kRing - 1;
+     // chroma: mixed down by the subcarrier, 4th-order Butterworth low-pass at 1.2 MHz (U/V bandwidth)
+     for (Biquad *b : {&cl_r1, &cl_i1}) b->design(1.2e6, fs, 0.54);
+     for (Biquad *b : {&cl_r2, &cl_i2}) b->design(1.2e6, fs, 1.31);
+@@ -91,10 +98,10 @@ public:
+     lp_sync.design(1.0e6, fs);
+     // AnalogRX comb luma: one gentle section (Q 0.6: no peaking, ~1 % overshoot), -3 dB near 4 MHz
+     lp_wide.design(4.8e6, fs, 0.6);
+-    wide_ring.assign(8192, 0);
++    wide_ring.assign(kRing, 0);
+     lp_vert.design(1.0e6, fs);  // adaptive comb: brightness below the colour band, line against line
+-    lf_ring.assign(8192, 0);
+-    d_ring.assign(8192, 0);
++    lf_ring.assign(kRing, 0);
++    d_ring.assign(kRing, 0);
+     comb_mode = o.luma_filter >= 0 ? o.luma_filter == 1 : [] {
+       const char *e = std::getenv("ARX_LUMA");
+       return !(e && std::string(e) == "classic");
+@@ -148,21 +155,42 @@ public:
+     return s;
+   }
+ 
++  // One sample: the filters (filter()), then everything after them (track()). AnalogRX two-core decoding runs the
++  // two on different threads (decode_split()); here, one thread, they see each other's state exactly as it is.
+   inline void push(float d, uint8_t bad = 0) {
++    a_T = T;
++    a_depth = blank - tip;
++    a_comb = comb_on;
++    a_std = std_;
++    filter(d, bad);
++    track();
++  }
++
++  // AnalogRX: the filter half. Everything it keeps is its own (the rings it writes, the filters' state); from the
++  // track half it only reads a_T, a_depth, a_comb and a_std (copied in by push(), or published by the track thread).
++  inline void filter(float d, uint8_t bad) {
++    if (a_std != a_std_done) {  // a new video standard (acquisition): the filters at its subcarrier
++      const double fsc = a_std == &kPal ? 4.43361875e6 : 315e6 / 88;
++      luma_notch.notch(fsc, fs, 1.5);  // the subcarrier out of the picture (also the B/W herringbone)
++      luma_notch_w.notch(fsc, fs, 1.5);  // AnalogRX adaptive comb: the same, on the comb's wide signal
++      bp_chroma.bandpass(fsc, fs, 1.0);  // comb: the colour band of the line difference
++      a_std_done = a_std;
++    }
++    const uint64_t n = nf++;  // (this half's own sample index)
+     bad_ring[n & ring_mask] = bad;  // AnalogRX sparkle repair
+     // sync path: 5 MHz LP + 3-point median; luma path: 3 MHz LP (two sections)
+     const float s = lp_sync.run(d);
+-    const float m = std::max(std::min(med_a, med_b), std::min(std::max(med_a, med_b), s));
++    m_ring[n & ring_mask] = std::max(std::min(med_a, med_b), std::min(std::max(med_a, med_b), s));
+     med_b = med_a;
+     med_a = s;
+-    if (comb_on) {
++    if (a_comb) {
+       // AnalogRX: NTSC colour flips phase from one line to the next. Half the difference with the same point
+       // one line earlier (T samples, tracked) is colour plus vertical detail; band-passing it at the subcarrier
+       // leaves the colour, and the brightness is the wide signal minus that. No notch, so no ringing.
+       const float w = lp_wide.run(d);
+       wide_ring[n & ring_mask] = w;
+       float wp = w;
+-      const double qpos = static_cast<double>(n) - T;
++      const double qpos = static_cast<double>(n) - a_T;
+       if (qpos > 1) {
+         const int64_t q0 = static_cast<int64_t>(qpos);
+         const float fr = static_cast<float>(qpos - q0);
+@@ -184,7 +212,7 @@ public:
+         const float pa = lf_ring[q0 & ring_mask], pb = lf_ring[(q0 + 1) & ring_mask];
+         const float dv = std::fabs(lf - (pa + (pb - pa) * fr));
+         vdiff += (dv - vdiff) * 0.35f;  // ~3 samples: a whole edge, not one noisy sample
+-        const float depth = std::max(blank - tip, 0.2f);
++        const float depth = std::max(a_depth, 0.2f);
+         cfade = std::clamp((vdiff / depth - 0.25f) / 0.35f, 0.f, 1.f);
+         luma += (ln - luma) * cfade;
+         // and the colour combed too: half the difference with the line before keeps the colour (it flips from line
+@@ -196,9 +224,16 @@ public:
+     } else {
+       luma_ring[n & ring_mask] = luma_notch.run(lp_luma2.run(lp_luma.run(d)));
+     }
++    cin_ring[n & ring_mask] = (a_comb ? csrc : d) * (1.f - cfade);  // AnalogRX adaptive comb: combed colour, faded at OSD edges
++  }
++
++  // AnalogRX: the track half: colour, the line grid, drawing the lines, the pictures. Sample n of the rings, which
++  // filter() has written.
++  inline void track() {
++    const float m = m_ring[n & ring_mask];
+     if (o.colour) {
+       // the oscillator's phase belongs to the absolute sample index: burst and picture share it
+-      const cf c = (comb_on ? csrc : d) * (1.f - cfade) * std::conj(lo);  // AnalogRX adaptive comb: combed colour, faded at OSD edges
++      const cf c = cin_ring[n & ring_mask] * std::conj(lo);
+       lo *= lo_step;
+       if ((n & 4095) == 0) lo /= std::abs(lo);
+       chroma_ring[n & ring_mask] = cf(cl_r2.run(cl_r1.run(c.real())), cl_i2.run(cl_i1.run(c.imag())));
+@@ -257,7 +292,7 @@ private:
+   // kepyur: colour. A free-running oscillator at the nominal subcarrier mixes chroma to baseband; a
+   // per-line PLL on the burst tracks the transmitter's subcarrier phase (and its small frequency error);
+   // PAL: the burst's +-45 degree swing gives the V switch, and adjacent lines are averaged (PAL-D).
+-  Biquad luma_notch, cl_r1, cl_r2, cl_i1, cl_i2;
++  Biquad cl_r1, cl_r2, cl_i1, cl_i2;
+   cf lo{1, 0}, lo_step{1, 0};
+   double c_phase = 0, c_dphi = 0;  // burst reference phase (rad) and its drift per line
+   int64_t c_last_line = -1;
+@@ -265,17 +300,43 @@ private:
+   bool colour_on = false;
+   int c_good = 0;
+   std::vector<cf> prev_uv;         // PAL-D: the previous line's U/V
+-  float med_a = 0, med_b = 0;
+-  Biquad lp_luma, lp_luma2, lp_sync;
+   // AnalogRX comb luma (DecoderOpts::luma_filter)
+-  Biquad lp_wide, bp_chroma;
+   std::vector<float> wide_ring;
+   // AnalogRX adaptive comb (set_adaptive_comb)
+-  Biquad lp_vert, luma_notch_w;
+   std::vector<float> lf_ring;
+   std::vector<float> d_ring;  // the discriminator output (colour comb)
+-  float vdiff = 0, cfade = 0, csrc = 0;
+   bool comb_mode = true, comb_on = false;
++  // AnalogRX two-core decoding: what filter() hands to track() per sample (the sync path after its median; the
++  // colour signal before mixing), filter()'s own sample index, and the track half's values it uses
++  static constexpr size_t kRing = 65536;
++  static constexpr uint64_t kLead = 32768;  // the filter half at most this far ahead (1.6 ms at 20 MS/s)
++  std::vector<float> m_ring, cin_ring;
++  // ... and the filter half: its filters, their state, its sample index and the values it uses from the track half,
++  // together on cache lines of their own. (Interleaved with the track half's, which another core writes every
++  // sample, the two cores would keep taking the shared lines from each other: the track half ran at half speed.)
++  alignas(64) Biquad lp_sync;
++  Biquad lp_luma, lp_luma2;  // classic luma (3 MHz, two sections) + luma_notch
++  Biquad lp_wide, bp_chroma;  // AnalogRX comb luma (DecoderOpts::luma_filter)
++  Biquad lp_vert, luma_notch, luma_notch_w;  // AnalogRX adaptive comb (set_adaptive_comb)
++  float med_a = 0, med_b = 0;  // the sync path's median
++  float vdiff = 0, cfade = 0, csrc = 0;
++  uint64_t nf = 0;
++  double a_T = 0;
++  float a_depth = 0;
++  bool a_comb = false;
++  const VideoStd *a_std = nullptr, *a_std_done = nullptr;
++  alignas(64) char filter_half_end = 0;  // (whatever follows starts on a new line)
++  // ... published by the track thread for the filter half (two-core: read at each chunk)
++  std::atomic<double> pub_T{0};
++  std::atomic<float> pub_depth{0};
++  std::atomic<bool> pub_comb{false};
++  std::atomic<const VideoStd *> pub_std{nullptr};
++  // ... the track thread: samples filtered (t_avail) and tracked (t_done), under tm
++  std::thread tw;
++  std::mutex tm;
++  std::condition_variable t_work, t_room;
++  uint64_t t_avail = 0, t_done = 0;
++  bool t_quit = false;
+   double cdel_comb = 0;
+   std::atomic<bool> dn_on{false}, ec_on{false};  // AnalogRX HD picture (FrontEnd::set_picture)
+   // AnalogRX denoise: the row as it was last field, |difference| histogram for the noise estimate
+@@ -350,9 +411,7 @@ private:
+     const double fsc = &s == &kPal ? 4.43361875e6 : 315e6 / 88;
+     const double a = 2 * M_PI * fsc / fs;
+     lo_step = cf(static_cast<float>(std::cos(a)), static_cast<float>(std::sin(a)));
+-    luma_notch.notch(fsc, fs, 1.5);  // the subcarrier out of the picture (also the B/W herringbone)
+-    luma_notch_w.notch(fsc, fs, 1.5);  // AnalogRX adaptive comb: the same, on the comb's wide signal
+-    bp_chroma.bandpass(fsc, fs, 1.0);  // comb: the colour band of the line difference
++    // (the luma notch and comb band-pass at this subcarrier: filter() designs them when it sees the new std_)
+     comb_on = comb_mode && &s == &kNtsc;  // PAL's colour needs a two-line comb: notch for now
+     prev_uv.assign(o.width, cf{});
+     colour_on = false;
+@@ -965,6 +1024,60 @@ private:
+     fw.join();
+   }
+ 
++  // AnalogRX two-core decoding: filter() on the decode() caller's thread, track() on tw, which follows the filter
++  // half through the rings. Each chunk the track thread publishes the values filter() uses (T, the levels, comb, the
++  // standard): the filter half works with values a chunk or two old, which only drift slowly (a new standard after
++  // an acquisition reaches it within ~0.2 ms).
++  void publish() {
++    pub_T.store(T, std::memory_order_relaxed);
++    pub_depth.store(blank - tip, std::memory_order_relaxed);
++    pub_comb.store(comb_on, std::memory_order_relaxed);
++    pub_std.store(std_, std::memory_order_relaxed);
++  }
++
++  void track_thread();
++
++  void decode_split(const float *d, size_t cnt, const uint8_t *bad) {
++    if (!tw.joinable()) {  // (until now on one thread: n == nf)
++      publish();
++      t_avail = t_done = nf;
++      t_quit = false;
++      tw = std::thread([this] { track_thread(); });
++    }
++    size_t i = 0;
++    while (i < cnt) {
++      {
++        std::unique_lock<std::mutex> l(tm);
++        t_room.wait(l, [&] { return nf - t_done <= kLead; });
++      }
++      a_T = pub_T.load(std::memory_order_relaxed);
++      a_depth = pub_depth.load(std::memory_order_relaxed);
++      a_comb = pub_comb.load(std::memory_order_relaxed);
++      a_std = pub_std.load(std::memory_order_relaxed);
++      const size_t end = std::min(cnt, i + 4096);
++      if (bad)
++        for (; i < end; i++) filter(d[i], bad[i]);
++      else
++        for (; i < end; i++) filter(d[i], 0);
++      {
++        std::lock_guard<std::mutex> l(tm);  // (also makes the rings written above visible to the track thread)
++        t_avail = nf;
++      }
++      t_work.notify_one();
++    }
++  }
++
++  // back to one thread: the track thread finishes what is filtered, then ends
++  void stop_track() {
++    if (!tw.joinable()) return;
++    {
++      std::lock_guard<std::mutex> l(tm);
++      t_quit = true;
++    }
++    t_work.notify_one();
++    tw.join();
++  }
++
+ 
+   void close_line(double next_start) {
+     const bool vs = line_low > 0.5 * T;
+@@ -1065,6 +1178,7 @@ FrontEnd::FrontEnd(double fs_in, double shift_hz, FrameSink sink, const DecoderO
+ }
+ 
+ FrontEnd::~FrontEnd() {
++  _dec->stop_track();   // AnalogRX two-core decoding
+   _dec->stop_frames();  // AnalogRX async frames
+   delete _dec;
+ }
+@@ -1118,6 +1232,8 @@ inline float atan2_bf(float y, float x) {
+ }  // namespace
+ 
+ void FrontEnd::demod(const cf *xs, size_t n, std::vector<float> &out, std::vector<uint8_t> *bad) {
++  static thread_local const bool ftz = (flush_denormals(), true);
++  (void)ftz;
+   out.clear();
+   const bool rep = repair_on() && bad;
+   _env.clear();
+@@ -1253,6 +1369,13 @@ void FrontEnd::demod(const cf *xs, size_t n, std::vector<float> &out, std::vecto
+ }
+ 
+ void FrontEnd::decode(const float *d, size_t n, const uint8_t *bad) {
++  static thread_local const bool ftz = (flush_denormals(), true);
++  (void)ftz;
++  if (two_core_decode_on()) {  // AnalogRX two-core decoding
++    _dec->decode_split(d, n, bad);
++    return;
++  }
++  _dec->stop_track();  // (switched off: back to one thread)
+   if (bad)
+     for (size_t i = 0; i < n; i++) _dec->push(d[i], bad[i]);
+   else
+@@ -1286,4 +1409,47 @@ std::atomic<bool> g_smooth{false};
+ void set_smooth_lines(bool on) { g_smooth = on; }
+ bool smooth_lines_on() { return g_smooth.load(std::memory_order_relaxed); }
+ 
++// ---- AnalogRX: two-core decoding switch (every decoder in the process), thread hook, denormals
++namespace {
++std::atomic<bool> g_two_core{false};
++std::atomic<void (*)(const char *)> g_thread_hook{nullptr};
++}
++void set_two_core_decode(bool on) { g_two_core = on; }
++bool two_core_decode_on() { return g_two_core.load(std::memory_order_relaxed); }
++void set_thread_hook(void (*hook)(const char *what)) { g_thread_hook = hook; }
++
++void flush_denormals() {
++#if defined(__SSE__) || defined(_M_X64) || defined(__x86_64__)
++  _mm_setcsr(_mm_getcsr() | 0x8040);  // FTZ (results) + DAZ (inputs)
++#elif defined(__aarch64__)
++  uint64_t fpcr;
++  __asm__ __volatile__("mrs %0, fpcr" : "=r"(fpcr));
++  __asm__ __volatile__("msr fpcr, %0" : : "r"(fpcr | (uint64_t{1} << 24)));  // FZ
++#endif
++}
++
++void Decoder::track_thread() {
++  if (auto h = g_thread_hook.load()) h("decode 2");
++  flush_denormals();
++  for (;;) {
++    uint64_t upto;
++    {
++      std::unique_lock<std::mutex> l(tm);
++      t_work.wait(l, [&] { return t_avail > n || t_quit; });
++      if (t_avail == n) return;  // (stopping, and everything filtered is tracked)
++      upto = t_avail;
++    }
++    while (n < upto) {
++      const uint64_t end = std::min<uint64_t>(upto, n + 2048);
++      while (n < end) track();
++      publish();
++      {
++        std::lock_guard<std::mutex> l(tm);
++        t_done = n;
++      }
++      t_room.notify_one();
++    }
++  }
++}
++
+ }  // namespace kp
+diff --git a/native/dsp/video.h b/native/dsp/video.h
+index 6c38c6a..ee59e9a 100644
+--- a/native/dsp/video.h
++++ b/native/dsp/video.h
+@@ -4,7 +4,8 @@
+ //   FrontEnd fe(fs_in, shift_hz, on_frame);   // fs_in 40e6 (halfband to 20 MS/s) or 20e6
+ //   for (each IQ sample) fe.feed(x);
+ //
+-// Single-threaded: feed() and every callback run on the caller's thread.
++// Single-threaded: feed() and every callback run on the caller's thread (AnalogRX two-core decoding: the callbacks
++// on the decoder's second thread; async frames: the FrameSink on the frame thread).
+ #pragma once
+ #include <atomic>
+ #include <complex>
+@@ -102,6 +103,21 @@ bool adaptive_comb_on();
+ void set_smooth_lines(bool on);
+ bool smooth_lines_on();
+ 
++// AnalogRX two-core decoding, for every decoder in the process (takes effect at the next decode() call). One feed's
++// decoding is the per-sample filters (sync, brightness, comb, adaptive comb) and then everything that follows them
++// (colour, line sync, drawing the lines, building the pictures). On: the filters stay on the decode() caller's
++// thread and the rest runs on a second thread of the decoder's own, a few hundred microseconds behind, so one feed
++// uses two cores. The picture is the same; for slower PCs whose one core can't keep up with one feed.
++void set_two_core_decode(bool on);
++bool two_core_decode_on();
++// Called at the start of each thread the decoder starts (the second decoding thread): e.g. to raise its priority
++// like the caller's. what: "decode 2".
++void set_thread_hook(void (*hook)(const char *what));
++// Treat floating point values too small to matter (denormals, below ~1e-38) as zero on this thread. Filters
++// decaying towards silence produce them, and the CPU computes them many times slower. demod() and decode() do it
++// for their threads themselves.
++void flush_denormals();
++
+ // AnalogRX HD picture: three features switched per front end (one feed), any time, from any thread.
+ //  denoise         steady picture. Each pixel is compared with the same pixel of the previous field of the same
+ //                  kind (already shown); where it barely changed (OSD text, sky, a parked quad) the two are blended,

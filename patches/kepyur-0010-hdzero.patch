@@ -1,0 +1,2436 @@
+diff --git a/native/CMakeLists.txt b/native/CMakeLists.txt
+index 86503f5..954a63d 100644
+--- a/native/CMakeLists.txt
++++ b/native/CMakeLists.txt
+@@ -16,6 +16,13 @@ if(ANDROID)
+   target_link_libraries(kepyur_dsp PUBLIC log)
+ endif()
+ 
++# ---- HDZero (Play League: upstream kepyur 3c9f51d's native/dsp/hdz, from kepyur-hd; its notes are there) ----
++# 40 MS/s IQ of an HDZero VTX -> 960 x 720 frames. No hardware, no kepyur_dsp: the radio around it is Play League's.
++add_library(hdz_dsp STATIC dsp/hdz/tables.cpp dsp/hdz/blocks.cpp dsp/hdz/resample.cpp dsp/hdz/fft.cpp
++  dsp/hdz/frontend.cpp dsp/hdz/datalink.cpp dsp/hdz/hdz.cpp dsp/hdz/select.cpp)
++target_include_directories(hdz_dsp PUBLIC dsp/hdz)
++target_compile_options(hdz_dsp PRIVATE -O3 -ffast-math -Wall -Wextra)
++
+ # ---- radio ----
+ if(KEPYUR_RADIO)
+   if(ANDROID)
+diff --git a/native/dsp/hdz/blocks.cpp b/native/dsp/hdz/blocks.cpp
+new file mode 100644
+index 0000000..b13516c
+--- /dev/null
++++ b/native/dsp/hdz/blocks.cpp
+@@ -0,0 +1,242 @@
++#include "blocks.h"
++
++#include <algorithm>
++#include <chrono>
++#include <cmath>
++#include <cstring>
++
++#include "hdz.h"
++#include "frontend.h"
++#include "tables.h"
++#include "vec.h"
++
++namespace hdz {
++
++namespace {
++
++// A block's stream bits packed into one word, the first bit at the top; reads past the end are 0 (thumb pads with
++// zeros where it indexes past the end). Positions stay under 128.
++struct Bits {
++  unsigned __int128 x;
++  int n;
++  uint64_t from(int p) const { return uint64_t((x << (p & 127)) >> 64); }  // the 64 bits from p, the first at the top
++  int at(int i) const { return int(x >> (127 - i)) & 1; }
++  int num(int a, int w) const { return int(from(a) >> 1 >> (63 - w)); }  // w bits from a, first bit most significant
++};
++
++// Stream bits given one per byte (the tests' and the tool's entry points).
++Bits pack(const uint8_t *bits, int n) {
++  unsigned __int128 x = 0;
++  for (int i = 0; i < n; i++) x = x << 1 | (bits[i] & 1);
++  return {x << (128 - n), n};
++}
++
++// Eight cells -> their 16 sign bits (per cell I then Q, the first cell at the top) and, 16 bits higher, their 16
++// inner/outer bits the same way: the cells as one word, each byte's two bits moved together in three halvings.
++inline uint64_t gather8(const uint8_t *cells) {
++  uint64_t w;
++  __builtin_memcpy(&w, cells, 8);
++  w = __builtin_bswap64(w);  // (little-endian) the first cell at the top
++  w = (w & 0x0505050505050505u) << 1 | (w >> 1 & 0x0505050505050505u);  // I before Q, inner before outer
++  const auto halve = [](uint64_t t) {
++    t = (t | t >> 6) & 0x000f000f000f000fu;
++    t = (t | t >> 12) & 0x000000ff000000ffu;
++    return (t | t >> 24) & 0xffff;
++  };
++  return halve(w & 0x0303030303030303u) | halve(w >> 2 & 0x0303030303030303u) << 16;
++}
++
++// The stream bits of a luma block's 22 cells and of a chroma block's 9, as unit_bits orders them: the sign bits
++// cell by cell, then the inner/outer bits the same way. (The last eight cells overlap the ones before.)
++inline Bits luma_bits(const uint8_t *cells) {
++  const uint64_t a = gather8(cells), b = gather8(cells + 8), c = gather8(cells + 14);
++  const uint64_t s = (a & 0xffff) << 28 | (b & 0xffff) << 12 | (c & 0xfff), m = (a >> 16) << 28 | (b >> 16) << 12 | (c >> 16 & 0xfff);
++  return {(static_cast<unsigned __int128>(s) << 44 | m) << 40, 88};
++}
++inline Bits chroma_bits(const uint8_t *cells) {
++  const uint64_t a = gather8(cells), b = gather8(cells + 1);
++  const uint64_t s = (a & 0xffff) << 2 | (b & 3), m = (a >> 16) << 2 | (b >> 16 & 3);
++  return {static_cast<unsigned __int128>(s << 18 | m) << 92, 36};
++}
++
++// thumb._groups for one block: cnt sign bits then cnt magnitudes of width v, value sign * magnitude * step, a
++// magnitude cut by the end of the stream is 0, the group is skipped if its signs do not fit, and a width of 0 means
++// no group. Returns the next p. A group is at most 64 bits (8 values of 7), cut out of the stream once; no
++// branches, because which groups a block has and how wide is as good as random (mispredicted branches were a
++// quarter of the block decoder's time).
++inline int group(const Bits &x, int p, int32_t *out, int first, int cnt, int v, int32_t step) {
++  const uint64_t g = x.from(p);
++  const bool fits = p + cnt <= x.n;
++  for (int k = 0; k < cnt; k++) {
++    const int a = cnt + k * v;  // of this magnitude, within the group
++    const int32_t mag = int32_t((g << a) >> 1 >> (63 - v));
++    out[first + k] = fits && p + a + v <= x.n ? ((g >> (63 - k) & 1) ? -mag : mag) * step : 0;
++  }
++  return v ? p + cnt + cnt * v : p;
++}
++
++// thumb's orthonormal 8-point DCT basis: d[k][n], and d2 with every value twice (the colour, at the luma's width);
++// at[v][u]: the zigzag place of vertical frequency v, horizontal u.
++struct Dct {
++  float d[8][8], d2[8][16];
++  uint8_t at[8][8];
++  Dct() {
++    for (int k = 0; k < 8; k++)
++      for (int n = 0; n < 8; n++)
++        d[k][n] = d2[k][2 * n] = d2[k][2 * n + 1] = float(std::sqrt(2.0 / 8) * std::cos(M_PI * (n + 0.5) * k / 8) / (k ? 1 : std::sqrt(2.0)));
++    for (int k = 0; k < 64; k++) at[ZIGZAG[k].v][ZIGZAG[k].u] = uint8_t(k);
++  }
++};
++
++const Dct DCT;
++
++// thumb._idct of a block's first SENT zigzag coefficients (all it can carry) x scale, to 8 lines of WD values,
++// `stride` apart: WD = 8, or 16 with every value twice. The coefficients sit in a corner of the block: horizontal +
++// vertical frequency <= DIAG, vertical <= VMAX. Along the lines first (per vertical frequency the sum of its
++// coefficients' patterns, WD values), then down: line i and line 7 - i are the even vertical frequencies' sum plus
++// and minus the odd ones'. Every place of the corner is done, zero or not: about 12 (luma) and 5 (chroma)
++// coefficients are nonzero, but skipping the rest costs more in mispredicted branches than doing it.
++template <int WD, int SENT, int DIAG, int VMAX>
++inline void idct(const int32_t *coef, float scale, float *o, ptrdiff_t stride) {
++  constexpr int NV = WD / 4;
++  const float *h = WD == 8 ? &DCT.d[0][0] : &DCT.d2[0][0];
++  float c[64];
++  for (int k = 0; k < SENT; k++) c[k] = float(coef[k]) * scale;
++  for (int k = SENT; k < 64; k++) c[k] = 0;  // places of the corner past the last coefficient sent
++  f4 sum[VMAX + 1][NV];
++  for (int v = 0; v <= VMAX; v++)
++    for (int n = 0; n < NV; n++) {
++      f4 acc = load4(h + 4 * n) * c[DCT.at[v][0]];
++      for (int u = 1; u + v <= DIAG; u++) acc += load4(h + u * WD + 4 * n) * c[DCT.at[v][u]];
++      sum[v][n] = acc;
++    }
++  for (int i = 0; i < 4; i++)
++    for (int n = 0; n < NV; n++) {
++      f4 even = sum[0][n] * DCT.d[0][i], odd = sum[1][n] * DCT.d[1][i];
++      for (int v = 2; v <= VMAX; v += 2) even += sum[v][n] * DCT.d[v][i];
++      for (int v = 3; v <= VMAX; v += 2) odd += sum[v][n] * DCT.d[v][i];
++      const f4 top = even + odd, bottom = even - odd;  // d[v][7 - i] = d[v][i], negated for odd v
++      __builtin_memcpy(o + i * stride + 4 * n, &top, sizeof top);
++      __builtin_memcpy(o + (7 - i) * stride + 4 * n, &bottom, sizeof bottom);
++    }
++}
++
++uint8_t clip(float v) { return uint8_t(std::clamp(v, 0.0f, 255.0f)); }  // then truncated, like astype(uint8)
++
++}  // namespace
++
++void unit_bits(const uint8_t *cells, uint8_t luma[2][88], uint8_t chroma[2][36]) {
++  for (int j = 0; j < 2; j++)
++    for (int c = 0; c < 22; c++) {
++      uint8_t v = cells[22 * j + c];
++      luma[j][2 * c] = v & 1, luma[j][2 * c + 1] = v >> 1 & 1;
++      luma[j][44 + 2 * c] = v >> 2 & 1, luma[j][45 + 2 * c] = v >> 3 & 1;
++    }
++  for (int h = 0; h < 2; h++)
++    for (int c = 0; c < 9; c++) {
++      uint8_t v = cells[44 + 9 * h + c];
++      chroma[h][2 * c] = v & 1, chroma[h][2 * c + 1] = v >> 1 & 1;
++      chroma[h][18 + 2 * c] = v >> 2 & 1, chroma[h][19 + 2 * c] = v >> 3 & 1;
++    }
++}
++
++namespace {
++
++// The coefficients a block can carry, zigzag order: 32 (luma) and 16 (chroma), 0 where not sent or not read.
++void luma(const Bits &x, int32_t out[32]) {
++  std::memset(out, 0, 32 * sizeof(int32_t));
++  const Lw lw = LUMA_TAB[x.num(0, 6)];
++  int p = 99;  // thumb: a code not in the table reads nothing
++  if (lw.L >= 0) {
++    out[0] = (x.at(21) ? -1 : 1) * x.num(25, lw.L) * DC_STEP * 8;
++    for (int k = 0; k < 3; k++) out[1 + k] = (x.at(22 + k) ? -1 : 1) * (2 * x.num(25 + lw.L + k * lw.w, lw.w) + 1) * (STEP1 / 2);
++    p = 25 + lw.L + 3 * lw.w;
++  }
++  p = group(x, p, out, 4, 4, x.num(6, 3), STEPS[4]);
++  int nxt = 99;
++  const Ab ab = CFIELD[x.num(9, 4)];
++  if (ab.a >= 0 && p < 88) {
++    const int a = ab.a, b = ab.b;
++    nxt = p + (a + b ? 4 + 2 * a + 2 * b : 0);
++    const int off[4] = {0, a, 2 * a, 2 * a + b}, wd[4] = {a, a, b, b};
++    for (int k = 0; a + b && k < 4; k++) {
++      int s = p + 4 + off[k];
++      out[8 + k] = s + wd[k] <= 88 ? (x.at(p + k) ? -1 : 1) * x.num(s, wd[k]) * STEPS[8] : 0;
++    }
++  }
++  nxt = group(x, nxt, out, 12, 4, x.num(13, 3), STEPS[12]);
++  nxt = group(x, nxt, out, 16, 8, x.num(16, 3), STEPS[16]);
++  group(x, nxt, out, 24, 8, x.num(19, 2), STEPS[24]);
++}
++
++void chroma(const Bits &x, int32_t out[16]) {
++  std::memset(out, 0, 16 * sizeof(int32_t));
++  const int code = x.num(0, 5);
++  const Lw lw = LUMA_TAB[code];  // codes 0..31 are all in the table
++  int p = 10;                    // code 0 (no colour) has no sign bits
++  if (code != 0) {
++    out[0] = (x.at(10) ? -1 : 1) * x.num(14, lw.L) * CDC_STEP * 8;
++    for (int k = 0; k < 3; k++)
++      if (14 + lw.L + (k + 1) * lw.w <= 36)
++        out[1 + k] = (x.at(11 + k) ? -1 : 1) * (2 * x.num(14 + lw.L + k * lw.w, lw.w) + 1) * (CSTEP1 / 2);
++    p = 14 + lw.L + 3 * lw.w;
++  }
++  p = group(x, p, out, 4, 4, x.num(5, 3), CSTEP2);
++  group(x, p, out, 8, 8, x.num(8, 2), CSTEP2);
++}
++
++}  // namespace
++
++void luma_coefficients(const uint8_t bits[88], int32_t out[64]) {
++  std::memset(out, 0, 64 * sizeof(int32_t));
++  luma(pack(bits, 88), out);
++}
++
++void chroma_coefficients(const uint8_t bits[36], int32_t out[64]) {
++  std::memset(out, 0, 64 * sizeof(int32_t));
++  chroma(pack(bits, 36), out);
++}
++
++void decode_frame(const uint8_t *cells, size_t n_cells, uint8_t *rgbx, Profile *prof) { decode_rows(cells, n_cells, rgbx, 0, ROWS, prof); }
++
++void decode_rows(const uint8_t *cells, size_t n_cells, uint8_t *rgbx, int row0, int row1, Profile *prof) {
++  n_cells = std::min(n_cells, STREAM);
++  uint8_t pad[UNIT];
++  int32_t coef[32];
++  float Y[8][W], Cb[8][W], Cr[8][W];  // one picture row of 8 lines; the colour at the luma's width (each value twice)
++  const auto now = [] { return std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count(); };
++  for (int r = row0; r < row1; r++) {
++    const double t0 = prof ? now() : 0;
++    for (int u = 0; u < UNITS; u++) {
++      const size_t at = (size_t(r) * UNITS + u) * UNIT;
++      const uint8_t *unit = cells + at;
++      if (at + UNIT > n_cells) {  // the stream ends inside or before this unit
++        std::memset(pad, 0, UNIT);
++        if (at < n_cells) std::memcpy(pad, cells + at, n_cells - at);
++        unit = pad;
++      }
++      // a unit of 62 cells: two luma blocks (22 cells each), then its chroma halves (Cb = cells 44-52, Cr = 53-61)
++      for (int j = 0; j < 2; j++) {
++        luma(luma_bits(unit + 22 * j), coef);
++        idct<8, 32, 7, 6>(coef, 128.0f / 24576, &Y[0][u * 16 + 8 * j], W);
++        chroma(chroma_bits(unit + 44 + 9 * j), coef);
++        idct<16, 16, 5, 4>(coef, 127.0f / 1920, j ? &Cr[0][u * 16] : &Cb[0][u * 16], W);
++      }
++    }
++    const double t1 = prof ? now() : 0;
++    for (int i = 0; i < 8; i++) {
++      uint8_t *p = rgbx + (size_t(r) * 8 + i) * W * 4;
++      for (int x = 0; x < W; x++) {
++        const float L = 128 + Y[i][x], cb = Cb[i][x], cr = Cr[i][x];  // three straight arrays: the loop vectorises
++        const uint32_t px = uint32_t(clip(L + 1.402f * cr)) | uint32_t(clip(L - 0.344f * cb - 0.714f * cr)) << 8 |
++                            uint32_t(clip(L + 1.772f * cb)) << 16 | 0xffu << 24;
++        // R, G, B, 255 in memory order (little-endian). The builtin, not std::memcpy: Android builds define
++        // _FORTIFY_SOURCE, whose checked memcpy keeps this loop scalar (3 x slower)
++        __builtin_memcpy(p + 4 * x, &px, 4);
++      }
++    }
++    if (prof) prof->blocks += t1 - t0, prof->colour += now() - t1;
++  }
++}
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/blocks.h b/native/dsp/hdz/blocks.h
+new file mode 100644
+index 0000000..f752300
+--- /dev/null
++++ b/native/dsp/hdz/blocks.h
+@@ -0,0 +1,26 @@
++// Block decoder: picture stream (one byte per cell) -> DCT coefficients -> frame. Port of spike/thumb.py.
++#pragma once
++#include <cstddef>
++#include <cstdint>
++
++namespace hdz {
++
++// One unit of 62 cells -> the stream bits of its two luma blocks (22 cells) and its chroma halves (Cb = cells
++// 44-52, Cr = 53-61): per block the sign bits cell by cell (I then Q), then the inner/outer bits the same way.
++void unit_bits(const uint8_t *cells, uint8_t luma[2][88], uint8_t chroma[2][36]);
++
++// 88 / 36 stream bits (0 or 1) -> 64 DCT coefficients in zigzag order, thumb.luma_coefficients /
++// chroma_coefficients with half = 0: exact integers, 0 where not sent or not read.
++void luma_coefficients(const uint8_t bits[88], int32_t out[64]);
++void chroma_coefficients(const uint8_t bits[36], int32_t out[64]);
++
++// One frame's picture stream (n_cells bytes, sending order) -> W x H x 4 bytes R, G, B, 255 (thumb.rgb, within +-1).
++// Cells past n_cells, and the 10 unsent units of the last row, decode as zero bits.
++// prof (optional): seconds spent in the blocks (parse + inverse DCT) and in the colour conversion are added to it.
++struct Profile;
++void decode_frame(const uint8_t *cells, size_t n_cells, uint8_t *rgbx, Profile *prof = nullptr);
++// The same for picture rows row0 <= r < row1 only (8 lines each, ROWS in a frame). Rows do not depend on each
++// other: threads may decode different rows of one frame at the same time.
++void decode_rows(const uint8_t *cells, size_t n_cells, uint8_t *rgbx, int row0, int row1, Profile *prof = nullptr);
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/datalink.cpp b/native/dsp/hdz/datalink.cpp
+new file mode 100644
+index 0000000..d350588
+--- /dev/null
++++ b/native/dsp/hdz/datalink.cpp
+@@ -0,0 +1,183 @@
++#include "datalink.h"
++
++#include <algorithm>
++#include <cstring>
++
++#include "tables.h"
++
++namespace hdz {
++namespace {
++
++// state = the last 6 input bits, newest in bit 0. For a state reached with input b = s & 1 from p0 = s >> 1 or
++// p1 = p0 | 32: the two outputs as +-1 (u: delays 0, 2, 3, 5, 6; v: delays 0, 1, 2, 3, 6).
++struct Code {
++  float eu[2][64], ev[2][64];
++  uint8_t crc8[256];  // the firmware's crc8tab: polynomial 0xD5
++  Code() {
++    for (int s = 0; s < 64; s++)
++      for (int hi = 0; hi < 2; hi++) {
++        const int reg = (((s >> 1) | (hi ? 32 : 0)) << 1) | (s & 1);  // bit i = the input i cells ago
++        const auto tap = [&](int mask) { return __builtin_parity(reg & mask) ? 1.0f : -1.0f; };
++        eu[hi][s] = tap(0b1101101), ev[hi][s] = tap(0b1001111);
++      }
++    for (int i = 0; i < 256; i++) {
++      int c = i;
++      for (int k = 0; k < 8; k++) c = (c & 0x80) ? ((c << 1) ^ 0xD5) & 0xFF : (c << 1) & 0xFF;
++      crc8[i] = uint8_t(c);
++    }
++  }
++};
++const Code CODE;
++
++const uint8_t SYNC[6] = {1, 0, 0, 1, 1, 1};  // bits 2..7 of a block; inverted in place 0 of the 8-block cycle
++
++}  // namespace
++
++DataLink::DataLink() { reset(); }
++
++void DataLink::reset() {
++  std::fill(std::begin(pm_), std::end(pm_), 0.0f);
++  n_ = 0, synced_ = false, nb_ = 0, fill_ = 0, bad_sync_ = 0, nbuf_ = 0;
++}
++
++void DataLink::push(const std::complex<float> *c) {
++  // the picture's grid has these cells at 45 degrees + a quarter turn each; u and v are the two axes
++  for (int i = 0; i < 3; i++) cell(c[i].imag(), c[i].real());
++}
++
++void DataLink::cell(float su, float sv) {
++  float nm[64];
++  uint64_t dec = 0;
++  for (int s = 0; s < 64; s++) {
++    const float m0 = pm_[s >> 1] + su * CODE.eu[0][s] + sv * CODE.ev[0][s];
++    const float m1 = pm_[(s >> 1) | 32] + su * CODE.eu[1][s] + sv * CODE.ev[1][s];
++    nm[s] = std::max(m0, m1);
++    dec |= uint64_t(m1 > m0) << s;
++  }
++  std::memcpy(pm_, nm, sizeof pm_);
++  hist_[n_ % HIST] = dec;
++  n_++;
++  if (n_ < 128 + LAG || (n_ - LAG) % 128) return;
++  // decide the 128 cells that are now LAG back, from the best state
++  const int best = int(std::max_element(pm_, pm_ + 64) - pm_);
++  const float top = pm_[best];
++  for (float &m : pm_) m -= top;  // keep the metrics small
++  uint8_t out[128 + LAG];
++  int s = best;
++  for (int i = 0; i < 128 + LAG; i++) {
++    out[128 + LAG - 1 - i] = uint8_t(s & 1);
++    s = (s >> 1) | ((hist_[(n_ - 1 - i) % HIST] >> s & 1) ? 32 : 0);
++  }
++  for (int i = 0; i < 128; i++) bit(out[i]);
++}
++
++void DataLink::bit(uint8_t b) {
++  if (synced_) {
++    blk_[fill_++] = b ^ uint8_t(pol_);
++    if (fill_ == 128) block(), fill_ = 0;
++    return;
++  }
++  // 8 blocks back to back whose sync words are all right, one of them (place 0) inverted; the bits may all be
++  // inverted too (a codeword's inverse is a codeword): the 7 alike give the polarity
++  ring_[nb_++ % 1024] = b;
++  if (nb_ < 1024) return;
++  int odd = -1, ones = 0;
++  for (int j = 0; j < 8; j++) {
++    const uint64_t at = nb_ - 1024 + 128 * j + 2;
++    const uint8_t x = ring_[at % 1024] ^ SYNC[0];
++    for (int i = 1; i < 6; i++)
++      if ((ring_[(at + i) % 1024] ^ SYNC[i]) != x) return;
++    ones += x;
++    if (x) odd = j;
++  }
++  if (ones != 1 && ones != 7) return;
++  pol_ = ones == 7;
++  if (pol_)
++    for (int j = 0; j < 8; j++)
++      if (ring_[(nb_ - 1024 + 128 * j + 2) % 1024] == SYNC[0]) odd = j;  // the one that is not inverted
++  synced_ = true, fill_ = 0, bad_sync_ = 0, nb_ = 0;
++  place_ = (8 - odd) % 8;  // of the block that starts now
++}
++
++void DataLink::block() {
++  const int place = place_;
++  place_ = (place_ + 1) % 8;
++  for (int i = 0; i < 6; i++)
++    if (blk_[2 + i] != (SYNC[i] ^ uint8_t(place == 0))) {
++      if (++bad_sync_ == 4) synced_ = false;
++      return;
++    }
++  bad_sync_ = 0;
++  if (!(blk_[0] && blk_[1])) return;  // idle
++  const uint8_t *idle = DL_IDLE[place];
++  uint8_t pay[120];
++  for (int i = 0; i < 120; i++) pay[i] = blk_[8 + i] ^ ((idle[1 + i / 8] >> (7 - i % 8)) & 1);
++  for (int d = 0; d < 15; d++) {
++    int v = 0;
++    for (int i = 0; i < 8; i++) v = (v << 1) | pay[DL_PERM[8 * d + i]];
++    byte(uint8_t(v));
++  }
++}
++
++void DataLink::byte(uint8_t v) {
++  buf_[nbuf_++] = v;
++  const auto drop = [&](int k) { nbuf_ -= k, std::memmove(buf_, buf_ + k, size_t(nbuf_)); };
++  // 56 80 type len data[len] crc0 crc1; the firmware's longest packet is 74 bytes
++  for (;;) {
++    if (nbuf_ && buf_[0] != 0x56) { drop(1); continue; }
++    if (nbuf_ >= 2 && buf_[1] != 0x80) { drop(1); continue; }
++    if (nbuf_ < 4) return;
++    const int len = buf_[3], all = len + 6;
++    if (all > 74) { osd_.bad++, drop(2); continue; }
++    if (nbuf_ < all) return;
++    uint8_t c0 = 0, c1 = 0;
++    for (int i = 0; i < all - 2; i++) c0 ^= buf_[i], c1 = CODE.crc8[c1 ^ buf_[i]];
++    if (c0 != buf_[all - 2] || c1 != buf_[all - 1]) { osd_.bad++, drop(2); continue; }
++    osd_.packets++;
++    packet(buf_[2], buf_ + 4, len);
++    drop(all);
++  }
++}
++
++void DataLink::packet(uint8_t type, const uint8_t *d, int n) {
++  if (type == 0xFF) {
++    if (n == 15) std::memcpy(osd_.status, d, 15), osd_.have_status = true;
++    return;
++  }
++  // an OSD row: a mask of the columns that hold a character, (30 x 16 only: 4 bytes marking where strings start,)
++  // the characters, a bit per character for the second font page.
++  // The screen is the goggles': 50 x 18 whatever the VTX's grid (hdzero-goggle src/core/msp_displayport.c,
++  // parser_osd). Of a 30 x 16 row each string starts at column c * 427 >> 8 (30 -> 50) and runs on from there, blanks
++  // included; "HD 30 x 16" sits 10 columns in and a row down. 53 x 20 is the VTX firmware's only: kept as it is.
++  const int res = (type >> 5) & 3, row = type & 31;
++  const bool hd = res == 1 || res == 3;
++  const int in_cols = res == 1 ? 50 : res == 3 ? 53 : 30, in_rows = res == 1 ? 18 : res == 3 ? 20 : 16, text = hd ? 7 : 8;
++  const int cols = res == 3 ? 53 : 50, rows = res == 3 ? 20 : 18;
++  if (type >> 7 || row >= in_rows || n < text) return;
++  int on = 0;
++  for (int c = 0; c < in_cols; c++) on += d[c >> 3] >> (c & 7) & 1;
++  if (text + on > n) return;
++  const uint32_t loc = res == 0 ? uint32_t(d[4]) | uint32_t(d[5]) << 8 | uint32_t(d[6]) << 16 | uint32_t(d[7]) << 24 : 0;
++  uint16_t line[Osd::COLS] = {};
++  for (int c = 0, k = 0, w = 0; c < in_cols; c++) {
++    uint16_t ch = 0;
++    if (d[c >> 3] >> (c & 7) & 1) {
++      const int at = text + on + (k >> 3);
++      ch = uint16_t(d[text + k] + (at < n && (d[at] >> (k & 7) & 1) ? 256 : 0)), k++;
++    }
++    if (res == 0) {
++      if (loc >> c & 1) w = c * 427 >> 8;
++      line[w] = ch, w = w + 1 < 50 ? w + 1 : 0;
++    } else {
++      line[res == 2 ? c + 10 : c] = ch;
++    }
++  }
++  const int to = res == 2 ? row + 1 : row;
++  if (osd_.cols != cols || osd_.rows != rows) {
++    std::memset(osd_.cell, 0, sizeof osd_.cell);
++    osd_.cols = cols, osd_.rows = rows, osd_.serial++;
++  }
++  if (std::memcmp(osd_.cell[to], line, sizeof line)) std::memcpy(osd_.cell[to], line, sizeof line), osd_.serial++;
++}
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/datalink.h b/native/dsp/hdz/datalink.h
+new file mode 100644
+index 0000000..e1940ed
+--- /dev/null
++++ b/native/dsp/hdz/datalink.h
+@@ -0,0 +1,56 @@
++// The data link: what the VTX sends beside the picture (its status, the flight controller's OSD characters).
++// Streaming port of spike/osd.py; the layers are in spike/README.md "The data link".
++#pragma once
++#include <complex>
++#include <cstddef>
++#include <cstdint>
++
++namespace hdz {
++
++struct Osd {
++  static constexpr int COLS = 53, ROWS = 20;  // the largest screen
++  uint32_t serial = 0;             // changes whenever the screen (cols, rows, cell) does
++  int cols = 0, rows = 0;          // 0 x 0 until an OSD row arrives, then the goggles' 50 x 18 (a 30 x 16 grid is
++                                   // laid out on it as they do) or 53 x 20
++  uint16_t cell[ROWS][COLS] = {};  // character code, + 256 for the second font page; 0 = empty
++  bool have_status = false;
++  uint8_t status[15] = {};         // the status packet: video format, FC name (4), counter, 0x80 + temperature
++                                   // level, font, 0, camera id, fc lock, ratio (0xaa = 4:3), firmware version (3)
++  uint64_t packets = 0, bad = 0;   // packets with both checksums right; headers that failed
++};
++
++class DataLink {
++ public:
++  DataLink();
++  // Lock lost or found: forget the stream. The screen stays (a weak signal loses lock often, and every row is
++  // sent again within a second, empty ones too); whoever shows it hides it while there is no signal.
++  void reset();
++  // carriers -9, -10, -11 of one symbol, equalized as the picture's cells are (points on the diagonals)
++  void push(const std::complex<float> *c);
++  const Osd &osd() const { return osd_; }
++
++ private:
++  void cell(float su, float sv);
++  void bit(uint8_t b);
++  void block();
++  void byte(uint8_t v);
++  void packet(uint8_t type, const uint8_t *d, int n);
++
++  // Viterbi (K = 7, outputs 133 and 171 octal per input bit), decided 64 cells back, a block's worth at a time
++  static constexpr int HIST = 256, LAG = 64;
++  float pm_[64];
++  uint64_t hist_[HIST];  // per cell: bit s = state s was reached from its upper predecessor
++  uint64_t n_ = 0;       // cells taken in
++  // blocks of 128 bits
++  bool synced_ = false;
++  uint8_t ring_[1024];   // the last 8 blocks' worth of bits, while looking for the sync words
++  uint64_t nb_ = 0;
++  uint8_t blk_[128];
++  int fill_ = 0, place_ = 0, pol_ = 0, bad_sync_ = 0;
++  // packets
++  uint8_t buf_[128];
++  int nbuf_ = 0;
++  Osd osd_;
++};
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/fft.cpp b/native/dsp/hdz/fft.cpp
+new file mode 100644
+index 0000000..b353f94
+--- /dev/null
++++ b/native/dsp/hdz/fft.cpp
+@@ -0,0 +1,98 @@
++#include "fft.h"
++
++#include <cmath>
++
++#include "vec.h"
++
++namespace hdz {
++
++namespace {
++
++constexpr int N = 1024;
++
++// Twiddles of the radix-4 passes of length n = 1024, 256, 64, 16 (the last, n = 4, has none): w^p, w^2p, w^3p for
++// p < n / 4, w = exp(-2 pi i / n), one pass after the other; real and imaginary parts apart, as the data.
++struct Twiddles {
++  float r[3][256 + 64 + 16 + 4], i[3][256 + 64 + 16 + 4];
++  Twiddles() {
++    int at = 0;
++    for (int n = N; n >= 16; n /= 4)
++      for (int p = 0; p < n / 4; p++, at++)
++        for (int k = 0; k < 3; k++) r[k][at] = float(std::cos(-2 * M_PI * (k + 1) * p / n)), i[k][at] = float(std::sin(-2 * M_PI * (k + 1) * p / n));
++  }
++};
++const Twiddles TW;
++
++// One radix-4 Stockham pass (decimation in frequency, self-sorting): n points at stride s >= 4, x -> y; tw: where
++// the pass's twiddles start. On split arrays, four q at a time by the vector type: as plain float loops the NDK's
++// Clang left the stride-4 pass scalar for arm64 (it unrolls the loop of 4 first).
++template <int n, int s>
++inline void pass(const float *__restrict xr, const float *__restrict xi, float *__restrict yr, float *__restrict yi, int tw) {
++  constexpr int m = n / 4;
++  for (int p = 0; p < m; p++) {
++    const float w1r = TW.r[0][tw + p], w1i = TW.i[0][tw + p], w2r = TW.r[1][tw + p], w2i = TW.i[1][tw + p];
++    const float w3r = TW.r[2][tw + p], w3i = TW.i[2][tw + p];
++    for (int q = 0; q < s; q += 4) {
++      const int i = q + s * p, o = q + 4 * s * p;
++      const f4 ar = load4(xr + i), ai = load4(xi + i), br = load4(xr + i + s * m), bi = load4(xi + i + s * m);
++      const f4 cr = load4(xr + i + 2 * s * m), ci = load4(xi + i + 2 * s * m), dr = load4(xr + i + 3 * s * m), di = load4(xi + i + 3 * s * m);
++      const f4 apcr = ar + cr, apci = ai + ci, amcr = ar - cr, amci = ai - ci;
++      const f4 bpdr = br + dr, bpdi = bi + di, bmdr = br - dr, bmdi = bi - di;
++      // a + c + b + d;  w1 (a - c - i (b - d));  w2 (a + c - b - d);  w3 (a - c + i (b - d))
++      const f4 t1r = amcr + bmdi, t1i = amci - bmdr, t2r = apcr - bpdr, t2i = apci - bpdi, t3r = amcr - bmdi, t3i = amci + bmdr;
++      store4(yr + o, apcr + bpdr), store4(yi + o, apci + bpdi);
++      if (n == 4) {  // the last pass: every twiddle is 1
++        store4(yr + o + s, t1r), store4(yi + o + s, t1i), store4(yr + o + 2 * s, t2r), store4(yi + o + 2 * s, t2i);
++        store4(yr + o + 3 * s, t3r), store4(yi + o + 3 * s, t3i);
++      } else {
++        store4(yr + o + s, w1r * t1r - w1i * t1i), store4(yi + o + s, w1r * t1i + w1i * t1r);
++        store4(yr + o + 2 * s, w2r * t2r - w2i * t2i), store4(yi + o + 2 * s, w2r * t2i + w2i * t2r);
++        store4(yr + o + 3 * s, w3r * t3r - w3i * t3i), store4(yi + o + 3 * s, w3r * t3i + w3i * t3r);
++      }
++    }
++  }
++}
++
++// The first pass (n = 1024, stride 1), four p at a time by hand: its four outputs per p interleave (y[4 p .. 4 p + 3]),
++// which no compiler vectorises reliably.
++// Four vectors of outputs, element j of each for p + j, transposed into four straight stores.
++inline void pass_first(const float *__restrict xr, const float *__restrict xi, float *__restrict yr, float *__restrict yi) {
++  constexpr int m = N / 4;
++  const auto put = [](float *y, f4 o0, f4 o1, f4 o2, f4 o3) {
++    const f4 t0 = __builtin_shufflevector(o0, o1, 0, 4, 1, 5), t1 = __builtin_shufflevector(o2, o3, 0, 4, 1, 5);
++    const f4 t2 = __builtin_shufflevector(o0, o1, 2, 6, 3, 7), t3 = __builtin_shufflevector(o2, o3, 2, 6, 3, 7);
++    store4(y, __builtin_shufflevector(t0, t1, 0, 1, 4, 5)), store4(y + 4, __builtin_shufflevector(t0, t1, 2, 3, 6, 7));
++    store4(y + 8, __builtin_shufflevector(t2, t3, 0, 1, 4, 5)), store4(y + 12, __builtin_shufflevector(t2, t3, 2, 3, 6, 7));
++  };
++  for (int p = 0; p < m; p += 4) {
++    const f4 ar = load4(xr + p), ai = load4(xi + p), br = load4(xr + p + m), bi = load4(xi + p + m);
++    const f4 cr = load4(xr + p + 2 * m), ci = load4(xi + p + 2 * m), dr = load4(xr + p + 3 * m), di = load4(xi + p + 3 * m);
++    const f4 w1r = load4(&TW.r[0][p]), w1i = load4(&TW.i[0][p]), w2r = load4(&TW.r[1][p]), w2i = load4(&TW.i[1][p]);
++    const f4 w3r = load4(&TW.r[2][p]), w3i = load4(&TW.i[2][p]);
++    const f4 apcr = ar + cr, apci = ai + ci, amcr = ar - cr, amci = ai - ci;
++    const f4 bpdr = br + dr, bpdi = bi + di, bmdr = br - dr, bmdi = bi - di;
++    const f4 t1r = amcr + bmdi, t1i = amci - bmdr, t2r = apcr - bpdr, t2i = apci - bpdi, t3r = amcr - bmdi, t3i = amci + bmdr;
++    put(yr + 4 * p, apcr + bpdr, w1r * t1r - w1i * t1i, w2r * t2r - w2i * t2i, w3r * t3r - w3i * t3i);
++    put(yi + 4 * p, apci + bpdi, w1r * t1i + w1i * t1r, w2r * t2i + w2i * t2r, w3r * t3i + w3i * t3r);
++  }
++}
++
++}  // namespace
++
++// 1024 = 4^5: five radix-4 passes, alternating between the two pairs of arrays; the fifth lands in (tr, ti).
++void fft1024(float *re, float *im, float *tr, float *ti) {
++  pass_first(re, im, tr, ti);
++  pass<256, 4>(tr, ti, re, im, 256);
++  pass<64, 16>(re, im, tr, ti, 256 + 64);
++  pass<16, 64>(tr, ti, re, im, 256 + 64 + 16);
++  pass<4, 256>(re, im, tr, ti, 0);
++}
++
++void fft1024(std::complex<float> *x) {
++  float re[N], im[N], tr[N], ti[N];
++  for (int i = 0; i < N; i++) re[i] = x[i].real(), im[i] = x[i].imag();
++  fft1024(re, im, tr, ti);
++  for (int i = 0; i < N; i++) x[i] = {tr[i], ti[i]};
++}
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/fft.h b/native/dsp/hdz/fft.h
+new file mode 100644
+index 0000000..f17bd43
+--- /dev/null
++++ b/native/dsp/hdz/fft.h
+@@ -0,0 +1,12 @@
++#pragma once
++#include <complex>
++
++namespace hdz {
++
++// 1024-point forward FFT, X[k] = sum x[n] exp(-2 pi i k n / 1024), natural order in and out, on split real /
++// imaginary arrays (the loops vectorise): the result is left in (tr, ti); (re, im) is overwritten.
++void fft1024(float *re, float *im, float *tr, float *ti);
++// The same on one array, in place (acquisition, checks).
++void fft1024(std::complex<float> *x);
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/frontend.cpp b/native/dsp/hdz/frontend.cpp
+new file mode 100644
+index 0000000..dcfaa1b
+--- /dev/null
++++ b/native/dsp/hdz/frontend.cpp
+@@ -0,0 +1,765 @@
++#include "frontend.h"
++
++#include <algorithm>
++#include <cassert>
++#include <chrono>
++#include <cmath>
++#include <cstring>
++
++#include "fft.h"
++#include "hdz.h"
++#include "tables.h"
++
++namespace hdz {
++
++namespace {
++
++using cf = std::complex<float>;
++constexpr double FS = 27e6, SP = FS / N;  // sample rate, carrier spacing
++constexpr int ACQ_SYMS = 200;             // symbols cp_start averages (ofdm.symbols)
++constexpr int SEARCH_SYMS = 64;           // symbols whose power lines the band up with the mask
++constexpr int HOLD = 512;                 // symbols (20 ms) without pilot coherence before the lock is given up
++constexpr int LONG_EVERY = 7;             // frames are FRAME symbols apart and every 7th FRAME + 1 (60.00 Hz)
++constexpr int CYCLE = LONG_EVERY * FRAME + 1;      // symbols in 7 frames
++constexpr unsigned ANY_CYCLE = (1u << LONG_EVERY) - 1;  // FrontEnd::cycle_ with nothing known
++constexpr int FLY_MAX = 30;               // frames (0.5 s) started on schedule without their header being seen
++constexpr int GAIN_EVERY = 4;             // symbols equalized by one working-out of the channel's gains (a pilot cycle)
++constexpr float BAD_SYM = 0.016f;         // constellation error (-18 dB) of a symbol that is noise: -16 dB, a good one -23
++constexpr double KP = 0.1, KI = 0.0025, KF = 0.02;  // timing (proportional, integral) and carrier loop gains
++
++constexpr int carrier(int j) { return j - 513; }  // ofdm.K
++constexpr int bin(int k) { return k + 513; }
++constexpr int B0 = bin(-444);  // the band's first bin
++static_assert(bin(444) + 1 - B0 == EqIn::NB);
++
++// Carrier sets of ofdm.py, as bin lists / masks in ofdm.K order.
++struct Layout {
++  int pil[24];
++  int comb[112];   // ofdm.COMB: K = 4 mod 8, |K| <= 444, ascending
++  uint8_t data[N], scale[N], all_data[N], band[N];
++  float data_f[N], scale_f[N], all_data_f[N];  // the same as 0 / 1 multipliers (the per-symbol loops vectorise)
++  int occupied[N], n_occupied = 0, hole[16], n_hole = 0, n_scale = 0, n_data = 0, n_all_data = 0;
++  uint8_t gx[4][N];    // per pilot phase: the XOR pattern as stream bits (thumb.stream_bits)
++  uint16_t cell[4][N]; // per pilot phase: the carriers with a data cell, from the highest down
++  int n_cell[4] = {};
++  Layout() {
++    for (int i = 0; i < 24; i++) pil[i] = bin(PILOTS[i]);
++    int n = 0;
++    for (int j = 0; j < N; j++) {
++      const int k = carrier(j);
++      const bool is_pil = std::find(PILOTS.begin(), PILOTS.end(), k) != PILOTS.end();
++      band[j] = std::abs(k) <= 444;
++      if (band[j] && ((k % 8) + 8) % 8 == 4) comb[n++] = j;
++      data[j] = band[j] && std::abs(k) >= 12 && !is_pil;          // ofdm.DATA
++      scale[j] = data[j] && ((k % 8) + 8) % 8 != 4;                // equalize's scale set
++      all_data[j] = DATA_CELL[0][j] & DATA_CELL[1][j] & DATA_CELL[2][j] & DATA_CELL[3][j];
++      if (band[j] && !(k >= -8 && k <= 3)) occupied[n_occupied++] = k;
++      n_scale += scale[j], n_data += data[j], n_all_data += all_data[j];
++      data_f[j] = data[j], scale_f[j] = scale[j], all_data_f[j] = all_data[j];
++      if (k >= -8 && k <= 3 && k != 0) hole[n_hole++] = k;
++    }
++    for (int ph = 0; ph < 4; ph++)
++      for (int j = N - 1; j >= 0; j--) {
++        const int fi = XOR_PATTERN[ph][j] >> 2, fq = XOR_PATTERN[ph][j] & 3;  // 16QAM point: level index of I and of Q
++        gx[ph][j] = uint8_t((fi >= 2) | (fq >= 2) << 1 | (fi == 0 || fi == 3) << 2 | (fq == 0 || fq == 3) << 3);
++        if (DATA_CELL[ph][j] && band[j]) cell[ph][n_cell[ph]++] = uint16_t(j);
++      }
++  }
++};
++const Layout LAY;
++
++double now() { return std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count(); }
++
++double wrap(double a) { return a - 2 * M_PI * std::floor((a + M_PI) / (2 * M_PI)); }
++
++// atan2 within 1e-6 rad, an angle wrapped to +-pi, and sin / cos (for angles within +-pi) within 1e-7: polynomials
++// without branches, so loops over them vectorise
++inline float atan2_fast(float y, float x) {
++  const float ax = std::abs(x), ay = std::abs(y), t = std::min(ax, ay) / (std::max(ax, ay) + 1e-30f), u = t * t;
++  float r = t * (0.999999328f + u * (-0.333263745f + u * (0.198798722f + u * (-0.134804056f + u * (0.0837415565f + u * (-0.0368986292f + u * 0.00782548295f))))));
++  r = ay > ax ? float(M_PI / 2) - r : r;
++  r = x < 0 ? float(M_PI) - r : r;
++  return std::copysign(r, y);
++}
++inline float wrap_fast(float a) { return a - float(2 * M_PI) * float(int(a * float(1 / (2 * M_PI)) + (a < 0 ? -0.5f : 0.5f))); }
++inline void sincos_fast(float a, float &sn, float &cs) {  // through the half angle, where short polynomials do
++  const float h = a / 2, u = h * h;
++  const float sh = h * (0.999999996f + u * (-0.16666658f + u * (0.00833305062f + u * (-0.000198090464f + u * 2.60516628e-06f))));
++  const float ch = 0.999999953f + u * (-0.499999051f + u * (0.0416635789f + u * (-0.00138536669f + u * 2.31531742e-05f)));
++  sn = 2 * sh * ch, cs = 1 - 2 * sh * sh;
++}
++
++// (yr, yi)[i] = x[i] (re, im pairs) * (cr, ci)[i]
++void turn(const float *__restrict x, const float *__restrict cr, const float *__restrict ci, float *__restrict yr, float *__restrict yi, int n) {
++  for (int i = 0; i < n; i++) yr[i] = x[2 * i] * cr[i] - x[2 * i + 1] * ci[i], yi[i] = x[2 * i] * ci[i] + x[2 * i + 1] * cr[i];
++}
++
++// y[i] (re, im pairs) = (xr, xi)[i] * (cr, ci)[i]
++void turn_to(const float *__restrict xr, const float *__restrict xi, const float *__restrict cr, const float *__restrict ci, float *__restrict y, int n) {
++  for (int i = 0; i < n; i++) y[2 * i] = xr[i] * cr[i] - xi[i] * ci[i], y[2 * i + 1] = xr[i] * ci[i] + xi[i] * cr[i];
++}
++
++// (fr, fi)[i] += x[i] * conj(y[i]) over re, im pairs; returns the sum of |x[i]|^2
++float corr_add(const float *__restrict x, const float *__restrict y, float *__restrict fr, float *__restrict fi, int n) {
++  float pw = 0;
++  for (int i = 0; i < n; i++) {
++    const float xr = x[2 * i], xi = x[2 * i + 1], yr = y[2 * i], yi = y[2 * i + 1];
++    fr[i] += xr * yr + xi * yi, fi[i] += xi * yr - xr * yi, pw += xr * xr + xi * xi;
++  }
++  return pw;
++}
++
++// One antenna's channel as the equalizer's gain, from its scattered-pilot sums over the channel window. Per comb
++// carrier: amp (113, the last repeated) and the rotation (ur, ui); per carrier of the band (8 per comb gap, 896):
++// g = exp(-i rot) / amplitude, and with a2 the amplitude squared.
++void channel_gain(const float *h2r, const float *h2i, const float *cnt, float *amp, float *ur, float *ui, float *g_re, float *g_im, float *a2) {
++  // channel per comb carrier from the scattered pilots (z^2: their sign is unknown), interpolated over carriers:
++  // amplitude sqrt |h2| and rotation exp(i a / 2), a = arg h2 unwrapped over the carriers (np.unwrap), without
++  // atan2: the rotation is a square root of h2 / |h2|, and unwrapping keeps neighbouring angles within pi, so
++  // neighbouring rotations within pi / 2 of each other: of the two roots, the one nearer the last
++  // (everything per comb carrier is a plain float loop over all 112, so it vectorises)
++  for (int n = 0; n < 112; n++) {
++    const float hr = cnt[n] > 0 ? h2r[n] / cnt[n] : 1.0f, hi = cnt[n] > 0 ? h2i[n] / cnt[n] : 0.0f;
++    const float m = std::sqrt(hr * hr + hi * hi), c = m > 0 ? hr / m : 1.0f;
++    amp[n] = std::sqrt(m);
++    ur[n] = std::sqrt(std::max(0.0f, (1 + c) / 2)), ui[n] = std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), hi);  // the half angle
++  }
++  amp[112] = amp[111];
++  {
++    float pr = ur[0], pi = ui[0], sign = 1;  // a root on the far side of the last one (as that was found) flips this and the rest
++    for (int n = 1; n < 112; n++) {
++      const float d = ur[n] * pr + ui[n] * pi;
++      pr = ur[n], pi = ui[n];
++      sign = d < 0 ? -sign : sign;
++      ur[n] *= sign, ui[n] *= sign;
++    }
++  }
++  // linear in between comb carriers (np.interp), amplitude and angle: carrier i of a gap of 8 is multiplied by
++  // exp(-i rot) x step^i / amplitude
++  // step = exp(-i (rot[n + 1] - rot[n]) / 8): the 8th root of the turn to the next comb carrier (within pi / 2, so
++  // three half angles)
++  float sr[112], si[112];
++  for (int n = 0; n < 111; n++) sr[n] = ur[n + 1] * ur[n] + ui[n + 1] * ui[n], si[n] = ui[n + 1] * ur[n] - ur[n + 1] * ui[n];
++  sr[111] = 1, si[111] = 0;
++  for (int k = 0; k < 3; k++)
++    for (int n = 0; n < 112; n++) {
++      const float c = sr[n];
++      sr[n] = std::sqrt(std::max(0.0f, (1 + c) / 2)), si[n] = std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), si[n]);
++    }
++  // the gains of carriers 0-3 and 4-7 of every gap (the second four are the first times step^4), four at a time
++  // over the gaps, then laid out along the band
++  float lo_r[448], lo_i[448], hi_r[448], hi_i[448];
++  for (int n = 0; n < 112; n++) {
++    const float da = (amp[n + 1] - amp[n]) / 8, s1r = sr[n], s1i = -si[n];
++    const float s2r = s1r * s1r - s1i * s1i, s2i = 2 * s1r * s1i, s4r = s2r * s2r - s2i * s2i, s4i = 2 * s2r * s2i;
++    float pr = ur[n], pi = -ui[n];
++    for (int i = 0; i < 4; i++) {
++      const float qr = pr * s4r - pi * s4i, qi = pr * s4i + pi * s4r;
++      const float inv = 1.0f / (amp[n] + da * float(i) + 1e-30f), inv4 = 1.0f / (amp[n] + da * float(i + 4) + 1e-30f);
++      lo_r[4 * n + i] = pr * inv, lo_i[4 * n + i] = pi * inv, hi_r[4 * n + i] = qr * inv4, hi_i[4 * n + i] = qi * inv4;
++      const float t = pr * s1r - pi * s1i;
++      pi = pr * s1i + pi * s1r, pr = t;
++    }
++  }
++  for (int n = 0; n < 112; n++) {
++    std::memcpy(&g_re[8 * n], &lo_r[4 * n], 4 * sizeof(float)), std::memcpy(&g_re[8 * n + 4], &hi_r[4 * n], 4 * sizeof(float));
++    std::memcpy(&g_im[8 * n], &lo_i[4 * n], 4 * sizeof(float)), std::memcpy(&g_im[8 * n + 4], &hi_i[4 * n], 4 * sizeof(float));
++  }
++  if (a2)
++    for (int n = 0; n < 112; n++) {
++      const float da = (amp[n + 1] - amp[n]) / 8;
++      for (int i = 0; i < 8; i++) a2[8 * n + i] = (amp[n] + da * float(i)) * (amp[n] + da * float(i));
++    }
++}
++
++}  // namespace
++
++FrontEnd::FrontEnd(double offset_hz, int avg_cycles, int antennas)
++    : offset_hz_(offset_hz),
++      avg_(4 * std::max(1, avg_cycles)),
++      ants_(antennas == 2 ? 2 : 1),
++      look_(avg_ / 2 - 1),
++      rs_(offset_hz),
++      rs_b_(offset_hz),
++      rs_out_(4096 * 27 / 40 + 2),
++      rs_out_b_(ants_ == 2 ? rs_out_.size() : 0),
++      // (the second antenna's buffers are empty with one antenna, and the first's are allocated in the order they
++      // always were: the 4 kB buffers' places against each other show in the speed of the loops over them)
++      ring_{std::vector<cf>(RING), std::vector<cf>(ants_ == 2 ? RING : 0)},
++      pref_{std::vector<cf>(24), std::vector<cf>(ants_ == 2 ? 24 : 0)},
++      own_(look_ + 1),
++      sq_{std::vector<cf>(size_t(avg_) * 28), std::vector<cf>(ants_ == 2 ? size_t(avg_) * 28 : 0)},
++      win_ph_(avg_),
++      h2_sum_{std::vector<std::complex<double>>(112), std::vector<std::complex<double>>(ants_ == 2 ? 112 : 0)},
++      h2_cnt_(112),
++      fft_buf_(N),
++      eq_(N),
++      fr_(N),
++      fi_(N),
++      tr_{std::vector<float>(N), std::vector<float>(ants_ == 2 ? N : 0)},
++      ti_{std::vector<float>(N), std::vector<float>(ants_ == 2 ? N : 0)},
++      cr_(N),
++      ci_(N),
++      pow_bins_(N),
++      seen_(look_ + 1, Seen{nullptr, 0}),
++      cells_(STREAM) {
++  if (ants_ == 2) rs_.remove_dc(), rs_b_.remove_dc();  // (push only: push_resampled's caller has its own resamplers)
++}
++
++void FrontEnd::push(const int16_t *iq, size_t pairs, const FrameFn &on_frame, const int16_t *iq_b) {
++  assert((iq_b != nullptr) == (ants_ == 2));
++  while (pairs) {
++    const size_t n = std::min<size_t>(pairs, 4096);
++    const double t0 = now();
++    const size_t got = rs_.process(iq, n, rs_out_.data());
++    if (iq_b) rs_b_.process(iq_b, n, rs_out_b_.data()), iq_b += 2 * n;  // the same count: the same state and input length
++    prof_.resample += now() - t0;
++    iq += 2 * n, pairs -= n;
++    push_resampled(rs_out_.data(), got, on_frame, iq_b ? rs_out_b_.data() : nullptr);
++  }
++}
++
++void FrontEnd::push_resampled(const cf *y, size_t n, const FrameFn &on_frame, const cf *y_b) {
++  assert((y_b != nullptr) == (ants_ == 2));
++  while (n) {  // in pieces push's size, so the ring never laps what run() still needs
++    const size_t m = std::min<size_t>(n, 4096 * Resampler::UP / Resampler::DOWN + 2);
++    // (two straight copies: sample by sample with the index masked this was a fifth of the two-antenna front end)
++    const size_t at = ny_ & (RING - 1), first = std::min<size_t>(m, RING - at);
++    std::memcpy(static_cast<void *>(&ring_[0][at]), y, first * sizeof(cf));
++    std::memcpy(static_cast<void *>(ring_[0].data()), y + first, (m - first) * sizeof(cf));
++    if (y_b) {
++      std::memcpy(static_cast<void *>(&ring_[1][at]), y_b, first * sizeof(cf));
++      std::memcpy(static_cast<void *>(ring_[1].data()), y_b + first, (m - first) * sizeof(cf));
++      y_b += m;
++    }
++    ny_ += m, y += m, n -= m;
++    run(on_frame);
++  }
++}
++
++void FrontEnd::push_sync(const cf *y, size_t n, std::vector<EqIn> &out, const cf *y_b) {
++  static const FrameFn none = [](const uint8_t *, size_t, int, int) {};
++  eq_out_ = &out;
++  push_resampled(y, n, none, y_b);
++  eq_out_ = nullptr;
++}
++
++void FrontEnd::run(const FrameFn &on_frame) {
++  for (;;) {
++    if (!locked_ && !acquire()) return;
++    if (locked_) {
++      track(on_frame);
++      if (locked_) return;  // waiting for samples
++    }
++  }
++}
++
++// ofdm.cp_start: where in a symbol period the cyclic prefix starts, from `syms` symbols of samples at `a` on
++// (every sample against the one N later, summed per place in the period; the prefix is the 32 places that agree).
++// False when there is no such place. best_w's angle is the carrier's offset within a carrier spacing.
++bool FrontEnd::cp_start(uint64_t a, int syms, int &best_i, std::complex<double> &best_w) const {
++  // sample by sample in double this was one block's work 20 times over for a re-lock (a fade asks for many in a
++  // row and the Quest's front end then fell behind): float sums over the ring's straight runs, symbol by symbol
++  float fr[T] = {}, fi[T] = {};
++  double power = 0;  // of the same symbols
++  // (two antennas: one sum. Each antenna's products turn by the carrier offset alone, whatever its channel.)
++  for (int x = 0; x < ants_; x++)
++    for (int s = 0; s < syms; s++)
++      for (int n = 0; n < T;) {
++        const uint64_t i = (a + uint64_t(s) * T + n) & (RING - 1), j = (i + N) & (RING - 1);
++        const int len = int(std::min<uint64_t>(T - n, RING - std::max(i, j)));
++        power += corr_add(reinterpret_cast<const float *>(&ring_[x][i]), reinterpret_cast<const float *>(&ring_[x][j]), fr + n, fi + n, len);
++        n += len;
++      }
++  power /= double(syms) * T;
++  std::complex<double> f[T];
++  for (int n = 0; n < T; n++) f[n] = {fr[n], fi[n]};
++  std::complex<double> w = 0;
++  best_w = 0, best_i = 0;
++  for (int m = 0; m < CP; m++) w += f[m];
++  for (int i = 0; i < T; i++) {
++    if (std::abs(w) > std::abs(best_w)) best_w = w, best_i = i;
++    w += f[(i + CP) % T] - f[i];
++  }
++  return std::abs(best_w) >= 0.5 * (CP * syms * power + 1e-30);
++}
++
++// cp_start over 200 symbols, then ofdm.symbols' whole-carrier search. True when locked.
++bool FrontEnd::acquire() {
++  const uint64_t need = uint64_t(ACQ_SYMS) * T + N + CP;
++  if (ny_ > RING / 2 && acq_from_ < ny_ - RING / 2) acq_from_ = ny_ - RING / 2;  // stale: start from recent samples
++  if (ny_ < acq_from_ + need) return false;
++  const uint64_t a = acq_from_;
++  std::complex<double> best_w;
++  int best_i;
++  if (!cp_start(a, ACQ_SYMS, best_i, best_w)) {  // no cyclic prefix: not an HDZero signal (at this offset)
++    acq_from_ += uint64_t(ACQ_SYMS / 2) * T;
++    return false;
++  }
++  const double fine = -std::arg(best_w) / (2 * M_PI) * FS / N;
++  // power per FFT bin over SEARCH_SYMS symbols, then the whole-carrier shift that lines the occupied band and the
++  // empty centre carriers up with the mask
++  std::vector<double> &p = pow_bins_;
++  std::fill(p.begin(), p.end(), 0.0);
++  const double cfo_before = cfo_;
++  cfo_ = fine, nco_at_ = double(a), nco_phase_ = 0;  // fft_symbol takes `fine` out as it does the carrier when tracking
++  for (int s = 0; s < SEARCH_SYMS; s++) {
++    fft_symbol(double(a + best_i + uint64_t(s) * T));
++    for (int x = 0; x < ants_; x++)
++      for (int n = 0; n < N; n++) p[n] += tr_[x][n] * tr_[x][n] + ti_[x][n] * ti_[x][n];
++  }
++  cfo_ = cfo_before;  // (a failed search leaves the status as it was)
++  int best_d = 0;
++  double best_score = -1e300, occ = 0, hole = 0;
++  for (int d = -6; d <= 6; d++) {
++    double o = 0, h = 0;
++    for (int i = 0; i < LAY.n_occupied; i++) o += p[(LAY.occupied[i] + 1 + d) & (N - 1)];
++    for (int i = 0; i < LAY.n_hole; i++) h += p[(LAY.hole[i] + 1 + d) & (N - 1)];
++    o /= LAY.n_occupied, h /= LAY.n_hole;
++    if (o - h > best_score) best_score = o - h, best_d = d, occ = o, hole = h;
++  }
++  if (!(hole < 0.25 * occ)) {  // no empty centre where the mask puts it: wrong offset, or not HDZero
++    acq_from_ += uint64_t(ACQ_SYMS / 2) * T;
++    return false;
++  }
++  locked_ = true;
++  cfo_ = fine + best_d * SP;
++  sym_t_ = double(a + best_i);
++  drift_ = 0;
++  nco_at_ = double(a), nco_phase_ = 0;
++  have_ref_ = false;
++  std::fill(ph_votes_, ph_votes_ + 4, 0.0f);
++  bad_ = 0;
++  sym_in_ = last_frame_sym_ = 0;
++  seen_frames_ = frames_;
++  for (int x = 0; x < ants_; x++) std::fill(h2_sum_[x].begin(), h2_sum_[x].end(), 0.0);
++  std::fill(h2_cnt_.begin(), h2_cnt_.end(), 0);
++  noise_[0] = noise_[1] = -1;  // none yet
++  eq_event(EqIn::Lock);
++  return true;
++}
++
++void FrontEnd::eq_event(EqIn::Kind k) {
++  if (eq_out_) eq_out_->emplace_back().kind = k;
++  else eq_apply(k);
++}
++
++void FrontEnd::eq_apply(EqIn::Kind k) {
++  if (k == EqIn::Unlock && in_frame_) dropped_++;
++  in_frame_ = false, special_run_ = 0;
++  have_start_ = false, cycle_ = ANY_CYCLE, fly_ = 0;
++  for (Seen &s : seen_) s.in = nullptr;
++  gain_ok_ = false;
++  dl_.reset();
++  if (k == EqIn::Lock) signal_[0] = signal_[1] = 0;
++}
++
++void FrontEnd::unlock() {
++  eq_event(EqIn::Unlock);
++  locked_ = false;
++  acq_from_ = uint64_t(std::max(0.0, sym_t_));
++}
++
++// The symbol whose cyclic prefix starts at `start`, carrier removed, to (tr_, ti_) of each antenna: natural FFT
++// order, before the window's phase ramp, whose slope per carrier is returned.
++double FrontEnd::fft_symbol(double start) {
++  const double w = start + CP - BACK;
++  const uint64_t i = uint64_t(std::floor(w));
++  const double frac = w - double(i);
++  nco_phase_ = wrap(nco_phase_ + 2 * M_PI * cfo_ * (double(i) - nco_at_) / FS);
++  nco_at_ = double(i);
++  const uint64_t at0 = i & (RING - 1);
++  ramp(cr_.data(), ci_.data(), N, -nco_phase_, -2 * M_PI * cfo_ / FS);
++  for (int a = 0; a < ants_; a++) {
++    const std::vector<cf> &ring = ring_[a];
++    const cf *x = &ring[at0];
++    if (at0 + N > RING) {  // the ring wraps inside the symbol
++      std::copy(&ring[at0], ring.data() + RING, fft_buf_.data());
++      std::copy(ring.data(), ring.data() + (at0 + N - RING), fft_buf_.data() + (RING - at0));
++      x = fft_buf_.data();
++    }
++    turn(reinterpret_cast<const float *>(x), cr_.data(), ci_.data(), fr_.data(), fi_.data(), N);
++    fft1024(fr_.data(), fi_.data(), tr_[a].data(), ti_[a].data());
++  }
++  return 2 * M_PI * (frac - BACK) / N;  // the window is `frac - BACK` samples off the prefix's end
++}
++
++void FrontEnd::track(const FrameFn &on_frame) {
++  while (locked_) {
++    const double w = sym_t_ + CP - BACK;
++    if (double(ny_) < w + N + 1) return;
++    const double t0 = now();
++    cf *const sq[2] = {&sq_[0][size_t(sym_in_ % avg_) * 28], ants_ == 2 ? &sq_[1][size_t(sym_in_ % avg_) * 28] : nullptr};
++    if (sym_in_ >= uint64_t(avg_)) {  // the symbol leaving the window takes its pilots with it
++      const int ph = win_ph_[sym_in_ % avg_];
++      for (int x = 0; x < ants_; x++)
++        for (int n = ph; n < 112; n += 4) h2_sum_[x][n] -= std::complex<double>(sq[x][n / 4]);
++      for (int n = ph; n < 112; n += 4) h2_cnt_[n]--;
++    }
++    // bin j (carrier j - 513) is the FFT's (j + 512) mod N times exp(i wph (j - 512)), the window's ramp
++    const double wph = fft_symbol(sym_t_);
++
++    // common phase and timing slope from the continual pilots, against their running reference: the angle of
++    // each pilot over its reference with the window's ramp added, a first slope from the steps between
++    // neighbours, then a line through what is left (float and no libm: the loops vectorise)
++    // (two antennas: each pilot over its own antenna's reference, the two added. Phase and timing are the same for
++    // both, so the fit holds while one of them is in a fade.)
++    float mg[24], phi[24];
++    if (!have_ref_) {
++      for (int x = 0; x < ants_; x++)
++        for (int i = 0; i < 24; i++) {
++          const int j = LAY.pil[i], f = (j + N / 2) & (N - 1);
++          pref_[x][i] = cf(tr_[x][f], ti_[x][f]) * std::polar(1.0f, float(wph * (j - N / 2)));
++        }
++      have_ref_ = true;
++    }
++    for (int i = 0; i < 24; i++) {
++      const int j = LAY.pil[i], f = (j + N / 2) & (N - 1);
++      const float pr = pref_[0][i].real(), pi = pref_[0][i].imag();
++      float zr = tr_[0][f] * pr + ti_[0][f] * pi, zi = ti_[0][f] * pr - tr_[0][f] * pi, pp = pr * pr + pi * pi;
++      if (ants_ == 2) {
++        const float qr = pref_[1][i].real(), qi = pref_[1][i].imag();
++        zr += tr_[1][f] * qr + ti_[1][f] * qi, zi += ti_[1][f] * qr - tr_[1][f] * qi, pp += qr * qr + qi * qi;
++      }
++      mg[i] = std::sqrt(zr * zr + zi * zi) / (pp + 1e-30f);
++      phi[i] = atan2_fast(zi, zr) + float(wph) * float(j - N / 2);
++    }
++    float num = 0;
++    for (int i = 0; i < 23; i++) num += wrap_fast(phi[i + 1] - phi[i]);
++    const float g0 = num / float(PILOTS[23] - PILOTS[0]);
++    float sre = 0, sim = 0, mag = 0;
++    for (int i = 0; i < 24; i++) {
++      float sn, cs;
++      phi[i] = wrap_fast(phi[i] - g0 * float(PILOTS[i]));
++      sincos_fast(phi[i], sn, cs);
++      sre += mg[i] * cs, sim += mg[i] * sn, mag += mg[i];
++    }
++    const float c0 = atan2_fast(sim, sre), coherence = std::sqrt(sre * sre + sim * sim) / (mag + 1e-30f);
++    float sk = 0, sa = 0, skk = 0, ska = 0;
++    for (int i = 0; i < 24; i++) {
++      const float k = PILOTS[i], an = wrap_fast(phi[i] - c0);
++      sk += k, sa += an, skk += k * k, ska += k * an;
++    }
++    const float g1 = (24 * ska - sk * sa) / (24 * skk - sk * sk), c1 = (sa - g1 * sk) / 24;
++    const double c = double(c0) + c1, g = double(g0) + g1;
++    // The pilots lose coherence with their running reference in two ways. In flight the channel changes faster than
++    // the reference follows, or fades (3 to 4 times a second on a Quest; unlocking there cost the frame, 200 symbols
++    // of re-lock and the next frame): the symbols still sit where the window is, so the loops hold and the symbols
++    // go on to the equalizer. Or samples went missing and the window is off the symbols: lock again at once. The
++    // cyclic prefix tells which, whatever the channel: after 8 such symbols, and every 64 while it cannot (no
++    // signal), where it puts the symbols' start. HOLD symbols without an answer is a lost signal.
++    const bool good = coherence >= 0.5f, was_good = bad_ == 0;
++    bad_ = good ? 0 : bad_ + 1;
++    if (bad_ >= 8 && bad_ % 64 == 8) {
++      std::complex<double> cw;
++      int at;
++      if (cp_start(uint64_t(sym_t_) - 8 * T, 8, at, cw)) {
++        if (std::min(at, T - at) > 8) {  // the symbols start somewhere else
++          unlock();
++          return;
++        }
++        have_ref_ = false;  // in place: the next symbol's pilots are the reference (bad_ stays: no carrier step from it)
++      }
++    }
++    if (bad_ >= HOLD) {
++      unlock();
++      return;
++    }
++    // the band, with the ramp and exp(-i (c + g K)) in one turn: exp(i (A + B j)). Straight into the equalizer's
++    // EqIn; e, ex[antenna]: the same by bin
++    EqIn &in = eq_out_ ? eq_out_->emplace_back() : own_[sym_in_ % own_.size()];
++    in.kind = EqIn::Symbol, in.sym = sym_in_, in.ants = uint8_t(ants_);
++    cf *const e = in.band - B0;
++    cf *const ex[2] = {e, ants_ == 2 ? in.band_b - B0 : nullptr};
++    {
++      const int b0 = bin(-444), nb = bin(444) + 1 - b0, lo = N / 2 - b0;  // lo bins below the FFT's middle
++      const double B = wph - g, A = -wph * (N / 2) - c - g * carrier(0);
++      ramp(cr_.data(), ci_.data(), nb, A + B * b0, B);
++      for (int x = 0; x < ants_; x++) {
++        float *o = reinterpret_cast<float *>(ex[x] + b0);
++        turn_to(&tr_[x][N - lo], &ti_[x][N - lo], cr_.data(), ci_.data(), o, lo);
++        turn_to(tr_[x].data(), ti_[x].data(), &cr_[lo], &ci_[lo], o + 2 * lo, nb - lo);
++      }
++    }
++    if (good)
++      for (int x = 0; x < ants_; x++)
++        for (int i = 0; i < 24; i++) pref_[x][i] += (ex[x][LAY.pil[i]] - pref_[x][i]) * (1.0f / 64);
++    // what each antenna's noise is, from the carriers that carry nothing: for the status, and with two antennas the
++    // equalizer's weights
++    for (int x = 0; x < ants_; x++) {
++      float pw = 0;
++      for (int i = 0; i < LAY.n_hole; i++) pw += std::norm(ex[x][bin(LAY.hole[i])]);
++      pw /= float(LAY.n_hole);
++      noise_[x] = noise_[x] < 0 ? pw : noise_[x] + (pw - noise_[x]) * (1.0f / 64);
++    }
++
++    // the transmitter's centre sits one carrier above ours (ofdm.K), so the pilots turn by 2 pi x (window advance)
++    // / N per symbol even with the carrier exact: only what is left over is a carrier error
++    if (sym_in_ > 0 && good && was_good) cfo_ += KF * wrap(c - last_c_ - 2 * M_PI * (w - last_w_) / N) / (2 * M_PI) * FS / T;
++    if (good) last_c_ = c, last_w_ = w;
++
++    // window timing loop: slope g = 2 pi delta / N, the window is delta samples late
++    const double delta = good ? g * N / (2 * M_PI) : 0;
++    drift_ -= KI * delta;  // late = the symbols come sooner than we predict
++    sym_t_ += T + drift_ - KP * delta;
++    // ofdm.pilot_phase (the quarter of the comb whose median power is largest), as a vote only: the scattered
++    // pilots step one quarter down the comb every symbol, so the phase follows that cycle and the votes pick its
++    // offset (a single symbol's median can be wrong where ofdm.py's is taken as it comes)
++    // (asked of every symbol for the first 64 after a lock, then of one in 8: the offset only moves when the
++    // symbols' place does, and that unlocks)
++    const bool ask = sym_in_ < 64 || sym_in_ % 8 == 0;
++    int meas = 0;
++    float best = -1;
++    for (int b = 0; ask && b < 4; b++) {
++      float pw[28], med = 0;  // the two middle values' sum, found by rank (counting vectorises, a sort does not)
++      for (int n = 0; n < 28; n++) pw[n] = std::norm(e[LAY.comb[b + 4 * n]]);
++      if (ants_ == 2)
++        for (int n = 0; n < 28; n++) pw[n] += std::norm(ex[1][LAY.comb[b + 4 * n]]);
++      for (int i = 0; i < 28; i++) {
++        int rank = 0;
++        for (int j = 0; j < 28; j++) rank += pw[j] < pw[i];  // (equal powers: the median may be off; it is only a vote)
++        med += (rank == 13 || rank == 14) ? pw[i] : 0.0f;
++      }
++      if (med > best) best = med, meas = b;
++    }
++    const int off = int((meas + sym_in_) % 4);  // phase = (offset - symbol) mod 4
++    if (good && ask)
++      for (int o = 0; o < 4; o++) ph_votes_[o] = ph_votes_[o] * 0.98f + (o == off);
++    const int best_off = int(std::max_element(ph_votes_, ph_votes_ + 4) - ph_votes_);
++    const int ph = int(((best_off - int(sym_in_ % 4)) % 4 + 4) % 4);
++    win_ph_[sym_in_ % avg_] = uint8_t(ph);
++    for (int x = 0; x < ants_; x++)
++      for (int n = ph; n < 112; n += 4) h2_sum_[x][n] += std::complex<double>(sq[x][n / 4] = ex[x][LAY.comb[n]] * ex[x][LAY.comb[n]]);
++    for (int n = ph; n < 112; n += 4) h2_cnt_[n]++;
++    sym_in_++;
++    // the window holds symbols sym_in_ - avg_ .. sym_in_ - 1: the equalizer takes the one at its centre, with these
++    uint64_t out = 0;  // symbols given to the equalizer since lock
++    if (sym_in_ > uint64_t(look_)) {
++      out = sym_in_ - look_;
++      in.ph = win_ph_[(out - 1) % avg_];
++      for (int n = 0; n < 112; n++) in.h2r[n] = float(h2_sum_[0][n].real()), in.h2i[n] = float(h2_sum_[0][n].imag()), in.cnt[n] = float(h2_cnt_[n]);
++      if (ants_ == 2) {
++        for (int n = 0; n < 112; n++) in.h2r_b[n] = float(h2_sum_[1][n].real()), in.h2i_b[n] = float(h2_sum_[1][n].imag());
++        in.noise[0] = noise_[0], in.noise[1] = noise_[1];
++      }
++    }
++    prof_.sync_fft += now() - t0;
++    if (!eq_out_) equalize_in(in, on_frame);
++    // locked but no picture for 0.5 s: a lock taken across gaps in the samples can settle with the window off the
++    // symbols while the continual pilots (the same every symbol) still look coherent; start over
++    // (by the frame count, which the equalizer may bump from another thread, a queue's length late)
++    if (const uint64_t f = frames_; f != seen_frames_) seen_frames_ = f, last_frame_sym_ = out ? out - 1 : 0;
++    if (out > last_frame_sym_ + NO_FRAME) {
++      unlock();
++      return;
++    }
++  }
++}
++
++void FrontEnd::equalize(std::vector<EqIn> &&batch, const FrameFn &on_frame, std::vector<std::vector<EqIn>> &done) {
++  held_.push_back(std::move(batch));
++  for (const EqIn &in : held_.back()) equalize_in(in, on_frame);
++  // the next symbol's partner is among the last look_ entries: the batches before those are done with
++  size_t n = 0, keep = held_.size();
++  while (keep > 0 && n < size_t(look_)) n += held_[--keep].size();
++  for (; keep > 0; keep--) done.push_back(std::move(held_.front())), held_.pop_front();
++}
++
++// One EqIn: its band is noted for later, and the symbol look_ before it equalized with the sums it brings.
++void FrontEnd::equalize_in(const EqIn &in, const FrameFn &on_frame) {
++  if (in.kind != EqIn::Symbol) return eq_apply(in.kind);
++  seen_[in.sym % seen_.size()] = {&in, in.sym};
++  if (in.sym < uint64_t(look_)) return;
++  const uint64_t s = in.sym - look_;
++  const Seen &then = seen_[s % seen_.size()];
++  if (!then.in || then.sym != s) return;  // its band was lost on the way (equalize_gap)
++  const SecondIn sec{then.in->band_b, in.h2r_b, in.h2i_b, in.noise};
++  const double t0 = now();
++  const int rows = equalize_symbol(s, then.in->band, in.ph, in.h2r, in.h2i, in.cnt, in.ants == 2 ? &sec : nullptr);
++  prof_.equalize += now() - t0;
++  if (rows) on_frame(cells_.data(), n_cells_, row_out_, rows);
++  if (rows) row_out_ = rows;
++}
++
++int FrontEnd::equalize_symbol(uint64_t s, const cf *band, int ph, const float *h2r, const float *h2i, const float *cnt, const SecondIn *sec) {
++  // the channel's gains once per pilot cycle (GAIN_EVERY): the window's sums gain and lose one pilot in 8 per comb
++  // carrier over a cycle, and working the gains out was over half the equalizer's time
++  const bool fresh = !gain_ok_ || s % GAIN_EVERY == 0;
++  gain_ok_ = true;
++  float *const amp = gain_[0].amp, *const ur = gain_[0].ur, *const ui = gain_[0].ui, *const g_re = gain_[0].g_re, *const g_im = gain_[0].g_im;
++  const int b0 = B0, nb = EqIn::NB;  // the band: 889 carriers, 8 per gap and the last alone
++  const int mid = bin(0), end = b0 + nb;  // the halves: [b0, mid) and [mid, end) (the centre carries nothing)
++  const int dl_n = (-12 + 444) / 8;  // the comb carrier next to the data link's cells (below)
++  cf dl[3];                          // those cells, equalized but for the scale
++  const float *z = reinterpret_cast<const float *>(eq_.data());
++  float pw = 0;
++  if (!sec) {
++    if (fresh) channel_gain(h2r, h2i, cnt, amp, ur, ui, g_re, g_im, nullptr);
++    const float *x = reinterpret_cast<const float *>(band), *sf = &LAY.scale_f[b0];
++    float *o = reinterpret_cast<float *>(&eq_[b0]);
++    for (int j = 0; j < nb; j++) {
++      const float a = x[2 * j], b = x[2 * j + 1], re = a * g_re[j] - b * g_im[j], im = a * g_im[j] + b * g_re[j];
++      o[2 * j] = re, o[2 * j + 1] = im;
++      pw += sf[j] * (re * re + im * im);
++    }
++    const cf h = cf(ur[dl_n], -ui[dl_n]) / (amp[dl_n] + 1e-30f);
++    for (int i = 0; i < 3; i++) dl[i] = band[bin(-9 - i) - b0] * h;
++  } else {
++    // Two antennas: each equalized by its own channel, then the two averaged carrier by carrier, each weighted by
++    // its signal over its noise there (|h|^2 / noise: maximal-ratio combining). Either channel comes from squared
++    // pilots, so its sign is its own: the second antenna's sign against the first, per band half, is the one that
++    // makes the two equalized halves agree (the data is the same in both).
++    float *const amp2 = gain_[1].amp, *const ur2 = gain_[1].ur, *const ui2 = gain_[1].ui, *const g2_re = gain_[1].g_re, *const g2_im = gain_[1].g_im;
++    float *const a2[2] = {gain_[0].a2, gain_[1].a2};
++    if (fresh) {
++      channel_gain(h2r, h2i, cnt, amp, ur, ui, g_re, g_im, a2[0]);
++      channel_gain(sec->h2r, sec->h2i, cnt, amp2, ur2, ui2, g2_re, g2_im, a2[1]);
++    }
++    // an antenna without noise (a dead input: all zeros) has no signal either and its weight is 0 x a large number
++    const float n0 = sec->noise[0], n1 = sec->noise[1], big = 1e9f / (std::max(n0, n1) + 1e-30f);
++    const float w0 = n0 > 0 ? std::min(1 / n0, big) : big, w1 = n1 > 0 ? std::min(1 / n1, big) : big;
++    float z0r[896], z0i[896], z1r[896], z1i[896], q0[896], q1[896];
++    const float *x0 = reinterpret_cast<const float *>(band), *x1 = reinterpret_cast<const float *>(sec->band), *sf = &LAY.scale_f[b0];
++    float agree[2] = {0, 0};
++    for (int half = 0; half < 2; half++) {
++      float c = 0;
++      for (int j = half ? mid - b0 : 0; j < (half ? nb : mid - b0); j++) {
++        const float ar = x0[2 * j], ai = x0[2 * j + 1], br = x1[2 * j], bi = x1[2 * j + 1];
++        z0r[j] = ar * g_re[j] - ai * g_im[j], z0i[j] = ar * g_im[j] + ai * g_re[j];
++        z1r[j] = br * g2_re[j] - bi * g2_im[j], z1i[j] = br * g2_im[j] + bi * g2_re[j];
++        q0[j] = a2[0][j] * w0, q1[j] = a2[1][j] * w1;
++        c += (z0r[j] * z1r[j] + z0i[j] * z1i[j]) * q0[j] * q1[j];
++      }
++      agree[half] = c < 0 ? -1.0f : 1.0f;
++    }
++    float *o = reinterpret_cast<float *>(&eq_[b0]);
++    for (int half = 0; half < 2; half++) {
++      const float sg = agree[half];
++      for (int j = half ? mid - b0 : 0; j < (half ? nb : mid - b0); j++) {
++        const float k0 = q0[j], k1 = q1[j] * sg, inv = 1 / (q0[j] + q1[j] + 1e-30f);
++        const float re = (k0 * z0r[j] + k1 * z1r[j]) * inv, im = (k0 * z0i[j] + k1 * z1i[j]) * inv;
++        o[2 * j] = re, o[2 * j + 1] = im;
++        pw += sf[j] * (re * re + im * im);
++      }
++    }
++    const float k0 = amp[dl_n] * amp[dl_n] * w0, k1 = amp2[dl_n] * amp2[dl_n] * w1 * agree[0], inv = 1 / (std::abs(k0) + std::abs(k1) + 1e-30f);
++    const cf h0 = cf(ur[dl_n], -ui[dl_n]) * (k0 * inv / (amp[dl_n] + 1e-30f)), h1 = cf(ur2[dl_n], -ui2[dl_n]) * (k1 * inv / (amp2[dl_n] + 1e-30f));
++    for (int i = 0; i < 3; i++) dl[i] = band[bin(-9 - i) - b0] * h0 + sec->band[bin(-9 - i) - b0] * h1;
++  }
++  if (fresh)  // each antenna's signal for the status: its channel's mean power over the comb carriers
++    for (int x = 0; x < (sec ? 2 : 1); x++) {
++      float p = 0;
++      for (int n = 0; n < 112; n++) p += gain_[x].amp[n] * gain_[x].amp[n];
++      p /= 112;
++      const float m = signal_[x];
++      signal_[x] = m <= 0 ? p : m + (p - m) * (1.0f / 64);
++    }
++  pw /= LAY.n_scale;
++  pow_avg_ = s == 0 ? pw : pow_avg_ + (pw - pow_avg_) / 64;
++  // the scale, and the 180 degrees by the continual pilots' signs, below and above the centre: its sign per half
++  float sc[2];
++  for (int half = 0; half < 2; half++) {
++    int vote = 0;
++    for (int i = half * 12; i < half * 12 + 12; i++) vote += PILOT_SIGNS[i] * (eq_[LAY.pil[i]].real() > 0 ? 1 : -1);
++    sc[half] = float((vote < 0 ? -1 : 1) / std::sqrt(pow_avg_));
++  }
++  {
++    // the data link's cells, carriers -9, -10, -11: by the channel of the comb carrier next to them, -12 (the one
++    // after it, -4, is in the empty centre, so the gains interpolated towards it above are no use here)
++    const cf c[3] = {dl[0] * sc[0], dl[1] * sc[0], dl[2] * sc[0]};
++    dl_.push(c);
++  }
++  // per symbol: low-amplitude share over ofdm.DATA (frame_starts), inner-point share over the cells every phase
++  // carries (picture_symbols), error to the nearest point (the status's evm)
++  // (no branches, the masks as 0 / 1 multipliers, so it vectorises; the error to the nearest level +-0.447 or
++  // +-0.894 is |x| minus the level of |x|, the same square as the signed form)
++  float lowf = 0, innerf = 0, err = 0;
++  for (int half = 0; half < 2; half++) {
++    const float k = sc[half];
++    for (int j = half ? mid : b0; j < (half ? end : mid); j++) {
++      const float re = z[2 * j] * k, im = z[2 * j + 1] * k;
++      lowf += LAY.data_f[j] * float(re * re + im * im < 0.64f);
++      innerf += LAY.all_data_f[j] * float((re > -0.67f) & (re <= 0.67f) & (im > -0.67f) & (im <= 0.67f));  // level 1 or 2
++      const float ar = std::abs(re), ai = std::abs(im);
++      const float er = ar - (ar > 0.67f ? 0.894f : 0.447f), ei = ai - (ai > 0.67f ? 0.894f : 0.447f);
++      err += LAY.all_data_f[j] * (er * er + ei * ei);
++    }
++  }
++  const int low = int(lowf + 0.5f), inner = int(innerf + 0.5f);
++  const int nd = LAY.n_data, na = LAY.n_all_data;
++  const bool special = low < 0.1 * nd, picture = inner >= 0.1 * na;
++  if (low > 0.1 * nd) {  // ofdm.py's constellation error: symbols with inner-ring points
++    const double e = double(err) / na, a = evm_acc_;
++    evm_acc_ = a >= 0 ? a + (e - a) / 256 : e;
++  }
++
++  // frames: ofdm.frame_starts (a run of 13 QPSK-like symbols, the frame starts 3 before it), then the picture
++  // symbols' cells, thumb.picture_symbols / stream_bits
++  // A fade, or an input too strong, can take a header and leave the picture symbols after it. The frames come
++  // FRAME symbols apart and every 7th FRAME + 1. cycle_ holds the places in that cycle of 7 the current frame can
++  // still have (a bit each; the long gap follows place 6): every header seen strikes those that do not fit the
++  // symbols since the last start. With one place left the next frame is started on schedule when its header does
++  // not show, for FLY_MAX frames in a row at most.
++  special_run_ = special ? special_run_ + 1 : 0;
++  const bool seen = special_run_ == 13 && s >= 15, known = (cycle_ & (cycle_ - 1)) == 0;
++  const bool due = !seen && known && fly_ < FLY_MAX && s == frame_start_ + FRAME + (cycle_ == 1 << (LONG_EVERY - 1)) + 15;
++  if (seen || due) {
++    const uint64_t start = s - 15, gap = have_start_ ? start - frame_start_ : 0;
++    const int n = int((gap * LONG_EVERY + CYCLE / 2) / CYCLE), longs = int(gap) - n * FRAME;  // frames, long gaps passed
++    unsigned next = 0;
++    for (int c = 0; c < LONG_EVERY; c++)
++      if ((cycle_ >> c & 1) && (c + n) / LONG_EVERY == longs) next |= 1u << (c + n) % LONG_EVERY;
++    cycle_ = have_start_ && gap < 64 * CYCLE && next ? next : ANY_CYCLE;
++    fly_ = due ? fly_ + 1 : 0;
++    frame_sched_ = due, frame_syms_ = frame_bad_ = 0;
++    if (in_frame_) dropped_++;
++    in_frame_ = true, have_start_ = true;
++    frame_start_ = start;
++    n_cells_ = 0;
++    row_out_ = 0;
++  }
++  if (!in_frame_ || s < frame_start_ + 17) return 0;
++  frame_syms_++, frame_bad_ += err > BAD_SYM * na;
++  if (picture) {
++    // decisions (ofdm.decide) as the four stream bits of thumb.stream_bits, XORed with the pattern, for every
++    // carrier (no branches: vectorises); then this phase's data cells of them, from the highest carrier down
++    uint8_t c[N];
++    const uint8_t *gx = LAY.gx[ph];
++    for (int half = 0; half < 2; half++) {
++      const float k = sc[half];
++      for (int j = half ? mid : b0; j < (half ? end : mid); j++) {
++        const float re = z[2 * j] * k, im = z[2 * j + 1] * k;
++        c[j] = uint8_t((re > 0) | (im > 0) << 1 | ((re <= -0.67f) | (re > 0.67f)) << 2 | ((im <= -0.67f) | (im > 0.67f)) << 3) ^ gx[j];
++      }
++    }
++    const uint16_t *at = LAY.cell[ph];
++    const size_t n = std::min<size_t>(LAY.n_cell[ph], STREAM - n_cells_);
++    for (size_t i = 0; i < n; i++) cells_[n_cells_ + i] = c[at[i]];
++    n_cells_ += n;
++  }
++  if (s != frame_start_ + FRAME - 1) {
++    // strips: the rows whose cells are all here, once there are enough of them. Not of a frame started without a
++    // header: whether that one is a picture is known at its end only (below)
++    const int rows = int(n_cells_ / (UNITS * UNIT));
++    return strip_rows_ > 0 && !frame_sched_ && rows - row_out_ >= strip_rows_ ? rows : 0;
++  }
++  in_frame_ = false;
++  if (frame_sched_ && 2 * frame_bad_ > frame_syms_) {  // started without a header and mostly noise (an input too strong
++    dropped_++;                                         // gives whole frames of it): the last picture stays instead
++    return 0;
++  }
++  frames_++;
++  return ROWS;
++}
++
++Status FrontEnd::status() const {
++  const double evm = evm_acc_;
++  Status st{locked_, offset_hz_ + cfo_ + SP, drift_ / T * 1e6, evm >= 0 ? 10 * std::log10(evm) : 0.0, frames_, dropped_, {}, ants_};
++  for (int x = 0; x < ants_; x++) {
++    const float sg = signal_[x], n = noise_[x];
++    st.ant_snr_db[x] = locked_ && sg > 0 && n > 0 ? 10 * std::log10(sg / n) : 0.0f;
++  }
++  return st;
++}
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/frontend.h b/native/dsp/hdz/frontend.h
+new file mode 100644
+index 0000000..f598562
+--- /dev/null
++++ b/native/dsp/hdz/frontend.h
+@@ -0,0 +1,186 @@
++// Front end: 40 MS/s IQ samples -> the picture stream of each video frame. Streaming port of spike/ofdm.py and
++// thumb.picture_symbols / stream_bits.
++#pragma once
++#include <atomic>
++#include <complex>
++#include <cstddef>
++#include <cstdint>
++#include <deque>
++#include <functional>
++#include <vector>
++
++#include "datalink.h"
++#include "resample.h"
++
++namespace hdz {
++
++struct Status {
++  bool locked;
++  double carrier_hz;  // relative to the tuned centre
++  double clock_ppm;   // the VTX's sample clock against ours
++  double evm_db;      // constellation error, as ofdm.py prints it
++  uint64_t frames, dropped;
++  float ant_snr_db[2];  // per antenna: channel power over the noise on the empty carriers (0: none yet, or unlocked)
++  int ants;             // 1 or 2: how many of ant_snr_db are set
++};
++
++// Seconds spent per stage (hdz_replay --bench).
++struct Profile {
++  double resample = 0, sync_fft = 0, equalize = 0, blocks = 0, colour = 0;
++};
++
++// What the equalizer takes per symbol (FrontEnd::push_sync -> FrontEnd::equalize): the band of symbol `sym`, as the
++// sync side wrote it, and for the symbol half a channel window before it, which is the one equalized now (its band
++// is in the EqIn made for it then): the scattered pilots' sums over the window around it, its pilot phase. Or a
++// lock / unlock, in order with the symbols.
++// With two antennas the second one's band and sums as well (the fields after `band`; unset with one).
++struct EqIn {
++  enum Kind : uint8_t { Symbol, Lock, Unlock };
++  static constexpr int NB = 889, NC = 112;  // carriers -444 .. 444, comb carriers
++  Kind kind;
++  uint8_t ph;
++  uint64_t sym;  // which symbol since the lock `band` is of
++  float h2r[NC], h2i[NC], cnt[NC];
++  std::complex<float> band[NB];
++  uint8_t ants;    // 1 or 2 (Symbol only)
++  float noise[2];  // per antenna: power on the empty centre carriers, a running mean
++  float h2r_b[NC], h2i_b[NC];
++  std::complex<float> band_b[NB];
++  EqIn() {}  // nothing zeroed: 8.5 kB (17 kB with two antennas), 25 600 a second
++};
++
++class FrontEnd {
++ public:
++  // cells: the frame's picture stream from its start, n_cells of it; picture rows row0 <= r < row1 of it are new and
++  // final. A whole frame at once (0, ROWS), or in strips (set_strips).
++  using FrameFn = std::function<void(const uint8_t *cells, size_t n_cells, int row0, int row1)>;
++  // offset_hz: where the carrier sits in the input; avg_cycles: scattered-pilot cycles (4 symbols each) the
++  // channel estimate averages, centred on the symbol it equalizes. antennas: 1, or 2 for the adapter's two paths
++  // combined carrier by carrier (every push then takes the second antenna's samples too, as AntennaPrep leaves
++  // them: same count, lined up with the first's).
++  explicit FrontEnd(double offset_hz = -1.98e6, int avg_cycles = 8, int antennas = 1);
++  // on_frame gets one byte per cell (thumb.stream_bits, XOR pattern applied), only for frames whose preamble and
++  // whole picture were received while locked.
++  void push(const int16_t *iq, size_t pairs, const FrameFn &on_frame, const int16_t *iq_b = nullptr);
++  // The same after the resampler: 27 MS/s samples with the carrier at 0 Hz, as Resampler::process writes them (so
++  // the resampler can run on another thread). A front end fed only this way never uses its own resampler.
++  void push_resampled(const std::complex<float> *y, size_t n, const FrameFn &on_frame, const std::complex<float> *y_b = nullptr);
++  // push_resampled's two halves, for two threads: push_sync does everything up to the channel window and appends
++  // each symbol to `out` instead of equalizing it; equalize takes the batches in the same order (on one other
++  // thread) and gives the frames. It reads a symbol's band again half a window later, so it keeps the batch until
++  // then; the batches it is done with are appended to `done`, for reuse. equalize_gap: batches were lost on the way.
++  // A front end fed by push_sync is only ever fed that way; status() belongs to push_sync's thread.
++  void push_sync(const std::complex<float> *y, size_t n, std::vector<EqIn> &out, const std::complex<float> *y_b = nullptr);
++  int antennas() const { return ants_; }
++  // Low latency: a frame's rows go to on_frame every `rows` of them (8 lines each), with the symbol that completes
++  // them, and what is left with its last; 0 (the default): the whole frame then. The equalizer's side.
++  void set_strips(int rows) { strip_rows_ = rows; }
++  void equalize(std::vector<EqIn> &&batch, const FrameFn &on_frame, std::vector<std::vector<EqIn>> &done);
++  void equalize_gap() { eq_apply(EqIn::Unlock); }
++  Status status() const;
++  // The data link's state. Belongs to the equalizer's side (push, push_resampled or equalize's thread).
++  const Osd &osd() const { return dl_.osd(); }
++  const Profile &profile() const { return prof_; }
++
++ private:
++  using cf = std::complex<float>;
++  void run(const FrameFn &on_frame);
++  bool acquire();
++  bool cp_start(uint64_t a, int syms, int &best_i, std::complex<double> &best_w) const;
++  void track(const FrameFn &on_frame);
++  double fft_symbol(double start);
++  void equalize_in(const EqIn &in, const FrameFn &on_frame);
++  // The frame's picture rows that are final with this symbol: up to that one (ROWS: it completed the frame), or 0
++  // for none new. sec: the second antenna's band and sums and both antennas' noise, or null
++  struct SecondIn {
++    const cf *band;
++    const float *h2r, *h2i, *noise;
++  };
++  int equalize_symbol(uint64_t s, const cf *band, int ph, const float *h2r, const float *h2i, const float *cnt, const SecondIn *sec);
++  void eq_event(EqIn::Kind k);  // sync side: a lock or an unlock, to the equalizer in order with the symbols
++  void eq_apply(EqIn::Kind k);
++  void unlock();
++
++  static constexpr uint64_t RING = 1 << 19;  // 27 MS/s samples kept: 19 ms, more than the 200 symbols acquire reads
++  static constexpr int BACK = 8;             // the FFT window starts this many samples inside the prefix
++  static constexpr uint64_t NO_FRAME = 12800;  // symbols (0.5 s, 30 frames) locked without a picture: unlock
++
++  const double offset_hz_;
++  const int avg_;                // symbols in the channel window (4 x avg_cycles)
++  const int ants_;               // antennas: per-antenna state below is [antenna]
++  const int look_;               // symbols between one's band and its equalizing: those after it in the window
++  Resampler rs_, rs_b_;
++  std::vector<cf> rs_out_, rs_out_b_, ring_[2];
++  uint64_t ny_ = 0;              // 27 MS/s samples received
++  uint64_t acq_from_ = 0;        // where the next acquisition attempt reads from
++
++  // tracking
++  bool locked_ = false;
++  double sym_t_ = 0;             // cyclic-prefix start of the next symbol, in samples
++  double drift_ = 0;             // symbol period - T, samples per symbol
++  double cfo_ = 0;               // Hz, removed after the resampler
++  double nco_phase_ = 0;         // radians at sample nco_at_
++  double nco_at_ = 0;
++  double last_c_ = 0, last_w_ = 0;
++  bool have_ref_ = false;
++  std::vector<cf> pref_[2];      // continual pilots' reference (24)
++  int bad_ = 0;                  // symbols in a row with incoherent pilots
++  uint64_t sym_in_ = 0;          // symbols taken in since lock
++
++  // channel window: the sums of E^2 over the scattered pilots of the last avg_ symbols (E: a symbol after phase and
++  // slope correction). Kept of each symbol: its 28 squares, to take them out of the sums again (sq_). E itself is
++  // written once, into the EqIn the equalizer gets (a window of E here and a copy out of it when the symbol was
++  // the window's centre was a seventh of the two-antenna front end)
++  std::vector<EqIn> own_;        // without push_sync: the last look_ + 1 symbols' EqIn
++  std::vector<cf> sq_[2];        // avg_ x 28
++  std::vector<uint8_t> win_ph_;  // pilot phase per symbol
++  float ph_votes_[4] = {};       // votes for the pilot cycle's offset
++  std::vector<std::complex<double>> h2_sum_[2];
++  std::vector<int> h2_cnt_;
++  float noise_[2] = {};          // power on the empty centre carriers, a running mean
++  std::vector<cf> fft_buf_, eq_;
++  std::vector<float> fr_, fi_, tr_[2], ti_[2];  // one symbol, real and imaginary parts apart: before and after the FFT
++  std::vector<float> cr_, ci_;            // a ramp of rotations
++  std::vector<double> pow_bins_;
++  double pow_avg_ = 0;           // mean data power after the channel, running
++
++  uint64_t last_frame_sym_ = 0;  // symbol that completed the last frame the sync side saw counted (or 0 at lock)
++  uint64_t seen_frames_ = 0;     // frames_ then
++  std::vector<EqIn> *eq_out_ = nullptr;  // push_sync: where the symbols go
++
++  // the equalizer's side from here on (under push_sync, equalize's thread), with eq_ and pow_avg_ above
++  // frames
++  int special_run_ = 0;
++  struct Seen {
++    const EqIn *in;  // null: none (since a lock, an unlock or a gap)
++    uint64_t sym;
++  };
++  std::vector<Seen> seen_;                  // the last look_ + 1 symbols' EqIn, by sym
++  std::deque<std::vector<EqIn>> held_;      // equalize: the batches those are in
++  bool gain_ok_ = false;                    // gain_ is of this run of symbols
++  bool in_frame_ = false;
++  uint64_t frame_start_ = 0;
++  bool have_start_ = false;  // frame_start_ is of this lock
++  unsigned cycle_ = 0x7f;    // the places in the cycle of 7 frames this frame can have, a bit each (equalize_symbol)
++  int fly_ = 0;              // frames in a row started on schedule, their header not seen
++  bool frame_sched_ = false;             // this frame was started on schedule
++  int frame_syms_ = 0, frame_bad_ = 0;  // its picture symbols so far, and those that are noise
++  uint64_t last_start_ = 0;
++  bool seen_start_ = false;
++  struct Gain {  // one antenna's channel as channel_gain leaves it, kept between the symbols that share it
++    float amp[113], ur[112], ui[112], g_re[896], g_im[896], a2[896];
++  } gain_[2];
++  std::vector<uint8_t> cells_;
++  size_t n_cells_ = 0;
++  int strip_rows_ = 0;  // set_strips
++  int row_out_ = 0;     // rows of the frame in progress already given out
++  DataLink dl_;
++
++  // status
++  Profile prof_;
++  std::atomic<uint64_t> frames_{0}, dropped_{0};  // atomic: the equalizer writes, the sync side reads
++  std::atomic<double> evm_acc_{-1};               // < 0: none yet
++  std::atomic<float> signal_[2] = {};             // per antenna: the channel's mean power, running (<= 0: none yet)
++};
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/hdz.cpp b/native/dsp/hdz/hdz.cpp
+new file mode 100644
+index 0000000..e822ff7
+--- /dev/null
++++ b/native/dsp/hdz/hdz.cpp
+@@ -0,0 +1,26 @@
++#include "hdz.h"
++
++#include "blocks.h"
++
++namespace hdz {
++
++Decoder::Decoder(Options o)
++    : fe_(o.offset_hz, o.avg_cycles, o.antennas),
++      rgbx_(size_t(W) * H * 4),
++      on_cells_([this](const uint8_t *cells, size_t n, int, int) {
++        decode_frame(cells, n, rgbx_.data(), &prof_);
++        (*on_frame_)(rgbx_.data());
++      }) {}
++
++void Decoder::push(const int16_t *iq, size_t pairs, const FrameFn &on_frame, const int16_t *iq_b) {
++  on_frame_ = &on_frame;
++  fe_.push(iq, pairs, on_cells_, iq_b);
++}
++
++Profile Decoder::profile() const {
++  Profile p = fe_.profile();
++  p.blocks = prof_.blocks, p.colour = prof_.colour;
++  return p;
++}
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/hdz.h b/native/dsp/hdz/hdz.h
+new file mode 100644
+index 0000000..7536d33
+--- /dev/null
++++ b/native/dsp/hdz/hdz.h
+@@ -0,0 +1,48 @@
++// kepyur-hd native decoder: 40 MS/s IQ of an HDZero VTX -> 960 x 720 frames.
++#pragma once
++#include <cstddef>
++#include <cstdint>
++#include <functional>
++#include <vector>
++
++namespace hdz {
++
++constexpr int W = 960, H = 720;
++constexpr int ROWS = 90, UNITS = 60, UNIT = 62;              // picture rows of 8 lines, units per row, cells per unit
++constexpr size_t STREAM = size_t(89 * UNITS + 50) * UNIT;    // cells of picture in a 426-symbol frame
++
++}  // namespace hdz
++
++#include "frontend.h"
++
++namespace hdz {
++
++// Samples in, RGBX frames out. Single-threaded; nothing is allocated in push. While unlocked nothing is
++// delivered (the caller keeps showing its last frame).
++struct DecoderOptions {  // outside Decoder: GCC rejects `= {}` of a nested struct with member initializers
++  double offset_hz = -1.98e6;  // where the carrier sits in the input
++  int avg_cycles = 8;          // scattered-pilot cycles the channel estimate averages
++  int antennas = 1;            // 2: push takes the second antenna's samples too (FrontEnd)
++};
++
++class Decoder {
++ public:
++  using Options = DecoderOptions;
++  using FrameFn = std::function<void(const uint8_t *rgbx)>;  // W * H * 4 bytes, valid during the call
++  explicit Decoder(Options o = {});
++  Decoder(const Decoder &) = delete;  // the front end's callback points at this object: hold it by pointer
++  Decoder &operator=(const Decoder &) = delete;
++  void push(const int16_t *iq, size_t pairs, const FrameFn &on_frame, const int16_t *iq_b = nullptr);
++  Status status() const { return fe_.status(); }
++  const Osd &osd() const { return fe_.osd(); }  // the data link's state (same thread as push)
++  Profile profile() const;  // seconds per stage so far
++
++ private:
++  FrontEnd fe_;
++  std::vector<uint8_t> rgbx_;
++  const FrameFn *on_frame_ = nullptr;
++  FrontEnd::FrameFn on_cells_;
++  Profile prof_;  // blocks and colour
++};
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/resample.cpp b/native/dsp/hdz/resample.cpp
+new file mode 100644
+index 0000000..9f41a5a
+--- /dev/null
++++ b/native/dsp/hdz/resample.cpp
+@@ -0,0 +1,134 @@
++#include "resample.h"
++
++#include <algorithm>
++#include <cmath>
++#include <complex>
++
++#include "vec.h"
++
++namespace hdz {
++
++static_assert(Resampler::TAPS % 8 == 0);
++
++namespace {
++
++double bessel_i0(double x) {
++  double s = 1, t = 1;
++  for (int k = 1; k < 40; k++) t *= (x / (2 * k)) * (x / (2 * k)), s += t;
++  return s;
++}
++
++// (xr, xi)[i] = iq[i] (I, Q pairs) * (cr, ci)[i]: a plain loop, it vectorises
++void mix(const int16_t *__restrict iq, const float *__restrict cr, const float *__restrict ci, float *__restrict xr, float *__restrict xi, int n) {
++  for (int i = 0; i < n; i++) {
++    const float a = iq[2 * i], b = iq[2 * i + 1];
++    xr[i] = a * cr[i] - b * ci[i], xi[i] = a * ci[i] + b * cr[i];
++  }
++}
++
++// the same with (di, dq) taken off the input first
++void mix_dc(const int16_t *__restrict iq, const float *__restrict cr, const float *__restrict ci, float *__restrict xr, float *__restrict xi, int n, float di, float dq) {
++  for (int i = 0; i < n; i++) {
++    const float a = float(iq[2 * i]) - di, b = float(iq[2 * i + 1]) - dq;
++    xr[i] = a * cr[i] - b * ci[i], xi[i] = a * ci[i] + b * cr[i];
++  }
++}
++
++}  // namespace
++
++void ramp(float *__restrict cr, float *__restrict ci, int n, double a, double b) {
++  const std::complex<double> w = std::polar(1.0, b), w2 = w * w, w4 = w2 * w2, w8 = w4 * w4, w16 = w8 * w8;
++  std::complex<double> r = std::polar(1.0, a);
++  for (int l = 0; l < 8; l++, r *= w) cr[l] = float(r.real()), ci[l] = float(r.imag());
++  const auto extend = [&](int from, int to, int d, std::complex<double> s) {  // each value: the one d before, times s
++    const float sr = float(s.real()), si = float(s.imag());
++    for (int i = from; i < to; i++) cr[i] = cr[i - d] * sr - ci[i - d] * si, ci[i] = cr[i - d] * si + ci[i - d] * sr;
++  };
++  extend(8, 16, 8, w8), extend(16, 32, 16, w16), extend(32, n, 32, w16 * w16);
++}
++
++// Kaiser-windowed sinc at UP x 40 MS/s, cutoff 12.9 MHz: at least 46 dB down from 15.25 MHz, which is where
++// what would alias onto the occupied band starts (27 - 11.75 MHz, the outermost carrier and the carrier's own
++// offset). The passband is flat to 10 MHz and droops to -0.8 dB at 11.5 MHz and -1.3 dB at the outermost carrier:
++// the equalizer takes that out with the channel (signal and noise droop alike), and it buys 24 taps for 40.
++// (32 taps at 13.15 MHz, beta 5.1 gave 55 dB and -0.5 dB: a third more work in the two fullest threads of a Quest
++// with two antennas, for 9 dB on what is noise unless another transmitter sits 15 to 20 MHz away.)
++Resampler::Resampler(double offset_hz)
++    : h_(size_t(UP) * TAPS), re_(TAPS - 1 + BLOCK), im_(TAPS - 1 + BLOCK), osc_r_(BLOCK), osc_i_(BLOCK), cycles_per_sample_(-offset_hz / 40e6) {
++  const int len = UP * TAPS;
++  const double fs = 40e6 * UP, fc = 12.9e6 / fs, beta = 4.0, mid = (len - 1) / 2.0;
++  std::vector<double> p(len);
++  double sum = 0;
++  for (int j = 0; j < len; j++) {
++    const double t = j - mid, r = t / mid;
++    p[j] = (t == 0 ? 2 * fc : std::sin(2 * M_PI * fc * t) / (M_PI * t)) * bessel_i0(beta * std::sqrt(std::max(0.0, 1 - r * r))) / bessel_i0(beta);
++    sum += p[j];
++  }
++  // branch ph, tap k = prototype[ph + UP * k]; stored so tap k multiplies the input k samples before the newest,
++  // reversed to line up with the delay line's oldest-first order; gain UP / 32768 (zero stuffing, int16 scale)
++  for (int ph = 0; ph < UP; ph++)
++    for (int k = 0; k < TAPS; k++) h_[size_t(ph) * TAPS + (TAPS - 1 - k)] = float(p[ph + UP * k] * UP / sum / 32768);
++}
++
++size_t Resampler::process(const int16_t *iq, size_t pairs, std::complex<float> *out) {
++  size_t n_out = 0;
++  while (pairs) {
++    // mix up to the next multiple of BLOCK (absolute), so any chunking of the input gives the same numbers
++    const size_t at = n_ % BLOCK, m = std::min({pairs, size_t(BLOCK - at), size_t(TAPS - 1 + BLOCK - fill_)});
++    if (at == 0)  // the oscillator for the next BLOCK inputs, from the exact phase: it does not drift
++      ramp(osc_r_.data(), osc_i_.data(), BLOCK, 2 * M_PI * std::fmod(cycles_per_sample_ * double(n_), 1.0), 2 * M_PI * cycles_per_sample_);
++    if (dc_) {
++      if (at == 0 && n_) {  // a whole BLOCK has been summed
++        const int k = std::min(++dc_blocks_, 64);
++        mean_i_ += (double(sum_i_) / BLOCK - mean_i_) / k, mean_q_ += (double(sum_q_) / BLOCK - mean_q_) / k;
++        sum_i_ = sum_q_ = 0, dc_blocks_ = k;
++      }
++      int32_t a = 0, b = 0;  // I + Q and I - Q over the flat I, Q, I, Q (as a loop over pairs it does not vectorise)
++      for (int k = 0; k < 2 * int(m); k++) a += iq[k], b += k & 1 ? -iq[k] : iq[k];
++      sum_i_ += (a + b) / 2, sum_q_ += (a - b) / 2;
++      mix_dc(iq, &osc_r_[at], &osc_i_[at], &re_[fill_], &im_[fill_], int(m), float(mean_i_), float(mean_q_));
++    } else {
++      mix(iq, &osc_r_[at], &osc_i_[at], &re_[fill_], &im_[fill_], int(m));
++    }
++    fill_ += int(m), n_ += m, iq += 2 * m, pairs -= m;
++    // every output whose newest input has arrived: TAPS inputs ending there, through its polyphase branch
++    for (; t_ / UP < fill_; t_ += DOWN) {
++      const int b = int(t_ / UP), ph = int(t_ % UP);
++      const float *h = &h_[size_t(ph) * TAPS], *xr = &re_[b - (TAPS - 1)], *xi = &im_[b - (TAPS - 1)];
++      // four taps at a time (vec.h: as a plain loop of 32, Clang leaves it scalar), into two sums each so the
++      // additions do not wait on one another
++      f4 re = {}, im = {}, re2 = {}, im2 = {};
++      for (int k = 0; k < TAPS; k += 8) {
++        const f4 hk = load4(h + k), hk2 = load4(h + k + 4);
++        re += hk * load4(xr + k), im += hk * load4(xi + k);
++        re2 += hk2 * load4(xr + k + 4), im2 += hk2 * load4(xi + k + 4);
++      }
++      out[n_out++] = {sum4(re + re2), sum4(im + im2)};
++    }
++    if (fill_ == TAPS - 1 + BLOCK) {  // keep the last TAPS - 1 as history
++      std::copy(re_.end() - (TAPS - 1), re_.end(), re_.begin());
++      std::copy(im_.end() - (TAPS - 1), im_.end(), im_.begin());
++      t_ -= int64_t(UP) * (fill_ - (TAPS - 1));
++      fill_ = TAPS - 1;
++    }
++  }
++  return n_out;
++}
++
++void AntennaPrep::process(int16_t *b, size_t pairs) {
++  // a delay line of SKEW pairs: what was held comes out first, the chunk's last pairs are held
++  int16_t tail[2 * SKEW];
++  if (pairs >= SKEW) {
++    std::copy(b + 2 * (pairs - SKEW), b + 2 * pairs, tail);
++    std::copy_backward(b, b + 2 * (pairs - SKEW), b + 2 * pairs);
++    std::copy(held_, held_ + 2 * SKEW, b);
++    std::copy(tail, tail + 2 * SKEW, held_);
++  } else {
++    std::copy(b, b + 2 * pairs, tail);
++    std::copy(held_, held_ + 2 * pairs, b);
++    std::copy(held_ + 2 * pairs, held_ + 2 * SKEW, held_);
++    std::copy(tail, tail + 2 * pairs, held_ + 2 * (SKEW - pairs));
++  }
++}
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/resample.h b/native/dsp/hdz/resample.h
+new file mode 100644
+index 0000000..762a6f0
+--- /dev/null
++++ b/native/dsp/hdz/resample.h
+@@ -0,0 +1,55 @@
++// Mixer and resampler: 40 MS/s int16 I, Q -> 27 MS/s complex with the HDZero carrier at 0 Hz.
++#pragma once
++#include <complex>
++#include <cstddef>
++#include <cstdint>
++#include <vector>
++
++namespace hdz {
++
++// cr[i] + i ci[i] = exp(i (a + b i)) for i < n (n >= 32): two sin / cos, the rest by multiplying, each value from
++// the one 32 before it (8 chains of 4 side by side: plain loops that vectorise). Re-seed within a few thousand
++// values: float rounding grows by 6e-8 a step.
++void ramp(float *cr, float *ci, int n, double a, double b);
++
++class Resampler {
++ public:
++  // offset_hz: where the carrier sits in the input; the output has it at 0 Hz.
++  explicit Resampler(double offset_hz);
++  // Take the input's offset out before the mixer: the mean of each whole BLOCK of inputs, as a running mean of the
++  // last 64, comes off the blocks after it. For two antennas (the 8812BU's path B has ~21 LSB, 12 dB over one
++  // carrier: on a channel tuned without a shift it fills the signal's empty centre). Call before the first process.
++  void remove_dc() { dc_ = true; }
++  // Shift by -offset_hz, scale by 1 / 32768, resample by 27 / 40. `out` must hold pairs * 27 / 40 + 2 values.
++  // State carries across calls: any chunking gives the same output. Returns the number of values written.
++  size_t process(const int16_t *iq, size_t pairs, std::complex<float> *out);
++
++  static constexpr int UP = 27, DOWN = 40, TAPS = 24;  // taps per polyphase branch
++
++ private:
++  static constexpr int BLOCK = 4096;         // inputs per oscillator table; it is rebuilt at multiples of it
++  std::vector<float> h_;                     // UP x TAPS, branch-major, oldest input first
++  std::vector<float> re_, im_;               // mixed input: TAPS - 1 of history, then up to BLOCK new
++  int fill_ = TAPS - 1;                      // valid samples in re_ / im_
++  int64_t t_ = int64_t(UP) * (TAPS - 1);     // next output: UP x (index of its newest input) + its phase
++  std::vector<float> osc_r_, osc_i_;         // mixer: exp(2 pi i cycles_per_sample n) for the inputs of this BLOCK
++  double cycles_per_sample_;
++  uint64_t n_ = 0;                           // input samples so far
++  bool dc_ = false;
++  int32_t sum_i_ = 0, sum_q_ = 0;            // remove_dc: this BLOCK's inputs so far (4096 x 32768 fits)
++  double mean_i_ = 0, mean_q_ = 0;           // what comes off now
++  int dc_blocks_ = 0;
++};
++
++// Two-antenna input (the 8812BU's path A and path B): B delayed to line up with A.
++class AntennaPrep {
++ public:
++  static constexpr int SKEW = 6;  // samples B leads A at 40 MS/s (wifi-sdr FINDINGS: 5.9)
++  // In place, int16 I, Q pairs of antenna B. State carries across calls: any chunking gives the same output.
++  void process(int16_t *b, size_t pairs);
++
++ private:
++  int16_t held_[2 * SKEW] = {};  // B's last SKEW pairs, still to come out
++};
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/select.cpp b/native/dsp/hdz/select.cpp
+new file mode 100644
+index 0000000..40f1535
+--- /dev/null
++++ b/native/dsp/hdz/select.cpp
+@@ -0,0 +1,51 @@
++#include "select.h"
++
++#include <algorithm>
++#include <cmath>
++
++namespace hdz {
++
++void AntennaSelect::process(int16_t *a, int16_t *b, size_t pairs, bool locked, float reading_db) {
++  prep_.process(b, pairs);
++  while (pairs) {
++    const int m = int(std::min<size_t>(pairs, size_t(BLOCK - fill_)));
++    const int16_t *in[2] = {a, b};
++    for (int t = 0; t < 2; t++) {
++      const int16_t *x = in[t];
++      int32_t si = 0, sq = 0;
++      int64_t sp = 0;
++      for (int i = 0, ms = std::clamp(STAT - fill_, 0, m); i < ms; i++) {
++        si += x[2 * i], sq += x[2 * i + 1];
++        sp += int64_t(x[2 * i]) * x[2 * i] + int64_t(x[2 * i + 1]) * x[2 * i + 1];  // (two full-scale squares overflow 32 bits)
++      }
++      si_[t] += si, sq_[t] += sq, sp_[t] += sp;
++    }
++    const int16_t *x = in[sel_];
++    const int di = di_[sel_], dq = dq_[sel_];
++    for (int i = 0; i < m; i++) {
++      a[2 * i] = int16_t(std::clamp(x[2 * i] - di, -32768, 32767));
++      a[2 * i + 1] = int16_t(std::clamp(x[2 * i + 1] - dq, -32768, 32767));
++    }
++    fill_ += m;
++    if (fill_ == BLOCK) block_done(locked, reading_db);
++    a += 2 * m, b += 2 * m, pairs -= size_t(m);
++  }
++}
++
++void AntennaSelect::block_done(bool locked, float reading_db) {
++  const bool first = blocks_ == 0;
++  const int k = blocks_ = std::min(blocks_ + 1, 64);
++  for (int t = 0; t < 2; t++) {
++    const double mean_i = double(si_[t]) / STAT, mean_q = double(sq_[t]) / STAT;
++    const double p = double(sp_[t]) / STAT - mean_i * mean_i - mean_q * mean_q;
++    mi_[t] += (mean_i - mi_[t]) / k, mq_[t] += (mean_q - mq_[t]) / k;
++    di_[t] = int(std::lround(mi_[t])), dq_[t] = int(std::lround(mq_[t]));
++    pw_[t] = first ? p : pw_[t] + kSmooth * (p - pw_[t]);
++    si_[t] = sq_[t] = sp_[t] = 0;
++  }
++  static const double step = std::pow(10.0, kStepDb / 10.0);
++  if ((!locked || reading_db < kWeakDb) && pw_[!sel_] > step * pw_[sel_]) sel_ = !sel_, switches_++;
++  fill_ = 0;
++}
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/select.h b/native/dsp/hdz/select.h
+new file mode 100644
+index 0000000..a7e5258
+--- /dev/null
++++ b/native/dsp/hdz/select.h
+@@ -0,0 +1,44 @@
++// Diversity "Best": of the adapter's two antennas, one at a time through the one-antenna decoder.
++//
++// A change of antenna is not free here: the equalizer's channel is the old antenna's for 32 symbols around it
++// and the frame it falls in is damaged (README.md "Best antenna"). So the antenna in use is kept while the
++// front end reads it clean, however strong the other is; while it is weak, or nothing is locked, the stronger
++// one is taken, with no minimum time on either (a fade is as short as a frame).
++#pragma once
++#include <cstddef>
++#include <cstdint>
++
++#include "resample.h"
++
++namespace hdz {
++
++class AntennaSelect {
++ public:
++  static constexpr int BLOCK = 4096, STAT = BLOCK / 8;  // pairs per decision (0.1 ms); pairs of each block measured
++  // weak: the reading under which the antenna may be left; how much more power the other must have, dB; the
++  // power's smoothing per block (0.8 ms)
++  static constexpr float kWeakDb = 20, kStepDb = 1.5f, kSmooth = 1.f / 8;
++  // a, b: the same `pairs` instants of each antenna as the adapter sent them (B not yet delayed), int16 I, Q.
++  // Leaves in `a` the receiving antenna's samples, its own offset taken out; `b` is used as scratch.
++  // locked, reading_db: the front end's state now (Status::locked, Status::ant_snr_db[0]).
++  // State carries across calls: any chunking gives the same output (for the same locked and reading_db).
++  void process(int16_t *a, int16_t *b, size_t pairs, bool locked, float reading_db);
++  int active() const { return sel_; }  // 0 = A, 1 = B
++  uint64_t switches() const { return switches_; }
++
++ private:
++  void block_done(bool locked, float reading_db);
++
++  AntennaPrep prep_;  // B lined up with A, receiving or not: a symbol sits at the same samples on both
++  int fill_ = 0;      // pairs of the current block done
++  int sel_ = 0;
++  uint64_t switches_ = 0;
++  int blocks_ = 0;    // blocks summed, up to 64
++  // per antenna. This block's first STAT pairs: sum of I, of Q, of I^2 + Q^2
++  int64_t si_[2] = {}, sq_[2] = {}, sp_[2] = {};
++  double mi_[2] = {}, mq_[2] = {};   // the offset: the mean of each block, a running mean of 64 (as Resampler::remove_dc)
++  int di_[2] = {}, dq_[2] = {};      // the same, rounded, as it was when the current block began
++  double pw_[2] = {};                // power with the offset out, smoothed
++};
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/tables.cpp b/native/dsp/hdz/tables.cpp
+new file mode 100644
+index 0000000..5f65d0e
+--- /dev/null
++++ b/native/dsp/hdz/tables.cpp
+@@ -0,0 +1,341 @@
++// Generated by spike/gen_tables.py from spike/thumb.py, ofdm.py, xor_pattern.npy and osd_tables.npz. Do not edit.
++#include "tables.h"
++
++namespace hdz {
++
++const std::array<Lw, 64> LUMA_TAB = {{
++    {0, 0}, {1, 1}, {2, 2}, {3, 3}, {4, 4}, {5, 5}, {6, 6}, {1, 0},
++    {2, 0}, {2, 1}, {3, 0}, {3, 1}, {3, 2}, {4, 0}, {4, 1}, {4, 2},
++    {4, 3}, {5, 0}, {5, 1}, {5, 2}, {5, 3}, {5, 4}, {6, 0}, {6, 1},
++    {6, 2}, {6, 3}, {6, 4}, {6, 5}, {1, 3}, {2, 4}, {3, 5}, {4, 6},
++    {7, 0}, {7, 1}, {7, 2}, {7, 3}, {7, 4}, {7, 5}, {7, 6}, {7, 7},
++    {8, 0}, {8, 1}, {8, 2}, {8, 3}, {8, 4}, {8, 5}, {8, 6}, {8, 7},
++    {8, 8}, {0, 2}, {0, 3}, {-1, -1}, {-1, -1}, {-1, -1}, {-1, -1}, {2, 5},
++    {2, 6}, {3, 6}, {3, 7}, {4, 7}, {4, 8}, {5, 7}, {5, 8}, {6, 8},
++}};
++
++const std::array<Ab, 16> CFIELD = {{
++    {0, 0}, {1, 1}, {2, 2}, {3, 3}, {-1, -1}, {3, 0}, {1, 3}, {3, 1},
++    {-1, -1}, {4, 0}, {-1, -1}, {4, 1}, {-1, -1}, {4, 2}, {2, 0}, {4, 4},
++}};
++
++const std::array<int32_t, 32> STEPS = {
++    0, 1024, 1024, 1024, 2048, 2048, 2048, 2048, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096,
++    4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096,
++};
++
++const std::array<VU, 64> ZIGZAG = {{
++    {0, 0}, {0, 1}, {1, 0}, {2, 0}, {1, 1}, {0, 2}, {0, 3}, {1, 2},
++    {2, 1}, {3, 0}, {4, 0}, {3, 1}, {2, 2}, {1, 3}, {0, 4}, {0, 5},
++    {1, 4}, {2, 3}, {3, 2}, {4, 1}, {5, 0}, {6, 0}, {5, 1}, {4, 2},
++    {3, 3}, {2, 4}, {1, 5}, {0, 6}, {0, 7}, {1, 6}, {2, 5}, {3, 4},
++    {4, 3}, {5, 2}, {6, 1}, {7, 0}, {7, 1}, {6, 2}, {5, 3}, {4, 4},
++    {3, 5}, {2, 6}, {1, 7}, {2, 7}, {3, 6}, {4, 5}, {5, 4}, {6, 3},
++    {7, 2}, {7, 3}, {6, 4}, {5, 5}, {4, 6}, {3, 7}, {4, 7}, {5, 6},
++    {6, 5}, {7, 4}, {7, 5}, {6, 6}, {5, 7}, {6, 7}, {7, 6}, {7, 7},
++}};
++
++const std::array<int16_t, 24> PILOTS = {{
++    -444, -400, -360, -312, -280, -240, -224, -200, -168, -136, -96, -56,
++    56, 104, 128, 160, 184, 216, 264, 280, 312, 364, 404, 444,
++}};
++
++const std::array<int8_t, 24> PILOT_SIGNS = {{
++    1, -1, 1, 1, 1, -1, -1, -1, -1, -1, 1, 1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, -1,
++}};
++
++const uint8_t XOR_PATTERN[4][N] = {{
++    5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5,
++    5, 5, 5, 6, 6, 6, 5, 6, 6, 5, 6, 6, 6, 5, 5, 6, 6, 6, 6, 6, 6, 5, 6, 6, 5, 6, 6, 6, 6, 6, 5, 5,
++    10, 6, 6, 5, 5, 14, 6, 0, 5, 0, 15, 10, 1, 15, 4, 12, 7, 1, 15, 9, 3, 6, 10, 15, 13, 14, 12, 2, 8, 9, 9, 8,
++    2, 14, 8, 7, 3, 14, 14, 11, 0, 6, 14, 15, 9, 7, 12, 0, 12, 2, 2, 6, 6, 13, 13, 15, 2, 1, 4, 12, 8, 8, 4, 0,
++    13, 1, 7, 9, 3, 1, 4, 7, 14, 5, 3, 6, 15, 3, 7, 4, 4, 12, 8, 5, 2, 1, 13, 1, 14, 14, 14, 5, 4, 11, 11, 6,
++    2, 2, 4, 10, 0, 2, 4, 1, 7, 0, 1, 3, 7, 7, 4, 14, 13, 10, 12, 9, 14, 3, 13, 13, 10, 12, 2, 2, 1, 10, 6, 5,
++    3, 0, 4, 10, 2, 14, 0, 14, 3, 13, 10, 7, 6, 14, 9, 5, 5, 2, 4, 12, 13, 11, 6, 7, 1, 7, 8, 1, 8, 6, 13, 14,
++    12, 3, 14, 0, 8, 2, 1, 2, 12, 14, 11, 1, 1, 13, 4, 12, 11, 6, 9, 7, 8, 15, 11, 11, 11, 11, 3, 6, 7, 10, 1, 3,
++    10, 4, 14, 14, 4, 1, 11, 1, 11, 1, 10, 6, 1, 14, 6, 11, 8, 2, 6, 10, 11, 11, 10, 11, 6, 2, 3, 8, 11, 6, 0, 0,
++    12, 2, 5, 6, 7, 14, 8, 12, 10, 2, 4, 0, 0, 15, 5, 4, 0, 13, 6, 0, 3, 10, 10, 5, 6, 2, 8, 12, 7, 11, 5, 6,
++    9, 4, 5, 14, 15, 2, 3, 5, 7, 12, 9, 3, 3, 0, 15, 13, 2, 8, 15, 12, 2, 10, 10, 9, 14, 2, 12, 15, 11, 10, 0, 4,
++    6, 10, 1, 4, 0, 13, 10, 9, 4, 6, 15, 8, 10, 9, 9, 7, 5, 5, 6, 8, 6, 5, 6, 0, 10, 1, 14, 3, 6, 2, 6, 6,
++    2, 5, 4, 7, 12, 1, 15, 14, 1, 2, 2, 9, 12, 12, 4, 9, 13, 10, 13, 7, 0, 0, 6, 5, 1, 13, 11, 12, 5, 13, 9, 7,
++    4, 14, 8, 1, 10, 13, 11, 14, 12, 3, 3, 12, 1, 3, 8, 9, 15, 5, 6, 1, 15, 8, 11, 12, 7, 11, 2, 9, 15, 3, 0, 15,
++    8, 11, 2, 8, 13, 2, 11, 4, 15, 13, 1, 3, 4, 12, 6, 3, 12, 10, 2, 10, 2, 1, 13, 6, 14, 15, 0, 4, 5, 8, 14, 13,
++    10, 4, 12, 10, 12, 1, 3, 11, 13, 12, 3, 12, 4, 5, 9, 10, 1, 5, 9, 4, 6, 6, 0, 12, 0, 5, 9, 10, 5, 0, 10, 6,
++    9, 5, 6, 5, 5, 13, 13, 9, 9, 9, 9, 5, 13, 4, 10, 0, 6, 2, 8, 14, 14, 8, 11, 5, 1, 5, 10, 8, 12, 11, 13, 10,
++    8, 3, 10, 7, 10, 2, 11, 14, 1, 4, 10, 12, 15, 14, 3, 3, 6, 10, 5, 4, 14, 9, 1, 8, 3, 14, 6, 9, 6, 11, 8, 12,
++    0, 14, 6, 4, 9, 2, 7, 5, 14, 14, 4, 7, 9, 8, 14, 6, 4, 0, 12, 1, 5, 12, 8, 9, 6, 4, 13, 2, 0, 10, 11, 1,
++    1, 8, 7, 4, 1, 13, 3, 11, 14, 2, 7, 15, 1, 4, 1, 12, 10, 7, 15, 0, 1, 3, 13, 6, 4, 11, 14, 10, 11, 2, 9, 13,
++    2, 1, 9, 8, 13, 1, 14, 12, 10, 11, 15, 9, 5, 3, 2, 9, 4, 7, 13, 4, 10, 12, 9, 9, 6, 4, 3, 11, 11, 6, 2, 7,
++    9, 2, 7, 11, 8, 1, 15, 2, 8, 1, 3, 12, 2, 12, 6, 1, 9, 4, 13, 11, 5, 2, 7, 14, 3, 1, 0, 14, 1, 8, 12, 2,
++    6, 12, 15, 4, 14, 1, 0, 15, 11, 1, 9, 0, 11, 6, 0, 5, 2, 8, 7, 12, 12, 12, 8, 2, 5, 14, 14, 9, 0, 3, 10, 7,
++    13, 14, 11, 2, 1, 14, 2, 6, 6, 2, 0, 10, 6, 7, 15, 4, 4, 14, 1, 4, 3, 11, 5, 6, 2, 3, 14, 7, 1, 0, 9, 8,
++    10, 1, 13, 4, 9, 1, 12, 3, 9, 2, 10, 4, 3, 6, 8, 0, 5, 8, 2, 3, 9, 13, 12, 1, 5, 2, 3, 12, 6, 7, 8, 12,
++    5, 15, 4, 15, 11, 2, 2, 9, 13, 13, 13, 2, 4, 12, 11, 5, 9, 13, 2, 1, 14, 12, 15, 8, 15, 13, 1, 7, 1, 5, 4, 8,
++    0, 4, 4, 15, 6, 13, 15, 11, 4, 12, 10, 8, 13, 12, 0, 10, 0, 4, 11, 9, 10, 14, 6, 5, 0, 2, 1, 8, 4, 3, 7, 11,
++    13, 0, 2, 12, 5, 1, 9, 7, 14, 3, 14, 3, 2, 13, 2, 12, 14, 4, 15, 10, 7, 2, 4, 6, 12, 15, 0, 4, 1, 15, 7, 5,
++    7, 9, 4, 11, 15, 1, 6, 8, 1, 7, 9, 7, 6, 4, 7, 13, 9, 11, 10, 0, 12, 14, 13, 1, 9, 6, 15, 15, 1, 14, 13, 1,
++    11, 2, 6, 0, 10, 13, 14, 8, 14, 4, 15, 7, 6, 4, 7, 8, 10, 12, 9, 2, 3, 9, 7, 15, 4, 15, 2, 3, 1, 2, 10, 10,
++    9, 9, 10, 10, 10, 9, 9, 5, 10, 6, 9, 6, 10, 6, 9, 6, 6, 10, 10, 6, 5, 10, 5, 10, 6, 10, 6, 10, 10, 10, 10, 10,
++    6, 10, 10, 10, 6, 6, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,
++},{
++    9, 9, 5, 5, 9, 5, 9, 9, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 9, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5,
++    5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 9, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 6, 5, 6, 5, 5,
++    10, 6, 5, 5, 5, 14, 6, 0, 5, 0, 15, 10, 1, 14, 15, 4, 12, 7, 1, 15, 9, 3, 6, 10, 15, 13, 14, 12, 2, 8, 9, 9,
++    8, 2, 14, 8, 7, 3, 14, 11, 0, 6, 14, 15, 9, 1, 7, 12, 0, 1, 12, 2, 6, 6, 13, 13, 15, 2, 1, 4, 12, 8, 8, 4,
++    0, 13, 1, 7, 9, 3, 4, 7, 14, 5, 3, 6, 15, 14, 3, 7, 4, 4, 12, 8, 5, 2, 1, 13, 1, 13, 14, 14, 5, 4, 11, 11,
++    6, 2, 2, 4, 10, 0, 4, 1, 7, 0, 1, 3, 7, 14, 7, 4, 14, 13, 10, 12, 9, 14, 3, 13, 13, 10, 12, 2, 2, 1, 10, 6,
++    5, 3, 0, 4, 10, 2, 0, 14, 3, 13, 10, 7, 6, 2, 14, 9, 5, 5, 2, 4, 12, 13, 11, 6, 7, 1, 7, 8, 1, 8, 6, 13,
++    14, 12, 3, 14, 0, 8, 1, 2, 12, 14, 11, 1, 1, 2, 13, 4, 12, 11, 6, 9, 7, 8, 15, 11, 11, 11, 11, 3, 6, 7, 10, 1,
++    3, 10, 4, 14, 14, 4, 11, 1, 11, 1, 10, 6, 1, 1, 14, 6, 11, 2, 8, 6, 10, 11, 11, 10, 11, 6, 2, 3, 8, 11, 6, 0,
++    0, 2, 12, 5, 6, 7, 8, 12, 10, 2, 4, 0, 0, 13, 15, 5, 4, 0, 13, 6, 0, 3, 10, 10, 5, 2, 6, 8, 12, 7, 11, 5,
++    6, 9, 4, 5, 14, 15, 3, 5, 7, 12, 9, 3, 3, 14, 0, 15, 13, 2, 8, 15, 12, 2, 10, 10, 9, 2, 14, 12, 15, 11, 10, 0,
++    4, 6, 10, 1, 4, 0, 10, 9, 4, 6, 15, 8, 10, 13, 9, 9, 7, 5, 5, 6, 8, 6, 5, 6, 0, 1, 10, 14, 3, 6, 2, 6,
++    6, 2, 5, 4, 7, 12, 15, 14, 1, 2, 2, 9, 12, 13, 12, 4, 9, 13, 10, 13, 7, 0, 0, 6, 5, 1, 13, 11, 12, 5, 13, 9,
++    7, 14, 4, 8, 1, 10, 11, 14, 12, 3, 3, 12, 1, 14, 3, 8, 9, 15, 5, 6, 1, 15, 8, 11, 12, 7, 11, 2, 9, 15, 3, 0,
++    15, 8, 11, 2, 8, 13, 11, 4, 15, 14, 1, 3, 4, 2, 12, 6, 3, 12, 10, 2, 10, 2, 1, 13, 6, 14, 15, 0, 4, 5, 8, 14,
++    13, 10, 4, 12, 10, 12, 3, 11, 13, 12, 3, 12, 4, 13, 5, 9, 10, 1, 5, 9, 4, 6, 0, 0, 12, 5, 5, 5, 6, 15, 10, 6,
++    6, 5, 6, 10, 9, 6, 13, 9, 9, 9, 9, 5, 13, 2, 4, 10, 0, 6, 2, 8, 14, 14, 8, 11, 5, 1, 5, 10, 8, 12, 11, 13,
++    10, 8, 3, 10, 7, 10, 11, 14, 1, 4, 10, 12, 15, 1, 14, 3, 3, 6, 10, 5, 4, 14, 9, 1, 8, 14, 3, 6, 9, 6, 11, 8,
++    12, 0, 14, 6, 4, 9, 7, 5, 14, 14, 4, 7, 9, 13, 8, 14, 6, 4, 0, 12, 1, 5, 12, 8, 9, 6, 4, 13, 2, 0, 10, 11,
++    1, 1, 8, 7, 4, 1, 3, 11, 14, 2, 7, 15, 1, 13, 4, 1, 12, 10, 7, 15, 0, 1, 3, 13, 6, 4, 11, 14, 10, 11, 2, 9,
++    13, 2, 2, 9, 8, 13, 14, 12, 10, 11, 15, 9, 5, 14, 3, 2, 9, 4, 7, 13, 4, 10, 12, 9, 9, 6, 4, 3, 11, 11, 6, 2,
++    7, 2, 9, 7, 11, 8, 15, 2, 8, 1, 3, 12, 2, 14, 12, 6, 1, 9, 4, 13, 11, 5, 2, 7, 14, 1, 3, 0, 14, 1, 8, 12,
++    2, 6, 12, 15, 4, 14, 0, 15, 11, 1, 9, 0, 11, 14, 6, 0, 5, 2, 8, 7, 12, 12, 12, 8, 2, 14, 5, 14, 9, 0, 3, 10,
++    7, 13, 14, 11, 2, 1, 2, 6, 6, 2, 0, 10, 6, 13, 7, 15, 4, 4, 14, 1, 4, 3, 11, 5, 6, 2, 3, 14, 7, 1, 0, 9,
++    8, 10, 1, 13, 4, 9, 12, 3, 9, 2, 10, 4, 3, 14, 6, 8, 0, 5, 8, 2, 3, 9, 13, 12, 1, 2, 5, 3, 12, 6, 7, 8,
++    12, 5, 15, 4, 15, 11, 2, 9, 13, 13, 13, 2, 4, 2, 12, 11, 5, 9, 13, 2, 1, 14, 12, 15, 8, 14, 15, 1, 7, 1, 5, 4,
++    8, 0, 4, 4, 15, 6, 15, 11, 4, 12, 10, 8, 13, 14, 12, 0, 10, 0, 4, 11, 9, 10, 14, 6, 5, 0, 2, 1, 8, 4, 3, 7,
++    11, 13, 0, 2, 12, 5, 9, 7, 14, 3, 14, 3, 2, 13, 2, 12, 14, 4, 15, 10, 7, 2, 4, 6, 12, 15, 0, 4, 1, 15, 7, 5,
++    7, 9, 4, 11, 15, 6, 8, 1, 7, 9, 7, 6, 4, 2, 7, 13, 9, 11, 10, 0, 12, 14, 13, 1, 9, 6, 15, 15, 1, 14, 13, 1,
++    11, 2, 6, 0, 10, 14, 8, 14, 4, 15, 7, 6, 4, 14, 7, 8, 10, 12, 9, 2, 3, 9, 7, 15, 4, 15, 2, 3, 1, 2, 10, 10,
++    9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 6, 5, 6, 6, 10, 6, 6, 6, 10, 6, 6, 10, 6, 10, 6, 6, 6, 10, 10, 10, 10, 6,
++    10, 6, 10, 10, 6, 6, 6, 10, 6, 10, 10, 10, 10, 10, 10, 10, 10, 10, 6, 10, 10, 10, 10, 6, 10, 10, 10, 10, 10, 10, 10, 10,
++},{
++    5, 5, 5, 9, 9, 6, 9, 5, 9, 5, 5, 5, 9, 9, 5, 5, 9, 5, 9, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5,
++    5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 9, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 6, 6, 6, 6, 5, 6, 6, 6, 5, 5,
++    10, 6, 6, 5, 5, 14, 6, 0, 5, 0, 15, 10, 1, 15, 4, 12, 7, 1, 15, 9, 3, 14, 6, 10, 15, 13, 14, 12, 2, 8, 9, 9,
++    8, 2, 14, 8, 7, 3, 14, 11, 0, 6, 14, 15, 9, 7, 12, 0, 12, 1, 2, 6, 6, 1, 13, 13, 15, 2, 1, 4, 12, 8, 8, 4,
++    0, 13, 1, 7, 9, 3, 4, 7, 14, 5, 3, 6, 15, 3, 7, 4, 4, 12, 8, 5, 2, 2, 1, 13, 1, 13, 14, 14, 5, 4, 11, 11,
++    6, 2, 2, 4, 10, 0, 4, 1, 7, 0, 1, 3, 7, 7, 4, 14, 13, 10, 12, 9, 14, 2, 3, 13, 13, 10, 12, 2, 2, 1, 10, 6,
++    5, 3, 0, 4, 10, 2, 0, 14, 3, 13, 10, 7, 6, 14, 9, 5, 5, 2, 4, 12, 13, 2, 11, 6, 7, 1, 7, 8, 1, 8, 6, 13,
++    14, 12, 3, 14, 0, 8, 1, 2, 12, 14, 11, 1, 1, 13, 4, 12, 11, 6, 9, 7, 8, 2, 15, 11, 11, 11, 11, 3, 6, 7, 10, 1,
++    3, 10, 4, 14, 14, 4, 11, 1, 11, 1, 10, 6, 1, 14, 6, 11, 8, 1, 6, 10, 11, 2, 11, 10, 11, 6, 2, 3, 8, 11, 6, 0,
++    0, 2, 12, 5, 6, 7, 8, 12, 10, 2, 4, 0, 0, 15, 5, 4, 0, 13, 6, 0, 3, 13, 10, 10, 5, 2, 6, 8, 12, 7, 11, 5,
++    6, 9, 4, 5, 14, 15, 3, 5, 7, 12, 9, 3, 3, 0, 15, 13, 2, 8, 15, 12, 2, 1, 10, 10, 9, 2, 14, 12, 15, 11, 10, 0,
++    4, 6, 10, 1, 4, 0, 10, 9, 4, 6, 15, 8, 10, 9, 9, 7, 5, 5, 6, 8, 6, 1, 5, 6, 0, 1, 10, 14, 3, 6, 2, 6,
++    6, 2, 5, 4, 7, 12, 15, 14, 1, 2, 2, 9, 12, 12, 4, 9, 13, 10, 13, 7, 0, 13, 0, 6, 5, 1, 13, 11, 12, 5, 13, 9,
++    7, 14, 4, 8, 1, 10, 11, 14, 12, 3, 3, 12, 1, 3, 8, 9, 15, 5, 6, 1, 15, 1, 8, 11, 12, 7, 11, 2, 9, 15, 3, 0,
++    15, 8, 11, 2, 8, 13, 11, 4, 15, 14, 1, 3, 4, 12, 6, 3, 12, 10, 2, 10, 2, 2, 1, 13, 6, 14, 15, 0, 4, 5, 8, 14,
++    13, 10, 4, 12, 10, 12, 3, 11, 13, 12, 3, 12, 4, 5, 9, 10, 1, 5, 9, 4, 6, 13, 0, 0, 0, 6, 5, 5, 5, 12, 5, 10,
++    6, 5, 10, 9, 5, 6, 13, 9, 9, 9, 9, 5, 13, 4, 10, 0, 6, 2, 8, 14, 14, 13, 8, 11, 5, 1, 5, 10, 8, 12, 11, 13,
++    10, 8, 3, 10, 7, 10, 11, 14, 1, 4, 10, 12, 15, 14, 3, 3, 6, 10, 5, 4, 14, 2, 9, 1, 8, 14, 3, 6, 9, 6, 11, 8,
++    12, 0, 14, 6, 4, 9, 7, 5, 14, 14, 4, 7, 9, 8, 14, 6, 4, 0, 12, 1, 5, 2, 12, 8, 9, 6, 4, 13, 2, 0, 10, 11,
++    1, 1, 8, 7, 4, 1, 3, 11, 14, 1, 7, 15, 1, 4, 1, 12, 10, 7, 15, 0, 1, 14, 3, 13, 6, 4, 11, 14, 10, 11, 2, 9,
++    13, 2, 2, 9, 8, 13, 14, 12, 10, 11, 15, 9, 5, 3, 2, 9, 4, 7, 13, 4, 10, 2, 12, 9, 9, 6, 4, 3, 11, 11, 6, 2,
++    7, 2, 9, 7, 11, 8, 15, 2, 8, 1, 3, 12, 2, 12, 6, 1, 9, 4, 13, 11, 5, 1, 2, 7, 14, 1, 3, 0, 14, 1, 8, 12,
++    2, 6, 12, 15, 4, 14, 0, 15, 11, 1, 9, 0, 11, 6, 0, 5, 2, 8, 7, 12, 12, 14, 12, 8, 2, 14, 5, 14, 9, 0, 3, 10,
++    7, 13, 14, 11, 2, 1, 2, 6, 6, 2, 0, 10, 6, 7, 15, 4, 4, 14, 1, 4, 3, 2, 11, 5, 6, 2, 3, 14, 7, 1, 0, 9,
++    8, 10, 1, 13, 4, 9, 12, 3, 9, 2, 10, 4, 3, 6, 8, 0, 5, 8, 2, 3, 9, 1, 13, 12, 1, 2, 5, 3, 12, 6, 7, 8,
++    12, 5, 15, 4, 15, 11, 2, 9, 13, 13, 13, 2, 4, 12, 11, 5, 9, 13, 2, 1, 14, 14, 12, 15, 8, 14, 15, 1, 7, 1, 5, 4,
++    8, 0, 4, 4, 15, 6, 15, 11, 4, 12, 10, 8, 13, 12, 0, 10, 0, 4, 11, 9, 10, 1, 14, 6, 5, 0, 2, 1, 8, 4, 3, 7,
++    11, 13, 0, 2, 12, 5, 9, 7, 14, 3, 14, 3, 2, 13, 2, 12, 14, 4, 15, 10, 7, 14, 2, 4, 6, 12, 15, 0, 4, 1, 15, 7,
++    5, 7, 9, 4, 11, 15, 6, 8, 1, 7, 9, 7, 6, 4, 7, 13, 9, 11, 10, 0, 12, 14, 13, 1, 9, 6, 15, 15, 1, 14, 13, 1,
++    11, 2, 6, 0, 10, 14, 8, 14, 4, 15, 7, 6, 4, 7, 8, 10, 12, 9, 2, 3, 9, 1, 7, 15, 4, 15, 2, 3, 1, 2, 10, 10,
++    9, 9, 9, 10, 10, 9, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 9, 5, 5, 9, 6, 9, 10, 5, 5, 5, 5, 5, 9, 5,
++    9, 5, 9, 6, 9, 6, 6, 5, 9, 6, 5, 6, 5, 10, 5, 10, 10, 10, 6, 5, 6, 6, 6, 6, 5, 9, 6, 6, 10, 10, 6, 6,
++},{
++    9, 10, 10, 9, 9, 10, 9, 10, 10, 9, 10, 9, 9, 10, 5, 9, 10, 9, 10, 10, 9, 9, 9, 10, 10, 9, 10, 9, 9, 9, 9, 9,
++    9, 9, 10, 9, 10, 10, 10, 10, 6, 5, 9, 10, 10, 6, 6, 5, 5, 10, 10, 6, 5, 5, 10, 10, 5, 6, 9, 6, 6, 6, 5, 5,
++    9, 10, 6, 5, 5, 13, 15, 6, 0, 5, 0, 15, 10, 1, 15, 4, 12, 7, 1, 15, 9, 3, 6, 10, 15, 13, 14, 12, 2, 14, 8, 9,
++    9, 8, 2, 14, 8, 7, 3, 14, 11, 0, 6, 14, 15, 9, 7, 12, 0, 2, 12, 2, 6, 6, 13, 13, 15, 2, 1, 4, 12, 1, 8, 8,
++    4, 0, 13, 1, 7, 9, 3, 4, 7, 14, 5, 3, 6, 15, 3, 7, 4, 4, 12, 8, 5, 2, 1, 13, 1, 13, 14, 14, 5, 14, 4, 11,
++    11, 6, 2, 2, 4, 10, 0, 4, 1, 7, 0, 1, 3, 7, 7, 4, 14, 13, 10, 12, 9, 14, 3, 13, 13, 10, 12, 2, 2, 14, 1, 10,
++    6, 5, 3, 0, 4, 10, 2, 0, 14, 13, 3, 10, 7, 6, 14, 9, 5, 5, 2, 4, 12, 13, 11, 6, 7, 1, 7, 8, 1, 14, 8, 6,
++    13, 14, 12, 3, 14, 0, 8, 1, 2, 14, 12, 11, 1, 1, 13, 4, 12, 11, 6, 9, 7, 8, 15, 11, 11, 11, 11, 3, 6, 13, 7, 10,
++    1, 3, 10, 4, 14, 14, 4, 11, 1, 11, 1, 10, 6, 1, 14, 6, 11, 2, 8, 6, 10, 11, 11, 10, 11, 6, 2, 3, 8, 2, 11, 6,
++    0, 2, 0, 12, 5, 6, 7, 8, 12, 10, 2, 4, 0, 0, 15, 5, 4, 0, 13, 6, 0, 3, 10, 10, 5, 2, 6, 8, 12, 1, 7, 11,
++    5, 6, 9, 4, 5, 14, 15, 3, 5, 7, 12, 9, 3, 3, 0, 15, 13, 2, 8, 15, 12, 2, 10, 10, 9, 1, 14, 12, 15, 1, 11, 10,
++    0, 4, 6, 10, 1, 4, 0, 10, 9, 4, 6, 15, 8, 10, 9, 9, 7, 5, 5, 6, 8, 6, 5, 6, 0, 2, 10, 14, 3, 13, 6, 2,
++    6, 6, 2, 5, 4, 7, 12, 15, 14, 1, 2, 2, 9, 12, 12, 4, 9, 13, 10, 13, 7, 0, 0, 6, 5, 1, 13, 11, 12, 2, 5, 13,
++    9, 13, 7, 4, 8, 1, 10, 11, 14, 12, 3, 3, 12, 1, 3, 8, 9, 15, 5, 6, 1, 15, 8, 11, 12, 7, 11, 2, 9, 13, 15, 3,
++    0, 15, 8, 11, 2, 8, 13, 11, 4, 13, 15, 1, 3, 4, 12, 6, 3, 12, 10, 2, 10, 2, 1, 13, 6, 14, 15, 0, 4, 13, 5, 8,
++    14, 13, 10, 4, 12, 10, 12, 3, 11, 13, 12, 3, 12, 4, 5, 9, 10, 1, 5, 9, 4, 6, 12, 0, 0, 5, 5, 5, 5, 3, 10, 10,
++    6, 5, 10, 10, 5, 6, 13, 9, 9, 9, 9, 5, 13, 4, 10, 0, 6, 2, 8, 14, 14, 8, 11, 5, 1, 5, 10, 8, 12, 13, 11, 13,
++    10, 8, 3, 10, 7, 10, 11, 14, 1, 4, 10, 12, 15, 14, 3, 3, 6, 10, 5, 4, 14, 9, 1, 8, 3, 14, 6, 9, 6, 13, 11, 8,
++    12, 0, 14, 6, 4, 9, 7, 5, 14, 14, 4, 7, 9, 8, 14, 6, 4, 0, 12, 1, 5, 12, 8, 9, 6, 4, 13, 2, 0, 14, 10, 11,
++    1, 1, 8, 7, 4, 1, 3, 11, 14, 1, 7, 15, 1, 4, 1, 12, 10, 7, 15, 0, 1, 3, 13, 6, 4, 11, 14, 10, 11, 1, 2, 9,
++    13, 1, 2, 9, 8, 13, 14, 12, 10, 11, 15, 9, 5, 3, 2, 9, 4, 7, 13, 4, 10, 12, 9, 9, 6, 4, 3, 11, 11, 2, 6, 2,
++    7, 2, 9, 7, 11, 8, 15, 2, 8, 1, 3, 12, 2, 12, 6, 1, 9, 4, 13, 11, 5, 2, 7, 14, 3, 2, 0, 14, 1, 13, 8, 12,
++    2, 6, 12, 15, 4, 14, 0, 15, 11, 1, 9, 0, 11, 6, 0, 5, 2, 8, 7, 12, 12, 12, 8, 2, 5, 14, 14, 9, 0, 1, 3, 10,
++    7, 13, 14, 11, 2, 1, 2, 6, 6, 2, 0, 10, 6, 7, 15, 4, 4, 14, 1, 4, 3, 11, 5, 6, 2, 3, 14, 7, 1, 2, 0, 9,
++    8, 10, 1, 13, 4, 9, 12, 3, 9, 2, 10, 4, 3, 6, 8, 0, 5, 8, 2, 3, 9, 13, 12, 1, 5, 2, 3, 12, 6, 1, 7, 8,
++    12, 5, 15, 4, 15, 11, 2, 9, 13, 13, 13, 2, 4, 12, 11, 5, 9, 13, 2, 1, 14, 12, 15, 8, 15, 13, 1, 7, 1, 2, 5, 4,
++    8, 0, 4, 4, 15, 6, 15, 11, 4, 12, 10, 8, 13, 12, 0, 10, 0, 4, 11, 9, 10, 14, 6, 5, 0, 2, 1, 8, 4, 1, 3, 7,
++    11, 13, 0, 2, 12, 5, 9, 7, 14, 3, 14, 3, 2, 13, 2, 12, 14, 4, 15, 10, 7, 2, 4, 6, 12, 15, 0, 4, 1, 1, 15, 7,
++    5, 7, 9, 4, 11, 15, 6, 8, 1, 7, 9, 7, 6, 4, 7, 13, 9, 11, 10, 0, 12, 14, 13, 1, 9, 6, 15, 15, 1, 1, 14, 13,
++    1, 11, 2, 6, 0, 10, 14, 8, 14, 4, 15, 7, 6, 4, 7, 8, 10, 12, 9, 2, 3, 9, 7, 15, 4, 15, 2, 3, 1, 1, 10, 10,
++    9, 9, 9, 10, 5, 5, 5, 5, 9, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5,
++    5, 5, 5, 5, 6, 6, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 5, 6, 6, 6, 6, 5, 6, 5, 5, 5, 6, 6, 6, 6, 5, 6,
++}};
++
++const uint8_t DATA_CELL[4][N] = {{
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++},{
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++},{
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++},{
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1,
++    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++}};
++
++const uint8_t DL_IDLE[8][16] = {{
++    24, 147, 197, 181, 217, 103, 6, 7, 148, 114, 170, 106, 252, 47, 215, 176,
++},{
++    39, 150, 157, 55, 114, 181, 65, 186, 14, 203, 183, 38, 108, 172, 111, 219,
++},{
++    39, 21, 150, 98, 184, 7, 135, 165, 210, 225, 111, 13, 217, 159, 41, 139,
++},{
++    39, 75, 55, 114, 4, 86, 142, 202, 177, 40, 44, 55, 157, 139, 121, 219,
++},{
++    39, 217, 255, 66, 102, 163, 129, 1, 31, 162, 40, 80, 188, 39, 159, 124,
++},{
++    39, 7, 211, 156, 58, 4, 224, 12, 53, 247, 245, 116, 144, 221, 238, 63,
++},{
++    39, 157, 160, 92, 139, 250, 25, 113, 111, 134, 238, 233, 140, 5, 43, 162,
++},{
++    39, 97, 133, 217, 219, 200, 194, 28, 158, 8, 216, 195, 164, 249, 5, 193,
++}};
++
++const uint8_t DL_PERM[120] = {
++    33, 27, 54, 89, 100, 78, 38, 74, 8, 65, 105, 51, 97, 99, 43, 30, 83, 52, 4, 17, 28, 86, 5, 20,
++    47, 63, 10, 69, 64, 59, 3, 23, 82, 117, 1, 48, 29, 85, 76, 67, 116, 14, 109, 61, 11, 2, 42, 24,
++    18, 72, 102, 56, 112, 46, 110, 22, 84, 37, 71, 12, 106, 60, 94, 40, 25, 26, 9, 21, 66, 49, 36, 118,
++    77, 98, 68, 75, 55, 95, 6, 103, 79, 119, 7, 73, 104, 111, 96, 108, 81, 45, 34, 93, 35, 87, 115, 13,
++    16, 92, 70, 41, 62, 107, 39, 114, 0, 113, 80, 32, 88, 53, 15, 31, 58, 57, 19, 90, 44, 91, 101, 50,
++};
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/tables.h b/native/dsp/hdz/tables.h
+new file mode 100644
+index 0000000..f2b23a8
+--- /dev/null
++++ b/native/dsp/hdz/tables.h
+@@ -0,0 +1,31 @@
++// Constants of the HDZero picture format, generated from spike/thumb.py and spike/ofdm.py (spike/gen_tables.py).
++#pragma once
++#include <array>
++#include <cstdint>
++
++namespace hdz {
++
++struct Lw { int8_t L, w; };  // bits of the brightness / mean number and of each level-1 value; {-1, -1} = not in the table
++struct Ab { int8_t a, b; };  // field C: widths of group C's first two and last two magnitudes; {-1, -1} = unread
++struct VU { uint8_t v, u; }; // zigzag index -> (row, column) frequency
++
++extern const std::array<Lw, 64> LUMA_TAB;
++extern const std::array<Ab, 16> CFIELD;
++extern const std::array<int32_t, 32> STEPS;
++extern const std::array<VU, 64> ZIGZAG;
++
++// OFDM (spike/ofdm.py): FFT bin j of a symbol after fftshift carries carrier K = j - 513 (j = K + 513).
++constexpr int N = 1024, CP = 32, T = N + CP, FRAME = 426;
++extern const std::array<int16_t, 24> PILOTS;        // continual pilots, carrier numbers
++extern const std::array<int8_t, 24> PILOT_SIGNS;    // their measured signs
++extern const uint8_t XOR_PATTERN[4][N];             // 16QAM point 0..15 per pilot phase and bin (ofdm.K order)
++extern const uint8_t DATA_CELL[4][N];               // 1 = picture cell (ofdm.DATA_CELLS), per pilot phase and bin
++
++// The data link (spike/osd.py): the 8 idle blocks as sent (16 bytes each, msb first; place 0 has the odd sync word),
++// and where each data bit of a block's 15 bytes sits in its 120 payload bits (both msb first).
++extern const uint8_t DL_IDLE[8][16];
++extern const uint8_t DL_PERM[120];
++
++constexpr int32_t DC_STEP = 128, STEP1 = 1024, CDC_STEP = 32, CSTEP1 = 160, CSTEP2 = 320;
++
++}  // namespace hdz
+diff --git a/native/dsp/hdz/vec.h b/native/dsp/hdz/vec.h
+new file mode 100644
+index 0000000..0be0c5a
+--- /dev/null
++++ b/native/dsp/hdz/vec.h
+@@ -0,0 +1,18 @@
++// Four floats at a time, by the compilers' own vector type (GCC and Clang, SSE2 and NEON alike; no intrinsics).
++// Only for the short loops of fixed length that the compilers do not vectorise reliably (Clang unrolls a loop of
++// 32 first and then leaves it scalar); everything else in dsp/ is plain loops over straight arrays.
++#pragma once
++
++namespace hdz {
++
++typedef float f4 __attribute__((vector_size(16)));
++
++inline f4 load4(const float *p) {
++  f4 v;
++  __builtin_memcpy(&v, p, sizeof v);
++  return v;
++}
++inline float sum4(f4 v) { return (v[0] + v[1]) + (v[2] + v[3]); }
++inline void store4(float *p, f4 v) { __builtin_memcpy(p, &v, sizeof v); }
++
++}  // namespace hdz

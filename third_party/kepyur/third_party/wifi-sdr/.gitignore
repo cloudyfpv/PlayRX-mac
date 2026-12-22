@@ -1,0 +1,15 @@
+# Vendor firmware / driver files: extracted locally, never redistributed (see vendor/README in FINDINGS.md)
+vendor/
+# Third-party reference clones (re-clone with tools/fetch_refs.sh)
+ref/
+# Raw IQ captures are large; evidence/ holds the small derived artifacts (plots, json, sha256)
+captures/
+build/
+*.o
+__pycache__/
+# Coordination messages and locks are ephemeral (coord/README.md is tracked)
+coord/*
+!coord/README.md
+# Per-session build trees and editor/agent state
+build-*/
+.serena/

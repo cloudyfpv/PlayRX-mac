@@ -1,0 +1,63 @@
+diff --git a/native/dsp/video.cpp b/native/dsp/video.cpp
+index ae910eb..32cb123 100644
+--- a/native/dsp/video.cpp
++++ b/native/dsp/video.cpp
+@@ -972,7 +972,11 @@ private:
+       sink(Frame{frame.data(), W, 2 * A, std_});
+       return;
+     }
+-    if (!fw.joinable()) fw = std::thread([this] { frame_thread(); });
++    if (!fw.joinable()) fw = std::thread([this, tag = thread_tag()] {
++      set_thread_tag(tag);
++      run_thread_hook("pictures");
++      frame_thread();
++    });
+     {
+       std::lock_guard<std::mutex> l(fm);
+       fp_a.assign(a.begin(), a.end());  // a busy frame thread: the newer picture replaces the waiting one
+@@ -1042,7 +1046,10 @@ private:
+       publish();
+       t_avail = t_done = nf;
+       t_quit = false;
+-      tw = std::thread([this] { track_thread(); });
++      tw = std::thread([this, tag = thread_tag()] {
++        set_thread_tag(tag);
++        track_thread();
++      });
+     }
+     size_t i = 0;
+     while (i < cnt) {
+@@ -1417,6 +1424,14 @@ std::atomic<void (*)(const char *)> g_thread_hook{nullptr};
+ void set_two_core_decode(bool on) { g_two_core = on; }
+ bool two_core_decode_on() { return g_two_core.load(std::memory_order_relaxed); }
+ void set_thread_hook(void (*hook)(const char *what)) { g_thread_hook = hook; }
++namespace {
++thread_local const char *t_tag = nullptr;
++}
++void set_thread_tag(const char *tag) { t_tag = tag; }
++const char *thread_tag() { return t_tag; }
++void run_thread_hook(const char *what) {
++  if (auto h = g_thread_hook.load()) h(what);
++}
+ 
+ void flush_denormals() {
+ #if defined(__SSE__) || defined(_M_X64) || defined(__x86_64__)
+diff --git a/native/dsp/video.h b/native/dsp/video.h
+index ee59e9a..d748fbd 100644
+--- a/native/dsp/video.h
++++ b/native/dsp/video.h
+@@ -111,8 +111,13 @@ bool smooth_lines_on();
+ void set_two_core_decode(bool on);
+ bool two_core_decode_on();
+ // Called at the start of each thread the decoder starts (the second decoding thread): e.g. to raise its priority
+-// like the caller's. what: "decode 2".
++// like the caller's. what: "decode 2", or "pictures" (the async frames thread).
+ void set_thread_hook(void (*hook)(const char *what));
++// A label for this thread (e.g. "slot 3"; the string must outlive the decoder). The threads a decoder starts from
++// it get the same label, so the hook can tell whose they are (thread_tag(): this thread's, or null).
++void set_thread_tag(const char *tag);
++const char *thread_tag();
++void run_thread_hook(const char *what);  // (the decoder's own threads, at their start)
+ // Treat floating point values too small to matter (denormals, below ~1e-38) as zero on this thread. Filters
+ // decaying towards silence produce them, and the CPU computes them many times slower. demod() and decode() do it
+ // for their threads themselves.

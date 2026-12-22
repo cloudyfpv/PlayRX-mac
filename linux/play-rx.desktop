@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Play RX
+GenericName=FPV video receiver
+Comment=Analog FPV video from RTL8812BU adapters
+Exec=/opt/play-rx/play-rx
+Icon=video-display
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=FPV;drone;video;receiver;

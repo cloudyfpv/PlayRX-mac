@@ -1,0 +1,181 @@
+diff --git a/src/receiver.cpp b/src/receiver.cpp
+index 625ffa0..b277381 100644
+--- a/src/receiver.cpp
++++ b/src/receiver.cpp
+@@ -133,6 +133,7 @@ void Receiver::open(uint16_t pid, const RxSettings &initial, int bus, const std:
+   _open = true;
+   std::lock_guard<std::mutex> l(_m);
+   _set.rate_sel = std::max(_set.rate_sel, lowest_rate_sel(_set));
++  _live_igi = igi_for(_set.gain_db, cu);
+   _st.state = RxState::Closed;
+   _st.channel = _hw_channel;
+   _st.width = _hw_width;
+@@ -185,10 +186,13 @@ void Receiver::set(const RxSettings &s) {
+     n.gain_db = std::clamp(n.gain_db, 0.0, _caps.gain_max);
+     const auto hw = [&](const RxSettings &x) {
+       const int w = width_of(x, _caps.cu);
+-      return std::make_tuple(channel_for(x.centre > 0 ? x.centre : x.freq, w), w, x.rate_sel, x.agc, x.agc ? 0 : igi_for(x.gain_db, _caps.cu));
++      // (Play League: a gain the running stream follows by itself is no hardware change)
++      return std::make_tuple(channel_for(x.centre > 0 ? x.centre : x.freq, w), w, x.rate_sel, x.agc,
++                             x.agc || live_gain(x) ? 0 : igi_for(x.gain_db, _caps.cu));
+     };
+     const bool same_hw = hw(n) == hw(_set);
+     _set = n;
++    _live_igi = igi_for(n.gain_db, _caps.cu);
+     if (same_hw)
+       return; // nothing for the chip to do: keep streaming
+     _last_change = clk::now();
+@@ -301,6 +305,8 @@ void Receiver::worker() {
+     if (!_caps.cu)
+       c.la.dma_type = kDmaBothPaths8822b;
+     c.gapped = cur.rate_sel < _caps.min_rate_sel;
++    c.live_igi = live_gain(cur) ? &_live_igi : nullptr;
++    c.gain_retries = &_gain_retries;
+     BankMeta meta;
+     meta.gen = gen;
+     meta.cfg = cfg;
+diff --git a/src/receiver.h b/src/receiver.h
+index 39006e5..88ca829 100644
+--- a/src/receiver.h
++++ b/src/receiver.h
+@@ -155,7 +155,9 @@ public:
+   void start(BankSink sink); // worker thread; no-op if running (after Lost/Error: a new worker)
+   void stop();               // joins the worker
+   // Takes effect between stream runs. A change that leaves the hardware as it is (e.g. a frequency
+-  // inside the same 5 MHz synthesizer step) is recorded without restarting the stream.
++  // inside the same 5 MHz synthesizer step) is recorded without restarting the stream. Play League: so is a change
++  // of gain_db alone on an 8812BU that streams continuously at fixed gain: the stream applies it while it runs,
++  // about 6 banks later (1.2 ms at 40 MS/s).
+   void set(const RxSettings &s);
+   RxSettings settings() const;
+   RxStatus status() const;
+@@ -192,6 +194,10 @@ private:
+   int _hw_channel = 0, _hw_width = 20;
+   BankSink _sink;
+   std::atomic<bool> _active{false}, _restart{false}, _open{false};
++  // Play League live gain: the stream run for these settings follows _live_igi (StreamCfg::live_igi)
++  bool live_gain(const RxSettings &x) const { return !_caps.cu && !x.agc && x.rate_sel >= _caps.min_rate_sel; }
++  std::atomic<int> _live_igi{0}; // IGI of _set.gain_db, for the running stream
++  std::atomic<uint32_t> _gain_retries{0};
+   std::thread _worker;
+ };
+ 
+diff --git a/src/stream88xx.cpp b/src/stream88xx.cpp
+index 194ab9b..2802e08 100644
+--- a/src/stream88xx.cpp
++++ b/src/stream88xx.cpp
+@@ -25,6 +25,10 @@ constexpr uint32_t kStateOff = 0x1000;  // DMEM offset of the program's state bl
+ constexpr uint32_t kRecOff = 0x1100;    // bank records (0x40 apart)
+ constexpr uint32_t kMagic = 0x57535431u;
+ constexpr uint32_t kTrailerOcp = 0x18701000u; // RX SRAM; C2H address 0x1000
++// Play League live gain (upstream b212d7a): byte i = i, in the trailer's page past the trailer. start() leaves the
++// packet-buffer debug window on this page, so register kIgiTabReg + v reads v while the stream runs.
++constexpr uint32_t kIgiTabOcp = kTrailerOcp + 0x800;
++constexpr uint16_t kIgiTabReg = 0x8800;
+ constexpr uint32_t kBankCpu[2] = {0xB87A0000u, 0xB87B0000u};
+ constexpr uint32_t kBankC2h[2] = {0x16000u, 0x06000u}; // TXFF 0x20000 / 0x30000 aliases
+ constexpr uint8_t kSentinel[8] = {0xE1, 0xF1, 0x47, 0x5E, 0xA5, 0xA5, 0xA5, 0xA5}; // stream8822b.S
+@@ -157,11 +161,65 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+   std::vector<uint8_t> mend(2 * kFull);
+   bool seen[2] = {false, false};
+   const auto t0 = clk::now();
++  // Play League live gain (upstream b212d7a, 6b70d22). While the streamer runs the chip executes most register
++  // writes with the data of the last control-IN transfer instead of the data sent, so each IGI register takes three
++  // transfers: read the wanted byte from the table, write it (it lands as that byte either way), read it back. One
++  // transfer per bank. A refused transfer goes again with the next bank; 16 failures end the run (a restart sets
++  // the gain as before).
++  struct {
++    uint16_t reg;
++    uint8_t keep; // bit 7 of the byte, not IGI
++  } igi_reg[2] = {{0x0C50, 0}, {0x0E50, 0}};
++  const bool live = _c.live_igi && _c.la.igi >= 0 && !_c.gapped && !_c.synthetic;
++  int live_ph = -1, live_want = 0, live_applied = 0, live_fails = 0;
++  const auto live_gain = [&] {
++    if (live_ph < 0) {
++      const int w = _c.live_igi->load(std::memory_order_relaxed) & 0x7F;
++      if (w == live_applied)
++        return;
++      live_want = w;
++      live_ph = live_fails = 0;
++    }
++    const auto &g = igi_reg[live_ph / 3];
++    const uint8_t v = static_cast<uint8_t>(live_want | g.keep);
++    try {
++      switch (live_ph % 3) {
++      case 0:
++        r.r8(static_cast<uint16_t>(kIgiTabReg + v));
++        live_ph++;
++        break;
++      case 1:
++        r.w8(g.reg, v);
++        live_ph++;
++        break;
++      default:
++        if (r.r8(g.reg) == v) {
++          if (++live_ph == 6) {
++            live_applied = live_want;
++            live_ph = -1;
++          }
++        } else if (++live_fails > 16) {
++          throw std::runtime_error("live gain: the IGI write does not hold");
++        } else {
++          live_ph -= 2;
++        }
++      }
++    } catch (const UsbError &) {
++      if (++live_fails > 16)
++        throw;
++      if (_c.gain_retries)
++        ++*_c.gain_retries;
++    }
++  };
+   // The whole start sequence; repeatable (load() halts and platform-resets the CPU first).
+   const auto start = [&] {
+     cpu.load(stream8822b_bin, stream8822b_bin_len);
+     rx->apply(true); // MAC RX on, no frames accepted: the LA writer needs it
+     la.configure(_c.la);
++    for (auto &g : igi_reg)
++      g.keep = r.r8(g.reg) & 0x80;
++    live_ph = -1;
++    live_applied = _c.la.igi;
+     if (_c.synthetic) {
+       std::vector<uint8_t> pat(kBankBytes);
+       for (int b = 0; b < 2; b++) {
+@@ -191,6 +249,12 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+       }
+     }
+     cpu.dmem_write(kRecOff, rec, sizeof rec);
++    if (live) { // the last SRAM access before the CPU starts: it leaves the debug window on the table's page
++      uint8_t tab[256];
++      for (int i = 0; i < 256; i++)
++        tab[i] = static_cast<uint8_t>(i);
++      r.sram_write(kIgiTabOcp, tab, sizeof tab);
++    }
+ 
+     rd.start();
+     rd.drain(10);  // fpvDROID: was 30 ms; a packet ships in ~40 us (see the Receiver's pause between starts)
+@@ -506,6 +570,8 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+       st.late_max_us = std::max(st.late_max_us, bi.late_us);
+       st.ship_max_us = std::max(st.ship_max_us, bi.ship_us);
+       st.end_max_us = std::max(st.end_max_us, bi.end_us);
++      if (live)
++        live_gain();
+       if (!on_bank(bank.data(), bi))
+         break;
+     }
+diff --git a/src/stream88xx.h b/src/stream88xx.h
+index d9a6f92..1b88916 100644
+--- a/src/stream88xx.h
++++ b/src/stream88xx.h
+@@ -33,6 +33,11 @@ struct StreamCfg {
+   int guard_us = 20;       // ship a bank this long after the ADC is due to finish it (< 0: test only)
+   bool gapped = false;     // capture one bank, stop, ship, re-arm (banks not contiguous)
+   unsigned pkt_timeout_ms = 200;
++  // Play League (from upstream b212d7a / 6b70d22): 8822B, continuous, la.igi >= 0: the stream follows this IGI while
++  // it runs, no restart (upstream FINDINGS "Gain changes while streaming"). Stream8822c ignores it. gain_retries:
++  // counts EP0 transfers of it the chip refused and that went again with the next bank.
++  const std::atomic<int> *live_igi = nullptr;
++  std::atomic<uint32_t> *gain_retries = nullptr;
+   // fpvDROID: the onboard program switches the RX DMA enables off and on when the C2H engine has not taken a
+   // request after this many us, which frees a wedged one (SEND in stream8822b.S; unwedge() in stream88xx.cpp). The
+   // engine takes a 16 KiB packet in 38..49 us on USB 3 and in ~350 us on USB 2, where it never wedges: for USB 3

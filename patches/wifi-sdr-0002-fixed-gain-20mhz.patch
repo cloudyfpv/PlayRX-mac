@@ -1,0 +1,16 @@
+diff --git a/src/receiver.h b/src/receiver.h
+index 43a4d49..59af447 100644
+--- a/src/receiver.h
++++ b/src/receiver.h
+@@ -163,7 +163,10 @@ public:
+   // Pure helpers (also used by tests and UIs).
+   static double rate_of(int rate_sel) { return 80e6 / (1 << rate_sel); }
+   static int width_of(const RxSettings &s, bool cu) {
+-    return s.rate_sel == 0 && !cu ? 80 : (s.rate_sel == 1 || (s.rate_sel == 2 && !cu)) && s.wide ? 40 : 20;
++    // Play League: the 8812BU's 40 MHz channel at 20 MS/s only with the chip AGC (CCA on), where it stops the frozen
++    // runs. With fixed gain CCA is off and there are none; 40 MHz then only lets twice the band (and its noise) in
++    // ahead of the BW20 DFIR: a noisier analog picture than 20 MHz.
++    return s.rate_sel == 0 && !cu ? 80 : (s.rate_sel == 1 || (s.rate_sel == 2 && !cu && s.agc)) && s.wide ? 40 : 20;
+   }
+   int lowest_rate_sel(const RxSettings &s) const {
+     return s.allow_gapped ? std::min(_caps.min_rate_sel, _caps.gapped_min_rate_sel) : _caps.min_rate_sel;
