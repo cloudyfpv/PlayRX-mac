@@ -1,10 +1,13 @@
-# Play RX（macOS · 0.9.3.43 真源码 · 含 HDZero）
+# Play RX-cn（macOS · 0.9.3.43 真源码 · 中文汉化版 · 含 HDZero）
 
 > **来源与许可**：本仓库基于上游 [scerstt/PlayRX](https://github.com/scerstt/PlayRX) 的 **v0.9.3.43** 标签源码（HDZero 支持自 v0.9.3.43 引入），遵循原 **GPL-2.0** 许可，完整保留原 [LICENSE](LICENSE) 与 [NOTICE.txt](NOTICE.txt)。上游版权归原作者所有。
 >
-> **本仓库的本地改动**：`src/platform/perf.cpp` 做了 macOS 适配——上游在 macOS 上使用了 Linux 专属的 `pthread_getcpuclockid`，会导致编译失败；此处在 macOS 下仅保留线程命名，不影响模拟与 HDZero 接收解码。
+> **中文版改动**：
+> - 界面全量汉化（`web/index.html`、`web/pilot.html`、`web/app.js`、`web/arx.js`）及 macOS 原生菜单汉化（`src/app/mac_window.mm`），补充中文字体栈。
+> - 应用/安装包名称加 `-cn` 后缀：`Play RX-cn.app`、`PlayRX-0.9.3.43-mac-cn.dmg`；构建目标 `PlayRX-cn`，Bundle ID `io.github.playrx.playrx-cn`。用户配置目录仍沿用 `Play RX`，与英文版设置兼容。
+> - `src/platform/perf.cpp` 的 macOS 适配：上游在 macOS 上使用了 Linux 专属的 `pthread_getcpuclockid`，会导致编译失败；此处在 macOS 下仅保留线程命名，不影响模拟与 HDZero 接收解码。
 >
-> **macOS 安装包**：编译好的 Apple silicon (arm64) 版 `PlayRX-0.9.3.43-mac.dmg` 见 [Releases](../../releases)。自行编译可在解压后的目录运行 `bash mac/build.sh --install`，详见 [docs/INSTALL-MAC.md](docs/INSTALL-MAC.md)。
+> **macOS 安装包**：编译好的 Apple silicon (arm64) 版 `PlayRX-0.9.3.43-mac-cn.dmg` 见 [Releases](../../releases)。自行编译可在解压后的目录运行 `bash mac/build.sh --install`，详见 [docs/INSTALL-MAC.md](docs/INSTALL-MAC.md)。
 >
 > 注意：上游 v0.9.3.43 的 `playrx-source-0.9.3.43.tar.gz` 附件曾误打包旧代码（内部 VERSION 为 0.9.3.03，不含 HDZero）；本仓库使用的是 GitHub `v0.9.3.43` 标签的真源码（VERSION=0.9.3.43），并配齐对应版本的第三方子模块与补丁。
 

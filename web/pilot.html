@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<title>Pilot feed</title>
+<title>飞手画面</title>
 <link rel="stylesheet" href="/ui/arx.css">
 </head>
 <!-- OBS Browser Source: one pilot slot's video with a name tag and lap counter.
@@ -12,7 +12,7 @@
 <body class="broadcast">
 <div class="bc-pilot">
   <canvas id="v"></canvas>
-  <div class="bc-nosig hidden" id="ns">NO SIGNAL</div>
+  <div class="bc-nosig hidden" id="ns">无信号</div>
   <div class="bc-laps hidden" id="laps"></div>
   <div class="bc-tag hidden" id="tag"><span class="n hidden" id="n"></span><span class="nm" id="nm"></span><span class="ch" id="ch"></span></div>
 </div>
@@ -33,7 +33,7 @@ every(500, async () => {
   $('#ns').classList.toggle('hidden', !s.used || s.live);
   const showLaps = s.used && opt.get('laps') !== '0' && (r.laps > 0 || race.running);
   $('#laps').classList.toggle('hidden', !showLaps);
-  if (showLaps) $('#laps').innerHTML = r.laps ? `LAP ${r.laps}<small>${secs(r.last_s)}</small>` : 'LAP 0';
+  if (showLaps) $('#laps').innerHTML = r.laps ? `第 ${r.laps} 圈<small>${secs(r.last_s)}</small>` : '第 0 圈';
 });
 </script>
 </body>

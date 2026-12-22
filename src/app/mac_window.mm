@@ -21,41 +21,41 @@ void mac_window_setup(void *nswindow, const char *product) {
 
   NSMenuItem *appItem = [[NSMenuItem alloc] init];
   NSMenu *app = [[NSMenu alloc] initWithTitle:name];
-  [app addItem:item([@"About " stringByAppendingString:name], @selector(orderFrontStandardAboutPanel:), @"", 0)];
+  [app addItem:item([@"关于 " stringByAppendingString:name], @selector(orderFrontStandardAboutPanel:), @"", 0)];
   [app addItem:[NSMenuItem separatorItem]];
-  [app addItem:item([@"Hide " stringByAppendingString:name], @selector(hide:), @"h")];
-  [app addItem:item(@"Hide Others", @selector(hideOtherApplications:), @"h",
+  [app addItem:item([@"隐藏 " stringByAppendingString:name], @selector(hide:), @"h")];
+  [app addItem:item(@"隐藏其他", @selector(hideOtherApplications:), @"h",
                     NSEventModifierFlagCommand | NSEventModifierFlagOption)];
-  [app addItem:item(@"Show All", @selector(unhideAllApplications:), @"", 0)];
+  [app addItem:item(@"显示全部", @selector(unhideAllApplications:), @"", 0)];
   [app addItem:[NSMenuItem separatorItem]];
   // Quit closes the window: the app then shuts down in order (radios, servers) instead of exiting at once
-  [app addItem:item([@"Quit " stringByAppendingString:name], @selector(performClose:), @"q")];
+  [app addItem:item([@"退出 " stringByAppendingString:name], @selector(performClose:), @"q")];
   appItem.submenu = app;
   [bar addItem:appItem];
 
   NSMenuItem *editItem = [[NSMenuItem alloc] init];
-  NSMenu *edit = [[NSMenu alloc] initWithTitle:@"Edit"];
-  [edit addItem:item(@"Undo", NSSelectorFromString(@"undo:"), @"z")];
-  [edit addItem:item(@"Redo", NSSelectorFromString(@"redo:"), @"z", NSEventModifierFlagCommand | NSEventModifierFlagShift)];
+  NSMenu *edit = [[NSMenu alloc] initWithTitle:@"编辑"];
+  [edit addItem:item(@"撤销", NSSelectorFromString(@"undo:"), @"z")];
+  [edit addItem:item(@"重做", NSSelectorFromString(@"redo:"), @"z", NSEventModifierFlagCommand | NSEventModifierFlagShift)];
   [edit addItem:[NSMenuItem separatorItem]];
-  [edit addItem:item(@"Cut", @selector(cut:), @"x")];
-  [edit addItem:item(@"Copy", @selector(copy:), @"c")];
-  [edit addItem:item(@"Paste", @selector(paste:), @"v")];
-  [edit addItem:item(@"Select All", @selector(selectAll:), @"a")];
+  [edit addItem:item(@"剪切", @selector(cut:), @"x")];
+  [edit addItem:item(@"拷贝", @selector(copy:), @"c")];
+  [edit addItem:item(@"粘贴", @selector(paste:), @"v")];
+  [edit addItem:item(@"全选", @selector(selectAll:), @"a")];
   editItem.submenu = edit;
   [bar addItem:editItem];
 
   NSMenuItem *viewItem = [[NSMenuItem alloc] init];
-  NSMenu *view = [[NSMenu alloc] initWithTitle:@"View"];
-  [view addItem:item(@"Enter Full Screen", @selector(toggleFullScreen:), @"f",
+  NSMenu *view = [[NSMenu alloc] initWithTitle:@"显示"];
+  [view addItem:item(@"进入全屏", @selector(toggleFullScreen:), @"f",
                      NSEventModifierFlagCommand | NSEventModifierFlagControl)];
   viewItem.submenu = view;
   [bar addItem:viewItem];
 
   NSMenuItem *winItem = [[NSMenuItem alloc] init];
-  NSMenu *win = [[NSMenu alloc] initWithTitle:@"Window"];
-  [win addItem:item(@"Minimize", @selector(performMiniaturize:), @"m")];
-  [win addItem:item(@"Zoom", @selector(performZoom:), @"", 0)];
+  NSMenu *win = [[NSMenu alloc] initWithTitle:@"窗口"];
+  [win addItem:item(@"最小化", @selector(performMiniaturize:), @"m")];
+  [win addItem:item(@"缩放", @selector(performZoom:), @"", 0)];
   winItem.submenu = win;
   [bar addItem:winItem];
   NSApp.windowsMenu = win;
@@ -108,7 +108,7 @@ void mac_webview_dialogs(void *wkwebview) {
   if (!class_getInstanceMethod(cls, sa))
     class_addMethod(cls, sa, imp_implementationWithBlock(^(id, WKWebView *, NSString *msg, WKFrameInfo *, void (^done)(void)) {
       NSAlert *a = page_alert(msg);
-      [a addButtonWithTitle:@"OK"];
+      [a addButtonWithTitle:@"确定"];
       [a runModal];
       done();
     }), "v@:@@@@");
@@ -116,8 +116,8 @@ void mac_webview_dialogs(void *wkwebview) {
   if (!class_getInstanceMethod(cls, sc))
     class_addMethod(cls, sc, imp_implementationWithBlock(^(id, WKWebView *, NSString *msg, WKFrameInfo *, void (^done)(BOOL)) {
       NSAlert *a = page_alert(msg);
-      [a addButtonWithTitle:@"OK"];
-      [a addButtonWithTitle:@"Cancel"];
+      [a addButtonWithTitle:@"确定"];
+      [a addButtonWithTitle:@"取消"];
       done([a runModal] == NSAlertFirstButtonReturn);
     }), "v@:@@@@");
   SEL sp = @selector(webView:runJavaScriptTextInputPanelWithPrompt:defaultText:initiatedByFrame:completionHandler:);
@@ -125,8 +125,8 @@ void mac_webview_dialogs(void *wkwebview) {
     class_addMethod(cls, sp, imp_implementationWithBlock(^(id, WKWebView *, NSString *msg, NSString *def, WKFrameInfo *,
                                                            void (^done)(NSString *)) {
       NSAlert *a = page_alert(msg);
-      [a addButtonWithTitle:@"OK"];
-      [a addButtonWithTitle:@"Cancel"];
+      [a addButtonWithTitle:@"确定"];
+      [a addButtonWithTitle:@"取消"];
       NSTextField *f = [[NSTextField alloc] initWithFrame:NSMakeRect(0, 0, 280, 24)];
       f.stringValue = def ?: @"";
       a.accessoryView = f;

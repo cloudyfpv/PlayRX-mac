@@ -29,7 +29,7 @@
   <!-- the UI and the OBS feeds can be served to other devices on the network (Settings: network access):
        macOS asks once for local network access -->
   <key>NSLocalNetworkUsageDescription</key>
-  <string>Play RX serves its video feeds to OBS, FPV Trackside, tablets and other computers on your network.</string>
+  <string>Play RX-cn 将视频画面提供给局域网内的 OBS、FPV Trackside、平板及其他电脑。</string>
   <key>NSAppTransportSecurity</key>
   <dict>
     <key>NSAllowsLocalNetworking</key>

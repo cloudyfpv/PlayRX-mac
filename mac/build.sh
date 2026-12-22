@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Builds Play RX for macOS (Apple silicon) from this source folder and makes dist/PlayRX-<version>-mac.dmg.
+# Builds Play RX for macOS (Apple silicon) from this source folder and makes dist/PlayRX-<version>-mac-cn.dmg.
 # Full instructions, including Homebrew and troubleshooting: docs/INSTALL-MAC.md
 #
 #   bash mac/build.sh            the app
 #   bash mac/build.sh --sim      also "Play RX Sim" (simulated adapters and transmitters: try it without hardware)
-#   bash mac/build.sh --install  also copy "Play RX.app" into /Applications when done
+#   bash mac/build.sh --install  also copy "Play RX-cn.app" into /Applications when done
 #
 # Needs Apple's Command Line Tools and Homebrew; installs cmake, ninja, pkg-config, libusb and jpeg-turbo with brew.
 # Everything it prints also goes to build-mac.log (next to this folder's README.md).
@@ -35,7 +35,7 @@ fail() {
   exit 1
 }
 
-say "== Play RX $VERSION for macOS ($(uname -m), macOS $(sw_vers -productVersion 2>/dev/null))"
+say "== Play RX-cn $VERSION for macOS ($(uname -m), macOS $(sw_vers -productVersion 2>/dev/null))"
 [ "$(uname -s)" = Darwin ] || fail "this script is for macOS (on Linux use linux/install.sh)"
 # A downloaded folder is quarantined (com.apple.quarantine on every file): macOS then refuses to run its scripts
 # ("bad interpreter: Operation not permitted" from fw/mips-stub.sh, which the build runs as a program).
@@ -61,7 +61,7 @@ BREW=$(brew --prefix)
 [ -f third_party/kepyur/native/CMakeLists.txt ] || fail "third_party/kepyur is missing: use the playrx-source-<version>.tar.gz from Releases, or clone with --recursive (docs/INSTALL-MAC.md)"
 
 say "== 2/5 build (2-5 minutes)"
-TARGETS="PlayRX"
+TARGETS="PlayRX-cn"
 [ "$SIM" = 1 ] && TARGETS="$TARGETS PlayRX_sim gen_testsignal"
 cmake -S . -B build/mac.noindex -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES="$(uname -m)" >>"$LOG" 2>&1 || fail "cmake"
 # shellcheck disable=SC2086
@@ -100,7 +100,7 @@ mkdir -p "$OUT"
 APPS=()
 for t in $TARGETS; do
   case $t in
-    PlayRX) name="Play RX" ;;
+    PlayRX-cn) name="Play RX-cn" ;;
     PlayRX_sim) name="Play RX Sim" ;;
     *) continue ;;
   esac
@@ -119,29 +119,29 @@ done
 
 say "== 5/5 disk image"
 STAGE=$(mktemp -d)
-cp -R "$OUT/Play RX.app" "$STAGE/"
+cp -R "$OUT/Play RX-cn.app" "$STAGE/"
 ln -s /Applications "$STAGE/Applications"
-DMG="dist/PlayRX-$VERSION-mac.dmg"
+DMG="dist/PlayRX-$VERSION-mac-cn.dmg"
 rm -f "$DMG"
-hdiutil create -volname "Play RX $VERSION" -srcfolder "$STAGE" -ov -format UDZO "$DMG" >>"$LOG" 2>&1 || fail "hdiutil"
+hdiutil create -volname "Play RX-cn $VERSION" -srcfolder "$STAGE" -ov -format UDZO "$DMG" >>"$LOG" 2>&1 || fail "hdiutil"
 rm -rf "$STAGE"
 
 if [ "$INSTALL" = 1 ]; then
   say "== installing to /Applications"
-  if pgrep -x "Play RX" >/dev/null 2>&1; then
-    say "   Play RX is running: quit it first (Play RX menu > Quit), then run this again with --install"
+  if pgrep -x "Play RX-cn" >/dev/null 2>&1; then
+    say "   Play RX-cn is running: quit it first (Play RX-cn menu > Quit), then run this again with --install"
   else
-    rm -rf "/Applications/Play RX.app"
-    cp -R "$OUT/Play RX.app" /Applications/ || fail "copying to /Applications"
-    xattr -dr com.apple.quarantine "/Applications/Play RX.app" 2>/dev/null || true
-    say "   /Applications/Play RX.app"
+    rm -rf "/Applications/Play RX-cn.app"
+    cp -R "$OUT/Play RX-cn.app" /Applications/ || fail "copying to /Applications"
+    xattr -dr com.apple.quarantine "/Applications/Play RX-cn.app" 2>/dev/null || true
+    say "   /Applications/Play RX-cn.app"
   fi
 fi
 
 say ""
 say "Done:"
 say "  $ROOT/$DMG"
-say "  Open it and drag Play RX to Applications (or run this again with --install)."
+say "  Open it and drag Play RX-cn to Applications (or run this again with --install)."
 if [ "$SIM" = 1 ]; then
   say "  Play RX Sim (no adapters needed), from this folder in Terminal:"
   say "    mkdir -p rec && build/mac.noindex/gen_testsignal rec/sim_R1 --mhz 5658 --label R1"

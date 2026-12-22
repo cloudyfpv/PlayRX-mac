@@ -417,7 +417,7 @@ std::vector<int> rh_skip_list(const std::string &s) {
 // feeds to the app window and OBS; no timing, race, race start or voice).
 #ifdef ARX_EDITION_RX
 constexpr bool kRx = true;
-constexpr const char *kProduct = "Play RX";
+constexpr const char *kProduct = "Play RX-cn";
 #else
 constexpr bool kRx = false;
 constexpr const char *kProduct = "Play League";

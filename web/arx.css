@@ -39,8 +39,8 @@
   --series-exit: #fb923c;
   --series-pass: #f87171;
   /* type */
-  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
-  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font: "PingFang SC", "Microsoft YaHei", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "PingFang SC", "Microsoft YaHei", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
   --mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
   --fs-xs: 12px;
   --fs-sm: 13px;

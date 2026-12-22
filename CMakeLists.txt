@@ -142,7 +142,7 @@ elseif(APPLE)
   set_source_files_properties(src/app/mac_window.mm PROPERTIES COMPILE_OPTIONS "-fobjc-arc")
 
   # target | app name | bundle id suffix | sources | definitions
-  set(_mac_apps "PlayRX|Play RX|playrx|src/radio/adapters.cpp|ARX_EDITION_RX"
+  set(_mac_apps "PlayRX-cn|Play RX-cn|playrx-cn|src/radio/adapters.cpp|ARX_EDITION_RX"
                 "PlayRX_sim|Play RX Sim|playrx.sim|src/sim/sim_receiver.cpp,src/sim/sim_adapters.cpp|ARX_EDITION_RX,ANALOGRX_SIM")
   foreach(_app ${_mac_apps})
     string(REPLACE "|" ";" _f "${_app}")

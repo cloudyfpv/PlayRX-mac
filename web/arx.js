@@ -158,10 +158,10 @@ export function ask(o) {
   return new Promise(resolve => {
     const bg = document.createElement('div');
     bg.className = 'ask-bg';
-    bg.innerHTML = `<div class="ask" role="dialog" aria-modal="true"><h3>${esc(o.title || 'Are you sure?')}</h3>
+    bg.innerHTML = `<div class="ask" role="dialog" aria-modal="true"><h3>${esc(o.title || '确定吗？')}</h3>
       ${o.text ? `<p>${o.text}</p>` : ''}${o.input != null ? `<input class="input" data-a-in value="${esc(o.input)}" maxlength="60" style="width:100%;margin-bottom:var(--s3)">` : ''}<div class="row" style="justify-content:flex-end">
-      <button class="btn btn-ghost" data-a="no">${esc(o.cancel || 'Cancel')}</button>
-      <button class="btn ${o.danger ? 'btn-danger' : 'btn-primary'}" data-a="yes">${esc(o.ok || 'OK')}</button></div></div>`;
+      <button class="btn btn-ghost" data-a="no">${esc(o.cancel || '取消')}</button>
+      <button class="btn ${o.danger ? 'btn-danger' : 'btn-primary'}" data-a="yes">${esc(o.ok || '确定')}</button></div></div>`;
     // with o.input: a text box, and the answer is its text (false when cancelled or left empty)
     const inp = () => bg.querySelector('[data-a-in]');
     const yes = () => (inp() ? inp().value.trim() || false : true);
@@ -177,9 +177,9 @@ export function ask(o) {
 export async function copy(text) {
   try {
     await navigator.clipboard.writeText(text);
-    toast('Copied ' + text);
+    toast('已复制 ' + text);
   } catch {
-    prompt('Copy this:', text);
+    prompt('请复制：', text);
   }
 }
 
@@ -257,12 +257,12 @@ export function multiSelect(host, o) {
   host.innerHTML = `<button type="button" class="dd-btn"></button><div class="dd-menu" role="listbox">
     ${o.options.map(x => `<label class="dd-item"><input type="checkbox" class="check" value="${esc(x.value)}">
       <span class="dd-label">${esc(x.label)}</span>${x.hint ? `<span class="dd-hint">${esc(x.hint)}</span>` : ''}</label>`).join('')}
-    <div class="dd-foot"><button type="button" class="btn btn-sm btn-ghost" data-all>Select all</button>
-      <button type="button" class="btn btn-sm btn-ghost" data-none>Clear</button></div></div>`;
+    <div class="dd-foot"><button type="button" class="btn btn-sm btn-ghost" data-all>全选</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-none>清空</button></div></div>`;
   const btn = $('.dd-btn', host), boxes = $$('input', host);
   const label = () => {
     const names = o.options.filter(x => sel.has(x.value)).map(x => x.label);
-    return o.summary ? o.summary([...sel], names) : names.join(', ') || 'None';
+    return o.summary ? o.summary([...sel], names) : names.join(', ') || '无';
   };
   const render = () => {
     boxes.forEach(b => {
