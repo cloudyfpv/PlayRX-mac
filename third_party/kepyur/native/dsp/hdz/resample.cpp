@@ -53,12 +53,10 @@ void ramp(float *__restrict cr, float *__restrict ci, int n, double a, double b)
 // the equalizer takes that out with the channel (signal and noise droop alike), and it buys 24 taps for 40.
 // (32 taps at 13.15 MHz, beta 5.1 gave 55 dB and -0.5 dB: a third more work in the two fullest threads of a Quest
 // with two antennas, for 9 dB on what is noise unless another transmitter sits 15 to 20 MHz away.)
-Resampler::Resampler(double offset_hz, bool narrow)
-    : up_(narrow ? UP_NARROW : UP), h_(size_t(up_) * TAPS), re_(TAPS - 1 + BLOCK), im_(TAPS - 1 + BLOCK), osc_r_(BLOCK), osc_i_(BLOCK), cycles_per_sample_(-offset_hz / 40e6) {
-  t_ = int64_t(up_) * (TAPS - 1);
-  const int UP = up_, len = UP * TAPS;
-  // narrow: the same filter scaled to the 17 MHz clock (cutoff 8.1 MHz; the outermost carrier at 7.4 MHz)
-  const double fs = 40e6 * UP, fc = 12.9e6 * UP / Resampler::UP / fs, beta = 4.0, mid = (len - 1) / 2.0;
+Resampler::Resampler(double offset_hz)
+    : h_(size_t(UP) * TAPS), re_(TAPS - 1 + BLOCK), im_(TAPS - 1 + BLOCK), osc_r_(BLOCK), osc_i_(BLOCK), cycles_per_sample_(-offset_hz / 40e6) {
+  const int len = UP * TAPS;
+  const double fs = 40e6 * UP, fc = 12.9e6 / fs, beta = 4.0, mid = (len - 1) / 2.0;
   std::vector<double> p(len);
   double sum = 0;
   for (int j = 0; j < len; j++) {
@@ -94,8 +92,8 @@ size_t Resampler::process(const int16_t *iq, size_t pairs, std::complex<float> *
     }
     fill_ += int(m), n_ += m, iq += 2 * m, pairs -= m;
     // every output whose newest input has arrived: TAPS inputs ending there, through its polyphase branch
-    for (; t_ / up_ < fill_; t_ += DOWN) {
-      const int b = int(t_ / up_), ph = int(t_ % up_);
+    for (; t_ / UP < fill_; t_ += DOWN) {
+      const int b = int(t_ / UP), ph = int(t_ % UP);
       const float *h = &h_[size_t(ph) * TAPS], *xr = &re_[b - (TAPS - 1)], *xi = &im_[b - (TAPS - 1)];
       // four taps at a time (vec.h: as a plain loop of 32, Clang leaves it scalar), into two sums each so the
       // additions do not wait on one another
@@ -110,7 +108,7 @@ size_t Resampler::process(const int16_t *iq, size_t pairs, std::complex<float> *
     if (fill_ == TAPS - 1 + BLOCK) {  // keep the last TAPS - 1 as history
       std::copy(re_.end() - (TAPS - 1), re_.end(), re_.begin());
       std::copy(im_.end() - (TAPS - 1), im_.end(), im_.begin());
-      t_ -= int64_t(up_) * (fill_ - (TAPS - 1));
+      t_ -= int64_t(UP) * (fill_ - (TAPS - 1));
       fill_ = TAPS - 1;
     }
   }

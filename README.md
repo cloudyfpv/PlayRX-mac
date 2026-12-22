@@ -1,16 +1,16 @@
-# Play RX（macOS HDZero 构建 · 0.9.3.47）
+# Play RX（macOS · 0.9.3.43 真源码 · 含 HDZero）
 
-> **来源与许可**：本仓库基于上游 [scerstt/PlayRX](https://github.com/scerstt/PlayRX) 的 **v0.9.3.47** 源码（HDZero 支持自 v0.9.3.43 引入），遵循原 **GPL-2.0** 许可，完整保留原 [LICENSE](LICENSE) 与 [NOTICE.txt](NOTICE.txt)。上游版权归原作者所有。
+> **来源与许可**：本仓库基于上游 [scerstt/PlayRX](https://github.com/scerstt/PlayRX) 的 **v0.9.3.43** 标签源码（HDZero 支持自 v0.9.3.43 引入），遵循原 **GPL-2.0** 许可，完整保留原 [LICENSE](LICENSE) 与 [NOTICE.txt](NOTICE.txt)。上游版权归原作者所有。
 >
-> **本仓库的本地改动**：`src/platform/perf.cpp` 做了 macOS 适配——上游在 macOS 上使用了 Linux 专属的 `pthread_getcpuclockid`，会导致编译失败；此处在 macOS 下仅保留线程命名，关闭每线程 CPU 统计，不影响模拟与 HDZero 接收解码。
+> **本仓库的本地改动**：`src/platform/perf.cpp` 做了 macOS 适配——上游在 macOS 上使用了 Linux 专属的 `pthread_getcpuclockid`，会导致编译失败；此处在 macOS 下仅保留线程命名，不影响模拟与 HDZero 接收解码。
 >
-> **macOS 安装包**：编译好的 Apple silicon (arm64) 版 `PlayRX-0.9.3.47-mac.dmg` 见 [Releases](../../releases)。自行编译可在解压后的目录运行 `bash mac/build.sh --install`，详见 [docs/INSTALL-MAC.md](docs/INSTALL-MAC.md)。
+> **macOS 安装包**：编译好的 Apple silicon (arm64) 版 `PlayRX-0.9.3.43-mac.dmg` 见 [Releases](../../releases)。自行编译可在解压后的目录运行 `bash mac/build.sh --install`，详见 [docs/INSTALL-MAC.md](docs/INSTALL-MAC.md)。
 >
-> 注意：上游 v0.9.3.43 的 `playrx-source-0.9.3.43.tar.gz` 附件曾误打包旧代码（内部 VERSION 为 0.9.3.03，不含 HDZero）；本仓库使用的是校验过的 v0.9.3.47 源码包（SHA256 `18d93a8ba1b9bc2fe084a14aa9e8988f60b1240f8f5c7c7cd5128eed86e6ccca`）。
+> 注意：上游 v0.9.3.43 的 `playrx-source-0.9.3.43.tar.gz` 附件曾误打包旧代码（内部 VERSION 为 0.9.3.03，不含 HDZero）；本仓库使用的是 GitHub `v0.9.3.43` 标签的真源码（VERSION=0.9.3.43），并配齐对应版本的第三方子模块与补丁。
 
 ---
 
-# Play RX (upstream README)
+# Play RX
 
 Analog 5.8 GHz FPV video on a PC or Mac, received with cheap **RTL8812BU USB Wi-Fi adapters** used as
 software-defined radios. Each adapter receives one transmitter; Play RX decodes the picture and shows it in its
@@ -117,7 +117,7 @@ git clone --recursive https://github.com/scerstt/PlayRX.git && cd PlayRX
 scripts/setup-msys2.sh            # GCC, CMake, Ninja, libusb, webview, NSIS (once)
 scripts/build-libusb.sh           # libusb with WinUSB RAW_IO, needed for 40 MS/s (once; optional at 20 MS/s)
 # kepyur is used unchanged upstream plus the patches in patches/ (see patches/README.md):
-(cd third_party/kepyur && git apply ../../patches/kepyur-00*.patch)
+(cd third_party/kepyur && git apply ../../patches/kepyur-000*.patch)
 (cd third_party/kepyur/third_party/wifi-sdr && git fetch -q origin && git checkout -q 9433c1f && git apply ../../../../patches/wifi-sdr-000*.patch)
 (cd third_party/kepyur/third_party/wifi-sdr/external/devourer && git apply ../../../../../../patches/devourer-0001-windows-usb.patch)
 (cd third_party/kepyur/third_party/libusb && git apply ../../../../patches/libusb-0001-winusb-raw-io.patch)

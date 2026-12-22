@@ -29,8 +29,7 @@ class Receiver;
 
 namespace kp {
 
-// Play League: the video system a watch decodes. HDZero: always 40 MS/s, 960 x 720 frames, or 720 x 536 from a
-// 90 fps camera (Frame::std null).
+// Play League: the video system a watch decodes. HDZero: always 40 MS/s, 960 x 720 frames (Frame::std null).
 enum class Kind { Analog, Hdz };
 inline const char *kind_name(Kind k) { return k == Kind::Hdz ? "hdzero" : "analog"; }
 
@@ -96,8 +95,6 @@ public:
     bool on = false;
     arx::Combiner::Stats s;  // the last second
   };
-  // Debug: save the next `seconds` of watched IQ as PREFIX.cs16 + PREFIX.json (kp_replay reads them).
-  void record(double seconds, const std::string &prefix);
 
   std::string status_json();   // for the UI (polled)
   std::vector<Pilot> pilots();
@@ -139,7 +136,6 @@ private:
   void on_bank(const uint8_t *b, size_t n, uint64_t seq, uint32_t gen, double fs, double centre, double shift);
   void tune(double hz, int rate_sel, bool watching = false, bool hdz = false);
   void handle_watch(Bank &b);
-  void record_bank(const Bank &b);
   void handle_scan(Bank &b);
   void handle_timing(Bank &b);
   void scan_step_done();
@@ -160,13 +156,6 @@ private:
   int _watch_rate = 1;
   double _gain_db = -1;
   bool _offset = true;
-  // recording (DSP thread writes; the request is under _m)
-  double _rec_req_s = 0;
-  std::string _rec_req_prefix;
-  FILE *_rec = nullptr, *_rec_b = nullptr;  // path A (PREFIX.cs16) and B (PREFIX_b.cs16)
-  std::string _rec_prefix;
-  uint64_t _rec_left = 0, _rec_samples = 0;
-  double _rec_fs = 0, _rec_centre = 0, _rec_shift = 0;
   std::vector<Pilot> _pilots;
   bool _superspeed = false, _open = false;
   std::string _chip;
@@ -269,18 +258,10 @@ private:
   std::unique_ptr<hdz::Resampler> _hrs;
   double _hrs_shift = 0;
   uint64_t _hwatch = 0;  // bumped by every new HDZero watch (a new front end)
-  // HDZero's narrow band (540p60: the same OFDM on a 17 MHz clock, ~15 MHz wide) is found by trying: no frame for
-  // kHdzHuntMs, the other band. Once narrow frames come the adapter is retuned so the carrier sits 7.7-10.6 MHz
-  // from its centre: the adapter's notch at its centre (it loses ~100 kHz there) then falls outside the signal
-  // instead of on ~14 of its carriers. Both kept from watch to watch (the same quad is likely next).
-  bool _hnarrow = false;       // DSP thread
-  bool _hnarrow_tune = false;  // under _m: tune() puts the carrier off centre
-  int64_t _hhunt_ms = 0;       // DSP thread: when the band was last chosen or last gave frames
   std::vector<int16_t> _hiq;
   struct HBlock {
-    std::vector<std::complex<float>> y;  // 27 MS/s (narrow: 17), the carrier at 0 Hz
+    std::vector<std::complex<float>> y;  // 27 MS/s, the carrier at 0 Hz
     uint64_t watch;
-    bool narrow;
     double shift;
     double t_s;  // when its bank arrived
   };
@@ -309,7 +290,6 @@ private:
   float _hfps = 0;
   double _hfload = 0, _heload = 0;
   int64_t _hlast_frame_ms = -1;
-  const char *_hmode = "";  // the last frame's format: "720p60", "540p90", "540p60"
   hdz::Osd _hosd{};
   // gain: the level of the samples kept in the receiver's clean range (upstream rules.h GainControl: every 100 ms,
   // outside rms 85..260 towards 150, at most 6 dB up / 18 down, the stretch after a change skipped). The levels

@@ -14,8 +14,6 @@
 
 namespace hdz {
 
-struct Format;  // hdz.h: a picture format (60 or 90 fps)
-
 struct Status {
   bool locked;
   double carrier_hz;  // relative to the tuned centre
@@ -60,9 +58,7 @@ class FrontEnd {
   // channel estimate averages, centred on the symbol it equalizes. antennas: 1, or 2 for the adapter's two paths
   // combined carrier by carrier (every push then takes the second antenna's samples too, as AntennaPrep leaves
   // them: same count, lined up with the first's).
-  // narrow: HDZero's narrow band (540p60): samples at 17 MS/s (Resampler narrow), frames F54.
-  explicit FrontEnd(double offset_hz = -1.98e6, int avg_cycles = 8, int antennas = 1, bool narrow = false);
-  bool narrow() const { return narrow_; }
+  explicit FrontEnd(double offset_hz = -1.98e6, int avg_cycles = 8, int antennas = 1);
   // on_frame gets one byte per cell (thumb.stream_bits, XOR pattern applied), only for frames whose preamble and
   // whole picture were received while locked.
   void push(const int16_t *iq, size_t pairs, const FrameFn &on_frame, const int16_t *iq_b = nullptr);
@@ -84,8 +80,6 @@ class FrontEnd {
   Status status() const;
   // The data link's state. Belongs to the equalizer's side (push, push_resampled or equalize's thread).
   const Osd &osd() const { return dl_.osd(); }
-  // The picture format of the frame on_frame gives (60 or 90 fps: the header tells them apart). Same side as osd().
-  const Format &format() const { return *fmt_; }
   const Profile &profile() const { return prof_; }
 
  private:
@@ -157,10 +151,6 @@ class FrontEnd {
   // the equalizer's side from here on (under push_sync, equalize's thread), with eq_ and pow_avg_ above
   // frames
   int special_run_ = 0;
-  const Format *fmt_;  // the frames' format: hdz.h F60 or F90 (narrow: F54), by the last header's length
-  bool narrow_ = false;
-  static constexpr int INNER_WIN = 64;
-  float inner_[INNER_WIN] = {}, inner_mid_ = 0;  // the last symbols' share of inner points, and their median (equalize_symbol)
   struct Seen {
     const EqIn *in;  // null: none (since a lock, an unlock or a gap)
     uint64_t sym;
@@ -171,17 +161,10 @@ class FrontEnd {
   bool in_frame_ = false;
   uint64_t frame_start_ = 0;
   bool have_start_ = false;  // frame_start_ is of this lock
-  unsigned cycle_ = 0x7ff;   // the places in the cycle of fmt_->long_every frames this frame can have, a bit each
+  unsigned cycle_ = 0x7f;    // the places in the cycle of 7 frames this frame can have, a bit each (equalize_symbol)
   int fly_ = 0;              // frames in a row started on schedule, their header not seen
-  bool have_odd_ = false;    // a header was seen off the frames' rhythm, and passed over ...
-  uint64_t odd_start_ = 0;   // ... where the frame would have started
-  bool have_hdr_ = false;    // the last header seen (whatever its place), for the frames' format by its spacing
-  uint64_t last_hdr_ = 0;
-  bool fmt_by_gap_ = false;  // the format is the headers' spacing's (the header's length no longer decides it)
   bool frame_sched_ = false;             // this frame was started on schedule
   int frame_syms_ = 0, frame_bad_ = 0;  // its picture symbols so far, and those that are noise
-  int frame_noise_ = 0;                  // ... those that are noise alone (INNER_NOISE), of the frame
-  int strip_syms_ = 0, strip_noise_ = 0;  // ... and of the rows not yet given out (set_strips)
   uint64_t last_start_ = 0;
   bool seen_start_ = false;
   struct Gain {  // one antenna's channel as channel_gain leaves it, kept between the symbols that share it

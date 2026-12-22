@@ -22,10 +22,5 @@ void decode_frame(const uint8_t *cells, size_t n_cells, uint8_t *rgbx, Profile *
 // The same for picture rows row0 <= r < row1 only (8 lines each, ROWS in a frame). Rows do not depend on each
 // other: threads may decode different rows of one frame at the same time.
 void decode_rows(const uint8_t *cells, size_t n_cells, uint8_t *rgbx, int row0, int row1, Profile *prof = nullptr);
-// Both for a picture format (hdz.h: F60 as above, or F90: 720 x 536, f.rows rows; FrontEnd::format() says which):
-// f.w x f.h x 4 bytes.
-struct Format;
-void decode_frame(const Format &f, const uint8_t *cells, size_t n_cells, uint8_t *rgbx, Profile *prof = nullptr);
-void decode_rows(const Format &f, const uint8_t *cells, size_t n_cells, uint8_t *rgbx, int row0, int row1, Profile *prof = nullptr);
 
 }  // namespace hdz
