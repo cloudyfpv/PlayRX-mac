@@ -1,12 +1,1 @@
-#pragma once
-#include <complex>
-
-namespace hdz {
-
-// 1024-point forward FFT, X[k] = sum x[n] exp(-2 pi i k n / 1024), natural order in and out, on split real /
-// imaginary arrays (the loops vectorise): the result is left in (tr, ti); (re, im) is overwritten.
-void fft1024(float *re, float *im, float *tr, float *ti);
-// The same on one array, in place (acquisition, checks).
-void fft1024(std::complex<float> *x);
-
-}  // namespace hdz
+I3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y29tcGxleD4NCg0KbmFtZXNwYWNlIGhkeiB7DQoNCi8vIDEwMjQtcG9pbnQgZm9yd2FyZCBGRlQsIFhba10gPSBzdW0geFtuXSBleHAoLTIgcGkgaSBrIG4gLyAxMDI0KSwgbmF0dXJhbCBvcmRlciBpbiBhbmQgb3V0LCBvbiBzcGxpdCByZWFsIC8NCi8vIGltYWdpbmFyeSBhcnJheXMgKHRoZSBsb29wcyB2ZWN0b3Jpc2UpOiB0aGUgcmVzdWx0IGlzIGxlZnQgaW4gKHRyLCB0aSk7IChyZSwgaW0pIGlzIG92ZXJ3cml0dGVuLg0Kdm9pZCBmZnQxMDI0KGZsb2F0ICpyZSwgZmxvYXQgKmltLCBmbG9hdCAqdHIsIGZsb2F0ICp0aSk7DQovLyBUaGUgc2FtZSBvbiBvbmUgYXJyYXksIGluIHBsYWNlIChhY3F1aXNpdGlvbiwgY2hlY2tzKS4NCnZvaWQgZmZ0MTAyNChzdGQ6OmNvbXBsZXg8ZmxvYXQ+ICp4KTsNCg0KfSAgLy8gbmFtZXNwYWNlIGhkeg0K

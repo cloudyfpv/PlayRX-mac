@@ -1,7 +1,1 @@
-*.ac            eol=lf
-*.am            eol=lf
-*.bat           eol=crlf
-*.sh            eol=lf
-.gitattributes  export-ignore
-.gitignore      export-ignore
-INSTALL_WIN.txt eol=crlf
+Ki5hYyAgICAgICAgICAgIGVvbD1sZg0KKi5hbSAgICAgICAgICAgIGVvbD1sZg0KKi5iYXQgICAgICAgICAgIGVvbD1jcmxmDQoqLnNoICAgICAgICAgICAgZW9sPWxmDQouZ2l0YXR0cmlidXRlcyAgZXhwb3J0LWlnbm9yZQ0KLmdpdGlnbm9yZSAgICAgIGV4cG9ydC1pZ25vcmUNCklOU1RBTExfV0lOLnR4dCBlb2w9Y3JsZg0K
