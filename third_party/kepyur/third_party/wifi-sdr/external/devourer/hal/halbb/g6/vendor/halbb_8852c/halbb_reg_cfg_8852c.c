@@ -1,1 +1,240 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAxNyAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpbmNsdWRlICIuLi9oYWxiYl9wcmVjb21wLmgiDQojaWZkZWYgQkJfODg1MkNfU1VQUE9SVA0KDQp2b2lkIGhhbGJiX2NmZ19yZl9yZWdfODg1MmMoc3RydWN0IGJiX2luZm8gKmJiLCB1MzIgYWRkciwgdTMyIGRhdGEsDQoJCQkgICAgIGVudW0gcmZfcGF0aCByZl9wYXRoLCB1MzIgcmVnX2FkZHIpDQp7DQp9DQoNCnZvaWQgaGFsYmJfY2ZnX3JmX3JhZGlvX2FfODg1MmMoc3RydWN0IGJiX2luZm8gKmJiLCB1MzIgYWRkciwgdTMyIGRhdGEpDQp7DQp9DQoNCnZvaWQgaGFsYmJfY2ZnX3JmX3JhZGlvX2JfODg1MmMoc3RydWN0IGJiX2luZm8gKmJiLCB1MzIgYWRkciwgdTMyIGRhdGEpDQp7DQp9DQoNCnZvaWQgaGFsYmJfY2ZnX2JiX3BoeV84ODUyYyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUzMiBhZGRyLCB1MzIgZGF0YSwNCgkJCSAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpDQp7DQojaWZkZWYgSEFMQkJfREJDQ19TVVBQT1JUDQoJdTMyIG9mc3QgPSAwOw0KI2VuZGlmDQoNCglpZiAoYWRkciA9PSAweGZlKSB7DQoJCWhhbGJiX2RlbGF5X21zKGJiLCA1MCk7DQoJCUJCX0RCRyhiYiwgREJHX0lOSVQsICJEZWxheSA1MCBtc1xuIik7DQoJfSBlbHNlIGlmIChhZGRyID09IDB4ZmQpIHsNCgkJaGFsYmJfZGVsYXlfbXMoYmIsIDUpOw0KCQlCQl9EQkcoYmIsIERCR19JTklULCAiRGVsYXkgNSBtc1xuIik7DQoJfSBlbHNlIGlmIChhZGRyID09IDB4ZmMpIHsNCgkJaGFsYmJfZGVsYXlfbXMoYmIsIDEpOw0KCQlCQl9EQkcoYmIsIERCR19JTklULCAiRGVsYXkgMSBtc1xuIik7DQoJfSBlbHNlIGlmIChhZGRyID09IDB4ZmIpIHsNCgkJaGFsYmJfZGVsYXlfdXMoYmIsIDUwKTsNCgkJQkJfREJHKGJiLCBEQkdfSU5JVCwgIkRlbGF5IDUwIHVzXG4iKTsNCgl9IGVsc2UgaWYgKGFkZHIgPT0gMHhmYSkgew0KCQloYWxiYl9kZWxheV91cyhiYiwgNSk7DQoJCUJCX0RCRyhiYiwgREJHX0lOSVQsICJEZWxheSA1IHVzXG4iKTsNCgl9IGVsc2UgaWYgKGFkZHIgPT0gMHhmOSkgew0KCQloYWxiYl9kZWxheV91cyhiYiwgMSk7DQoJCUJCX0RCRyhiYiwgREJHX0lOSVQsICJEZWxheSAxIHVzXG4iKTsNCgl9IGVsc2Ugew0KCQkjaWZkZWYgSEFMQkJfREJDQ19TVVBQT1JUDQoJCWlmICgoYmItPmhhbF9jb20tPmRiY2NfZW4gfHwgYmItPmJiX2RiZ19pLmNyX2RiZ19tb2RlX2VuKSAmJg0KCQkgICAgcGh5X2lkeCA9PSBIV19QSFlfMSkgew0KCQkJb2ZzdCA9IGhhbGJiX3BoeTBfdG9fcGh5MV9vZnN0KGJiLCBhZGRyLCBwaHlfaWR4KTsNCgkJCWlmIChvZnN0ID09IDApDQoJCQkJcmV0dXJuOw0KCQkJYWRkciArPSBvZnN0Ow0KCQl9IGVsc2Ugew0KCQkJcGh5X2lkeCA9IEhXX1BIWV8wOw0KCQl9DQoJCS8vaWYgKHBoeV9pZHggPT0gSFdfUEhZXzEpDQoJCS8vCUJCX0RCRyhiYiwgREJHX0RCQ0MsICJbUkVHXVslZF0weCUwNFggPSAweCUwOFhcbiIsIHBoeV9pZHgsIGFkZHIsIGRhdGEpOw0KCQkjZWxzZQ0KCQlCQl9EQkcoYmIsIERCR19JTklULCAiW1JFR10weCUwNFggPSAweCUwOFhcbiIsIGFkZHIsIGRhdGEpOw0KCQkjZW5kaWYNCg0KCQloYWxiYl9zZXRfcmVnKGJiLCBhZGRyLCBNQVNLRFdPUkQsIGRhdGEpOw0KCX0NCn0NCg0Kdm9pZCBoYWxiYl9jZmdfYmJfZ2Fpbl84ODUyYyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUzMiBhZGRyLCB1MzIgZGF0YSkNCnsNCglzdHJ1Y3QgYmJfZ2Fpbl9pbmZvICpnYWluID0gJmJiLT5iYl9nYWluX2k7DQoJdTggY2ZnX3R5cGUgPSAodTgpKChhZGRyICYgMHhmZjAwMDAwMCkgPj4gMjQpOw0KCWVudW0gYmJfYmFuZF90IGJhbmRfaWR4ID0gKGVudW0gYmJfYmFuZF90KSgoYWRkciAmIDB4ZmYwMDAwKSA+PiAxNik7DQoJdTggcGF0aCA9ICh1OCkoKGFkZHIgJiAweGZmMDApID4+IDgpOw0KCXU4IHR5cGU7DQoJdTggaSA9IDA7DQoNCglpZiAoYmFuZF9pZHggPj0gQkJfR0FJTl9CQU5EX05VTSkNCgkJcmV0dXJuOw0KDQoJaWYgKHBhdGggPj0gSEFMQkJfTUFYX1BBVEgpDQoJCXJldHVybjsNCg0KCWlmIChhZGRyID09IDB4ZmUpIHsNCgkJaGFsYmJfZGVsYXlfbXMoYmIsIDUwKTsNCgkJQkJfREJHKGJiLCBEQkdfSU5JVCwgIkRlbGF5IDUwIG1zXG4iKTsNCgl9IGVsc2UgaWYgKGFkZHIgPT0gMHhmZCkgew0KCQloYWxiYl9kZWxheV9tcyhiYiwgNSk7DQoJCUJCX0RCRyhiYiwgREJHX0lOSVQsICJEZWxheSA1IG1zXG4iKTsNCgl9IGVsc2UgaWYgKGFkZHIgPT0gMHhmYykgew0KCQloYWxiYl9kZWxheV9tcyhiYiwgMSk7DQoJCUJCX0RCRyhiYiwgREJHX0lOSVQsICJEZWxheSAxIG1zXG4iKTsNCgl9IGVsc2UgaWYgKGFkZHIgPT0gMHhmYikgew0KCQloYWxiYl9kZWxheV91cyhiYiwgNTApOw0KCQlCQl9EQkcoYmIsIERCR19JTklULCAiRGVsYXkgNTAgdXNcbiIpOw0KCX0gZWxzZSBpZiAoYWRkciA9PSAweGZhKSB7DQoJCWhhbGJiX2RlbGF5X3VzKGJiLCA1KTsNCgkJQkJfREJHKGJiLCBEQkdfSU5JVCwgIkRlbGF5IDUgdXNcbiIpOw0KCX0gZWxzZSBpZiAoYWRkciA9PSAweGY5KSB7DQoJCWhhbGJiX2RlbGF5X3VzKGJiLCAxKTsNCgkJQkJfREJHKGJiLCBEQkdfSU5JVCwgIkRlbGF5IDEgdXNcbiIpOw0KCX0gZWxzZSBpZiAoY2ZnX3R5cGUgPT0gMCkgeyAvKkdBSU4gRVJST1IqLw0KCQl0eXBlID0gKHU4KShhZGRyICYgMHhmZik7DQoJCWlmICh0eXBlID09IDApIHsNCgkJCWZvciAoaSA9IDA7IGkgPCA0OyBpKyspDQoJCQkJZ2Fpbi0+bG5hX2dhaW5bYmFuZF9pZHhdW3BhdGhdW2ldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQl9IGVsc2UgaWYgKHR5cGUgPT0gMSkgew0KCQkJZm9yIChpID0gMDsgaSA8IDM7IGkrKykNCgkJCQlnYWluLT5sbmFfZ2FpbltiYW5kX2lkeF1bcGF0aF1bNCArIGldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQl9IGVsc2UgaWYgKHR5cGUgPT0gMikgew0KCQkJZm9yIChpID0gMDsgaSA8IDI7IGkrKykNCgkJCQlnYWluLT50aWFfZ2FpbltiYW5kX2lkeF1bcGF0aF1baV0gPSAoZGF0YSA+PiAoOCAqIGkpKSAmIDB4ZmY7DQoJCX0NCg0KCQlpZiAoKGJhbmRfaWR4ID49IDQpICYmIChiYW5kX2lkeCA8PSA3KSkgeyAvKkF2b2lkIHBoeV9yZWdfZ2FpbiBkb2VzIG5vdCBzdXBwb3J0IGJhbmRfaWR4IDh+MTEqLw0KCQkJaWYgKHR5cGUgPT0gMCkgew0KCQkJCWZvciAoaSA9IDA7IGkgPCA0OyBpKyspDQoJCQkJCWdhaW4tPmxuYV9nYWluW2JhbmRfaWR4ICsgNF1bcGF0aF1baV0gPSAoZGF0YSA+PiAoOCAqIGkpKSAmIDB4ZmY7DQoJCQl9IGVsc2UgaWYgKHR5cGUgPT0gMSkgew0KCQkJCWZvciAoaSA9IDA7IGkgPCAzOyBpKyspDQoJCQkJCWdhaW4tPmxuYV9nYWluW2JhbmRfaWR4ICsgNF1bcGF0aF1bNCArIGldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQkJfSBlbHNlIGlmICh0eXBlID09IDIpIHsNCgkJCQlmb3IgKGkgPSAwOyBpIDwgMjsgaSsrKQ0KCQkJCQlnYWluLT50aWFfZ2FpbltiYW5kX2lkeCArIDRdW3BhdGhdW2ldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQkJfQ0KCQl9DQoJfSBlbHNlIGlmIChjZmdfdHlwZSA9PSAxKSB7IC8qUlBMIE9mZnNldCovDQoJCWhhbGJiX2NmZ19iYl9ycGxfb2ZzdChiYiwgYmFuZF9pZHgsIHBhdGgsIGFkZHIsIGRhdGEpOw0KCQlpZiAoKGJhbmRfaWR4ID49IDQpICYmIChiYW5kX2lkeCA8PSA3KSkgLypBdm9pZCBwaHlfcmVnX2dhaW4gZG9lcyBub3Qgc3VwcG9ydCBiYW5kX2lkeCA4fjExKi8NCgkJCWhhbGJiX2NmZ19iYl9ycGxfb2ZzdChiYiwgYmFuZF9pZHggKyA0LCBwYXRoLCBhZGRyLCBkYXRhKTsNCgl9IGVsc2UgaWYgKGNmZ190eXBlID09IDIpIHsgLypCeXBhc3MgTW9kZSBHQUlOIEVSUk9SKi8NCgkJdHlwZSA9ICh1OCkoYWRkciAmIDB4ZmYpOw0KCQlpZiAodHlwZSA9PSAwKSB7DQoJCQlmb3IgKGkgPSAwOyBpIDwgNDsgaSsrKQ0KCQkJCWdhaW4tPmxuYV9nYWluX2J5cGFzc1tiYW5kX2lkeF1bcGF0aF1baV0gPSAoZGF0YSA+PiAoOCAqIGkpKSAmIDB4ZmY7DQoJCX0gZWxzZSBpZiAodHlwZSA9PSAxKSB7DQoJCQlmb3IgKGkgPSAwOyBpIDwgMzsgaSsrKQ0KCQkJCWdhaW4tPmxuYV9nYWluX2J5cGFzc1tiYW5kX2lkeF1bcGF0aF1bNCArIGldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQl9DQoNCgkJaWYgKChiYW5kX2lkeCA+PSA0KSAmJiAoYmFuZF9pZHggPD0gNykpIHsgLypBdm9pZCBwaHlfcmVnX2dhaW4gZG9lcyBub3Qgc3VwcG9ydCBiYW5kX2lkeCA4fjExKi8NCgkJCWlmICh0eXBlID09IDApIHsNCgkJCQlmb3IgKGkgPSAwOyBpIDwgNDsgaSsrKQ0KCQkJCQlnYWluLT5sbmFfZ2Fpbl9ieXBhc3NbYmFuZF9pZHggKyA0XVtwYXRoXVtpXSA9IChkYXRhID4+ICg4ICogaSkpICYgMHhmZjsNCgkJCX0gZWxzZSBpZiAodHlwZSA9PSAxKSB7DQoJCQkJZm9yIChpID0gMDsgaSA8IDM7IGkrKykNCgkJCQkJZ2Fpbi0+bG5hX2dhaW5fYnlwYXNzW2JhbmRfaWR4ICsgNF1bcGF0aF1bNCArIGldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQkJfQ0KCQl9DQoJfSBlbHNlIGlmIChjZmdfdHlwZSA9PSAzKSB7IC8qb3AxZEIgdmFsdWVzKi8NCgkJdHlwZSA9ICh1OCkoYWRkciAmIDB4ZmYpOw0KCQlpZiAodHlwZSA9PSAwKSB7DQoJCQlmb3IgKGkgPSAwOyBpIDwgNDsgaSsrKQ0KCQkJCWdhaW4tPmxuYV9vcDFkYltiYW5kX2lkeF1bcGF0aF1baV0gPSAoZGF0YSA+PiAoOCAqIGkpKSAmIDB4ZmY7DQoJCX0gZWxzZSBpZiAodHlwZSA9PSAxKSB7DQoJCQlmb3IgKGkgPSAwOyBpIDwgMzsgaSsrKQ0KCQkJCWdhaW4tPmxuYV9vcDFkYltiYW5kX2lkeF1bcGF0aF1bNCArIGldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQl9IGVsc2UgaWYgKHR5cGUgPT0gMikgew0KCQkJZm9yIChpID0gMDsgaSA8IDQ7IGkrKykNCgkJCQlnYWluLT50aWFfbG5hX29wMWRiW2JhbmRfaWR4XVtwYXRoXVtpXSA9IChkYXRhID4+ICg4ICogaSkpICYgMHhmZjsNCgkJfSBlbHNlIGlmICh0eXBlID09IDMpIHsNCgkJCWZvciAoaSA9IDA7IGkgPCA0OyBpKyspDQoJCQkJZ2Fpbi0+dGlhX2xuYV9vcDFkYltiYW5kX2lkeF1bcGF0aF1bNCArIGldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQl9DQoNCgkJaWYgKChiYW5kX2lkeCA+PSA0KSAmJiAoYmFuZF9pZHggPD0gNykpIHsgLypBdm9pZCBwaHlfcmVnX2dhaW4gZG9lcyBub3Qgc3VwcG9ydCBiYW5kX2lkeCA4fjExKi8NCgkJCWlmICh0eXBlID09IDApIHsNCgkJCQlmb3IgKGkgPSAwOyBpIDwgNDsgaSsrKQ0KCQkJCQlnYWluLT5sbmFfb3AxZGJbYmFuZF9pZHggKyA0XVtwYXRoXVtpXSA9IChkYXRhID4+ICg4ICogaSkpICYgMHhmZjsNCgkJCX0gZWxzZSBpZiAodHlwZSA9PSAxKSB7DQoJCQkJZm9yIChpID0gMDsgaSA8IDM7IGkrKykNCgkJCQkJZ2Fpbi0+bG5hX29wMWRiW2JhbmRfaWR4ICsgNF1bcGF0aF1bNCArIGldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KCQkJfSBlbHNlIGlmICh0eXBlID09IDIpIHsNCgkJCQlmb3IgKGkgPSAwOyBpIDwgNDsgaSsrKQ0KCQkJCQlnYWluLT50aWFfbG5hX29wMWRiW2JhbmRfaWR4ICsgNF1bcGF0aF1baV0gPSAoZGF0YSA+PiAoOCAqIGkpKSAmIDB4ZmY7DQoJCQl9IGVsc2UgaWYgKHR5cGUgPT0gMykgew0KCQkJCWZvciAoaSA9IDA7IGkgPCA0OyBpKyspDQoJCQkJCWdhaW4tPnRpYV9sbmFfb3AxZGJbYmFuZF9pZHggKyA0XVtwYXRoXVs0ICsgaV0gPSAoZGF0YSA+PiAoOCAqIGkpKSAmIDB4ZmY7DQoJCQl9DQoJCX0NCgl9IGVsc2UgaWYgKGNmZ190eXBlID09IDQpIHsgLypXQl9HSURYICYgR1MgSURYKi8NCgkJdHlwZSA9ICh1OCkoYWRkciAmIDB4ZmYpOw0KCQlpZiAodHlwZSA9PSAwKQ0KCQkJZ2Fpbi0+d2JfZ2lkeF9lbG5hW2JhbmRfaWR4XVtwYXRoXSA9IGRhdGE7DQoJCWVsc2UgaWYgKHR5cGUgPT0gMSkNCgkJCWZvciAoaSA9IDA7IGkgPCA4OyBpKyspDQoJCQkJZ2Fpbi0+d2JfZ2lkeF9sbmFfdGlhW2JhbmRfaWR4XVtwYXRoXVtpXSA9IChkYXRhID4+ICg0ICogaSkpICYgMHg3Ow0KCQllbHNlIGlmICh0eXBlID09IDIpDQoJCQlmb3IgKGkgPSAwOyBpIDwgODsgaSsrKQ0KCQkJCWdhaW4tPndiX2dpZHhfbG5hX3RpYVtiYW5kX2lkeF1bcGF0aF1baSArIDhdID0gKGRhdGEgPj4gKDQgKiBpKSkgJiAweDc7DQoJCWVsc2UgaWYgKHR5cGUgPT0gMykNCgkJCWdhaW4tPmdzX2lkeFtiYW5kX2lkeF1bcGF0aF1bMF0gPSBkYXRhOw0KCQllbHNlIGlmICh0eXBlID09IDQpDQoJCQlnYWluLT5nc19pZHhbYmFuZF9pZHhdW3BhdGhdWzFdID0gZGF0YTsNCgkJZWxzZSBpZiAodHlwZSA9PSA1KQ0KCQkJZm9yIChpID0gMDsgaSA8IDI7IGkrKykNCgkJCQlnYWluLT5nX2VsbmFbYmFuZF9pZHhdW3BhdGhdW2ldID0gKGRhdGEgPj4gKDggKiBpKSkgJiAweGZmOw0KDQoJCWlmICgoYmFuZF9pZHggPj0gNCkgJiYgKGJhbmRfaWR4IDw9IDcpKSB7IC8qQXZvaWQgcGh5X3JlZ19nYWluIGRvZXMgbm90IHN1cHBvcnQgYmFuZF9pZHggOH4xMSovDQoJCQlpZiAodHlwZSA9PSAwKQ0KCQkJCWdhaW4tPndiX2dpZHhfZWxuYVtiYW5kX2lkeCArIDRdW3BhdGhdID0gZGF0YTsNCgkJCWVsc2UgaWYgKHR5cGUgPT0gMSkNCgkJCQlmb3IgKGkgPSAwOyBpIDwgODsgaSsrKQ0KCQkJCQlnYWluLT53Yl9naWR4X2xuYV90aWFbYmFuZF9pZHggKyA0XVtwYXRoXVtpXSA9IChkYXRhID4+ICg0ICogaSkpICYgMHg3Ow0KCQkJZWxzZSBpZiAodHlwZSA9PSAyKQ0KCQkJCWZvciAoaSA9IDA7IGkgPCA4OyBpKyspDQoJCQkJCWdhaW4tPndiX2dpZHhfbG5hX3RpYVtiYW5kX2lkeCArIDRdW3BhdGhdW2kgKyA4XSA9IChkYXRhID4+ICg0ICogaSkpICYgMHg3Ow0KCQkJZWxzZSBpZiAodHlwZSA9PSAzKQ0KCQkJCWdhaW4tPmdzX2lkeFtiYW5kX2lkeCArIDRdW3BhdGhdWzBdID0gZGF0YTsNCgkJCWVsc2UgaWYgKHR5cGUgPT0gNCkNCgkJCQlnYWluLT5nc19pZHhbYmFuZF9pZHggKyA0XVtwYXRoXVsxXSA9IGRhdGE7DQoJCQllbHNlIGlmICh0eXBlID09IDUpDQoJCQkJZm9yIChpID0gMDsgaSA8IDI7IGkrKykNCgkJCQkJZ2Fpbi0+Z19lbG5hW2JhbmRfaWR4ICsgNF1bcGF0aF1baV0gPSAoZGF0YSA+PiAoOCAqIGkpKSAmIDB4ZmY7DQoJCX0NCgl9IGVsc2Ugew0KCQlCQl9XQVJOSU5HKCJjZmdfdHlwZT0lZFxuIiwgY2ZnX3R5cGUpOw0KCX0NCn0NCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2017  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#include "../halbb_precomp.h"
+#ifdef BB_8852C_SUPPORT
+
+void halbb_cfg_rf_reg_8852c(struct bb_info *bb, u32 addr, u32 data,
+			     enum rf_path rf_path, u32 reg_addr)
+{
+}
+
+void halbb_cfg_rf_radio_a_8852c(struct bb_info *bb, u32 addr, u32 data)
+{
+}
+
+void halbb_cfg_rf_radio_b_8852c(struct bb_info *bb, u32 addr, u32 data)
+{
+}
+
+void halbb_cfg_bb_phy_8852c(struct bb_info *bb, u32 addr, u32 data,
+			    enum phl_phy_idx phy_idx)
+{
+#ifdef HALBB_DBCC_SUPPORT
+	u32 ofst = 0;
+#endif
+
+	if (addr == 0xfe) {
+		halbb_delay_ms(bb, 50);
+		BB_DBG(bb, DBG_INIT, "Delay 50 ms\n");
+	} else if (addr == 0xfd) {
+		halbb_delay_ms(bb, 5);
+		BB_DBG(bb, DBG_INIT, "Delay 5 ms\n");
+	} else if (addr == 0xfc) {
+		halbb_delay_ms(bb, 1);
+		BB_DBG(bb, DBG_INIT, "Delay 1 ms\n");
+	} else if (addr == 0xfb) {
+		halbb_delay_us(bb, 50);
+		BB_DBG(bb, DBG_INIT, "Delay 50 us\n");
+	} else if (addr == 0xfa) {
+		halbb_delay_us(bb, 5);
+		BB_DBG(bb, DBG_INIT, "Delay 5 us\n");
+	} else if (addr == 0xf9) {
+		halbb_delay_us(bb, 1);
+		BB_DBG(bb, DBG_INIT, "Delay 1 us\n");
+	} else {
+		#ifdef HALBB_DBCC_SUPPORT
+		if ((bb->hal_com->dbcc_en || bb->bb_dbg_i.cr_dbg_mode_en) &&
+		    phy_idx == HW_PHY_1) {
+			ofst = halbb_phy0_to_phy1_ofst(bb, addr, phy_idx);
+			if (ofst == 0)
+				return;
+			addr += ofst;
+		} else {
+			phy_idx = HW_PHY_0;
+		}
+		//if (phy_idx == HW_PHY_1)
+		//	BB_DBG(bb, DBG_DBCC, "[REG][%d]0x%04X = 0x%08X\n", phy_idx, addr, data);
+		#else
+		BB_DBG(bb, DBG_INIT, "[REG]0x%04X = 0x%08X\n", addr, data);
+		#endif
+
+		halbb_set_reg(bb, addr, MASKDWORD, data);
+	}
+}
+
+void halbb_cfg_bb_gain_8852c(struct bb_info *bb, u32 addr, u32 data)
+{
+	struct bb_gain_info *gain = &bb->bb_gain_i;
+	u8 cfg_type = (u8)((addr & 0xff000000) >> 24);
+	enum bb_band_t band_idx = (enum bb_band_t)((addr & 0xff0000) >> 16);
+	u8 path = (u8)((addr & 0xff00) >> 8);
+	u8 type;
+	u8 i = 0;
+
+	if (band_idx >= BB_GAIN_BAND_NUM)
+		return;
+
+	if (path >= HALBB_MAX_PATH)
+		return;
+
+	if (addr == 0xfe) {
+		halbb_delay_ms(bb, 50);
+		BB_DBG(bb, DBG_INIT, "Delay 50 ms\n");
+	} else if (addr == 0xfd) {
+		halbb_delay_ms(bb, 5);
+		BB_DBG(bb, DBG_INIT, "Delay 5 ms\n");
+	} else if (addr == 0xfc) {
+		halbb_delay_ms(bb, 1);
+		BB_DBG(bb, DBG_INIT, "Delay 1 ms\n");
+	} else if (addr == 0xfb) {
+		halbb_delay_us(bb, 50);
+		BB_DBG(bb, DBG_INIT, "Delay 50 us\n");
+	} else if (addr == 0xfa) {
+		halbb_delay_us(bb, 5);
+		BB_DBG(bb, DBG_INIT, "Delay 5 us\n");
+	} else if (addr == 0xf9) {
+		halbb_delay_us(bb, 1);
+		BB_DBG(bb, DBG_INIT, "Delay 1 us\n");
+	} else if (cfg_type == 0) { /*GAIN ERROR*/
+		type = (u8)(addr & 0xff);
+		if (type == 0) {
+			for (i = 0; i < 4; i++)
+				gain->lna_gain[band_idx][path][i] = (data >> (8 * i)) & 0xff;
+		} else if (type == 1) {
+			for (i = 0; i < 3; i++)
+				gain->lna_gain[band_idx][path][4 + i] = (data >> (8 * i)) & 0xff;
+		} else if (type == 2) {
+			for (i = 0; i < 2; i++)
+				gain->tia_gain[band_idx][path][i] = (data >> (8 * i)) & 0xff;
+		}
+
+		if ((band_idx >= 4) && (band_idx <= 7)) { /*Avoid phy_reg_gain does not support band_idx 8~11*/
+			if (type == 0) {
+				for (i = 0; i < 4; i++)
+					gain->lna_gain[band_idx + 4][path][i] = (data >> (8 * i)) & 0xff;
+			} else if (type == 1) {
+				for (i = 0; i < 3; i++)
+					gain->lna_gain[band_idx + 4][path][4 + i] = (data >> (8 * i)) & 0xff;
+			} else if (type == 2) {
+				for (i = 0; i < 2; i++)
+					gain->tia_gain[band_idx + 4][path][i] = (data >> (8 * i)) & 0xff;
+			}
+		}
+	} else if (cfg_type == 1) { /*RPL Offset*/
+		halbb_cfg_bb_rpl_ofst(bb, band_idx, path, addr, data);
+		if ((band_idx >= 4) && (band_idx <= 7)) /*Avoid phy_reg_gain does not support band_idx 8~11*/
+			halbb_cfg_bb_rpl_ofst(bb, band_idx + 4, path, addr, data);
+	} else if (cfg_type == 2) { /*Bypass Mode GAIN ERROR*/
+		type = (u8)(addr & 0xff);
+		if (type == 0) {
+			for (i = 0; i < 4; i++)
+				gain->lna_gain_bypass[band_idx][path][i] = (data >> (8 * i)) & 0xff;
+		} else if (type == 1) {
+			for (i = 0; i < 3; i++)
+				gain->lna_gain_bypass[band_idx][path][4 + i] = (data >> (8 * i)) & 0xff;
+		}
+
+		if ((band_idx >= 4) && (band_idx <= 7)) { /*Avoid phy_reg_gain does not support band_idx 8~11*/
+			if (type == 0) {
+				for (i = 0; i < 4; i++)
+					gain->lna_gain_bypass[band_idx + 4][path][i] = (data >> (8 * i)) & 0xff;
+			} else if (type == 1) {
+				for (i = 0; i < 3; i++)
+					gain->lna_gain_bypass[band_idx + 4][path][4 + i] = (data >> (8 * i)) & 0xff;
+			}
+		}
+	} else if (cfg_type == 3) { /*op1dB values*/
+		type = (u8)(addr & 0xff);
+		if (type == 0) {
+			for (i = 0; i < 4; i++)
+				gain->lna_op1db[band_idx][path][i] = (data >> (8 * i)) & 0xff;
+		} else if (type == 1) {
+			for (i = 0; i < 3; i++)
+				gain->lna_op1db[band_idx][path][4 + i] = (data >> (8 * i)) & 0xff;
+		} else if (type == 2) {
+			for (i = 0; i < 4; i++)
+				gain->tia_lna_op1db[band_idx][path][i] = (data >> (8 * i)) & 0xff;
+		} else if (type == 3) {
+			for (i = 0; i < 4; i++)
+				gain->tia_lna_op1db[band_idx][path][4 + i] = (data >> (8 * i)) & 0xff;
+		}
+
+		if ((band_idx >= 4) && (band_idx <= 7)) { /*Avoid phy_reg_gain does not support band_idx 8~11*/
+			if (type == 0) {
+				for (i = 0; i < 4; i++)
+					gain->lna_op1db[band_idx + 4][path][i] = (data >> (8 * i)) & 0xff;
+			} else if (type == 1) {
+				for (i = 0; i < 3; i++)
+					gain->lna_op1db[band_idx + 4][path][4 + i] = (data >> (8 * i)) & 0xff;
+			} else if (type == 2) {
+				for (i = 0; i < 4; i++)
+					gain->tia_lna_op1db[band_idx + 4][path][i] = (data >> (8 * i)) & 0xff;
+			} else if (type == 3) {
+				for (i = 0; i < 4; i++)
+					gain->tia_lna_op1db[band_idx + 4][path][4 + i] = (data >> (8 * i)) & 0xff;
+			}
+		}
+	} else if (cfg_type == 4) { /*WB_GIDX & GS IDX*/
+		type = (u8)(addr & 0xff);
+		if (type == 0)
+			gain->wb_gidx_elna[band_idx][path] = data;
+		else if (type == 1)
+			for (i = 0; i < 8; i++)
+				gain->wb_gidx_lna_tia[band_idx][path][i] = (data >> (4 * i)) & 0x7;
+		else if (type == 2)
+			for (i = 0; i < 8; i++)
+				gain->wb_gidx_lna_tia[band_idx][path][i + 8] = (data >> (4 * i)) & 0x7;
+		else if (type == 3)
+			gain->gs_idx[band_idx][path][0] = data;
+		else if (type == 4)
+			gain->gs_idx[band_idx][path][1] = data;
+		else if (type == 5)
+			for (i = 0; i < 2; i++)
+				gain->g_elna[band_idx][path][i] = (data >> (8 * i)) & 0xff;
+
+		if ((band_idx >= 4) && (band_idx <= 7)) { /*Avoid phy_reg_gain does not support band_idx 8~11*/
+			if (type == 0)
+				gain->wb_gidx_elna[band_idx + 4][path] = data;
+			else if (type == 1)
+				for (i = 0; i < 8; i++)
+					gain->wb_gidx_lna_tia[band_idx + 4][path][i] = (data >> (4 * i)) & 0x7;
+			else if (type == 2)
+				for (i = 0; i < 8; i++)
+					gain->wb_gidx_lna_tia[band_idx + 4][path][i + 8] = (data >> (4 * i)) & 0x7;
+			else if (type == 3)
+				gain->gs_idx[band_idx + 4][path][0] = data;
+			else if (type == 4)
+				gain->gs_idx[band_idx + 4][path][1] = data;
+			else if (type == 5)
+				for (i = 0; i < 2; i++)
+					gain->g_elna[band_idx + 4][path][i] = (data >> (8 * i)) & 0xff;
+		}
+	} else {
+		BB_WARNING("cfg_type=%d\n", cfg_type);
+	}
+}
+
+#endif

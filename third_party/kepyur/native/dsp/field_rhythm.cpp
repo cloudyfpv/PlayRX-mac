@@ -1,1 +1,126 @@
-Ly8gZnB2RFJPSUQgZGVjb2RlcjogdGhlIHZlcnRpY2FsIGZseXdoZWVsLiBTZWUgZmllbGRfcmh5dGhtLmguDQojaW5jbHVkZSAiZmllbGRfcmh5dGhtLmgiDQoNCiNpbmNsdWRlIDxjbWF0aD4NCiNpbmNsdWRlIDxjc3RkbGliPg0KDQojaW5jbHVkZSAibG9nLmgiDQoNCm5hbWVzcGFjZSBrcCB7DQoNCnZvaWQgRmllbGRSaHl0aG06OmZvcmdldCgpIHsNCiAgX3N0ZXBbMF0uc2VlbiA9IF9zdGVwWzFdLnNlZW4gPSAwOw0KICBfb2ZmID0gMDsNCiAgX29kZF9uID0gMDsNCiAgX2RvdWJ0ID0gZmFsc2U7DQp9DQoNCnZvaWQgRmllbGRSaHl0aG06OmRvdWJ0KCkgew0KICBfb2ZmID0gMDsNCiAgX29kZF9uID0gMDsNCiAgX2RvdWJ0ID0gdHJ1ZTsNCn0NCg0Kc3RkOjpvcHRpb25hbDxGaWVsZFN0YXJ0PiBGaWVsZFJoeXRobTo6c2VlbihGaWVsZFN0YXJ0IGluX2hhbmQsIEZpZWxkU3RhcnQgcywgaW50NjRfdCBmaWVsZF9saW5lcywgU2lnbmFsIHNpZ25hbCkgew0KICBjb25zdCBib29sIGhlbGQgPSBzaWduYWwgPT0gU2lnbmFsOjpoZWxkLCBmYWludCA9IHNpZ25hbCAhPSBTaWduYWw6OnN0ZWFkeTsNCiAgaWYgKCFiZWxpZXZlZChpbl9oYW5kLmtpbmQpKSB7DQogICAgX29kZF9uID0gMDsNCiAgICBfZG91YnQgPSBmYWxzZTsNCiAgICBpZiAoaW5faGFuZCA9PSBzKSByZXR1cm4gc3RkOjpudWxsb3B0OyAgLy8gKGZvdW5kIGJ5IGl0cyBicm9hZCBwdWxzZXMnIHJ1biBhbHJlYWR5KQ0KICAgIGxlYXJuKGluX2hhbmQsIHMsIGZpZWxkX2xpbmVzKTsNCiAgICByZXR1cm4gczsNCiAgfQ0KICBpZiAoX2RvdWJ0KSB7DQogICAgLy8gdGhlIGZpcnN0IG9uZSBzaW5jZSB0aGUgY291bnQgb2YgbGluZXMgd2FzIGxvc3Q6IHRoZSBmaWVsZHMgYmVnaW4gd2hlcmUgaXQgc2F5cw0KICAgIF9kb3VidCA9IGZhbHNlOw0KICAgIGlmIChpbl9oYW5kID09IHMpIHJldHVybiBzdGQ6Om51bGxvcHQ7DQogICAgcmV0dXJuIHM7DQogIH0NCiAgY29uc3QgRmllbGRTdGFydCBkdWUgPSBkdWVfYWZ0ZXIoaW5faGFuZCk7DQogIC8vIGlzIGl0IHRoZSBmaWVsZCBpbiBoYW5kJ3MsIG9yIHRoZSBuZXh0IG9uZSdzPw0KICBjb25zdCBib29sIGJlZ3VuID0gc3RkOjpsbGFicyhzLmxpbmUgLSBpbl9oYW5kLmxpbmUpIDwgc3RkOjpsbGFicyhzLmxpbmUgLSBkdWUubGluZSk7DQogIGlmIChzID09IChiZWd1biA/IGluX2hhbmQgOiBkdWUpKSB7DQogICAgX29kZF9uID0gX29mZiA9IDA7DQogICAgaWYgKGJlZ3VuKSByZXR1cm4gc3RkOjpudWxsb3B0Ow0KICAgIHJldHVybiBzOw0KICB9DQogIGJvb2wgbGVhZHMgPSBmYWxzZTsNCiAgaWYgKF9vZGRfbiA+IDApIHsNCiAgICBGaWVsZFN0YXJ0IGF0ID0gX29kZDsNCiAgICBjb25zdCBpbnQgZmllbGRzID0gZmFpbnQgPyBrTGVhZEZpZWxkc0ZhaW50IDoga0xlYWRGaWVsZHM7DQogICAgZm9yIChpbnQgaSA9IDA7IGkgPCBmaWVsZHMgJiYgYXQubGluZSA8IHMubGluZTsgaSsrKSBhdCA9IEZpZWxkU3RhcnR7MSAtIGF0LmtpbmQsIGF0LmxpbmUgKyBmaWVsZF9saW5lcyArIGF0LmtpbmR9Ow0KICAgIGxlYWRzID0gYXQgPT0gczsNCiAgfQ0KICBfb2RkX24gPSBsZWFkcyA/IF9vZGRfbiArIDEgOiAxOw0KICBfb2RkID0gczsNCiAgaWYgKF9vZGRfbiA+PSAoZmFpbnQgPyBrT2ZmRmFpbnQgOiBrT2ZmKSkgew0KICAgIEtQX0xPR0QoInZpZGVvOiB0aGUgZmllbGRzIGJlZ2luICVsbGQgbGluZXMgZnJvbSB3aGVyZSB0aGUgcmh5dGhtIGhhZCB0aGVtOiAlZCB2ZXJ0aWNhbCBzeW5jcyBzYXkgc28iLA0KICAgICAgICAgICAgc3RhdGljX2Nhc3Q8bG9uZyBsb25nPihzLmxpbmUgLSAoYmVndW4gPyBpbl9oYW5kLmxpbmUgOiBkdWUubGluZSkpLCBfb2RkX24pOw0KICAgIF9vZGRfbiA9IF9vZmYgPSAwOw0KICAgIHJldHVybiBzOw0KICB9DQogIGlmIChoZWxkICYmICFiZWd1biAmJiBzdGQ6OmxsYWJzKHMubGluZSAtIGR1ZS5saW5lKSA8PSBrTmVhcikgcmV0dXJuIGR1ZTsNCiAgcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCn0NCg0Kc3RkOjpvcHRpb25hbDxGaWVsZFN0YXJ0PiBGaWVsZFJoeXRobTo6Zm91bmQoRmllbGRTdGFydCBpbl9oYW5kLCBGaWVsZFN0YXJ0IHMsIGludDY0X3QgZmllbGRfbGluZXMpIHsNCiAgaWYgKCFiZWxpZXZlZChpbl9oYW5kLmtpbmQpKSB7DQogICAgLy8gKG5vIGZpZWxkIGlzIGJlZ3VuIGJ5IHRoZSBmbHl3aGVlbCB3aXRob3V0IGEgcmh5dGhtOiB0aGUgZmllbGQgaW4gaGFuZCBpcyB0aGUgbGFzdCBvbmUgZm91bmQpDQogICAgX2RvdWJ0ID0gZmFsc2U7DQogICAgbGVhcm4oaW5faGFuZCwgcywgZmllbGRfbGluZXMpOw0KICAgIHJldHVybiBzOw0KICB9DQogIGlmIChfZG91YnQpIHsNCiAgICBfZG91YnQgPSBmYWxzZTsNCiAgICByZXR1cm4gczsNCiAgfQ0KICBjb25zdCBGaWVsZFN0YXJ0IGR1ZSA9IGR1ZV9hZnRlcihpbl9oYW5kKTsNCiAgY29uc3QgaW50NjRfdCBsYXRlID0gcy5saW5lIC0gZHVlLmxpbmU7DQogIGlmIChzID09IGR1ZSkgew0KICAgIF9vZmYgPSAwOw0KICB9IGVsc2UgaWYgKChsYXRlIDwgMCB8fCBsYXRlID4ga05lYXIpICYmICsrX29mZiA+PSBrT2ZmKSB7DQogICAgLy8gZWFybHksIG9yIGZhciBvZmYsIGtPZmYgdGltZXMgcnVubmluZzogdGhlIHNvdXJjZSdzIHJoeXRobSBpcyBhbm90aGVyDQogICAgS1BfTE9HRCgidmlkZW86IHRoZSBmaWVsZHMnIHJoeXRobSBpcyBmb3Jnb3R0ZW4gKGEgc3RhcnQgJWxsZCBsaW5lcyBmcm9tIHdoZXJlIGl0IHdhcyBkdWUpIiwNCiAgICAgICAgICAgIHN0YXRpY19jYXN0PGxvbmcgbG9uZz4obGF0ZSkpOw0KICAgIGZvcmdldCgpOw0KICAgIF9wbGFpbiA9IHRydWU7DQogICAgcmV0dXJuIHM7DQogIH0NCiAgaWYgKHN0ZDo6bGxhYnMobGF0ZSkgPiBrTmVhcikgcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCiAgLy8gd2hlcmUgb25lIHdhcyBkdWUsIG9yIHdpdGhpbiBhIGxpbmUgb3IgdHdvIG9mIGl0LCBvciB0aGVyZSBhcyB0aGUgb3RoZXIga2luZDogd2hhdCBhIHZlcnRpY2FsIHN5bmMgZGFtYWdlZCBhdA0KICAvLyBpdHMgc3RhcnQgbG9va3MgbGlrZQ0KICByZXR1cm4gZHVlOw0KfQ0KDQovLyBBIHN0YXJ0IGZvdW5kIHdpdGggbm8gcmh5dGhtIHRvIGp1ZGdlIGl0IGJ5OiB3aGF0IGl0IHNheXMgb2YgdGhlIHJoeXRobS4NCnZvaWQgRmllbGRSaHl0aG06OmxlYXJuKEZpZWxkU3RhcnQgaW5faGFuZCwgRmllbGRTdGFydCBzLCBpbnQ2NF90IGZpZWxkX2xpbmVzKSB7DQogIGNvbnN0IGludCBraW5kID0gaW5faGFuZC5raW5kOw0KICBjb25zdCBpbnQ2NF90IGxlbiA9IGtpbmQgPCAwID8gMCA6IHMubGluZSAtIGluX2hhbmQubGluZTsgIC8vIGxpbmVzIHNpbmNlIHRoZSBsYXN0IHN0YXJ0IGZvdW5kIC4uLg0KICBjb25zdCBpbnQ2NF90IGZpZWxkcyA9IHN0ZDo6bGxyb3VuZChzdGF0aWNfY2FzdDxkb3VibGU+KGxlbikgLyAoc3RhdGljX2Nhc3Q8ZG91YmxlPihmaWVsZF9saW5lcykgKyAwLjUpKTsgIC8vIC4uLiBmaWVsZHMNCiAgLy8gVGhlIHN0YW5kYXJkJ3Mgcmh5dGhtOiBhbiBvZGQgZmllbGQgb2YgZmllbGRfbGluZXMgbGluZXMsIHRoZW4gYW4gZXZlbiBvbmUgb2Ygb25lIG1vcmUuIERvZXMgaXQgbGVhZCBmcm9tIHRoZQ0KICAvLyBsYXN0IHN0YXJ0IGZvdW5kIHRvIHRoaXMgb25lPw0KICBjb25zdCBib29sIGxlYWRzID0ga2luZCA+PSAwICYmIGZpZWxkcyA+PSAwICYmIGZpZWxkcyA8PSBrTWF4RmllbGRzICYmDQogICAgICAgICAgICAgICAgICAgICBsZW4gPT0gZmllbGRzICogZmllbGRfbGluZXMgKyAoZmllbGRzICsga2luZCkgLyAyICYmIChraW5kICsgZmllbGRzKSAlIDIgPT0gcy5raW5kOw0KICBpZiAoIV9wbGFpbiB8fCBsZWFkcykgew0KICAgIC8vIHRha2VuIGFzIHJlYWQgZnJvbSB0aGUgZmlyc3Qgc3RhcnQgZm91bmQsIHVudGlsIHRoZSBzb3VyY2Ugc2hvd3MgYW5vdGhlcg0KICAgIF9wbGFpbiA9IGZhbHNlOw0KICAgIGZvciAoaW50IGsgPSAwOyBrIDwgMjsgaysrKSBfc3RlcFtrXSA9IFN0ZXB7ZmllbGRfbGluZXMgKyBrLCAxIC0gaywga0JlbGlldmVkfTsNCiAgfSBlbHNlIGlmIChraW5kID49IDAgJiYgZmllbGRzID49IDEgJiYgZmllbGRzIDw9IGtNYXhGaWVsZHMgJiYgKGZpZWxkcyA9PSAxIHx8IHMua2luZCA9PSBraW5kKSAmJg0KICAgICAgICAgICAgIGxlbiAlIGZpZWxkcyA9PSAwICYmIHN0ZDo6bGxhYnMobGVuIC8gZmllbGRzIC0gZmllbGRfbGluZXMpIDw9IDMpIHsNCiAgICAvLyBhbm90aGVyLCBzZWVuIHR3aWNlIHJ1bm5pbmc6IHRoZSBuZXh0IGZpZWxkJ3Mgc3RhcnQgZm91bmQgKGFib3V0IGEgZmllbGQgb24pLCBvciBhIGxhdGVyIG9uZSBvZiB0aGUgc2FtZQ0KICAgIC8vIGtpbmQgYSB3aG9sZSBudW1iZXIgb2YgZmllbGRzIG9uLCB3aGljaCBzYXlzIGhvdyBsb25nIGVhY2ggaXMgd2hlcmUgdGhlIGZpZWxkcyBhcmUgYWxsIGFsaWtlDQogICAgY29uc3QgU3RlcCBub3d7bGVuIC8gZmllbGRzLCBzLmtpbmQsIDF9Ow0KICAgIFN0ZXAgJnN0ID0gX3N0ZXBba2luZF07DQogICAgaWYgKHN0LnNlZW4gPiAwICYmIHN0LmxlbiA9PSBub3cubGVuICYmIHN0Lm5leHQgPT0gbm93Lm5leHQpIHN0LnNlZW4gPSBrQmVsaWV2ZWQ7DQogICAgZWxzZSBzdCA9IG5vdzsNCiAgfQ0KfQ0KDQpzdGQ6Om9wdGlvbmFsPEZpZWxkU3RhcnQ+IEZpZWxkUmh5dGhtOjpvdmVyZHVlKEZpZWxkU3RhcnQgaW5faGFuZCwgaW50NjRfdCBsaW5lKSBjb25zdCB7DQogIGlmICghYmVsaWV2ZWQoaW5faGFuZC5raW5kKSkgcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCiAgY29uc3QgRmllbGRTdGFydCBkdWUgPSBkdWVfYWZ0ZXIoaW5faGFuZCk7DQogIGlmIChsaW5lIDwgZHVlLmxpbmUgKyBrTmVhcikgcmV0dXJuIHN0ZDo6bnVsbG9wdDsNCiAgcmV0dXJuIGR1ZTsNCn0NCg0KfSAgLy8gbmFtZXNwYWNlIGtwDQo=
+// fpvDROID decoder: the vertical flywheel. See field_rhythm.h.
+#include "field_rhythm.h"
+
+#include <cmath>
+#include <cstdlib>
+
+#include "log.h"
+
+namespace kp {
+
+void FieldRhythm::forget() {
+  _step[0].seen = _step[1].seen = 0;
+  _off = 0;
+  _odd_n = 0;
+  _doubt = false;
+}
+
+void FieldRhythm::doubt() {
+  _off = 0;
+  _odd_n = 0;
+  _doubt = true;
+}
+
+std::optional<FieldStart> FieldRhythm::seen(FieldStart in_hand, FieldStart s, int64_t field_lines, Signal signal) {
+  const bool held = signal == Signal::held, faint = signal != Signal::steady;
+  if (!believed(in_hand.kind)) {
+    _odd_n = 0;
+    _doubt = false;
+    if (in_hand == s) return std::nullopt;  // (found by its broad pulses' run already)
+    learn(in_hand, s, field_lines);
+    return s;
+  }
+  if (_doubt) {
+    // the first one since the count of lines was lost: the fields begin where it says
+    _doubt = false;
+    if (in_hand == s) return std::nullopt;
+    return s;
+  }
+  const FieldStart due = due_after(in_hand);
+  // is it the field in hand's, or the next one's?
+  const bool begun = std::llabs(s.line - in_hand.line) < std::llabs(s.line - due.line);
+  if (s == (begun ? in_hand : due)) {
+    _odd_n = _off = 0;
+    if (begun) return std::nullopt;
+    return s;
+  }
+  bool leads = false;
+  if (_odd_n > 0) {
+    FieldStart at = _odd;
+    const int fields = faint ? kLeadFieldsFaint : kLeadFields;
+    for (int i = 0; i < fields && at.line < s.line; i++) at = FieldStart{1 - at.kind, at.line + field_lines + at.kind};
+    leads = at == s;
+  }
+  _odd_n = leads ? _odd_n + 1 : 1;
+  _odd = s;
+  if (_odd_n >= (faint ? kOffFaint : kOff)) {
+    KP_LOGD("video: the fields begin %lld lines from where the rhythm had them: %d vertical syncs say so",
+            static_cast<long long>(s.line - (begun ? in_hand.line : due.line)), _odd_n);
+    _odd_n = _off = 0;
+    return s;
+  }
+  if (held && !begun && std::llabs(s.line - due.line) <= kNear) return due;
+  return std::nullopt;
+}
+
+std::optional<FieldStart> FieldRhythm::found(FieldStart in_hand, FieldStart s, int64_t field_lines) {
+  if (!believed(in_hand.kind)) {
+    // (no field is begun by the flywheel without a rhythm: the field in hand is the last one found)
+    _doubt = false;
+    learn(in_hand, s, field_lines);
+    return s;
+  }
+  if (_doubt) {
+    _doubt = false;
+    return s;
+  }
+  const FieldStart due = due_after(in_hand);
+  const int64_t late = s.line - due.line;
+  if (s == due) {
+    _off = 0;
+  } else if ((late < 0 || late > kNear) && ++_off >= kOff) {
+    // early, or far off, kOff times running: the source's rhythm is another
+    KP_LOGD("video: the fields' rhythm is forgotten (a start %lld lines from where it was due)",
+            static_cast<long long>(late));
+    forget();
+    _plain = true;
+    return s;
+  }
+  if (std::llabs(late) > kNear) return std::nullopt;
+  // where one was due, or within a line or two of it, or there as the other kind: what a vertical sync damaged at
+  // its start looks like
+  return due;
+}
+
+// A start found with no rhythm to judge it by: what it says of the rhythm.
+void FieldRhythm::learn(FieldStart in_hand, FieldStart s, int64_t field_lines) {
+  const int kind = in_hand.kind;
+  const int64_t len = kind < 0 ? 0 : s.line - in_hand.line;  // lines since the last start found ...
+  const int64_t fields = std::llround(static_cast<double>(len) / (static_cast<double>(field_lines) + 0.5));  // ... fields
+  // The standard's rhythm: an odd field of field_lines lines, then an even one of one more. Does it lead from the
+  // last start found to this one?
+  const bool leads = kind >= 0 && fields >= 0 && fields <= kMaxFields &&
+                     len == fields * field_lines + (fields + kind) / 2 && (kind + fields) % 2 == s.kind;
+  if (!_plain || leads) {
+    // taken as read from the first start found, until the source shows another
+    _plain = false;
+    for (int k = 0; k < 2; k++) _step[k] = Step{field_lines + k, 1 - k, kBelieved};
+  } else if (kind >= 0 && fields >= 1 && fields <= kMaxFields && (fields == 1 || s.kind == kind) &&
+             len % fields == 0 && std::llabs(len / fields - field_lines) <= 3) {
+    // another, seen twice running: the next field's start found (about a field on), or a later one of the same
+    // kind a whole number of fields on, which says how long each is where the fields are all alike
+    const Step now{len / fields, s.kind, 1};
+    Step &st = _step[kind];
+    if (st.seen > 0 && st.len == now.len && st.next == now.next) st.seen = kBelieved;
+    else st = now;
+  }
+}
+
+std::optional<FieldStart> FieldRhythm::overdue(FieldStart in_hand, int64_t line) const {
+  if (!believed(in_hand.kind)) return std::nullopt;
+  const FieldStart due = due_after(in_hand);
+  if (line < due.line + kNear) return std::nullopt;
+  return due;
+}
+
+}  // namespace kp

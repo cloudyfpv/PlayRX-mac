@@ -1,1 +1,143 @@
-Ly8gSC4yNjQgTVA0IHRocm91Z2ggTWVkaWEgRm91bmRhdGlvbidzIHNpbmsgd3JpdGVyOiBzZWUgaDI2NF9maWxlLmguCiNpbmNsdWRlICJoMjY0X2ZpbGUuaCIKCiNpbmNsdWRlIDx3aW5kb3dzLmg+CiNpbmNsdWRlIDxtZmFwaS5oPgojaW5jbHVkZSA8bWZpZGwuaD4KI2luY2x1ZGUgPG1mcmVhZHdyaXRlLmg+CiNpbmNsdWRlIDxtZmVycm9yLmg+CiNpbmNsdWRlIDxjb2RlY2FwaS5oPgoKI2luY2x1ZGUgPGF0b21pYz4KI2luY2x1ZGUgPGNzdGRpbz4KI2luY2x1ZGUgPGNzdHJpbmc+CgpuYW1lc3BhY2UgYXJ4IHsKCm5hbWVzcGFjZSB7CnN0ZDo6YXRvbWljPGludD4gZ19tZnswfTsKCnRlbXBsYXRlIDxjbGFzcyBUPiB2b2lkIHJlbGVhc2UoVCAqJnApIHsKICBpZiAocCkgcC0+UmVsZWFzZSgpOwogIHAgPSBudWxscHRyOwp9CgpzdGQ6OnN0cmluZyBocl90ZXh0KGNvbnN0IGNoYXIgKndoYXQsIEhSRVNVTFQgaHIpIHsKICBjaGFyIGJbOTZdOwogIHN0ZDo6c25wcmludGYoYiwgc2l6ZW9mIGIsICIlcyBmYWlsZWQgKDB4JTA4bHgpIiwgd2hhdCwgc3RhdGljX2Nhc3Q8dW5zaWduZWQgbG9uZz4oaHIpKTsKICByZXR1cm4gYjsKfQp9ICAvLyBuYW1lc3BhY2UKCmJvb2wgSDI2NEZpbGU6OnN0YXJ0dXAoKSB7CiAgaWYgKGdfbWYrKyA+IDApIHJldHVybiB0cnVlOwogIGlmIChGQUlMRUQoTUZTdGFydHVwKE1GX1ZFUlNJT04sIE1GU1RBUlRVUF9MSVRFKSkpIHsKICAgIGdfbWYtLTsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgcmV0dXJuIHRydWU7Cn0KCnZvaWQgSDI2NEZpbGU6OnNodXRkb3duKCkgewogIGlmICgtLWdfbWYgPT0gMCkgTUZTaHV0ZG93bigpOwp9CgpIMjY0RmlsZTo6fkgyNjRGaWxlKCkgeyBjbG9zZSgpOyB9Cgpib29sIEgyNjRGaWxlOjpvcGVuKGNvbnN0IHN0ZDo6d3N0cmluZyAmcGF0aCwgY29uc3QgRm9ybWF0ICZmKSB7CiAgaWYgKG9wZW5fYXMocGF0aCwgZikpIHJldHVybiB0cnVlOwogIGlmICghZi5oaWdoKSByZXR1cm4gZmFsc2U7CiAgRm9ybWF0IHBsYWluID0gZjsgIC8vIGFuIGVuY29kZXIgd2l0aG91dCBIaWdoIHByb2ZpbGU6IGl0cyBvd24gZGVmYXVsdAogIHBsYWluLmhpZ2ggPSBmYWxzZTsKICByZXR1cm4gb3Blbl9hcyhwYXRoLCBwbGFpbik7Cn0KCmJvb2wgSDI2NEZpbGU6Om9wZW5fYXMoY29uc3Qgc3RkOjp3c3RyaW5nICZwYXRoLCBjb25zdCBGb3JtYXQgJmYpIHsKICBjbG9zZSgpOwogIF9mID0gZjsKICBfbGFzdF90ID0gLTE7CiAgX2ZyYW1lcyA9IDA7CiAgX2Vyci5jbGVhcigpOwogIElNRkF0dHJpYnV0ZXMgKmF0dHJzID0gbnVsbHB0cjsKICBJTUZNZWRpYVR5cGUgKm91dCA9IG51bGxwdHIsICppbiA9IG51bGxwdHI7CiAgSFJFU1VMVCBociA9IE1GQ3JlYXRlQXR0cmlidXRlcygmYXR0cnMsIDMpOwogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IGF0dHJzLT5TZXRVSU5UMzIoTUZfUkVBRFdSSVRFX0VOQUJMRV9IQVJEV0FSRV9UUkFOU0ZPUk1TLCBUUlVFKTsgIC8vIHRoZSBHUFUncyBlbmNvZGVyIGlmIHRoZXJlIGlzIG9uZQogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IGF0dHJzLT5TZXRVSU5UMzIoTUZfU0lOS19XUklURVJfRElTQUJMRV9USFJPVFRMSU5HLCBUUlVFKTsKICBpZiAoU1VDQ0VFREVEKGhyKSkgaHIgPSBhdHRycy0+U2V0R1VJRChNRl9UUkFOU0NPREVfQ09OVEFJTkVSVFlQRSwgTUZUcmFuc2NvZGVDb250YWluZXJUeXBlX0ZNUEVHNCk7ICAvLyBmcmFnbWVudGVkIE1QNAogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IE1GQ3JlYXRlU2lua1dyaXRlckZyb21VUkwocGF0aC5jX3N0cigpLCBudWxscHRyLCBhdHRycywgJl93KTsKICBpZiAoRkFJTEVEKGhyKSkgewogICAgX2VyciA9IGhyX3RleHQoImNyZWF0aW5nIHRoZSBmaWxlIiwgaHIpOwogICAgcmVsZWFzZShhdHRycyk7CiAgICByZWxlYXNlKF93KTsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgYXV0byBjb21tb24gPSBbJl0oSU1GTWVkaWFUeXBlICp0KSB7CiAgICBIUkVTVUxUIHIgPSB0LT5TZXRHVUlEKE1GX01UX01BSk9SX1RZUEUsIE1GTWVkaWFUeXBlX1ZpZGVvKTsKICAgIGlmIChTVUNDRUVERUQocikpIHIgPSB0LT5TZXRVSU5UMzIoTUZfTVRfSU5URVJMQUNFX01PREUsIE1GVmlkZW9JbnRlcmxhY2VfUHJvZ3Jlc3NpdmUpOwogICAgaWYgKFNVQ0NFRURFRChyKSkgciA9IE1GU2V0QXR0cmlidXRlU2l6ZSh0LCBNRl9NVF9GUkFNRV9TSVpFLCBmLndpZHRoLCBmLmhlaWdodCk7CiAgICBpZiAoU1VDQ0VFREVEKHIpKSByID0gTUZTZXRBdHRyaWJ1dGVSYXRpbyh0LCBNRl9NVF9GUkFNRV9SQVRFLCBmLmZwc19udW0sIGYuZnBzX2Rlbik7CiAgICBpZiAoU1VDQ0VFREVEKHIpKSByID0gTUZTZXRBdHRyaWJ1dGVSYXRpbyh0LCBNRl9NVF9QSVhFTF9BU1BFQ1RfUkFUSU8sIGYucGFyX251bSwgZi5wYXJfZGVuKTsKICAgIHJldHVybiByOwogIH07CiAgaHIgPSBNRkNyZWF0ZU1lZGlhVHlwZSgmb3V0KTsKICBpZiAoU1VDQ0VFREVEKGhyKSkgaHIgPSBjb21tb24ob3V0KTsKICBpZiAoU1VDQ0VFREVEKGhyKSkgaHIgPSBvdXQtPlNldEdVSUQoTUZfTVRfU1VCVFlQRSwgTUZWaWRlb0Zvcm1hdF9IMjY0KTsKICBpZiAoU1VDQ0VFREVEKGhyKSkgaHIgPSBvdXQtPlNldFVJTlQzMihNRl9NVF9BVkdfQklUUkFURSwgZi5iaXRyYXRlKTsKICBpZiAoU1VDQ0VFREVEKGhyKSAmJiBmLmhpZ2gpIGhyID0gb3V0LT5TZXRVSU5UMzIoTUZfTVRfTVBFRzJfUFJPRklMRSwgZUFWRW5jSDI2NFZQcm9maWxlX0hpZ2gpOwogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IF93LT5BZGRTdHJlYW0ob3V0LCAmX3N0cmVhbSk7CiAgaWYgKEZBSUxFRChocikpIF9lcnIgPSBocl90ZXh0KCJzZXR0aW5nIHVwIEguMjY0IiwgaHIpOwogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IE1GQ3JlYXRlTWVkaWFUeXBlKCZpbik7CiAgaWYgKFNVQ0NFRURFRChocikpIGhyID0gY29tbW9uKGluKTsKICBpZiAoU1VDQ0VFREVEKGhyKSkgaHIgPSBpbi0+U2V0R1VJRChNRl9NVF9TVUJUWVBFLCBNRlZpZGVvRm9ybWF0X1JHQjMyKTsgIC8vIEIsIEcsIFIsIHggaW4gbWVtb3J5CiAgaWYgKFNVQ0NFRURFRChocikpIGhyID0gaW4tPlNldFVJTlQzMihNRl9NVF9ERUZBVUxUX1NUUklERSwgc3RhdGljX2Nhc3Q8VUlOVDMyPihmLndpZHRoICogNCkpOyAgLy8gdG9wIHJvdyBmaXJzdAogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IF93LT5TZXRJbnB1dE1lZGlhVHlwZShfc3RyZWFtLCBpbiwgbnVsbHB0cik7CiAgaWYgKEZBSUxFRChocikgJiYgX2Vyci5lbXB0eSgpKSBfZXJyID0gaHJfdGV4dCgic2V0dGluZyB0aGUgcGljdHVyZSBmb3JtYXQiLCBocik7CiAgaWYgKFNVQ0NFRURFRChocikpIGhyID0gX3ctPkJlZ2luV3JpdGluZygpOwogIGlmIChGQUlMRUQoaHIpICYmIF9lcnIuZW1wdHkoKSkgX2VyciA9IGhyX3RleHQoInN0YXJ0aW5nIHRvIHdyaXRlIiwgaHIpOwogIHJlbGVhc2UoYXR0cnMpOwogIHJlbGVhc2Uob3V0KTsKICByZWxlYXNlKGluKTsKICBpZiAoRkFJTEVEKGhyKSkgewogICAgcmVsZWFzZShfdyk7CiAgICByZXR1cm4gZmFsc2U7CiAgfQogIHJldHVybiB0cnVlOwp9Cgpib29sIEgyNjRGaWxlOjp3cml0ZShjb25zdCB1aW50OF90ICpiZ3J4LCBpbnQ2NF90IHQpIHsKICBpZiAoIV93KSByZXR1cm4gZmFsc2U7CiAgaWYgKHQgPD0gX2xhc3RfdCkgdCA9IF9sYXN0X3QgKyAxOyAgLy8gdGltZXMgbXVzdCBpbmNyZWFzZQogIGNvbnN0IERXT1JEIGJ5dGVzID0gc3RhdGljX2Nhc3Q8RFdPUkQ+KF9mLndpZHRoKSAqIF9mLmhlaWdodCAqIDQ7CiAgSU1GTWVkaWFCdWZmZXIgKmJ1ZiA9IG51bGxwdHI7CiAgSU1GU2FtcGxlICpzID0gbnVsbHB0cjsKICBIUkVTVUxUIGhyID0gTUZDcmVhdGVNZW1vcnlCdWZmZXIoYnl0ZXMsICZidWYpOwogIEJZVEUgKnAgPSBudWxscHRyOwogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IGJ1Zi0+TG9jaygmcCwgbnVsbHB0ciwgbnVsbHB0cik7CiAgaWYgKFNVQ0NFRURFRChocikpIHsKICAgIHN0ZDo6bWVtY3B5KHAsIGJncngsIGJ5dGVzKTsKICAgIGJ1Zi0+VW5sb2NrKCk7CiAgICBociA9IGJ1Zi0+U2V0Q3VycmVudExlbmd0aChieXRlcyk7CiAgfQogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IE1GQ3JlYXRlU2FtcGxlKCZzKTsKICBpZiAoU1VDQ0VFREVEKGhyKSkgaHIgPSBzLT5BZGRCdWZmZXIoYnVmKTsKICBpZiAoU1VDQ0VFREVEKGhyKSkgaHIgPSBzLT5TZXRTYW1wbGVUaW1lKHQpOwogIGlmIChTVUNDRUVERUQoaHIpKSBociA9IHMtPlNldFNhbXBsZUR1cmF0aW9uKDEwMDAwMDAwTEwgKiBfZi5mcHNfZGVuIC8gX2YuZnBzX251bSk7CiAgaWYgKFNVQ0NFRURFRChocikpIGhyID0gX3ctPldyaXRlU2FtcGxlKF9zdHJlYW0sIHMpOwogIHJlbGVhc2Uocyk7CiAgcmVsZWFzZShidWYpOwogIGlmIChGQUlMRUQoaHIpKSB7CiAgICBfZXJyID0gaHJfdGV4dCgid3JpdGluZyBhIHBpY3R1cmUiLCBocik7CiAgICByZXR1cm4gZmFsc2U7CiAgfQogIF9sYXN0X3QgPSB0OwogIF9mcmFtZXMrKzsKICByZXR1cm4gdHJ1ZTsKfQoKdm9pZCBIMjY0RmlsZTo6Y2xvc2UoKSB7CiAgaWYgKCFfdykgcmV0dXJuOwogIGlmIChfZnJhbWVzKSBfdy0+RmluYWxpemUoKTsgIC8vIHRoZSBsYXN0IGZyYWdtZW50CiAgcmVsZWFzZShfdyk7Cn0KCn0gIC8vIG5hbWVzcGFjZSBhcngK
+// H.264 MP4 through Media Foundation's sink writer: see h264_file.h.
+#include "h264_file.h"
+
+#include <windows.h>
+#include <mfapi.h>
+#include <mfidl.h>
+#include <mfreadwrite.h>
+#include <mferror.h>
+#include <codecapi.h>
+
+#include <atomic>
+#include <cstdio>
+#include <cstring>
+
+namespace arx {
+
+namespace {
+std::atomic<int> g_mf{0};
+
+template <class T> void release(T *&p) {
+  if (p) p->Release();
+  p = nullptr;
+}
+
+std::string hr_text(const char *what, HRESULT hr) {
+  char b[96];
+  std::snprintf(b, sizeof b, "%s failed (0x%08lx)", what, static_cast<unsigned long>(hr));
+  return b;
+}
+}  // namespace
+
+bool H264File::startup() {
+  if (g_mf++ > 0) return true;
+  if (FAILED(MFStartup(MF_VERSION, MFSTARTUP_LITE))) {
+    g_mf--;
+    return false;
+  }
+  return true;
+}
+
+void H264File::shutdown() {
+  if (--g_mf == 0) MFShutdown();
+}
+
+H264File::~H264File() { close(); }
+
+bool H264File::open(const std::wstring &path, const Format &f) {
+  if (open_as(path, f)) return true;
+  if (!f.high) return false;
+  Format plain = f;  // an encoder without High profile: its own default
+  plain.high = false;
+  return open_as(path, plain);
+}
+
+bool H264File::open_as(const std::wstring &path, const Format &f) {
+  close();
+  _f = f;
+  _last_t = -1;
+  _frames = 0;
+  _err.clear();
+  IMFAttributes *attrs = nullptr;
+  IMFMediaType *out = nullptr, *in = nullptr;
+  HRESULT hr = MFCreateAttributes(&attrs, 3);
+  if (SUCCEEDED(hr)) hr = attrs->SetUINT32(MF_READWRITE_ENABLE_HARDWARE_TRANSFORMS, TRUE);  // the GPU's encoder if there is one
+  if (SUCCEEDED(hr)) hr = attrs->SetUINT32(MF_SINK_WRITER_DISABLE_THROTTLING, TRUE);
+  if (SUCCEEDED(hr)) hr = attrs->SetGUID(MF_TRANSCODE_CONTAINERTYPE, MFTranscodeContainerType_FMPEG4);  // fragmented MP4
+  if (SUCCEEDED(hr)) hr = MFCreateSinkWriterFromURL(path.c_str(), nullptr, attrs, &_w);
+  if (FAILED(hr)) {
+    _err = hr_text("creating the file", hr);
+    release(attrs);
+    release(_w);
+    return false;
+  }
+  auto common = [&](IMFMediaType *t) {
+    HRESULT r = t->SetGUID(MF_MT_MAJOR_TYPE, MFMediaType_Video);
+    if (SUCCEEDED(r)) r = t->SetUINT32(MF_MT_INTERLACE_MODE, MFVideoInterlace_Progressive);
+    if (SUCCEEDED(r)) r = MFSetAttributeSize(t, MF_MT_FRAME_SIZE, f.width, f.height);
+    if (SUCCEEDED(r)) r = MFSetAttributeRatio(t, MF_MT_FRAME_RATE, f.fps_num, f.fps_den);
+    if (SUCCEEDED(r)) r = MFSetAttributeRatio(t, MF_MT_PIXEL_ASPECT_RATIO, f.par_num, f.par_den);
+    return r;
+  };
+  hr = MFCreateMediaType(&out);
+  if (SUCCEEDED(hr)) hr = common(out);
+  if (SUCCEEDED(hr)) hr = out->SetGUID(MF_MT_SUBTYPE, MFVideoFormat_H264);
+  if (SUCCEEDED(hr)) hr = out->SetUINT32(MF_MT_AVG_BITRATE, f.bitrate);
+  if (SUCCEEDED(hr) && f.high) hr = out->SetUINT32(MF_MT_MPEG2_PROFILE, eAVEncH264VProfile_High);
+  if (SUCCEEDED(hr)) hr = _w->AddStream(out, &_stream);
+  if (FAILED(hr)) _err = hr_text("setting up H.264", hr);
+  if (SUCCEEDED(hr)) hr = MFCreateMediaType(&in);
+  if (SUCCEEDED(hr)) hr = common(in);
+  if (SUCCEEDED(hr)) hr = in->SetGUID(MF_MT_SUBTYPE, MFVideoFormat_RGB32);  // B, G, R, x in memory
+  if (SUCCEEDED(hr)) hr = in->SetUINT32(MF_MT_DEFAULT_STRIDE, static_cast<UINT32>(f.width * 4));  // top row first
+  if (SUCCEEDED(hr)) hr = _w->SetInputMediaType(_stream, in, nullptr);
+  if (FAILED(hr) && _err.empty()) _err = hr_text("setting the picture format", hr);
+  if (SUCCEEDED(hr)) hr = _w->BeginWriting();
+  if (FAILED(hr) && _err.empty()) _err = hr_text("starting to write", hr);
+  release(attrs);
+  release(out);
+  release(in);
+  if (FAILED(hr)) {
+    release(_w);
+    return false;
+  }
+  return true;
+}
+
+bool H264File::write(const uint8_t *bgrx, int64_t t) {
+  if (!_w) return false;
+  if (t <= _last_t) t = _last_t + 1;  // times must increase
+  const DWORD bytes = static_cast<DWORD>(_f.width) * _f.height * 4;
+  IMFMediaBuffer *buf = nullptr;
+  IMFSample *s = nullptr;
+  HRESULT hr = MFCreateMemoryBuffer(bytes, &buf);
+  BYTE *p = nullptr;
+  if (SUCCEEDED(hr)) hr = buf->Lock(&p, nullptr, nullptr);
+  if (SUCCEEDED(hr)) {
+    std::memcpy(p, bgrx, bytes);
+    buf->Unlock();
+    hr = buf->SetCurrentLength(bytes);
+  }
+  if (SUCCEEDED(hr)) hr = MFCreateSample(&s);
+  if (SUCCEEDED(hr)) hr = s->AddBuffer(buf);
+  if (SUCCEEDED(hr)) hr = s->SetSampleTime(t);
+  if (SUCCEEDED(hr)) hr = s->SetSampleDuration(10000000LL * _f.fps_den / _f.fps_num);
+  if (SUCCEEDED(hr)) hr = _w->WriteSample(_stream, s);
+  release(s);
+  release(buf);
+  if (FAILED(hr)) {
+    _err = hr_text("writing a picture", hr);
+    return false;
+  }
+  _last_t = t;
+  _frames++;
+  return true;
+}
+
+void H264File::close() {
+  if (!_w) return;
+  if (_frames) _w->Finalize();  // the last fragment
+  release(_w);
+}
+
+}  // namespace arx

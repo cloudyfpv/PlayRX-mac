@@ -1,1 +1,516 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaW5jbHVkZSAiLi4vaGFsYmJfcHJlY29tcC5oIg0KDQojaWZkZWYgQkJfODg1MkJfU1VQUE9SVA0KDQpib29sIGhhbGJiX2Noa19wa2dfdmFsaWRfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBiYl92ZXIsIHU4IHJmX3ZlcikNCnsNCglib29sIHZhbGlkID0gdHJ1ZTsNCg0KI2lmIDANCglpZiAoYmJfdmVyID49IFggJiYgcmZfdmVyID49IFkpDQoJCXZhbGlkID0gdHJ1ZTsNCgllbHNlIGlmIChiYl92ZXIgPCBYICYmIHJmX3ZlciA8IFkpDQoJCXZhbGlkID0gdHJ1ZTsNCgllbHNlDQoJCXZhbGlkID0gZmFsc2U7DQojZW5kaWYNCg0KCWlmICghdmFsaWQpIHsNCgkJLypoYWxiYl9zZXRfcmVnKGJiLCAweDFjM2MsIChCSVQoMCkgfCBCSVQoMSkpLCAweDApOyovDQoJCUJCX1dBUk5JTkcoIlslc10gUGtnX3ZlcntiYiwgcmZ9PXslZCwgJWR9IGRpc2FibGUgYWxsIEJCIGJsb2NrXG4iLA0KCQkJIF9fZnVuY19fLCBiYl92ZXIsIHJmX3Zlcik7DQoJfQ0KDQoJcmV0dXJuIHZhbGlkOw0KfQ0KDQpib29sIGhhbGJiX2Noa190eF9pZGxlXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KQ0Kew0KCXU4IHR4X3N0YXRlID0gMDsNCglib29sIGlkbGUgPSBmYWxzZTsNCgl1MzIgZGJnX3BvcnQgPSAweDMwMDAyOw0KDQoJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywgIjw9PT09PT0gJXMgPT09PT09PlxuIiwgX19mdW5jX18pOw0KDQoJaWYgKHBoeV9pZHggPT0gSFdfUEhZXzEpDQoJCXJldHVybiBmYWxzZTsNCg0KCWlmIChoYWxiYl9iYl9kYmdfcG9ydF9yYWNpbmcoYmIsIERCR1BPUlRfUFJJXzMpKSB7DQoJCWhhbGJiX2RiZ19wb3J0X3NlbChiYiwgKHUxNikoZGJnX3BvcnQgJiAweGZmZmYpLA0KCQkJCSAgICh1OCkoKGRiZ19wb3J0ICYgMHhmZjAwMDApID4+IDE2KSwgMHgwLCAweDEpOw0KCQlCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLA0KCQkgICAgICAgIipTZXQgZGJnX3BvcnQ9KDB4JXgpXG4iLCBkYmdfcG9ydCk7DQoJfSBlbHNlIHsNCgkJZGJnX3BvcnQgPSBoYWxiYl9nZXRfYmJfZGJnX3BvcnRfaWR4KGJiKTsNCgkJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywNCgkJICAgICAgICJbU2V0IGRiZ19wb3J0IGZhaWwhXSBDdXJyLURiZ1BvcnQ9MHgleFxuIiwgZGJnX3BvcnQpOw0KDQoJCXJldHVybiBmYWxzZTsNCgl9DQoNCgkvKiBSZWxlYXNlIERCRyBwb3J0ICovDQoJaGFsYmJfcmVsZWFzZV9iYl9kYmdfcG9ydChiYik7DQoNCgl0eF9zdGF0ZSA9ICh1OCkoaGFsYmJfZ2V0X2JiX2RiZ19wb3J0X3ZhbChiYikgJiAweDNmKTsNCg0KCWlmICh0eF9zdGF0ZSA9PSAwKQ0KCQlpZGxlID0gdHJ1ZTsNCgllbHNlDQoJCWlkbGUgPSBmYWxzZTsNCg0KCXJldHVybiBpZGxlOw0KfQ0KDQp2b2lkIGhhbGJiX3N0b3BfcG1hY190eF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsDQoJCQkgICAgICBzdHJ1Y3QgaGFsYmJfcG1hY19pbmZvICp0eF9pbmZvLA0KCQkJICAgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KQ0Kew0KCWlmICh0eF9pbmZvLT5pc19jY2spIHsgLy8gQ0NLDQoJCWlmICh0eF9pbmZvLT5tb2RlID09IENPTlRfVFgpIHsNCgkJCWhhbGJiX3NldF9yZWcoYmIsIDB4MjMwMCwgQklUKDI2KSwgMSk7DQoJCQloYWxiYl9zZXRfcmVnKGJiLCAweDIzMzgsIEJJVCgxNyksIDApOw0KCQkJaGFsYmJfc2V0X3JlZyhiYiwgMHgyMzAwLCBCSVQoMjgpLCAwKTsNCgkJCWhhbGJiX3NldF9yZWcoYmIsIDB4MjMwMCwgQklUKDI2KSwgMCk7DQoJCX0gZWxzZSBpZiAodHhfaW5mby0+bW9kZSA9PSBQS1RTX1RYKSB7DQoJCQloYWxiYl9zZXRfcmVnX2NtbihiYiwgMHg5YzQsIEJJVCg0KSwgMCwgcGh5X2lkeCk7DQoJCX0NCgl9IGVsc2UgeyAvLyBPRkRNDQoJCWlmICh0eF9pbmZvLT5tb2RlID09IENPTlRfVFgpDQoJCQloYWxiYl9zZXRfcmVnX2NtbihiYiwgMHg5YzQsIEJJVCgwKSwgMCwgcGh5X2lkeCk7DQoJCWVsc2UgaWYgKHR4X2luZm8tPm1vZGUgPT0gUEtUU19UWCkNCgkJCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDljNCwgQklUKDQpLCAwLCBwaHlfaWR4KTsNCgl9DQp9DQoNCg0Kdm9pZCBoYWxiYl9zdGFydF9wbWFjX3R4Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwNCgkJCSAgICAgICBzdHJ1Y3QgaGFsYmJfcG1hY19pbmZvICp0eF9pbmZvLA0KCQkJICAgICAgIGVudW0gaGFsYmJfcG1hY19tb2RlIG1vZGUsIHUzMiBwa3RfY250LHUxNiBwZXJpb2QsDQoJCQkgICAgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KQ0Kew0KCWlmIChtb2RlID09IENPTlRfVFgpIHsNCgkJaWYgKHR4X2luZm8tPmlzX2Njaykgew0KCQkJaGFsYmJfc2V0X3JlZyhiYiwgMHgyMzM4LCBCSVQoMTcpLCAxKTsNCgkJCWhhbGJiX3NldF9yZWcoYmIsIDB4MjMwMCwgQklUKDI4KSwgMCk7DQoJCX0gZWxzZSB7DQoJCQloYWxiYl9zZXRfcmVnX2NtbihiYiwgMHg5YzQsIEJJVCgwKSwgMSwgcGh5X2lkeCk7DQoJCX0NCgl9IGVsc2UgaWYgKG1vZGUgPT0gUEtUU19UWCkgew0KCQkvKlR4X05fUEFDS0VUX0VOICovDQoJCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDljNCwgQklUKDQpLCAxLCBwaHlfaWR4KTsNCgkJLypUeF9OX1BFUklPRCAqLw0KCQloYWxiYl9zZXRfcmVnX2NtbihiYiwgMHg5YzQsIDB4ZmZmZmZmMDAsIHBlcmlvZCwgcGh5X2lkeCk7DQoJCS8qVHhfTl9QQUNLRVQgKi8NCgkJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4OWM4LCAweGZmZmZmZmZmLCBwa3RfY250LCBwaHlfaWR4KTsNCgl9IGVsc2UgaWYgKG1vZGUgPT0gQ0NLX0NBUlJJRVJfU0lQUFJFU1NJT05fVFgpIHsNCgkJaWYgKHR4X2luZm8tPmlzX2Njaykgew0KCQkJLypDYXJyaWVyIFN1cHByZXNzIFR4Ki8NCgkJCWhhbGJiX3NldF9yZWcoYmIsIDB4MjMzOCwgQklUKDE4KSwgMSk7DQoJCQkvKkRpc2FibGUgc2NyYW1ibGVyIGF0IHBheWxvYWQgcGFydCovDQoJCQloYWxiYl9zZXRfcmVnKGJiLCAweDIzMDQsIEJJVCgyNiksIDEpOw0KCQl9IGVsc2Ugew0KCQkJcmV0dXJuOw0KCQl9DQoJCS8qVHhfTl9QQUNLRVRfRU4gKi8NCgkJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4OWM0LCBCSVQoNCksIDEsIHBoeV9pZHgpOw0KCQkvKlR4X05fUEVSSU9EICovDQoJCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDljNCwgMHhmZmZmZmYwMCwgcGVyaW9kLCBwaHlfaWR4KTsNCgkJLypUeF9OX1BBQ0tFVCAqLw0KCQloYWxiYl9zZXRfcmVnX2NtbihiYiwgMHg5YzgsIDB4ZmZmZmZmZmYsIHBrdF9jbnQsIHBoeV9pZHgpOw0KCX0NCgkvKlR4X0VOICovDQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4OWMwLCBCSVQoMCksIDEsIHBoeV9pZHgpOw0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDljMCwgQklUKDApLCAwLCBwaHlfaWR4KTsNCn0NCg0KDQp2b2lkIGhhbGJiX3NldF9wbWFjX3R4Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IGhhbGJiX3BtYWNfaW5mbyAqdHhfaW5mbywNCgkJCSAgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KQ0Kew0KCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsICI8PT09PT09ICVzID09PT09PT5cbiIsIF9fZnVuY19fKTsNCg0KCWlmICghdHhfaW5mby0+ZW5fcG1hY190eCkgew0KCQloYWxiYl9zdG9wX3BtYWNfdHhfODg1MmIoYmIsIHR4X2luZm8sIHBoeV9pZHgpOw0KCQkvKiBQRCBoaXQgZW5hYmxlICovDQoJCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweGMzYywgQklUKDkpLCAwLCBwaHlfaWR4KTsNCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHgyMzQ0LCBCSVQoMzEpLCAwKTsNCgkJcmV0dXJuOw0KCX0NCgkvKlR1cm4gb24gUE1BQyAqLw0KCS8qIFR4ICovDQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MDk4MCwgQklUKDApLCAxLCBwaHlfaWR4KTsNCgkvKiBSeCAqLw0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDA5ODAsIEJJVCgxNiksIDEsIHBoeV9pZHgpOw0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDA5ODgsIDB4M2YsIDB4M2YsIHBoeV9pZHgpOw0KDQoJLyogUEQgaGl0IGVuYWJsZSAqLw0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweGMzYywgQklUKDkpLCAxLCBwaHlfaWR4KTsNCgloYWxiYl9zZXRfcmVnKGJiLCAweDIzNDQsIEJJVCgzMSksIDEpOw0KDQoJLypQcm90ZXN0IFNXLVNJICovDQoJaGFsYmJfc2V0X3JlZyhiYiwgMHgxMjAwLCAweDcwMDAwMDAwLCAweDcpOw0KCWhhbGJiX3NldF9yZWcoYmIsIDB4MzIwMCwgMHg3MDAwMDAwMCwgMHg3KTsNCgloYWxiYl9kZWxheV91cyhiYiwgMSk7DQoNCgkvKkJCIHJlc2V0Ki8NCgloYWxiYl9zZXRfcmVnKGJiLCAweDcwNCwgQklUKDEpLCAweDApOw0KCWhhbGJiX3NldF9yZWcoYmIsIDB4MTIwMCwgMHg3MDAwMDAwMCwgMHgwKTsNCgloYWxiYl9zZXRfcmVnKGJiLCAweDMyMDAsIDB4NzAwMDAwMDAsIDB4MCk7DQoJaGFsYmJfc2V0X3JlZyhiYiwgMHg3MDQsIEJJVCgxKSwgMHgxKTsNCg0KCS8vaGFsYmJfYmJfcmVzZXRfYWxsXzg4NTJiKGJiLCBIV19QSFlfMCk7DQoNCgloYWxiYl9zdGFydF9wbWFjX3R4Xzg4NTJiKGJiLCB0eF9pbmZvLCB0eF9pbmZvLT5tb2RlLCB0eF9pbmZvLT50eF9jbnQsDQoJCSAgICAgICB0eF9pbmZvLT5wZXJpb2QsIHBoeV9pZHgpOw0KfQ0KDQp2b2lkIGhhbGJiX3NldF90bWFjX3R4Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KQ0Kew0KCS8qIFRvIGRvOiAweDBkODBbMTZdIFsyNV0gLyAweDBkODhbNTowXSBTaG91bGQgYmUgc2V0IHRvIGRlZmF1bHQgdmFsdWUgaW4gcGFyYW1ldGVyIHBhY2thZ2UqLw0KCS8qIFR1cm4gb24gVE1BQyAqLw0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDA5ODAsIEJJVCgwKSwgMCwgcGh5X2lkeCk7DQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MDk4MCwgQklUKDE2KSwgMCwgcGh5X2lkeCk7DQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MDk4OCwgMHhmZmYsIDAsIHBoeV9pZHgpOw0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDA5OTQsIDB4ZjAsIDAsIHBoeV9pZHgpOw0KCQ0KCS8vIFBEUCBieXBhc3MgZnJvbSBUTUFDDQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MDlhNCwgQklUKDEwKSwgMCwgcGh5X2lkeCk7DQoJLy8gVE1BQyBUeCBwYXRoDQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MDlhNCwgMHgxYywgMCwgcGh5X2lkeCk7DQoJLy8gVE1BQyBUeCBwb3dlcg0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDA5YTQsIEJJVCgxNiksIDAsIHBoeV9pZHgpOw0KfQ0KDQp2b2lkIGhhbGJiX2ljX2h3X3NldHRpbmdfaW5pdF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIpDQp7DQoJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywgIjw9PT09PT0gJXMgPT09PT09PlxuIiwgX19mdW5jX18pOw0KDQoJaWYocGhsX2lzX21wX21vZGUoYmItPnBobF9jb20pKSB7DQoJCS8vIHJfZW5fc291bmRfd29fbmRwDQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4ZDdjLCBCSVQoMSksIDEpOw0KCQloYWxiYl9zZXRfcmVnKGJiLCAweDJkN2MsIEJJVCgxKSwgMSk7DQoJfSBlbHNlIHsNCgkJLy8gcl9lbl9zb3VuZF93b19uZHANCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHhkN2MsIEJJVCgxKSwgMCk7DQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4MmQ3YywgQklUKDEpLCAwKTsNCgl9DQoNCglpZiAoYmItPmhhbF9jb20tPmN2ICE9IENBVikgew0KCQkvL3NldCBtaW5pbXVtIFVMIHR4cHdyIHJlcXVpcmVtZW50IHRvIC0xMGRCbQ0KCQloYWxiYl93cml0ZV9tYXNrX3B3cl9yZWdfY21uKGJiLCBIV19QSFlfMCwgMHhkMjQwLCAweDNmZTAwLCAweDFkOCk7DQoJCWhhbGJiX3dyaXRlX21hc2tfcHdyX3JlZ19jbW4oYmIsIEhXX1BIWV8xLCAweGQyNDAsIDB4M2ZlMDAsIDB4MWQ4KTsNCgkJLy9zZXQgVUwgdHhwd3IgY29tcGVuc2F0aW9uIHRvIDBkQg0KCQloYWxiYl93cml0ZV9tYXNrX3B3cl9yZWdfY21uKGJiLCBIV19QSFlfMCwgMHhkMjkwLCAweDFmLCAwKTsNCgkJaGFsYmJfd3JpdGVfbWFza19wd3JfcmVnX2NtbihiYiwgSFdfUEhZXzEsIDB4ZDI5MCwgMHgxZiwgMCk7DQoJfQ0KfQ0KDQp2b2lkIGhhbGJiX2ljX2h3X3NldHRpbmdfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiKQ0Kew0KCWJvb2wgYnRnX2VuOw0KCXN0cnVjdCBiYl9lbnZfbW50cl9pbmZvICplbnYgPSAmYmItPmJiX2Vudl9tbnRyX2k7DQoJc3RydWN0IGJiX2xpbmtfaW5mbyAqbGluayA9ICZiYi0+YmJfbGlua19pOwkNCglzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnN0YSA9IE5VTEw7DQoJc3RydWN0IHJ0d19yc3NpX2luZm8gKnN0YV9yc3NpID0gTlVMTDsNCiNpZmRlZiBIQUxCQl9TVEFUSVNUSUNTX1NVUFBPUlQNCgl1MzIgY250X2RpZmYgPSAwOw0KCXN0cnVjdCBiYl9zdGF0X2luZm8gKnN0YXQgPSAmYmItPmJiX3N0YXRfaTsNCglzdHJ1Y3QgYmJfY2NhX2luZm8gKmNjYSA9ICZzdGF0LT5iYl9jY2FfaTsNCglzdHJ1Y3QgYmJfZmFfaW5mbyAqZmEgPSAmc3RhdC0+YmJfZmFfaTsNCiNlbmRpZg0KCXUxNiByc3NpX2EgPSAwOw0KCXUxNiByc3NpX2IgPSAwOw0KCXUxNiByc3NpX3BhdGhfZGlmZiA9IDA7DQoJdTMyIGlkID0gYmItPnBobF9jb20tPmlkLmlkICYgMHhGRkZGOw0KCQ0KCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsICI8PT09PT09ICVzID09PT09PT5cbiIsIF9fZnVuY19fKTsNCg0KCWlmICghbGluay0+aXNfbGlua2VkKQ0KCQlyZXR1cm47DQoJDQoJaWYgKCFsaW5rLT5pc19vbmVfZW50cnlfb25seSkNCgkJcmV0dXJuOw0KDQoJc3RhID0gYmItPnBobF9zdGFfaW5mb1tsaW5rLT5vbmVfZW50cnlfbWFjaWRdOw0KCXN0YV9yc3NpID0gJnN0YS0+aGFsX3N0YS0+cnNzaV9zdGF0Ow0KCXJzc2lfYSA9IHN0YV9yc3NpLT5yc3NpX21hX3BhdGhbMF07DQoJcnNzaV9iID0gc3RhX3Jzc2ktPnJzc2lfbWFfcGF0aFsxXTsNCglyc3NpX3BhdGhfZGlmZiA9IERJRkZfMihyc3NpX2EsIHJzc2lfYikgPj4gNTsNCg0KCWJ0Z19lbiA9IChiYi0+aGFsX2NvbS0+YmFuZFswXS5jdXJfY2hhbmRlZi5iYW5kID09IEJBTkRfT05fMjRHKSAmJg0KCQkoKGJiLT5yeF9wYXRoID09IFJGX1BBVEhfQikgfHwgKGJiLT5yeF9wYXRoID09IFJGX1BBVEhfQUIpKSA/IHRydWUgOiBmYWxzZTsNCgkNCglpZiAoYnRnX2VuICYmIGJiLT5iYl9saW5rX2kuaXNfbGlua2VkICYmIChiYi0+YmJfY2hfaS5yc3NpX21pbiA8ICg3NSA8PCAxKSkpIHsvLyBpZiByc3NpIDwgLTM1IGRibQ0KCQloYWxiYl9zZXRfcmVnKGJiLCAweDRhYTQsIEJJVCgxOCksIDB4MCk7DQoJCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsICJbQlRdIEJURyBlbmFibGUsIElzIGxpbmtlZFxuIik7DQoJCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsICJbQlRdW1JTU0ldIHJzc2lfbWluPTB4JXhcbiIsIGJiLT5iYl9jaF9pLnJzc2lfbWluID4+IDEpOw0KCX0gZWxzZSB7DQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NGFhNCwgQklUKDE4KSwgMHgxKTsNCgkJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywgIltCVF0gYnRnX2VuPSVkLCBpc19saW5rZWQ9JWRcbiIsIGJ0Z19lbiwgYmItPmJiX2xpbmtfaS5pc19saW5rZWQpOw0KCQlCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLCAiW0JUXVtSU1NJXSByc3NpX21pbj0weCV4XG4iLCBiYi0+YmJfY2hfaS5yc3NpX21pbiA+PiAxKTsNCgl9DQoNCgkvLyBmb3Igd3JjDQoJaWYgKChiYi0+aGFsX2NvbS0+YmFuZFswXS5jdXJfY2hhbmRlZi5iYW5kID09IEJBTkRfT05fNUcpICYmIChpZCA9PSAweDExMikpDQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NDQwOCwgQklUKDI1KSwgMHgxKTsNCgllbHNlDQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NDQwOCwgQklUKDI1KSwgMHgwKTsNCg0KCWlmIChyc3NpX3BhdGhfZGlmZiA+IDE1KSB7DQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NDk2NCwgQklUKDMxKSwgMCk7DQoJCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsDQoJCQkicnNzaShhLGIpPSglZCwlZCkscnNzaV9kaWZmPSglZCksYW50X3dndF9ub3JtYWxpemVfbW9kZV9PRkZcbiIsDQoJCQlyc3NpX2EsIHJzc2lfYiwgcnNzaV9wYXRoX2RpZmYpOw0KCX0gZWxzZSB7DQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NDk2NCwgQklUKDMxKSwgMSk7DQoJCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsDQoJCQkicnNzaShhLGIpPSglZCwlZCkscnNzaV9kaWZmPSglZCksYW50X3dndF9ub3JtYWxpemVfbW9kZV9PTlxuIiwNCgkJCXJzc2lfYSwgcnNzaV9iLCByc3NpX3BhdGhfZGlmZik7DQoJfQ0KI2lmZGVmIEhBTEJCX1NUQVRJU1RJQ1NfU1VQUE9SVA0KCWNudF9kaWZmID0gY2NhLT5jbnRfb2ZkbV9jY2EgLSBmYS0+Y250X29mZG1fZmFpbDsNCiNlbmRpZg0KCS8vIGR5bmFtaWMgc2V0dGluZyBmb3IgYW50aS1pbnRlcmZlcmVuY2UgDQovKglpZiAoZW52LT5uaG1fcmF0aW8gPiAyMCkgew0KCQloYWxiYl9zZXRfcmVnKGJiLCAweDQ2RjgsIDB4ZmZmZmZmZmYsIDB4MTNjNik7DQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NDQ0MCwgQklUKDMxKSwgMHgxKTsNCgl9DQoqLw0KfQ0KDQpib29sIGhhbGJiX3NldF9wZF9sb3dlcl9ib3VuZF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGJvdW5kLA0KCQkJCSAgICAgIGVudW0gY2hhbm5lbF93aWR0aCBidywNCgkJCQkgICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpDQp7DQoJLyogDQoJUmFuZ2Ugb2YgYm91bmQgdmFsdWU6IA0KCUJXMjA6IDk1fjMzDQoJQlc0MDogOTJ+MzANCglCVzgwOiA4OX4yNw0KCSovDQoJI2lmZGVmIEhBTEJCX0RJR19URE1BX1NVUFBPUlQNCglzdHJ1Y3QgYmJfZGlnX2luZm8gKmJiX2RpZyA9ICZiYi0+YmJfZGlnX2k7DQoJc3RydWN0IGJiX2RpZ19vcF91bml0ICpiYl9kaWdfdSA9IGJiX2RpZy0+cF9jdXJfZGlnX3VuaXQ7DQoJI2VuZGlmDQoJdTggYndfYXR0ZW51YXRpb24gPSAwOw0KCXU4IHN1YmJhbmRfZmlsdGVyX2F0dGVuaWF0aW9uID0gNzsNCgl1OCBib3VuZF9pZHggPSAwOw0KCWJvb2wgcnB0ID0gdHJ1ZTsNCg0KCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsICI8PT09PT09ICVzID09PT09PT5cbiIsIF9fZnVuY19fKTsNCg0KCWlmIChib3VuZCA9PSAwKSB7DQoJCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDQ4NjAsIEJJVCgzMCksIDAsIHBoeV9pZHgpOw0KCQlCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLA0KCQkgICAgICAgIltQRCBCb3VuZF0gU2V0IEJvdW5kYXJ5IHRvIGRlZmF1bHQhXG4iKTsNCgkJcmV0dXJuIHRydWU7DQoJfQ0KDQoJYmItPmJiX2Ntbl9iYWNrdXBfaS5jdXJfcGRfbG93ZXJfYm91bmQgPSBib3VuZDsNCg0KCWlmICgoYncgPT0gQ0hBTk5FTF9XSURUSF8yMCkgfHwgKGJ3ID09IENIQU5ORUxfV0lEVEhfMTApIHx8IChidyA9PSBDSEFOTkVMX1dJRFRIXzUpKSB7DQoJCWJ3X2F0dGVudWF0aW9uID0gMDsNCgl9IGVsc2UgaWYgKGJ3ID09IENIQU5ORUxfV0lEVEhfNDApIHsNCgkJYndfYXR0ZW51YXRpb24gPSAzOw0KCX0gZWxzZSBpZiAoYncgPT0gQ0hBTk5FTF9XSURUSF84MCkgew0KCQlid19hdHRlbnVhdGlvbiA9IDY7DQoJfSBlbHNlIHsNCgkJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywNCgkJICAgICAgICJbUEQgQm91bmRdIE9ubHkgc3VwcG9ydCBCVzIwLzQwLzgwICFcbiIpOw0KCQlyZXR1cm4gZmFsc2U7DQoJfQ0KDQoJYm91bmQgKz0gKGJ3X2F0dGVudWF0aW9uICsgc3ViYmFuZF9maWx0ZXJfYXR0ZW5pYXRpb24pOw0KCS8vIElmIEJvdW5kYXJ5IGRibSBpcyBvZGQsIHNldCBpdCB0byBldmVuIG51bWJlcg0KCWJvdW5kID0gYm91bmQgJSAyID8gYm91bmQgKyAxIDogYm91bmQ7DQoNCglpZiAoYm91bmQgPCA0MCkgew0KCQlCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLA0KCQkgICAgICAgIltQRCBCb3VuZF0gVGhyZXNob2xkIHRvbyBoaWdoLCBzZXQgdG8gaGlnaGVzdCBsZXZlbCFcbiIpOw0KCQlib3VuZCA9IDQwOw0KCQlycHQgPSBmYWxzZTsNCgl9DQoNCglpZiAoYm91bmQgPiAxMDIpIHsNCgkJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywNCgkJICAgICAgICJbUEQgQm91bmRdIFRocmVzaG9sZCB0b28gbG93LCBkaXNhYmxlIFBEIGxvd2VyIGJvdW5kIGZ1bmN0aW9uIVxuIik7DQoJCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDQ4NjAsIEJJVCgzMCksIDAsIHBoeV9pZHgpOw0KCQlyZXR1cm4gdHJ1ZTsNCgl9DQoNCglib3VuZF9pZHggPSAgKDEwMiAtIGJvdW5kKSA+PiAxOw0KDQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4NDg2MCwgMHg3YzAsIGJvdW5kX2lkeCwgcGh5X2lkeCk7DQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4NDg2MCwgQklUKDMwKSwgMSwgcGh5X2lkeCk7DQoNCglCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLCAiW1BEIEJvdW5kXSBTZXQgQm91bmRhcnkgU3VjY2VzcyFcbiIpOw0KDQoJI2lmZGVmIEhBTEJCX0RJR19URE1BX1NVUFBPUlQNCglpZiAoKGJiX2RpZy0+ZGlnX21vZGUgIT0gRElHX1RETUEpICYmIChiYl9kaWctPmRpZ19tb2RlICE9IERJR19URE1BX0FEVikpDQoJCXJldHVybiBycHQ7DQoNCglpZiAoYmJfZGlnX3UtPnN0YXRlX2lkZW50aWZpZXIgPT0gRElHX1RETUFfTE9XKQ0KCQliYl9kaWctPmRpZ19zdGF0ZV9sX2kucGRfbG93X3RoID0gYm91bmQ7DQoJZWxzZQ0KCQliYl9kaWctPmRpZ19zdGF0ZV9oX2kucGRfbG93X3RoID0gYm91bmQ7DQoJI2VuZGlmDQoNCglyZXR1cm4gcnB0Ow0KfQ0KDQpib29sIGhhbGJiX3NldF9wZF9sb3dlcl9ib3VuZF9jY2tfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBib3VuZCwNCgkJCQkgICAgICBlbnVtIGNoYW5uZWxfd2lkdGggYncsDQoJCQkJICAgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KQ0Kew0KCSNpZmRlZiBIQUxCQl9ESUdfVERNQV9TVVBQT1JUDQoJc3RydWN0IGJiX2RpZ19pbmZvICpiYl9kaWcgPSAmYmItPmJiX2RpZ19pOw0KCXN0cnVjdCBiYl9kaWdfb3BfdW5pdCAqYmJfZGlnX3UgPSBiYl9kaWctPnBfY3VyX2RpZ191bml0Ow0KCSNlbmRpZg0KCXU4IGJ3X2F0dGVudWF0aW9uID0gMDsNCgl1OCBzdWJiYW5kX2ZpbHRlcl9hdHRlbmlhdGlvbiA9IDU7DQoJczggYm91bmRfdG1wID0gMDsNCg0KCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsICI8PT09PT09ICVzID09PT09PT5cbiIsIF9fZnVuY19fKTsNCg0KCWlmIChiYi0+aGFsX2NvbS0+Y3YgPCBDQlYpIHsNCgkJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywgIltQRCBCb3VuZF0gQ0NLIHBkX2xvd2VyX2JvdW5kIENWIG5vdCBzdXBwb3J0IVxuIik7DQoJCXJldHVybiBmYWxzZTsNCgl9DQoJDQoJaWYgKGJvdW5kID09IDApIHsNCgkJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MjNiMCwgQklUKDIzKSwgMCwgcGh5X2lkeCk7DQoJCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsDQoJCQkiW1BEIEJvdW5kXSBTZXQgQm91bmRhcnkgdG8gZGVmYXVsdCFcbiIpOw0KCQlyZXR1cm4gdHJ1ZTsNCgl9DQoNCglpZiAoKGJ3ID09IENIQU5ORUxfV0lEVEhfMjApIHx8IChidyA9PSBDSEFOTkVMX1dJRFRIXzEwKSB8fCAoYncgPT0gQ0hBTk5FTF9XSURUSF81KSkgew0KCQlid19hdHRlbnVhdGlvbiA9IDA7DQoJfQ0KCWVsc2UgaWYgKGJ3ID09IENIQU5ORUxfV0lEVEhfNDApIHsNCgkJYndfYXR0ZW51YXRpb24gPSAzOw0KCX0NCgllbHNlIGlmIChidyA9PSBDSEFOTkVMX1dJRFRIXzgwKSB7DQoJCWJ3X2F0dGVudWF0aW9uID0gNjsNCgl9DQoJZWxzZSB7DQoJCUJCX0RCRyhiYiwgREJHX1BIWV9DT05GSUcsDQoJCQkiW1BEIEJvdW5kXSBPbmx5IHN1cHBvcnQgQlcyMC80MC84MCAhXG4iKTsNCgkJcmV0dXJuIHRydWU7DQoJfQ0KDQoJYm91bmQgKz0gKGJ3X2F0dGVudWF0aW9uICsgc3ViYmFuZF9maWx0ZXJfYXR0ZW5pYXRpb24pOw0KCWJvdW5kX3RtcCA9ICgtMSkgKiBNSU5fMihib3VuZCwgMTI4KTsNCg0KCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDIzYjAsIDB4ZmYwMDAwMDAsIGJvdW5kX3RtcCwgcGh5X2lkeCk7DQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MjNiNCwgMHhmZjAwMDAwMCwgMHg3ZiwgcGh5X2lkeCk7DQoJaGFsYmJfc2V0X3JlZ19jbW4oYmIsIDB4MjNiMCwgQklUKDIzKSwgMSwgcGh5X2lkeCk7DQoNCglCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLCAiW1BEIEJvdW5kXSBTZXQgQ0NLIEJvdW5kYXJ5IFN1Y2Nlc3MhXG4iKTsNCg0KCSNpZmRlZiBIQUxCQl9ESUdfVERNQV9TVVBQT1JUDQoJaWYgKChiYl9kaWctPmRpZ19tb2RlICE9IERJR19URE1BKSAmJiAoYmJfZGlnLT5kaWdfbW9kZSAhPSBESUdfVERNQV9BRFYpKQ0KCQlyZXR1cm4gdHJ1ZTsNCg0KCWlmIChiYl9kaWdfdS0+c3RhdGVfaWRlbnRpZmllciA9PSBESUdfVERNQV9MT1cpDQoJCWJiX2RpZy0+ZGlnX3N0YXRlX2xfaS5yc3NpX25vY2NhX2xvd190aD0gYm91bmRfdG1wOw0KCWVsc2UNCgkJYmJfZGlnLT5kaWdfc3RhdGVfaF9pLnJzc2lfbm9jY2FfbG93X3RoID0gYm91bmRfdG1wOw0KCSNlbmRpZg0KDQoJcmV0dXJuIHRydWU7DQp9DQoNCnU4IGhhbGJiX3F1ZXJyeV9wZF9sb3dlcl9ib3VuZF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgZ2V0X2VuX2luZm8sIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCkNCnsNCgl1OCB0bXA7DQoNCglCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLCAiPD09PT09PSAlcyA9PT09PT0+XG4iLCBfX2Z1bmNfXyk7DQoNCglpZiAoZ2V0X2VuX2luZm8pDQoJCXRtcCA9ICh1OCloYWxiYl9nZXRfcmVnX2NtbihiYiwgMHg0ODYwLCBCSVQoMzApLCBwaHlfaWR4KTsNCgllbHNlDQoJCXRtcCA9IGJiLT5iYl9jbW5fYmFja3VwX2kuY3VyX3BkX2xvd2VyX2JvdW5kOw0KDQoJcmV0dXJuIHRtcDsNCn0NCg0Kdm9pZCBoYWxiYl9wb3BfZW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpDQp7DQoJQkJfREJHKGJiLCBEQkdfUEhZX0NPTkZJRywgIjw9PT09PT0gJXMgPT09PT09PlxuIiwgX19mdW5jX18pOw0KDQoJaWYgKGVuKSB7DQoJCWhhbGJiX3NldF9yZWdfY21uKGJiLCAweDQ3RDQsIEJJVCg4KSwgMSwgcGh5X2lkeCk7DQoNCgl9IGVsc2Ugew0KCQloYWxiYl9zZXRfcmVnX2NtbihiYiwgMHg0N0Q0LCBCSVQoOCksIDAsIHBoeV9pZHgpOw0KCX0NCn0NCg0KYm9vbCBoYWxiYl9xdWVycnlfcG9wX2VuXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KQ0Kew0KCWJvb2wgZW47DQoNCglCQl9EQkcoYmIsIERCR19QSFlfQ09ORklHLCAiPD09PT09PSAlcyA9PT09PT0+XG4iLCBfX2Z1bmNfXyk7DQoNCgllbiA9IChib29sKWhhbGJiX2dldF9yZWdfY21uKGJiLCAweDQ3RDQsIEJJVCg4KSwgcGh5X2lkeCk7DQoNCglyZXR1cm4gZW47DQp9DQoNCnZvaWQgaGFsYmJfZHluX211X2J5cGFzc192aHRfc2lnYl84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIpDQp7DQoJc3RydWN0IGJiX2Ntbl9ycHRfaW5mbwkqY21uX3JwdCA9ICZiYi0+YmJfY21uX3JwdF9pOw0KCXN0cnVjdCBiYl9wa3RfY250X211X2luZm8gKnBrdF9jbnQgPSAmY21uX3JwdC0+YmJfcGt0X2NudF9tdV9pOw0KCXU4IG9mZnNldCA9IDA7DQoJdTMyIHZodF9tdV9wa3RfdGggPSAxMDsNCgl1MzIgdmh0X211X3BrdCA9IDA7DQoNCglmb3IgKG9mZnNldCA9IDA7IG9mZnNldCA8IFZIVF9SQVRFX05VTTsgb2Zmc2V0KyspIHsNCgkJdmh0X211X3BrdCArPSBwa3RfY250LT5wa3RfY250X3ZodFtvZmZzZXRdOw0KCX0NCglpZiAodmh0X211X3BrdCA+IHZodF9tdV9wa3RfdGgpIHsNCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0NDE0LCBCSVQoNSksIDEpOyAvLyBsb29wIGZpbHRlciBiYW5kd2lkdGggc2VsZWN0aW9uIHNsaWNlciBmb3IgMXN0IHN0ZXAgdG8gMm5kIHN0ZXANCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0NDAwLCAweDA3MDAwMDAwLCAweDMpOyAvLyBjaGFubmVsIHRyYWNraW5nIGNvZWZmaWNpZW50cyBzZWxlY3Rpb24gc2xpY2VyIGZvciAxc3Qgc3RlcCB0byAybmQgc3RlcA0KCQloYWxiYl9zZXRfcmVnKGJiLCAweDQ0MDQsIDB4MDAwZjgwMDAsIDB4MWYpOyAvLyBkYXRhIHRyYWNraW5nIGxvb3AgZmlsdGVyIGJhbmR3aWR0aCBzZWxlY3Rpb24gZm9yIDJuZCBzdGVwDQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NDQwNCwgMHgwMDAwMDAxZiwgMHg0KTsgLy8gY2hhbm5lbCB0cmFja2luZyBjb2VmZmljaWVudHMgc2VsZWN0aW9uIHNsaWNlciBmb3IgMm5kIHN0ZXAgdG8gM3JkIHN0ZXANCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0M2Y4LCAweDAwZmMwMDAwLCAweDApOyAvLyBjaGFubmVsIHRyYWNraW5nIGNvZWZmaWNpZW50cyBmb3IgMm5kIHN0ZXANCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0NDBjLCAweDAwMGY4MDAwLCAweDFmKTsgLy8gcGlsb3QgdHJhY2tpbmcgbG9vcCBmaWx0ZXIgYmFuZHdpZHRoIHNlbGVjdGlvbiBmb3IgMm5kIHN0ZXANCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0M2Y4LCBCSVQoMzApLCAwKTsgLy8gZW5hYmxlIG5vaXNlIHZhcmlhbmNlIHRyYWNraW5nDQoJfSBlbHNlIHsNCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0NDE0LCBCSVQoNSksIDApOyAvLyBsb29wIGZpbHRlciBiYW5kd2lkdGggc2VsZWN0aW9uIHNsaWNlciBmb3IgMXN0IHN0ZXAgdG8gMm5kIHN0ZXANCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0NDAwLCAweDA3MDAwMDAwLCAweDQpOyAvLyBjaGFubmVsIHRyYWNraW5nIGNvZWZmaWNpZW50cyBzZWxlY3Rpb24gc2xpY2VyIGZvciAxc3Qgc3RlcCB0byAybmQgc3RlcA0KCQloYWxiYl9zZXRfcmVnKGJiLCAweDQ0MDQsIDB4MDAwZjgwMDAsIDB4MSk7IC8vIGRhdGEgdHJhY2tpbmcgbG9vcCBmaWx0ZXIgYmFuZHdpZHRoIHNlbGVjdGlvbiBmb3IgMm5kIHN0ZXANCgkJaGFsYmJfc2V0X3JlZyhiYiwgMHg0NDA0LCAweDAwMDAwMDFmLCAweDgpOyAvLyBjaGFubmVsIHRyYWNraW5nIGNvZWZmaWNpZW50cyBzZWxlY3Rpb24gc2xpY2VyIGZvciAybmQgc3RlcCB0byAzcmQgc3RlcA0KCQloYWxiYl9zZXRfcmVnKGJiLCAweDQzZjgsIDB4MDBmYzAwMDAsIDB4NCk7IC8vIGNoYW5uZWwgdHJhY2tpbmcgY29lZmZpY2llbnRzIGZvciAybmQgc3RlcA0KCQloYWxiYl9zZXRfcmVnKGJiLCAweDQ0MGMsIDB4MDAwZjgwMDAsIDB4MSk7IC8vIHBpbG90IHRyYWNraW5nIGxvb3AgZmlsdGVyIGJhbmR3aWR0aCBzZWxlY3Rpb24gZm9yIDJuZCBzdGVwDQoJCWhhbGJiX3NldF9yZWcoYmIsIDB4NDNmYywgQklUKDMwKSwgMSk7IC8vIGVuYWJsZSBub2lzZSB2YXJpYW5jZSB0cmFja2luZw0KCX0NCn0NCg0KDQojZW5kaWYNCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#include "../halbb_precomp.h"
+
+#ifdef BB_8852B_SUPPORT
+
+bool halbb_chk_pkg_valid_8852b(struct bb_info *bb, u8 bb_ver, u8 rf_ver)
+{
+	bool valid = true;
+
+#if 0
+	if (bb_ver >= X && rf_ver >= Y)
+		valid = true;
+	else if (bb_ver < X && rf_ver < Y)
+		valid = true;
+	else
+		valid = false;
+#endif
+
+	if (!valid) {
+		/*halbb_set_reg(bb, 0x1c3c, (BIT(0) | BIT(1)), 0x0);*/
+		BB_WARNING("[%s] Pkg_ver{bb, rf}={%d, %d} disable all BB block\n",
+			 __func__, bb_ver, rf_ver);
+	}
+
+	return valid;
+}
+
+bool halbb_chk_tx_idle_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx)
+{
+	u8 tx_state = 0;
+	bool idle = false;
+	u32 dbg_port = 0x30002;
+
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if (phy_idx == HW_PHY_1)
+		return false;
+
+	if (halbb_bb_dbg_port_racing(bb, DBGPORT_PRI_3)) {
+		halbb_dbg_port_sel(bb, (u16)(dbg_port & 0xffff),
+				   (u8)((dbg_port & 0xff0000) >> 16), 0x0, 0x1);
+		BB_DBG(bb, DBG_PHY_CONFIG,
+		       "*Set dbg_port=(0x%x)\n", dbg_port);
+	} else {
+		dbg_port = halbb_get_bb_dbg_port_idx(bb);
+		BB_DBG(bb, DBG_PHY_CONFIG,
+		       "[Set dbg_port fail!] Curr-DbgPort=0x%x\n", dbg_port);
+
+		return false;
+	}
+
+	/* Release DBG port */
+	halbb_release_bb_dbg_port(bb);
+
+	tx_state = (u8)(halbb_get_bb_dbg_port_val(bb) & 0x3f);
+
+	if (tx_state == 0)
+		idle = true;
+	else
+		idle = false;
+
+	return idle;
+}
+
+void halbb_stop_pmac_tx_8852b(struct bb_info *bb,
+			      struct halbb_pmac_info *tx_info,
+			      enum phl_phy_idx phy_idx)
+{
+	if (tx_info->is_cck) { // CCK
+		if (tx_info->mode == CONT_TX) {
+			halbb_set_reg(bb, 0x2300, BIT(26), 1);
+			halbb_set_reg(bb, 0x2338, BIT(17), 0);
+			halbb_set_reg(bb, 0x2300, BIT(28), 0);
+			halbb_set_reg(bb, 0x2300, BIT(26), 0);
+		} else if (tx_info->mode == PKTS_TX) {
+			halbb_set_reg_cmn(bb, 0x9c4, BIT(4), 0, phy_idx);
+		}
+	} else { // OFDM
+		if (tx_info->mode == CONT_TX)
+			halbb_set_reg_cmn(bb, 0x9c4, BIT(0), 0, phy_idx);
+		else if (tx_info->mode == PKTS_TX)
+			halbb_set_reg_cmn(bb, 0x9c4, BIT(4), 0, phy_idx);
+	}
+}
+
+
+void halbb_start_pmac_tx_8852b(struct bb_info *bb,
+			       struct halbb_pmac_info *tx_info,
+			       enum halbb_pmac_mode mode, u32 pkt_cnt,u16 period,
+			       enum phl_phy_idx phy_idx)
+{
+	if (mode == CONT_TX) {
+		if (tx_info->is_cck) {
+			halbb_set_reg(bb, 0x2338, BIT(17), 1);
+			halbb_set_reg(bb, 0x2300, BIT(28), 0);
+		} else {
+			halbb_set_reg_cmn(bb, 0x9c4, BIT(0), 1, phy_idx);
+		}
+	} else if (mode == PKTS_TX) {
+		/*Tx_N_PACKET_EN */
+		halbb_set_reg_cmn(bb, 0x9c4, BIT(4), 1, phy_idx);
+		/*Tx_N_PERIOD */
+		halbb_set_reg_cmn(bb, 0x9c4, 0xffffff00, period, phy_idx);
+		/*Tx_N_PACKET */
+		halbb_set_reg_cmn(bb, 0x9c8, 0xffffffff, pkt_cnt, phy_idx);
+	} else if (mode == CCK_CARRIER_SIPPRESSION_TX) {
+		if (tx_info->is_cck) {
+			/*Carrier Suppress Tx*/
+			halbb_set_reg(bb, 0x2338, BIT(18), 1);
+			/*Disable scrambler at payload part*/
+			halbb_set_reg(bb, 0x2304, BIT(26), 1);
+		} else {
+			return;
+		}
+		/*Tx_N_PACKET_EN */
+		halbb_set_reg_cmn(bb, 0x9c4, BIT(4), 1, phy_idx);
+		/*Tx_N_PERIOD */
+		halbb_set_reg_cmn(bb, 0x9c4, 0xffffff00, period, phy_idx);
+		/*Tx_N_PACKET */
+		halbb_set_reg_cmn(bb, 0x9c8, 0xffffffff, pkt_cnt, phy_idx);
+	}
+	/*Tx_EN */
+	halbb_set_reg_cmn(bb, 0x9c0, BIT(0), 1, phy_idx);
+	halbb_set_reg_cmn(bb, 0x9c0, BIT(0), 0, phy_idx);
+}
+
+
+void halbb_set_pmac_tx_8852b(struct bb_info *bb, struct halbb_pmac_info *tx_info,
+			     enum phl_phy_idx phy_idx)
+{
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if (!tx_info->en_pmac_tx) {
+		halbb_stop_pmac_tx_8852b(bb, tx_info, phy_idx);
+		/* PD hit enable */
+		halbb_set_reg_cmn(bb, 0xc3c, BIT(9), 0, phy_idx);
+		halbb_set_reg(bb, 0x2344, BIT(31), 0);
+		return;
+	}
+	/*Turn on PMAC */
+	/* Tx */
+	halbb_set_reg_cmn(bb, 0x0980, BIT(0), 1, phy_idx);
+	/* Rx */
+	halbb_set_reg_cmn(bb, 0x0980, BIT(16), 1, phy_idx);
+	halbb_set_reg_cmn(bb, 0x0988, 0x3f, 0x3f, phy_idx);
+
+	/* PD hit enable */
+	halbb_set_reg_cmn(bb, 0xc3c, BIT(9), 1, phy_idx);
+	halbb_set_reg(bb, 0x2344, BIT(31), 1);
+
+	/*Protest SW-SI */
+	halbb_set_reg(bb, 0x1200, 0x70000000, 0x7);
+	halbb_set_reg(bb, 0x3200, 0x70000000, 0x7);
+	halbb_delay_us(bb, 1);
+
+	/*BB reset*/
+	halbb_set_reg(bb, 0x704, BIT(1), 0x0);
+	halbb_set_reg(bb, 0x1200, 0x70000000, 0x0);
+	halbb_set_reg(bb, 0x3200, 0x70000000, 0x0);
+	halbb_set_reg(bb, 0x704, BIT(1), 0x1);
+
+	//halbb_bb_reset_all_8852b(bb, HW_PHY_0);
+
+	halbb_start_pmac_tx_8852b(bb, tx_info, tx_info->mode, tx_info->tx_cnt,
+		       tx_info->period, phy_idx);
+}
+
+void halbb_set_tmac_tx_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx)
+{
+	/* To do: 0x0d80[16] [25] / 0x0d88[5:0] Should be set to default value in parameter package*/
+	/* Turn on TMAC */
+	halbb_set_reg_cmn(bb, 0x0980, BIT(0), 0, phy_idx);
+	halbb_set_reg_cmn(bb, 0x0980, BIT(16), 0, phy_idx);
+	halbb_set_reg_cmn(bb, 0x0988, 0xfff, 0, phy_idx);
+	halbb_set_reg_cmn(bb, 0x0994, 0xf0, 0, phy_idx);
+	
+	// PDP bypass from TMAC
+	halbb_set_reg_cmn(bb, 0x09a4, BIT(10), 0, phy_idx);
+	// TMAC Tx path
+	halbb_set_reg_cmn(bb, 0x09a4, 0x1c, 0, phy_idx);
+	// TMAC Tx power
+	halbb_set_reg_cmn(bb, 0x09a4, BIT(16), 0, phy_idx);
+}
+
+void halbb_ic_hw_setting_init_8852b(struct bb_info *bb)
+{
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if(phl_is_mp_mode(bb->phl_com)) {
+		// r_en_sound_wo_ndp
+		halbb_set_reg(bb, 0xd7c, BIT(1), 1);
+		halbb_set_reg(bb, 0x2d7c, BIT(1), 1);
+	} else {
+		// r_en_sound_wo_ndp
+		halbb_set_reg(bb, 0xd7c, BIT(1), 0);
+		halbb_set_reg(bb, 0x2d7c, BIT(1), 0);
+	}
+
+	if (bb->hal_com->cv != CAV) {
+		//set minimum UL txpwr requirement to -10dBm
+		halbb_write_mask_pwr_reg_cmn(bb, HW_PHY_0, 0xd240, 0x3fe00, 0x1d8);
+		halbb_write_mask_pwr_reg_cmn(bb, HW_PHY_1, 0xd240, 0x3fe00, 0x1d8);
+		//set UL txpwr compensation to 0dB
+		halbb_write_mask_pwr_reg_cmn(bb, HW_PHY_0, 0xd290, 0x1f, 0);
+		halbb_write_mask_pwr_reg_cmn(bb, HW_PHY_1, 0xd290, 0x1f, 0);
+	}
+}
+
+void halbb_ic_hw_setting_8852b(struct bb_info *bb)
+{
+	bool btg_en;
+	struct bb_env_mntr_info *env = &bb->bb_env_mntr_i;
+	struct bb_link_info *link = &bb->bb_link_i;	
+	struct rtw_phl_stainfo_t *sta = NULL;
+	struct rtw_rssi_info *sta_rssi = NULL;
+#ifdef HALBB_STATISTICS_SUPPORT
+	u32 cnt_diff = 0;
+	struct bb_stat_info *stat = &bb->bb_stat_i;
+	struct bb_cca_info *cca = &stat->bb_cca_i;
+	struct bb_fa_info *fa = &stat->bb_fa_i;
+#endif
+	u16 rssi_a = 0;
+	u16 rssi_b = 0;
+	u16 rssi_path_diff = 0;
+	u32 id = bb->phl_com->id.id & 0xFFFF;
+	
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if (!link->is_linked)
+		return;
+	
+	if (!link->is_one_entry_only)
+		return;
+
+	sta = bb->phl_sta_info[link->one_entry_macid];
+	sta_rssi = &sta->hal_sta->rssi_stat;
+	rssi_a = sta_rssi->rssi_ma_path[0];
+	rssi_b = sta_rssi->rssi_ma_path[1];
+	rssi_path_diff = DIFF_2(rssi_a, rssi_b) >> 5;
+
+	btg_en = (bb->hal_com->band[0].cur_chandef.band == BAND_ON_24G) &&
+		((bb->rx_path == RF_PATH_B) || (bb->rx_path == RF_PATH_AB)) ? true : false;
+	
+	if (btg_en && bb->bb_link_i.is_linked && (bb->bb_ch_i.rssi_min < (75 << 1))) {// if rssi < -35 dbm
+		halbb_set_reg(bb, 0x4aa4, BIT(18), 0x0);
+		BB_DBG(bb, DBG_PHY_CONFIG, "[BT] BTG enable, Is linked\n");
+		BB_DBG(bb, DBG_PHY_CONFIG, "[BT][RSSI] rssi_min=0x%x\n", bb->bb_ch_i.rssi_min >> 1);
+	} else {
+		halbb_set_reg(bb, 0x4aa4, BIT(18), 0x1);
+		BB_DBG(bb, DBG_PHY_CONFIG, "[BT] btg_en=%d, is_linked=%d\n", btg_en, bb->bb_link_i.is_linked);
+		BB_DBG(bb, DBG_PHY_CONFIG, "[BT][RSSI] rssi_min=0x%x\n", bb->bb_ch_i.rssi_min >> 1);
+	}
+
+	// for wrc
+	if ((bb->hal_com->band[0].cur_chandef.band == BAND_ON_5G) && (id == 0x112))
+		halbb_set_reg(bb, 0x4408, BIT(25), 0x1);
+	else
+		halbb_set_reg(bb, 0x4408, BIT(25), 0x0);
+
+	if (rssi_path_diff > 15) {
+		halbb_set_reg(bb, 0x4964, BIT(31), 0);
+		BB_DBG(bb, DBG_PHY_CONFIG,
+			"rssi(a,b)=(%d,%d),rssi_diff=(%d),ant_wgt_normalize_mode_OFF\n",
+			rssi_a, rssi_b, rssi_path_diff);
+	} else {
+		halbb_set_reg(bb, 0x4964, BIT(31), 1);
+		BB_DBG(bb, DBG_PHY_CONFIG,
+			"rssi(a,b)=(%d,%d),rssi_diff=(%d),ant_wgt_normalize_mode_ON\n",
+			rssi_a, rssi_b, rssi_path_diff);
+	}
+#ifdef HALBB_STATISTICS_SUPPORT
+	cnt_diff = cca->cnt_ofdm_cca - fa->cnt_ofdm_fail;
+#endif
+	// dynamic setting for anti-interference 
+/*	if (env->nhm_ratio > 20) {
+		halbb_set_reg(bb, 0x46F8, 0xffffffff, 0x13c6);
+		halbb_set_reg(bb, 0x4440, BIT(31), 0x1);
+	}
+*/
+}
+
+bool halbb_set_pd_lower_bound_8852b(struct bb_info *bb, u8 bound,
+				      enum channel_width bw,
+				      enum phl_phy_idx phy_idx)
+{
+	/* 
+	Range of bound value: 
+	BW20: 95~33
+	BW40: 92~30
+	BW80: 89~27
+	*/
+	#ifdef HALBB_DIG_TDMA_SUPPORT
+	struct bb_dig_info *bb_dig = &bb->bb_dig_i;
+	struct bb_dig_op_unit *bb_dig_u = bb_dig->p_cur_dig_unit;
+	#endif
+	u8 bw_attenuation = 0;
+	u8 subband_filter_atteniation = 7;
+	u8 bound_idx = 0;
+	bool rpt = true;
+
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if (bound == 0) {
+		halbb_set_reg_cmn(bb, 0x4860, BIT(30), 0, phy_idx);
+		BB_DBG(bb, DBG_PHY_CONFIG,
+		       "[PD Bound] Set Boundary to default!\n");
+		return true;
+	}
+
+	bb->bb_cmn_backup_i.cur_pd_lower_bound = bound;
+
+	if ((bw == CHANNEL_WIDTH_20) || (bw == CHANNEL_WIDTH_10) || (bw == CHANNEL_WIDTH_5)) {
+		bw_attenuation = 0;
+	} else if (bw == CHANNEL_WIDTH_40) {
+		bw_attenuation = 3;
+	} else if (bw == CHANNEL_WIDTH_80) {
+		bw_attenuation = 6;
+	} else {
+		BB_DBG(bb, DBG_PHY_CONFIG,
+		       "[PD Bound] Only support BW20/40/80 !\n");
+		return false;
+	}
+
+	bound += (bw_attenuation + subband_filter_atteniation);
+	// If Boundary dbm is odd, set it to even number
+	bound = bound % 2 ? bound + 1 : bound;
+
+	if (bound < 40) {
+		BB_DBG(bb, DBG_PHY_CONFIG,
+		       "[PD Bound] Threshold too high, set to highest level!\n");
+		bound = 40;
+		rpt = false;
+	}
+
+	if (bound > 102) {
+		BB_DBG(bb, DBG_PHY_CONFIG,
+		       "[PD Bound] Threshold too low, disable PD lower bound function!\n");
+		halbb_set_reg_cmn(bb, 0x4860, BIT(30), 0, phy_idx);
+		return true;
+	}
+
+	bound_idx =  (102 - bound) >> 1;
+
+	halbb_set_reg_cmn(bb, 0x4860, 0x7c0, bound_idx, phy_idx);
+	halbb_set_reg_cmn(bb, 0x4860, BIT(30), 1, phy_idx);
+
+	BB_DBG(bb, DBG_PHY_CONFIG, "[PD Bound] Set Boundary Success!\n");
+
+	#ifdef HALBB_DIG_TDMA_SUPPORT
+	if ((bb_dig->dig_mode != DIG_TDMA) && (bb_dig->dig_mode != DIG_TDMA_ADV))
+		return rpt;
+
+	if (bb_dig_u->state_identifier == DIG_TDMA_LOW)
+		bb_dig->dig_state_l_i.pd_low_th = bound;
+	else
+		bb_dig->dig_state_h_i.pd_low_th = bound;
+	#endif
+
+	return rpt;
+}
+
+bool halbb_set_pd_lower_bound_cck_8852b(struct bb_info *bb, u8 bound,
+				      enum channel_width bw,
+				      enum phl_phy_idx phy_idx)
+{
+	#ifdef HALBB_DIG_TDMA_SUPPORT
+	struct bb_dig_info *bb_dig = &bb->bb_dig_i;
+	struct bb_dig_op_unit *bb_dig_u = bb_dig->p_cur_dig_unit;
+	#endif
+	u8 bw_attenuation = 0;
+	u8 subband_filter_atteniation = 5;
+	s8 bound_tmp = 0;
+
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if (bb->hal_com->cv < CBV) {
+		BB_DBG(bb, DBG_PHY_CONFIG, "[PD Bound] CCK pd_lower_bound CV not support!\n");
+		return false;
+	}
+	
+	if (bound == 0) {
+		halbb_set_reg_cmn(bb, 0x23b0, BIT(23), 0, phy_idx);
+		BB_DBG(bb, DBG_PHY_CONFIG,
+			"[PD Bound] Set Boundary to default!\n");
+		return true;
+	}
+
+	if ((bw == CHANNEL_WIDTH_20) || (bw == CHANNEL_WIDTH_10) || (bw == CHANNEL_WIDTH_5)) {
+		bw_attenuation = 0;
+	}
+	else if (bw == CHANNEL_WIDTH_40) {
+		bw_attenuation = 3;
+	}
+	else if (bw == CHANNEL_WIDTH_80) {
+		bw_attenuation = 6;
+	}
+	else {
+		BB_DBG(bb, DBG_PHY_CONFIG,
+			"[PD Bound] Only support BW20/40/80 !\n");
+		return true;
+	}
+
+	bound += (bw_attenuation + subband_filter_atteniation);
+	bound_tmp = (-1) * MIN_2(bound, 128);
+
+	halbb_set_reg_cmn(bb, 0x23b0, 0xff000000, bound_tmp, phy_idx);
+	halbb_set_reg_cmn(bb, 0x23b4, 0xff000000, 0x7f, phy_idx);
+	halbb_set_reg_cmn(bb, 0x23b0, BIT(23), 1, phy_idx);
+
+	BB_DBG(bb, DBG_PHY_CONFIG, "[PD Bound] Set CCK Boundary Success!\n");
+
+	#ifdef HALBB_DIG_TDMA_SUPPORT
+	if ((bb_dig->dig_mode != DIG_TDMA) && (bb_dig->dig_mode != DIG_TDMA_ADV))
+		return true;
+
+	if (bb_dig_u->state_identifier == DIG_TDMA_LOW)
+		bb_dig->dig_state_l_i.rssi_nocca_low_th= bound_tmp;
+	else
+		bb_dig->dig_state_h_i.rssi_nocca_low_th = bound_tmp;
+	#endif
+
+	return true;
+}
+
+u8 halbb_querry_pd_lower_bound_8852b(struct bb_info *bb, bool get_en_info, enum phl_phy_idx phy_idx)
+{
+	u8 tmp;
+
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if (get_en_info)
+		tmp = (u8)halbb_get_reg_cmn(bb, 0x4860, BIT(30), phy_idx);
+	else
+		tmp = bb->bb_cmn_backup_i.cur_pd_lower_bound;
+
+	return tmp;
+}
+
+void halbb_pop_en_8852b(struct bb_info *bb, bool en, enum phl_phy_idx phy_idx)
+{
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	if (en) {
+		halbb_set_reg_cmn(bb, 0x47D4, BIT(8), 1, phy_idx);
+
+	} else {
+		halbb_set_reg_cmn(bb, 0x47D4, BIT(8), 0, phy_idx);
+	}
+}
+
+bool halbb_querry_pop_en_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx)
+{
+	bool en;
+
+	BB_DBG(bb, DBG_PHY_CONFIG, "<====== %s ======>\n", __func__);
+
+	en = (bool)halbb_get_reg_cmn(bb, 0x47D4, BIT(8), phy_idx);
+
+	return en;
+}
+
+void halbb_dyn_mu_bypass_vht_sigb_8852b(struct bb_info *bb)
+{
+	struct bb_cmn_rpt_info	*cmn_rpt = &bb->bb_cmn_rpt_i;
+	struct bb_pkt_cnt_mu_info *pkt_cnt = &cmn_rpt->bb_pkt_cnt_mu_i;
+	u8 offset = 0;
+	u32 vht_mu_pkt_th = 10;
+	u32 vht_mu_pkt = 0;
+
+	for (offset = 0; offset < VHT_RATE_NUM; offset++) {
+		vht_mu_pkt += pkt_cnt->pkt_cnt_vht[offset];
+	}
+	if (vht_mu_pkt > vht_mu_pkt_th) {
+		halbb_set_reg(bb, 0x4414, BIT(5), 1); // loop filter bandwidth selection slicer for 1st step to 2nd step
+		halbb_set_reg(bb, 0x4400, 0x07000000, 0x3); // channel tracking coefficients selection slicer for 1st step to 2nd step
+		halbb_set_reg(bb, 0x4404, 0x000f8000, 0x1f); // data tracking loop filter bandwidth selection for 2nd step
+		halbb_set_reg(bb, 0x4404, 0x0000001f, 0x4); // channel tracking coefficients selection slicer for 2nd step to 3rd step
+		halbb_set_reg(bb, 0x43f8, 0x00fc0000, 0x0); // channel tracking coefficients for 2nd step
+		halbb_set_reg(bb, 0x440c, 0x000f8000, 0x1f); // pilot tracking loop filter bandwidth selection for 2nd step
+		halbb_set_reg(bb, 0x43f8, BIT(30), 0); // enable noise variance tracking
+	} else {
+		halbb_set_reg(bb, 0x4414, BIT(5), 0); // loop filter bandwidth selection slicer for 1st step to 2nd step
+		halbb_set_reg(bb, 0x4400, 0x07000000, 0x4); // channel tracking coefficients selection slicer for 1st step to 2nd step
+		halbb_set_reg(bb, 0x4404, 0x000f8000, 0x1); // data tracking loop filter bandwidth selection for 2nd step
+		halbb_set_reg(bb, 0x4404, 0x0000001f, 0x8); // channel tracking coefficients selection slicer for 2nd step to 3rd step
+		halbb_set_reg(bb, 0x43f8, 0x00fc0000, 0x4); // channel tracking coefficients for 2nd step
+		halbb_set_reg(bb, 0x440c, 0x000f8000, 0x1); // pilot tracking loop filter bandwidth selection for 2nd step
+		halbb_set_reg(bb, 0x43fc, BIT(30), 1); // enable noise variance tracking
+	}
+}
+
+
+#endif

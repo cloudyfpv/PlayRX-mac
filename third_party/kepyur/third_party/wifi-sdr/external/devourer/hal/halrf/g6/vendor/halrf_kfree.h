@@ -1,1 +1,50 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfS0ZSRUVfSF8NCiNkZWZpbmUgX0hBTFJGX0tGUkVFX0hfDQoNCiNpZiAwDQojZGVmaW5lIFJYX0dBSU5fS19QQVRIX01BWCAyDQojZGVmaW5lIFJYX0dBSU5fS19PRkZTRVRfTUFYIDUNCiNkZWZpbmUgUlhfR0FJTl9LX0hJREVfT0ZGU0VUX01BWCA0DQojZW5kaWYNCg0KZW51bSBCSVRNQVNLIHsNCglMT1dfTUFTSyA9IDAsDQoJSElHSF9NQVNLID0gMQ0KfTsNCg0Kc3RydWN0IGhhbHJmX2tmcmVlX2luZm97DQoJdTggZWZ1c2VfY29udGVudFsxMDBdOw0KCXM4IHRoZXJtYWxfdHJpbVtNQVhfUkZfUEFUSF07DQoJYm9vbCB0aGVybWFsX3RyaW1fcHJvdGVjdFtNQVhfUkZfUEFUSF07DQoNCiNpZiAwDQoJYm9vbCBlZnVzZV9jaGVuazsNCglib29sIGhpZGVfZWZ1c2VfY2hlbms7DQoJczggcnhfZ2Fpbl9vZmZzZXRbUlhfR0FJTl9LX1BBVEhfTUFYXVtSWF9HQUlOX0tfT0ZGU0VUX01BWF07DQoJczggcnhfZ2Fpbl9jc1tSWF9HQUlOX0tfUEFUSF9NQVhdW1JYX0dBSU5fS19ISURFX09GRlNFVF9NQVhdOw0KCXM4IHJ4X2dhaW5fY2dbUlhfR0FJTl9LX1BBVEhfTUFYXVtSWF9HQUlOX0tfSElERV9PRkZTRVRfTUFYXTsNCg0KCXM4IHJ4X2xuYV9lcnJfMmdbUlhfR0FJTl9LX1BBVEhfTUFYXVs3XTsNCglzOCByeF9sbmFfZXJyXzVnW1JYX0dBSU5fS19QQVRIX01BWF1bN107DQoNCglzOCByeF9mcm9udGVuZF9sb3NzW1JYX0dBSU5fS19QQVRIX01BWF07DQoJczggcnhfcnBsX2JpYXNfY29tcFtSWF9HQUlOX0tfUEFUSF9NQVhdOw0KCXM4IHJ4X3Jzc2lfYmlhc19jb21wW1JYX0dBSU5fS19QQVRIX01BWF07DQojZW5kaWYNCn07DQoNCiNlbmRpZgkvKl9IQUxSRl9TRVRfUFdSX1RBQkxFX0hfKi8NCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_KFREE_H_
+#define _HALRF_KFREE_H_
+
+#if 0
+#define RX_GAIN_K_PATH_MAX 2
+#define RX_GAIN_K_OFFSET_MAX 5
+#define RX_GAIN_K_HIDE_OFFSET_MAX 4
+#endif
+
+enum BITMASK {
+	LOW_MASK = 0,
+	HIGH_MASK = 1
+};
+
+struct halrf_kfree_info{
+	u8 efuse_content[100];
+	s8 thermal_trim[MAX_RF_PATH];
+	bool thermal_trim_protect[MAX_RF_PATH];
+
+#if 0
+	bool efuse_chenk;
+	bool hide_efuse_chenk;
+	s8 rx_gain_offset[RX_GAIN_K_PATH_MAX][RX_GAIN_K_OFFSET_MAX];
+	s8 rx_gain_cs[RX_GAIN_K_PATH_MAX][RX_GAIN_K_HIDE_OFFSET_MAX];
+	s8 rx_gain_cg[RX_GAIN_K_PATH_MAX][RX_GAIN_K_HIDE_OFFSET_MAX];
+
+	s8 rx_lna_err_2g[RX_GAIN_K_PATH_MAX][7];
+	s8 rx_lna_err_5g[RX_GAIN_K_PATH_MAX][7];
+
+	s8 rx_frontend_loss[RX_GAIN_K_PATH_MAX];
+	s8 rx_rpl_bias_comp[RX_GAIN_K_PATH_MAX];
+	s8 rx_rssi_bias_comp[RX_GAIN_K_PATH_MAX];
+#endif
+};
+
+#endif	/*_HALRF_SET_PWR_TABLE_H_*/

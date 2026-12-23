@@ -1,1 +1,46 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAxNyAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfRFlOXzFSX0NDQV9IX18NCiNkZWZpbmUgX19IQUxCQl9EWU5fMVJfQ0NBX0hfXw0KI2lmZGVmIEhBTEJCX0RZTl8xUl9DQ0FfU1VQUE9SVA0KDQpzdHJ1Y3QgYmJfZHluXzFyX2NjYV9pbmZvIHsNCglib29sCQkJZHluXzFyX2NjYV9lbjsNCgllbnVtIHJmX3BhdGgJCWR5bl8xcl9jY2FfY2ZnOw0KCXUxNgkJCWR5bl8xcl9jY2FfcnNzaV9kaWZmX3RoOyAvKlJTU0kgIHUoMTYsNSkqLw0KCXUxNgkJCWR5bl8xcl9jY2FfcnNzaV9taW5fdGg7IC8qUlNTSSAgdSgxNiw1KSovDQp9Ow0KDQoNCnZvaWQgaGFsYmJfZHluXzFyX2NjYV9yc3Qoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfZHluXzFyX2NjYV9kYmcoc3RydWN0IGJiX2luZm8gKmJiLCBjaGFyIGlucHV0W11bMTZdLCANCgkJCSAgdTMyICpfdXNlZCwgY2hhciAqb3V0cHV0LCB1MzIgKl9vdXRfbGVuKTsNCnZvaWQgaGFsYmJfZHluXzFyX2NjYShzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0Kdm9pZCBoYWxiYl9keW5fMXJfY2NhX2luaXQoc3RydWN0IGJiX2luZm8gKmJiKTsNCg0KDQoNCiNlbmRpZg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2017  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_DYN_1R_CCA_H__
+#define __HALBB_DYN_1R_CCA_H__
+#ifdef HALBB_DYN_1R_CCA_SUPPORT
+
+struct bb_dyn_1r_cca_info {
+	bool			dyn_1r_cca_en;
+	enum rf_path		dyn_1r_cca_cfg;
+	u16			dyn_1r_cca_rssi_diff_th; /*RSSI  u(16,5)*/
+	u16			dyn_1r_cca_rssi_min_th; /*RSSI  u(16,5)*/
+};
+
+
+void halbb_dyn_1r_cca_rst(struct bb_info *bb);
+void halbb_dyn_1r_cca_dbg(struct bb_info *bb, char input[][16], 
+			  u32 *_used, char *output, u32 *_out_len);
+void halbb_dyn_1r_cca(struct bb_info *bb);
+void halbb_dyn_1r_cca_init(struct bb_info *bb);
+
+
+
+#endif
+#endif

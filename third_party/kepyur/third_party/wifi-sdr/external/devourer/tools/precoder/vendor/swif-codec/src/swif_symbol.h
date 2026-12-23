@@ -1,1 +1,126 @@
-LyoqDQogKiBAZGVmZ3JvdXAgICAgU1dpRi1Db2RlYw0KICogQGluZ3JvdXAgICAgIHN3aWYtY29kZWMtbGluZWFyDQogKiBAYnJpZWYgICAgICAgYW4gb3Blbi1zb3VyY2Ugc2xpZGluZyB3aW5kb3cgRkVDIGNvZGVjIGluIEMgKGxpbmVhciBvcGVyYXRpb25zKQ0KICogQHsNCiAqDQogKiBAZmlsZQ0KICogQGJyaWVmICAgICAgIEEgc3ltYm9sIGlzIGEgdmVjdG9yIG9mIEdGKDI1NikgZWxlbWVudHMNCiAqDQogKiBAYXV0aG9yICAgICAgT3VtYWltYSBBdHRpYSA8b3VtYWltYS5hdHRpYUBpbnJpYS5mcj4NCiAqIEBhdXRob3IgICAgICBDZWRyaWMgQWRqaWggPGNlZHJpYy5hZGppaEBpbnJpYS5mcj4NCiAqLw0KDQovKioNCiAqIFNXaUYgQ29kZWM6IA0KICogaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvc3dpZi1jb2RlYw0KICovDQoNCiNpZm5kZWYgX19TV0lGX1NZTUJPTF9IX18NCiNkZWZpbmUgX19TV0lGX1NZTUJPTF9IX18NCg0KI2lmZGVmIF9fY3BsdXNwbHVzDQpleHRlcm4gIkMiIHsNCiNlbmRpZg0KDQojaW5jbHVkZSA8c3RkaW50Lmg+DQojaW5jbHVkZSA8c3RyaW5nLmg+DQogIA0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KLyogDQogKiBPcGVyYXRpb25zIGluIEdGKDJeOCkNCiAqLw0KICANCi8qIEFkZCB0d28gbnVtYmVycyBpbiBhIEdGKDJeOCkgZmluaXRlIGZpZWxkOiBhK2IgDQogKiBHRigyXjgpIGlzIG9mIGNoYXJhY3RlcmlzdGljIDIsIHNvIDEgKyAxID0gMCwgYW5kIGFkZGl0aW9uLCANCiAqIHN1YnRyYWN0aW9uIGFuZCBleGNsdXNpdmUtb3IgYXJlIGFsbCB0aGUgc2FtZS4gKi8NCnN0YXRpYyBpbmxpbmUgdWludDhfdCBnZjI1Nl9hZGQodWludDhfdCBhLCB1aW50OF90IGIpDQp7IHJldHVybiBhXmI7IH0NCg0KLyogU3VidHJhY3QgdHdvIG51bWJlcnMgaW4gYSBHRigyXjgpIGZpbml0ZSBmaWVsZDogYS1iICovDQpzdGF0aWMgaW5saW5lIHVpbnQ4X3QgZ2YyNTZfc3ViKHVpbnQ4X3QgYSwgdWludDhfdCBiKQ0KeyByZXR1cm4gZ2YyNTZfYWRkKGEsYik7IH0NCg0KLyogR2V0IHRoZSBpbnZlcnNlIG9mIGFuIGVsZW1lbnQgaW4gYSBHRigyXjgpIGZpbml0ZSBmaWVsZDogMS9hDQogICBub3RlOiByZXR1cm5zIDAgZm9yIGVsZW1lbnQgMCAoaW5zdGVhZCBvZiBhbiBleGNlcHRpb24pICovDQp1aW50OF90IGdmMjU2X2ludih1aW50OF90IGEpOw0KDQovKiBEaXZpZGUgdHdvIGVsZW1lbnRzIGluIHRoZSBmaW5pdGUgZmllbGQgR0YoMl44KTogYS9iIA0KICAgbm90ZTogcmV0dXJucyAwIGlmIGBiJyBpcyAwIChpbnN0ZWFkIG9mIGFuIGV4Y2VwdGlvbikgKi8NCnVpbnQ4X3QgZ2YyNTZfZGl2KHVpbnQ4X3QgYSwgdWludDhfdCBiKTsNCg0KLyogTXVsdGlwbHkgdHdvIGVsZW1lbnRzIGluIHRoZSBmaW5pdGUgZmllbGQgR0YoMl44KTogYSpiIA0KICAgbm90ZTogcmV0dXJucyAwIGlmIGBiJyBpcyAwIChpbnN0ZWFkIG9mIGFuIGV4Y2VwdGlvbikgKi8NCnVpbnQ4X3QgZ2YyNTZfbXVsKHVpbnQ4X3QgYSwgdWludDhfdCBiKTsNCiAgDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qIGludmFyaWFudDogdGhlIGZ1bmN0aW9ucyBiZWxvdyB3b3JrIHdpdGggTlVMTCBwb2ludGVycyB0byBzeW1ib2wNCiAgIGlmZiBzeW1ib2xfc2l6ZSBpcyAwIChhcyB0aGV5IHdpbGwgbm90IGFjdHVhbGx5IGRlcmVmZXJlbmNlIHRoZSBwb2ludGVyKSAqLw0KDQovKioNCiAqIEBicmllZiBUYWtlIGEgc3ltYm9sIGFuZCBhZGQgYW5vdGhlciBzeW1ib2wgbXVsdGlwbGllZCBieSBhIA0KICogICAgICAgIGNvZWZmaWNpZW50LCBlLmcuIHBlcmZvcm1zIHRoZSBlcXVpdmFsZW50IG9mOiBwMSArPSBjb2VmICogcDINCiAqIEBwYXJhbVtpbl0gIHN5bWJvbDEgIEZpcnN0IHN5bWJvbCAodG8gd2hpY2ggY29lZipzeW1ib2wyIHdpbGwgYmUgYWRkZWQpDQogKiBAcGFyYW1baW5dICBjb2VmICAgICBDb2VmZmljaWVudCBieSB3aGljaCB0aGUgc2Vjb25kIHBhY2tldCBpcyBtdWx0aXBsaWVkDQogKiBAcGFyYW1baW5dICBzeW1ib2wyICBTZWNvbmQgc3ltYm9sDQogKiBAcGFyYW1bb3V0XSByZXN1bHQgICBTeW1ib2wgd2hlcmUgdGhlIHJlc3VsdCBpcyBzdG9yZWQNCiAqLw0Kdm9pZCBzeW1ib2xfYWRkX3NjYWxlZA0KKHZvaWQgKnN5bWJvbDEsIHVpbnQ4X3QgY29lZiwgdm9pZCAqc3ltYm9sMiwgdWludDMyX3Qgc3ltYm9sX3NpemUpOw0KDQoNCi8qKg0KICogQGJyaWVmIFRha2UgYSBzeW1ib2wgYW5kIGFkZCBhbm90aGVyIHN5bWJvbCB0byBpdCwNCiAqICAgICAgICBlLmcuIHBlcmZvcm1zIHRoZSBlcXVpdmFsZW50IG9mOiByZXN1bHQgPSBzeW1ib2wxICsgc3ltYm9sMg0KICogQHBhcmFtW2luXSAgc3ltYm9sMSAgRmlyc3Qgc3ltYm9sICh0byB3aGljaCBzeW1ib2wyIHdpbGwgYmUgYWRkZWQpDQogKiBAcGFyYW1baW5dICBzeW1ib2wyICBTZWNvbmQgc3ltYm9sDQogKiBAcGFyYW1bb3V0XSByZXN1bHQgICBTeW1ib2wgd2hlcmUgdGhlIHJlc3VsdCBpcyBzdG9yZWQNCiAqLw0Kdm9pZCBzeW1ib2xfYWRkDQoodm9pZCAqc3ltYm9sMSwgdm9pZCAqc3ltYm9sMiwgdWludDMyX3Qgc3ltYm9sX3NpemUsIHVpbnQ4X3QqIHJlc3VsdCk7DQoNCg0KLyoqDQogKiBAYnJpZWYgVGFrZSBhIHN5bWJvbCBhbmQgc3VidHJhY3QgYW5vdGhlciBzeW1ib2wgdG8gaXQsDQogKiAgICAgICAgZS5nLiBwZXJmb3JtcyB0aGUgZXF1aXZhbGVudCBvZjogcmVzdWx0ID0gcDEgLSBwMg0KICogQHBhcmFtW2luXSAgc3ltYm9sMSAgRmlyc3Qgc3ltYm9sICh0byB3aGljaCBzeW1ib2wyIHdpbGwgYmUgc3VidHJhY3RlZCkNCiAqIEBwYXJhbVtpbl0gIHN5bWJvbDIgIFNlY29uZCBzeW1ib2wNCiAqIEBwYXJhbVtvdXRdIHJlc3VsdCAgIFN5bWJvbCB3aGVyZSB0aGUgcmVzdWx0IGlzIHN0b3JlZA0KICovDQp2b2lkIHN5bWJvbF9zdWINCih2b2lkICpzeW1ib2wxLCB2b2lkICpzeW1ib2wyLCB1aW50MzJfdCBzeW1ib2xfc2l6ZSwgdWludDhfdCogcmVzdWx0KTsNCg0KDQovKioNCiAqIEBicmllZiBUYWtlIGEgc3ltYm9sIGFuZCBtdWx0aXBseSBpdCBieSBhIGNvZWZmaWNpZW50LA0KICogICAgICAgIGUuZy4gcGVyZm9ybXMgdGhlIGVxdWl2YWxlbnQgb2Y6IHJlc3VsdCA9IGNvZWYgKiBwMSANCiAqIEBwYXJhbVtpbl0gIHN5bWJvbDEgIEluaXRpYWwgc3ltYm9sDQogKiBAcGFyYW1baW5dICBjb2VmZiAgICBDb2VmZmljaWVudCBieSB3aGljaCB0aGUgc3ltYm9sIGlzIG11bHRpcGxpZWQgKHNjYWxlZCkNCiAqIEBwYXJhbVtvdXRdIHJlc3VsdCAgIFN5bWJvbCB3aGVyZSB0aGUgcmVzdWx0IGlzIHN0b3JlZA0KICovDQp2b2lkIHN5bWJvbF9tdWwNCih2b2lkICpzeW1ib2wxLCB1aW50OF90IGNvZWZmLCB1aW50MzJfdCBzeW1ib2xfc2l6ZSwgdWludDhfdCogcmVzdWx0KTsNCg0KDQovKioNCiAqIEBicmllZiBUYWtlIGEgc3ltYm9sIGFuZCBkaXZpZGUgaXQgYnkgYSBjb2VmZmljaWVudCwgDQogKiAgICAgICAgIGUuZy4gcGVyZm9ybXMgdGhlIGVxdWl2YWxlbnQgb2Y6IHJlc3VsdCA9ICgxL2NvZWZmKSAqIHAxDQogKiBAcGFyYW1baW5dICBzeW1ib2wxICBJbml0aWFsIHN5bWJvbA0KICogQHBhcmFtW2luXSAgY29lZmYgICAgQ29lZmZpY2llbnQgYnkgd2hpY2ggdGhlIHN5bWJvbCBpcyBkaXZpZGVkDQogKiBAcGFyYW1bb3V0XSByZXN1bHQgICBTeW1ib2wgd2hlcmUgdGhlIHJlc3VsdCBpcyBzdG9yZWQNCiAqIE5vdGU6IHRoZXJlIGlzIGFuIGFzc2VydGlvbiBgYXNzZXJ0KGNvZWZmICE9IDApJw0KICovDQp2b2lkIHN5bWJvbF9kaXYNCih2b2lkICpzeW1ib2wxLCB1aW50MzJfdCBzeW1ib2xfc2l6ZSwgdWludDhfdCBjb2VmZiwgdWludDhfdCogcmVzdWx0KTsNCg0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNpZmRlZiBfX2NwbHVzcGx1cw0KfQ0KI2VuZGlmDQoNCiNlbmRpZiAvKiBfX1NXSUZfU1lNQk9MX0hfXyAqLw0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KLyoqIEB9ICovDQo=
+/**
+ * @defgroup    SWiF-Codec
+ * @ingroup     swif-codec-linear
+ * @brief       an open-source sliding window FEC codec in C (linear operations)
+ * @{
+ *
+ * @file
+ * @brief       A symbol is a vector of GF(256) elements
+ *
+ * @author      Oumaima Attia <oumaima.attia@inria.fr>
+ * @author      Cedric Adjih <cedric.adjih@inria.fr>
+ */
+
+/**
+ * SWiF Codec: 
+ * https://github.com/irtf-nwcrg/swif-codec
+ */
+
+#ifndef __SWIF_SYMBOL_H__
+#define __SWIF_SYMBOL_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#include <stdint.h>
+#include <string.h>
+  
+/*---------------------------------------------------------------------------*/
+/* 
+ * Operations in GF(2^8)
+ */
+  
+/* Add two numbers in a GF(2^8) finite field: a+b 
+ * GF(2^8) is of characteristic 2, so 1 + 1 = 0, and addition, 
+ * subtraction and exclusive-or are all the same. */
+static inline uint8_t gf256_add(uint8_t a, uint8_t b)
+{ return a^b; }
+
+/* Subtract two numbers in a GF(2^8) finite field: a-b */
+static inline uint8_t gf256_sub(uint8_t a, uint8_t b)
+{ return gf256_add(a,b); }
+
+/* Get the inverse of an element in a GF(2^8) finite field: 1/a
+   note: returns 0 for element 0 (instead of an exception) */
+uint8_t gf256_inv(uint8_t a);
+
+/* Divide two elements in the finite field GF(2^8): a/b 
+   note: returns 0 if `b' is 0 (instead of an exception) */
+uint8_t gf256_div(uint8_t a, uint8_t b);
+
+/* Multiply two elements in the finite field GF(2^8): a*b 
+   note: returns 0 if `b' is 0 (instead of an exception) */
+uint8_t gf256_mul(uint8_t a, uint8_t b);
+  
+/*---------------------------------------------------------------------------*/
+
+/* invariant: the functions below work with NULL pointers to symbol
+   iff symbol_size is 0 (as they will not actually dereference the pointer) */
+
+/**
+ * @brief Take a symbol and add another symbol multiplied by a 
+ *        coefficient, e.g. performs the equivalent of: p1 += coef * p2
+ * @param[in]  symbol1  First symbol (to which coef*symbol2 will be added)
+ * @param[in]  coef     Coefficient by which the second packet is multiplied
+ * @param[in]  symbol2  Second symbol
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_add_scaled
+(void *symbol1, uint8_t coef, void *symbol2, uint32_t symbol_size);
+
+
+/**
+ * @brief Take a symbol and add another symbol to it,
+ *        e.g. performs the equivalent of: result = symbol1 + symbol2
+ * @param[in]  symbol1  First symbol (to which symbol2 will be added)
+ * @param[in]  symbol2  Second symbol
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_add
+(void *symbol1, void *symbol2, uint32_t symbol_size, uint8_t* result);
+
+
+/**
+ * @brief Take a symbol and subtract another symbol to it,
+ *        e.g. performs the equivalent of: result = p1 - p2
+ * @param[in]  symbol1  First symbol (to which symbol2 will be subtracted)
+ * @param[in]  symbol2  Second symbol
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_sub
+(void *symbol1, void *symbol2, uint32_t symbol_size, uint8_t* result);
+
+
+/**
+ * @brief Take a symbol and multiply it by a coefficient,
+ *        e.g. performs the equivalent of: result = coef * p1 
+ * @param[in]  symbol1  Initial symbol
+ * @param[in]  coeff    Coefficient by which the symbol is multiplied (scaled)
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_mul
+(void *symbol1, uint8_t coeff, uint32_t symbol_size, uint8_t* result);
+
+
+/**
+ * @brief Take a symbol and divide it by a coefficient, 
+ *         e.g. performs the equivalent of: result = (1/coeff) * p1
+ * @param[in]  symbol1  Initial symbol
+ * @param[in]  coeff    Coefficient by which the symbol is divided
+ * @param[out] result   Symbol where the result is stored
+ * Note: there is an assertion `assert(coeff != 0)'
+ */
+void symbol_div
+(void *symbol1, uint32_t symbol_size, uint8_t coeff, uint8_t* result);
+
+
+/*---------------------------------------------------------------------------*/
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __SWIF_SYMBOL_H__ */
+/*---------------------------------------------------------------------------*/
+/** @} */

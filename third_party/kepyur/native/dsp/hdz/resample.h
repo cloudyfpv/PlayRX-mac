@@ -1,1 +1,115 @@
-Ly8gTWl4ZXIgYW5kIHJlc2FtcGxlcjogNDAgTVMvcyBpbnQxNiBJLCBRIC0+IHRoZSBiYW5kJ3MgMjcgKG9yIDE3KSBNUy9zIGNvbXBsZXggd2l0aCB0aGUgSERaZXJvIGNhcnJpZXIgYXQgMCBIei4NCiNwcmFnbWEgb25jZQ0KI2luY2x1ZGUgPGF0b21pYz4NCiNpbmNsdWRlIDxjb21wbGV4Pg0KI2luY2x1ZGUgPGNzdGRkZWY+DQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlIDx2ZWN0b3I+DQoNCiNpbmNsdWRlICJiYW5kLmgiDQoNCm5hbWVzcGFjZSBoZHogew0KDQovLyBjcltpXSArIGkgY2lbaV0gPSBleHAoaSAoYSArIGIgaSkpIGZvciBpIDwgbiAobiA+PSAzMik6IHR3byBzaW4gLyBjb3MsIHRoZSByZXN0IGJ5IG11bHRpcGx5aW5nLCBlYWNoIHZhbHVlIGZyb20NCi8vIHRoZSBvbmUgMzIgYmVmb3JlIGl0ICg4IGNoYWlucyBvZiA0IHNpZGUgYnkgc2lkZTogcGxhaW4gbG9vcHMgdGhhdCB2ZWN0b3Jpc2UpLiBSZS1zZWVkIHdpdGhpbiBhIGZldyB0aG91c2FuZA0KLy8gdmFsdWVzOiBmbG9hdCByb3VuZGluZyBncm93cyBieSA2ZS04IGEgc3RlcC4NCnZvaWQgcmFtcChmbG9hdCAqY3IsIGZsb2F0ICpjaSwgaW50IG4sIGRvdWJsZSBhLCBkb3VibGUgYik7DQoNCmNsYXNzIFJlc2FtcGxlciB7DQogcHVibGljOg0KICAvLyBXaGF0IHRoZSBtaXhlciBhbmQgdGhlIGZpbHRlciBjb3VudCBpbi4NCiAgLy8gRmxvYXQ6IDMyLWJpdCBmbG9hdHMsIGZvdXIgdG8gYSB2ZWN0b3IgcmVnaXN0ZXIuIEV2ZXJ5IG1hY2hpbmUgaGFzIGl0OyB0aGUgUEMgYW5kIHRoZSBicm93c2VyIHJ1biBpdC4NCiAgLy8gSGFsZjogMTYtYml0IGZsb2F0cyAoSUVFRSBoYWxmIHByZWNpc2lvbjogMTEgYml0cyBhbmQgYW4gZXhwb25lbnQpLCBlaWdodCB0byBhIHJlZ2lzdGVyLCBvbiBhbiBhcm02NCBjb3JlIHRoYXQNCiAgLy8gaGFzIHRoZSBhcml0aG1ldGljIChBUk12OC4yJ3MgRlAxNjogdGhlIENvcnRleC1BNTUgYW5kIEE3NSBhbmQgQXJtJ3MgY29yZXMgc2luY2U7IGZvdW5kIGF0IHJ1biB0aW1lKS4gSGFsZiB0aGUNCiAgLy8gbXVsdGlwbGllcyBhbmQgaGFsZiB0aGUgbG9hZHMgZm9yIHRoZSBzYW1lIHNhbXBsZXMsIHdoaWNoIGlzIHdoYXQgdGhlIHJlc2FtcGxlciBjb3N0cyBhIHBob25lOiBpdHMgdGhyZWFkIHRha2VzDQogIC8vIDE2ICUgbGVzcyBvZiBhbiBMRyBHNydzIGNvcmUsIDI1ICUgZmV3ZXIgY3ljbGVzIG9uIGEgUGl4ZWwgOCBQcm8uIEl0cyBvdXRwdXQgaXMgRmxvYXQncyB3aXRoaW4gdGhlIHJvdW5kaW5nOiA2MiB0bw0KICAvLyA2NyBkQiB1bmRlciB0aGUgc2lnbmFsIGF0IGFueSBsZXZlbCwgYSBkZWFkIGFudGVubmEncyBub2lzZSBhbmQgYW4gZW1wdHkgY2hhbm5lbCdzIGFzIHdlbGwgYXMgdGhlIGdhaW4ncyAxNTAgdG8NCiAgLy8gMjQ1IG9mIHRoZSBBREMncyAyMDQ4IChhIGZsb2F0J3MgZXJyb3IgZ29lcyB3aXRoIHRoZSBudW1iZXIpLiBFbHNld2hlcmUgdGhhbiBhcm02NCB0aGUgc2FtZSBhcml0aG1ldGljLCB0byB0aGUNCiAgLy8gYml0LCBpbiBwbGFpbiBDKys6IGZvciB0aGUgdGVzdHMgYW5kIHRoZSB0b29scywgMTgwIHRpbWVzIHNsb3dlciB0aGFuIEZsb2F0IChkb2NzL2RldmVsb3BtZW50Lm1kLCBIRFplcm8sICJUaGUNCiAgLy8gcmVzYW1wbGVyIGluIDE2LWJpdCBmbG9hdHMiKS4NCiAgLy8gSXRzIG9zY2lsbGF0b3IgaXMgb25lIHRhYmxlIG9mIEdSSUQgaW5wdXRzIG1hZGUgb25jZSAoRmxvYXQgbWFrZXMgb25lIGEgQkxPQ0s6IDMgJSBvZiBhIGNvcmUpLCBzbyBIYWxmIGlzIG9ubHkNCiAgLy8gZm9yIGFuIG9mZnNldCB3aXRoIGEgd2hvbGUgbnVtYmVyIG9mIGN5Y2xlcyBpbiBHUklEIGlucHV0czogYSBtdWx0aXBsZSBvZiAxMCBrSHosIGFzIGV2ZXJ5IGNoYW5uZWwgaXMgZnJvbSB0aGUNCiAgLy8gcmFkaW8ncyB0dW5pbmcgKE1IeiBib3RoKS4gQSBSZXNhbXBsZXIgYXNrZWQgZm9yIEhhbGYgYXQgYW5vdGhlciBvZmZzZXQsIG9yIG9uIGFuIGFybTY0IGNvcmUgd2l0aG91dCBpdCwgaXMNCiAgLy8gRmxvYXQ6IGFyaXRobWV0aWMoKSBzYXlzIHdoaWNoLg0KICBlbnVtIGNsYXNzIEFyaXRobWV0aWMgeyBGbG9hdCwgSGFsZiB9Ow0KICBzdGF0aWMgYm9vbCBoYXNfaGFsZigpOyAgLy8gd2hldGhlciB0aGlzIG1hY2hpbmUgY2FuIHJ1biBIYWxmIChhbiBhcm02NCBjb3JlOiBieSBpdHMgb3duIGluc3RydWN0aW9ucykNCiAgLy8gV2hhdCBhIFJlc2FtcGxlciBpcyBtYWRlIHdpdGggdW5sZXNzIGl0IGlzIHRvbGQ6IEhhbGYgb24gYW4gYXJtNjQgY29yZSB0aGF0IGhhcyBpdCBhbmQgRmxvYXQgZWxzZXdoZXJlLCB1bnRpbA0KICAvLyBzZXRfZGVmYXVsdC4NCiAgc3RhdGljIEFyaXRobWV0aWMgZGVmYXVsdF9hcml0aG1ldGljKCk7DQogIC8vIEZvciB0aGUgdG9vbHMgYW5kIHRoZSB0ZXN0cyAoZWl0aGVyIGFyaXRobWV0aWMgb24gYW55IG1hY2hpbmUpOiB0aGUgUmVzYW1wbGVycyBtYWRlIGZyb20gbm93IG9uLg0KICBzdGF0aWMgdm9pZCBzZXRfZGVmYXVsdChBcml0aG1ldGljIGEpIHsgZGVmYXVsdF8uc3RvcmUoaW50KGEpLCBzdGQ6Om1lbW9yeV9vcmRlcl9yZWxheGVkKTsgfQ0KICAvLyBvZmZzZXRfaHo6IHdoZXJlIHRoZSBjYXJyaWVyIHNpdHMgaW4gdGhlIGlucHV0OyB0aGUgb3V0cHV0IGhhcyBpdCBhdCAwIEh6LCBhdCB0aGUgYmFuZCdzIHJhdGUgKG1zcHMoYmFuZCkpLg0KICBleHBsaWNpdCBSZXNhbXBsZXIoZG91YmxlIG9mZnNldF9oeiwgQmFuZCBiYW5kID0gQmFuZDo6V2lkZSwgQXJpdGhtZXRpYyBhcml0aG1ldGljID0gZGVmYXVsdF9hcml0aG1ldGljKCkpOw0KICBBcml0aG1ldGljIGFyaXRobWV0aWMoKSBjb25zdCB7IHJldHVybiBoYWxmXyA/IEFyaXRobWV0aWM6OkhhbGYgOiBBcml0aG1ldGljOjpGbG9hdDsgfQ0KICBzaXplX3QgY2FwYWNpdHkoc2l6ZV90IHBhaXJzKSBjb25zdCB7IHJldHVybiBwYWlycyAqIHVwXyAvIERPV04gKyAyOyB9ICAvLyB0aGUgbW9zdCBwcm9jZXNzIHdyaXRlcyBmb3IgYHBhaXJzYA0KICAvLyBUYWtlIHRoZSBpbnB1dCdzIG93biBvZmZzZXQgb3V0LCBzaGlmdCBieSAtb2Zmc2V0X2h6LCBzY2FsZSBieSAxIC8gMzI3NjgsIHJlc2FtcGxlLiBgb3V0YCBtdXN0IGhvbGQNCiAgLy8gY2FwYWNpdHkocGFpcnMpIHZhbHVlcy4gU3RhdGUgY2FycmllcyBhY3Jvc3MgY2FsbHM6IGFueSBjaHVua2luZyBnaXZlcyB0aGUgc2FtZSBvdXRwdXQuIFJldHVybnMgdGhlIG51bWJlciBvZg0KICAvLyB2YWx1ZXMgd3JpdHRlbi4NCiAgLy8gVGhlIG9mZnNldCBpcyB0aGUgYWRhcHRlcidzIChpdHMgTE8gbGVhazogYWJvdXQgMTAgTFNCIG9uIHBhdGggQSBhbmQgNiBvbiBwYXRoIEIgaW4gdGhlIHBob25lJ3MgcmVjb3JkaW5ncyksIGF0DQogIC8vIHRoZSBzYW1wbGVzJyBjZW50cmU6IG9uIHRoZSBzaWduYWwncyBkYXRhIGNhcnJpZXJzIG9uIHNpeCBvZiB0aGUgZWlnaHQgUiBjaGFubmVscywgaW4gaXRzIGVtcHR5IGNlbnRyZSwgd2hlcmUgdGhlDQogIC8vIGZyb250IGVuZCByZWFkcyB0aGUgbm9pc2UsIG9uIHRoZSBvdGhlciB0d28gKGZwdkRST0lEJ3M6IGRvY3MvZGV2ZWxvcG1lbnQubWQsIEhEWmVybywgIlRoZSBhZGFwdGVyJ3Mgb2Zmc2V0IikuDQogIC8vIFdoYXQgY29tZXMgb2ZmIGlzIHRoZSBtZWFuIG9mIGVhY2ggd2hvbGUgQkxPQ0sgb2YgaW5wdXRzLCBhcyBhIHJ1bm5pbmcgbWVhbiBvZiB0aGUgbGFzdCA2NCwgb2ZmIHRoZSBibG9ja3MgYWZ0ZXINCiAgLy8gaXQuDQogIHNpemVfdCBwcm9jZXNzKGNvbnN0IGludDE2X3QgKmlxLCBzaXplX3QgcGFpcnMsIHN0ZDo6Y29tcGxleDxmbG9hdD4gKm91dCk7DQoNCiAgc3RhdGljIGNvbnN0ZXhwciBpbnQgRE9XTiA9IDQwLCBUQVBTID0gMjQ7ICAvLyB0aGUgaW5wdXQncyByYXRlLCBNUy9zOyB0YXBzIHBlciBwb2x5cGhhc2UgYnJhbmNoDQogIHN0YXRpYyBjb25zdGV4cHIgaW50IEdSSUQgPSA0MDAwOyAgICAgICAgICAgLy8gSGFsZjogaW5wdXRzIHRvIGl0cyBvc2NpbGxhdG9yJ3MgdGFibGUgKHNvIDEwIGtIeiBzdGVwcykNCg0KIHByaXZhdGU6DQogIHRlbXBsYXRlIDxpbnQgVVA+IHNpemVfdCBwcm9jZXNzX2F0KGNvbnN0IGludDE2X3QgKmlxLCBzaXplX3QgcGFpcnMsIHN0ZDo6Y29tcGxleDxmbG9hdD4gKm91dCk7DQogIHRlbXBsYXRlIDxpbnQgVVA+IHNpemVfdCBwcm9jZXNzX2hhbGYoY29uc3QgaW50MTZfdCAqaXEsIHNpemVfdCBwYWlycywgc3RkOjpjb21wbGV4PGZsb2F0PiAqb3V0KTsNCiAgdm9pZCB0YWtlX2Jsb2NrX21lYW4oKTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIChhIEJMT0NLJ3MgYm9va2tlZXBpbmc6IHByb2Nlc3NfYXQgaGFzIHRoZSBmaXJzdA0KICB0ZW1wbGF0ZSA8Y2xhc3MgVD4gdm9pZCBrZWVwX2hpc3RvcnkoVCAqbWl4X3IsIFQgKm1peF9pKTsgIC8vIHdyaXR0ZW4gb3V0LCBmb3IgZysrKQ0KICBzdGF0aWMgc3RkOjphdG9taWM8aW50PiBkZWZhdWx0XzsgIC8vIHNldF9kZWZhdWx0J3MsIG9yIC0xOiB0aGUgbWFjaGluZSdzDQogIGNvbnN0IGludCB1cF87ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyB0aGUgb3V0cHV0J3MgcmF0ZSwgTVMvcyAoVVAgaW4gdGhlIHBvbHlwaGFzZSdzIHRlcm1zKQ0KICBzdGF0aWMgY29uc3RleHByIGludCBCTE9DSyA9IDQwOTY7ICAgICAgICAgLy8gaW5wdXRzIHBlciBvc2NpbGxhdG9yIHRhYmxlOyBpdCBpcyByZWJ1aWx0IGF0IG11bHRpcGxlcyBvZiBpdA0KICBzdGQ6OnZlY3RvcjxmbG9hdD4gaF87ICAgICAgICAgICAgICAgICAgICAgLy8gdXBfIHggVEFQUywgYnJhbmNoLW1ham9yLCBvbGRlc3QgaW5wdXQgZmlyc3QNCiAgLy8gVGhlIG1peGVyJ3MgZm91ciBhcnJheXMgaW4gb25lIGJsb2NrLCBlYWNoIGEgcXVhcnRlciBvZiBhIDQwOTYtYnl0ZSBwYWdlIGZ1cnRoZXIgaW50byBpdHMgcGFnZSB0aGFuIHRoZSBvbmUNCiAgLy8gYmVmb3JlOiB0aGUgb3NjaWxsYXRvciwgZXhwKDIgcGkgaSBjeWNsZXNfcGVyX3NhbXBsZSBuKSBmb3IgdGhlIGlucHV0cyBvZiB0aGlzIEJMT0NLIChPU0NfUiwgT1NDX0kpLCBhbmQgdGhlDQogIC8vIG1peGVkIGlucHV0LCBUQVBTIC0gMSBvZiBoaXN0b3J5LCB0aGVuIHVwIHRvIEJMT0NLIG5ldyAoUkUsIElNOyB0aGUgbmV3IG9uZXMnIHBsYWNlIGlzIHdoYXQgaXMgc2V0IGFwYXJ0KS4gQXMNCiAgLy8gZm91ciB2ZWN0b3JzLCB3aGljaCBhIHBob25lJ3MgYWxsb2NhdG9yIHN0YXJ0cyBhdCBhIHBhZ2UgZWFjaCwgdGhlIG1peGVyJ3Mgc3RvcmVzIHdvdWxkIHJ1biBUQVBTIC0gMSBmbG9hdHMNCiAgLy8gYWhlYWQgb2YgaXRzIGxvYWRzIGF0IHRoZSBzYW1lIHBsYWNlIG9mIG90aGVyIHBhZ2VzLCBhbmQgdGhhdCBtZWFzdXJlcyBzbG93ZXIgKDRLIGFsaWFzaW5nLCBieSB0aGUNCiAgLy8gbWVhc3VyZW1lbnQpOiBvbiBhIENvcnRleC1BNzUgdGhlIG1peGVyIHRha2VzIDYuOSBjeWNsZXMgYW4gb3V0cHV0IHNvLCA1LjEgYXBhcnQuDQogIHN0YXRpYyBjb25zdGV4cHIgaW50IFNUUklERSA9IEJMT0NLICsgMjU2Ow0KICBzdGF0aWMgY29uc3RleHByIGludCBPU0NfUiA9IDAsIE9TQ19JID0gU1RSSURFLCBSRSA9IDIgKiBTVFJJREUgLSAoVEFQUyAtIDEpLCBJTSA9IDMgKiBTVFJJREUgLSAoVEFQUyAtIDEpOw0KICBzdGQ6OnZlY3RvcjxmbG9hdD4gd29ya187DQogIC8vIEhhbGYncyBvd246IHRoZSB0YXBzIGFuZCB0aGUgc2FtZSBmb3VyIGFycmF5cyBhcyAxNi1iaXQgZmxvYXRzIChrZXB0IGFzIHRoZWlyIGJpdHMpLCBlYWNoIGFycmF5IGFnYWluIGEgcXVhcnRlcg0KICAvLyBwYWdlIGZ1cnRoZXIgaW50byBpdHMgcGFnZSAoYW5kIDggdmFsdWVzIG9mIHJvb20gYWZ0ZXIgZWFjaDogdGhlIG1peGVyIHdvcmtzIDggYXQgYSB0aW1lKS4gVGhlIG9zY2lsbGF0b3IgaXMgb25lDQogIC8vIHRhYmxlIG9mIEdSSUQgaW5wdXRzLCBtYWRlIG9uY2UgYW5kIGdvbmUgcm91bmQgYW5kIHJvdW5kIChvc2NfYXRfOiB0aGUgbmV4dCBpbnB1dCdzIHBsYWNlIGluIGl0KS4gVGhlIG1peGVkDQogIC8vIHNhbXBsZXMgYXJlIHRoZSBpbnB1dCAvIDIwNDggKGZ1bGwgc2NhbGUgMTYpIGFuZCB0aGUgdGFwcyAvIDE2LCBzbyB0aGUgZmlsdGVyJ3Mgc3VtcyBjb21lIG91dCBhdCB0aGUgb3V0cHV0J3MNCiAgLy8gc2NhbGUgd2l0aCBubyBtdWx0aXBseSBhZnRlciB0aGVtLiBBIHF1aWV0IGFudGVubmEncyBwcm9kdWN0cyB3aXRoIHRoZSBzbWFsbCB0YXBzLCBhbmQgdGhlIHdpbmRvdydzIHNtYWxsZXN0DQogIC8vIHRhcHMgdGhlbXNlbHZlcyAoMjIgb2YgNjQ4LCAxMCBvZiA0MDggbmFycm93KSwgYXJlIHVuZGVyIDJeLTE0LCB3aGVyZSBhIDE2LWJpdCBmbG9hdCBrZWVwcyBmZXdlciB0aGFuIGl0cyAxMQ0KICAvLyBiaXRzOiBtZWFzdXJlZCwgdGhlIG91dHB1dCBpcyBhcyBuZWFyIEZsb2F0J3MgYXMgd2l0aCBldmVyeSBudW1iZXIgYWJvdmUgaXQgKGEgZGVhZCBhbnRlbm5hIC02NS41IGRCIGVpdGhlcg0KICAvLyB3YXkpLCBhbmQgYW4gTEcgRzcncyBDb3J0ZXgtQTc1IGFuZCBBNTUgdGFrZSBubyBsb25nZXIgb3ZlciB0aGVtIChkb2NzL2RldmVsb3BtZW50Lm1kKS4NCiAgc3RhdGljIGNvbnN0ZXhwciBpbnQgU1RSSURFMTYgPSA0MDk2ICsgNTEyOw0KICBzdGF0aWMgY29uc3RleHByIGludCBPU0NfUjE2ID0gMCwgT1NDX0kxNiA9IFNUUklERTE2Ow0KICBzdGF0aWMgY29uc3RleHByIGludCBSRTE2ID0gMiAqIFNUUklERTE2IC0gKFRBUFMgLSAxKSwgSU0xNiA9IDMgKiBTVFJJREUxNiAtIChUQVBTIC0gMSk7DQogIGJvb2wgaGFsZl8gPSBmYWxzZTsNCiAgaW50IG9zY19hdF8gPSAwOw0KICBzdGQ6OnZlY3Rvcjx1aW50MTZfdD4gaDE2Xywgd29yazE2XzsNCiAgaW50IGZpbGxfID0gVEFQUyAtIDE7ICAgICAgICAgICAgICAgICAgICAgIC8vIHZhbGlkIHNhbXBsZXMgb2YgdGhlIG1peGVkIGlucHV0DQogIGludDY0X3QgdF8gPSBpbnQ2NF90KHVwXykgKiAoVEFQUyAtIDEpOyAgICAvLyBuZXh0IG91dHB1dDogdXBfIHggKGluZGV4IG9mIGl0cyBuZXdlc3QgaW5wdXQpICsgaXRzIHBoYXNlDQogIGRvdWJsZSBjeWNsZXNfcGVyX3NhbXBsZV87DQogIHVpbnQ2NF90IG5fID0gMDsgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBpbnB1dCBzYW1wbGVzIHNvIGZhcg0KICBpbnQzMl90IHN1bV9pXyA9IDAsIHN1bV9xXyA9IDA7ICAgICAgICAgICAgLy8gdGhlIGlucHV0J3Mgb2Zmc2V0OiB0aGlzIEJMT0NLJ3MgaW5wdXRzIHNvIGZhciAoNDA5NiB4IDMyNzY4IGZpdHMpDQogIGRvdWJsZSBtZWFuX2lfID0gMCwgbWVhbl9xXyA9IDA7ICAgICAgICAgICAvLyB3aGF0IGNvbWVzIG9mZiBub3cNCiAgaW50IGRjX2Jsb2Nrc18gPSAwOyAgICAgICAgICAgICAgICAgICAgICAgIC8vIHRoZSBCTE9DS3MgaW4gaXQsIHVwIHRvIDY0DQp9Ow0KDQovLyBUd28tYW50ZW5uYSBpbnB1dCAodGhlIDg4MTJCVSdzIHBhdGggQSBhbmQgcGF0aCBCKTogQiBkZWxheWVkIHRvIGxpbmUgdXAgd2l0aCBBLg0KY2xhc3MgQW50ZW5uYVByZXAgew0KIHB1YmxpYzoNCiAgc3RhdGljIGNvbnN0ZXhwciBpbnQgU0tFVyA9IDY7ICAvLyBzYW1wbGVzIEIgbGVhZHMgQSBhdCA0MCBNUy9zICh3aWZpLXNkciBGSU5ESU5HUzogNS45KQ0KICAvLyBJbiBwbGFjZSwgaW50MTYgSSwgUSBwYWlycyBvZiBhbnRlbm5hIEIuIFN0YXRlIGNhcnJpZXMgYWNyb3NzIGNhbGxzOiBhbnkgY2h1bmtpbmcgZ2l2ZXMgdGhlIHNhbWUgb3V0cHV0Lg0KICB2b2lkIHByb2Nlc3MoaW50MTZfdCAqYiwgc2l6ZV90IHBhaXJzKTsNCiAgLy8gVGhlIHNhbWUgZm9yIGEgY2h1bmsgd2l0aCByb29tIGZvciBTS0VXIHBhaXJzIGFoZWFkIG9mIGl0IChiWy0yICogU0tFV10gb24pOiB0aGUgcGFpcnMgaGVsZCBnbyBpbnRvIHRoYXQNCiAgLy8gcm9vbSBhbmQgdGhlIGNodW5rIHN0YXlzIHdoZXJlIGl0IGlzLiBSZXR1cm5zIHdoZXJlIHRoZSBkZWxheWVkIGNodW5rLCBgcGFpcnNgIHBhaXJzLCBiZWdpbnM6IHRoZSByb29tJ3Mgc3RhcnQNCiAgLy8gKGIgaXRzZWxmIGZvciBhIGNodW5rIHNob3J0ZXIgdGhhbiBTS0VXIHBhaXJzLCB3aGljaCBpcyBtb3ZlZCBhcyBwcm9jZXNzKCkgbW92ZXMgaXQpLiBGb3IgYSBiYW5rIGEgdGltZToNCiAgLy8gcHJvY2VzcygpIG1vdmVzIGFsbCAzMiBLaUIgb2YgaXQsIDQgJSBvZiBhbnRlbm5hIEIncyB0aHJlYWQgb24gYW4gTEcgRzcuDQogIGNvbnN0IGludDE2X3QgKnByb2Nlc3NfYWhlYWQoaW50MTZfdCAqYiwgc2l6ZV90IHBhaXJzKTsNCg0KIHByaXZhdGU6DQogIGludDE2X3QgaGVsZF9bMiAqIFNLRVddID0ge307ICAvLyBCJ3MgbGFzdCBTS0VXIHBhaXJzLCBzdGlsbCB0byBjb21lIG91dA0KfTsNCg0KfSAgLy8gbmFtZXNwYWNlIGhkeg0K
+// Mixer and resampler: 40 MS/s int16 I, Q -> the band's 27 (or 17) MS/s complex with the HDZero carrier at 0 Hz.
+#pragma once
+#include <atomic>
+#include <complex>
+#include <cstddef>
+#include <cstdint>
+#include <vector>
+
+#include "band.h"
+
+namespace hdz {
+
+// cr[i] + i ci[i] = exp(i (a + b i)) for i < n (n >= 32): two sin / cos, the rest by multiplying, each value from
+// the one 32 before it (8 chains of 4 side by side: plain loops that vectorise). Re-seed within a few thousand
+// values: float rounding grows by 6e-8 a step.
+void ramp(float *cr, float *ci, int n, double a, double b);
+
+class Resampler {
+ public:
+  // What the mixer and the filter count in.
+  // Float: 32-bit floats, four to a vector register. Every machine has it; the PC and the browser run it.
+  // Half: 16-bit floats (IEEE half precision: 11 bits and an exponent), eight to a register, on an arm64 core that
+  // has the arithmetic (ARMv8.2's FP16: the Cortex-A55 and A75 and Arm's cores since; found at run time). Half the
+  // multiplies and half the loads for the same samples, which is what the resampler costs a phone: its thread takes
+  // 16 % less of an LG G7's core, 25 % fewer cycles on a Pixel 8 Pro. Its output is Float's within the rounding: 62 to
+  // 67 dB under the signal at any level, a dead antenna's noise and an empty channel's as well as the gain's 150 to
+  // 245 of the ADC's 2048 (a float's error goes with the number). Elsewhere than arm64 the same arithmetic, to the
+  // bit, in plain C++: for the tests and the tools, 180 times slower than Float (docs/development.md, HDZero, "The
+  // resampler in 16-bit floats").
+  // Its oscillator is one table of GRID inputs made once (Float makes one a BLOCK: 3 % of a core), so Half is only
+  // for an offset with a whole number of cycles in GRID inputs: a multiple of 10 kHz, as every channel is from the
+  // radio's tuning (MHz both). A Resampler asked for Half at another offset, or on an arm64 core without it, is
+  // Float: arithmetic() says which.
+  enum class Arithmetic { Float, Half };
+  static bool has_half();  // whether this machine can run Half (an arm64 core: by its own instructions)
+  // What a Resampler is made with unless it is told: Half on an arm64 core that has it and Float elsewhere, until
+  // set_default.
+  static Arithmetic default_arithmetic();
+  // For the tools and the tests (either arithmetic on any machine): the Resamplers made from now on.
+  static void set_default(Arithmetic a) { default_.store(int(a), std::memory_order_relaxed); }
+  // offset_hz: where the carrier sits in the input; the output has it at 0 Hz, at the band's rate (msps(band)).
+  explicit Resampler(double offset_hz, Band band = Band::Wide, Arithmetic arithmetic = default_arithmetic());
+  Arithmetic arithmetic() const { return half_ ? Arithmetic::Half : Arithmetic::Float; }
+  size_t capacity(size_t pairs) const { return pairs * up_ / DOWN + 2; }  // the most process writes for `pairs`
+  // Take the input's own offset out, shift by -offset_hz, scale by 1 / 32768, resample. `out` must hold
+  // capacity(pairs) values. State carries across calls: any chunking gives the same output. Returns the number of
+  // values written.
+  // The offset is the adapter's (its LO leak: about 10 LSB on path A and 6 on path B in the phone's recordings), at
+  // the samples' centre: on the signal's data carriers on six of the eight R channels, in its empty centre, where the
+  // front end reads the noise, on the other two (fpvDROID's: docs/development.md, HDZero, "The adapter's offset").
+  // What comes off is the mean of each whole BLOCK of inputs, as a running mean of the last 64, off the blocks after
+  // it.
+  size_t process(const int16_t *iq, size_t pairs, std::complex<float> *out);
+
+  static constexpr int DOWN = 40, TAPS = 24;  // the input's rate, MS/s; taps per polyphase branch
+  static constexpr int GRID = 4000;           // Half: inputs to its oscillator's table (so 10 kHz steps)
+
+ private:
+  template <int UP> size_t process_at(const int16_t *iq, size_t pairs, std::complex<float> *out);
+  template <int UP> size_t process_half(const int16_t *iq, size_t pairs, std::complex<float> *out);
+  void take_block_mean();                                   // (a BLOCK's bookkeeping: process_at has the first
+  template <class T> void keep_history(T *mix_r, T *mix_i);  // written out, for g++)
+  static std::atomic<int> default_;  // set_default's, or -1: the machine's
+  const int up_;                             // the output's rate, MS/s (UP in the polyphase's terms)
+  static constexpr int BLOCK = 4096;         // inputs per oscillator table; it is rebuilt at multiples of it
+  std::vector<float> h_;                     // up_ x TAPS, branch-major, oldest input first
+  // The mixer's four arrays in one block, each a quarter of a 4096-byte page further into its page than the one
+  // before: the oscillator, exp(2 pi i cycles_per_sample n) for the inputs of this BLOCK (OSC_R, OSC_I), and the
+  // mixed input, TAPS - 1 of history, then up to BLOCK new (RE, IM; the new ones' place is what is set apart). As
+  // four vectors, which a phone's allocator starts at a page each, the mixer's stores would run TAPS - 1 floats
+  // ahead of its loads at the same place of other pages, and that measures slower (4K aliasing, by the
+  // measurement): on a Cortex-A75 the mixer takes 6.9 cycles an output so, 5.1 apart.
+  static constexpr int STRIDE = BLOCK + 256;
+  static constexpr int OSC_R = 0, OSC_I = STRIDE, RE = 2 * STRIDE - (TAPS - 1), IM = 3 * STRIDE - (TAPS - 1);
+  std::vector<float> work_;
+  // Half's own: the taps and the same four arrays as 16-bit floats (kept as their bits), each array again a quarter
+  // page further into its page (and 8 values of room after each: the mixer works 8 at a time). The oscillator is one
+  // table of GRID inputs, made once and gone round and round (osc_at_: the next input's place in it). The mixed
+  // samples are the input / 2048 (full scale 16) and the taps / 16, so the filter's sums come out at the output's
+  // scale with no multiply after them. A quiet antenna's products with the small taps, and the window's smallest
+  // taps themselves (22 of 648, 10 of 408 narrow), are under 2^-14, where a 16-bit float keeps fewer than its 11
+  // bits: measured, the output is as near Float's as with every number above it (a dead antenna -65.5 dB either
+  // way), and an LG G7's Cortex-A75 and A55 take no longer over them (docs/development.md).
+  static constexpr int STRIDE16 = 4096 + 512;
+  static constexpr int OSC_R16 = 0, OSC_I16 = STRIDE16;
+  static constexpr int RE16 = 2 * STRIDE16 - (TAPS - 1), IM16 = 3 * STRIDE16 - (TAPS - 1);
+  bool half_ = false;
+  int osc_at_ = 0;
+  std::vector<uint16_t> h16_, work16_;
+  int fill_ = TAPS - 1;                      // valid samples of the mixed input
+  int64_t t_ = int64_t(up_) * (TAPS - 1);    // next output: up_ x (index of its newest input) + its phase
+  double cycles_per_sample_;
+  uint64_t n_ = 0;                           // input samples so far
+  int32_t sum_i_ = 0, sum_q_ = 0;            // the input's offset: this BLOCK's inputs so far (4096 x 32768 fits)
+  double mean_i_ = 0, mean_q_ = 0;           // what comes off now
+  int dc_blocks_ = 0;                        // the BLOCKs in it, up to 64
+};
+
+// Two-antenna input (the 8812BU's path A and path B): B delayed to line up with A.
+class AntennaPrep {
+ public:
+  static constexpr int SKEW = 6;  // samples B leads A at 40 MS/s (wifi-sdr FINDINGS: 5.9)
+  // In place, int16 I, Q pairs of antenna B. State carries across calls: any chunking gives the same output.
+  void process(int16_t *b, size_t pairs);
+  // The same for a chunk with room for SKEW pairs ahead of it (b[-2 * SKEW] on): the pairs held go into that
+  // room and the chunk stays where it is. Returns where the delayed chunk, `pairs` pairs, begins: the room's start
+  // (b itself for a chunk shorter than SKEW pairs, which is moved as process() moves it). For a bank a time:
+  // process() moves all 32 KiB of it, 4 % of antenna B's thread on an LG G7.
+  const int16_t *process_ahead(int16_t *b, size_t pairs);
+
+ private:
+  int16_t held_[2 * SKEW] = {};  // B's last SKEW pairs, still to come out
+};
+
+}  // namespace hdz

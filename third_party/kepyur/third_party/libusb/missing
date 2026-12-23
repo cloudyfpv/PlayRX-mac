@@ -1,1 +1,236 @@
-IyEgL2Jpbi9zaAojIENvbW1vbiB3cmFwcGVyIGZvciBhIGZldyBwb3RlbnRpYWxseSBtaXNzaW5nIEdOVSBhbmQgb3RoZXIgcHJvZ3JhbXMuCgpzY3JpcHR2ZXJzaW9uPTIwMjUtMDYtMTguMjE7ICMgVVRDCgojIHNoZWxsY2hlY2sgZGlzYWJsZT1TQzIwMDYsU0MyMjY4ICMgd2UgbXVzdCBzdXBwb3J0IHByZS1QT1NJWCBzaGVsbHMKCiMgQ29weXJpZ2h0IChDKSAxOTk2LTIwMjUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLCBJbmMuCiMgT3JpZ2luYWxseSB3cml0dGVuIGJ5IEZyYW4sY29pcyBQaW5hcmQgPHBpbmFyZEBpcm8udW1vbnRyZWFsLmNhPiwgMTk5Ni4KCiMgVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkKIyBpdCB1bmRlciB0aGUgdGVybXMgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzIHB1Ymxpc2hlZCBieQojIHRoZSBGcmVlIFNvZnR3YXJlIEZvdW5kYXRpb247IGVpdGhlciB2ZXJzaW9uIDIsIG9yIChhdCB5b3VyIG9wdGlvbikKIyBhbnkgbGF0ZXIgdmVyc2lvbi4KCiMgVGhpcyBwcm9ncmFtIGlzIGRpc3RyaWJ1dGVkIGluIHRoZSBob3BlIHRoYXQgaXQgd2lsbCBiZSB1c2VmdWwsCiMgYnV0IFdJVEhPVVQgQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YKIyBNRVJDSEFOVEFCSUxJVFkgb3IgRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuICBTZWUgdGhlCiMgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yIG1vcmUgZGV0YWlscy4KCiMgWW91IHNob3VsZCBoYXZlIHJlY2VpdmVkIGEgY29weSBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UKIyBhbG9uZyB3aXRoIHRoaXMgcHJvZ3JhbS4gIElmIG5vdCwgc2VlIDxodHRwczovL3d3dy5nbnUub3JnL2xpY2Vuc2VzLz4uCgojIEFzIGEgc3BlY2lhbCBleGNlcHRpb24gdG8gdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlLCBpZiB5b3UKIyBkaXN0cmlidXRlIHRoaXMgZmlsZSBhcyBwYXJ0IG9mIGEgcHJvZ3JhbSB0aGF0IGNvbnRhaW5zIGEKIyBjb25maWd1cmF0aW9uIHNjcmlwdCBnZW5lcmF0ZWQgYnkgQXV0b2NvbmYsIHlvdSBtYXkgaW5jbHVkZSBpdCB1bmRlcgojIHRoZSBzYW1lIGRpc3RyaWJ1dGlvbiB0ZXJtcyB0aGF0IHlvdSB1c2UgZm9yIHRoZSByZXN0IG9mIHRoYXQgcHJvZ3JhbS4KCmlmIHRlc3QgJCMgLWVxIDA7IHRoZW4KICBlY2hvIDE+JjIgIlRyeSAnJDAgLS1oZWxwJyBmb3IgbW9yZSBpbmZvcm1hdGlvbiIKICBleGl0IDEKZmkKCmNhc2UgJDEgaW4KCiAgLS1pcy1saWdodHdlaWdodCkKICAgICMgVXNlZCBieSBvdXIgYXV0b2NvbmYgbWFjcm9zIHRvIGNoZWNrIHdoZXRoZXIgdGhlIGF2YWlsYWJsZSBtaXNzaW5nCiAgICAjIHNjcmlwdCBpcyBtb2Rlcm4gZW5vdWdoLgogICAgZXhpdCAwCiAgICA7OwoKICAtLXJ1bikKICAgICMgQmFjay1jb21wYXQgd2l0aCB0aGUgY2FsbGluZyBjb252ZW50aW9uIHVzZWQgYnkgb2xkZXIgYXV0b21ha2UuCiAgICBzaGlmdAogICAgOzsKCiAgLWh8LS1ofC0taGV8LS1oZWx8LS1oZWxwKQogICAgZWNobyAiXAokMCBbT1BUSU9OXS4uLiBQUk9HUkFNIFtBUkdVTUVOVF0uLi4KClJ1biAnUFJPR1JBTSBbQVJHVU1FTlRdLi4uJywgcmV0dXJuaW5nIGEgcHJvcGVyIGFkdmljZSB3aGVuIHRoaXMgZmFpbHMgZHVlCnRvIFBST0dSQU0gYmVpbmcgbWlzc2luZyBvciB0b28gb2xkLgoKT3B0aW9uczoKICAtaCwgLS1oZWxwICAgICAgZGlzcGxheSB0aGlzIGhlbHAgYW5kIGV4aXQKICAtdiwgLS12ZXJzaW9uICAgb3V0cHV0IHZlcnNpb24gaW5mb3JtYXRpb24gYW5kIGV4aXQKClN1cHBvcnRlZCBQUk9HUkFNIHZhbHVlczoKYWNsb2NhbCBhdXRvY29uZiBhdXRvZ2VuICBhdXRvaGVhZGVyIGF1dG9tNHRlIGF1dG9tYWtlIGF1dG9yZWNvbmYKYmlzb24gICBmbGV4ICAgICBoZWxwMm1hbiBsZXggICAgICAgIG1ha2VpbmZvIHBlcmwgICAgIHlhY2MKClZlcnNpb24gc3VmZml4ZXMgdG8gUFJPR1JBTSBhcyB3ZWxsIGFzIHRoZSBwcmVmaXhlcyAnZ251LScsICdnbnUnLCBhbmQKJ2cnIGFyZSBpZ25vcmVkIHdoZW4gY2hlY2tpbmcgdGhlIG5hbWUuCgpSZXBvcnQgYnVncyB0byA8YnVnLWF1dG9tYWtlQGdudS5vcmc+LgpHTlUgQXV0b21ha2UgaG9tZSBwYWdlOiA8aHR0cHM6Ly93d3cuZ251Lm9yZy9zb2Z0d2FyZS9hdXRvbWFrZS8+LgpHZW5lcmFsIGhlbHAgdXNpbmcgR05VIHNvZnR3YXJlOiA8aHR0cHM6Ly93d3cuZ251Lm9yZy9nZXRoZWxwLz4uIgogICAgZXhpdCAkPwogICAgOzsKCiAgLXZ8LS12fC0tdmV8LS12ZXJ8LS12ZXJzfC0tdmVyc2l8LS12ZXJzaW98LS12ZXJzaW9uKQogICAgZWNobyAibWlzc2luZyAoR05VIEF1dG9tYWtlKSAkc2NyaXB0dmVyc2lvbiIKICAgIGV4aXQgJD8KICAgIDs7CgogIC0qKQogICAgZWNobyAxPiYyICIkMDogdW5rbm93biAnJDEnIG9wdGlvbiIKICAgIGVjaG8gMT4mMiAiVHJ5ICckMCAtLWhlbHAnIGZvciBtb3JlIGluZm9ybWF0aW9uIgogICAgZXhpdCAxCiAgICA7OwoKZXNhYwoKIyBSdW4gdGhlIGdpdmVuIHByb2dyYW0sIHJlbWVtYmVyIGl0cyBleGl0IHN0YXR1cy4KIiRAIjsgc3Q9JD8KCiMgSWYgaXQgc3VjY2VlZGVkLCB3ZSBhcmUgZG9uZS4KdGVzdCAkc3QgLWVxIDAgJiYgZXhpdCAwCgojIEFsc28gZXhpdCBub3cgaWYgd2UgaXQgZmFpbGVkIChvciB3YXNuJ3QgZm91bmQpLCBhbmQgJy0tdmVyc2lvbicgd2FzCiMgcGFzc2VkOyBzdWNoIGFuIG9wdGlvbiBpcyBwYXNzZWQgbW9zdCBsaWtlbHkgdG8gZGV0ZWN0IHdoZXRoZXIgdGhlCiMgcHJvZ3JhbSBpcyBwcmVzZW50IGFuZCB3b3Jrcy4KY2FzZSAkMiBpbiAtLXZlcnNpb258LS1oZWxwKSBleGl0ICRzdDs7IGVzYWMKCiMgRXhpdCBjb2RlIDYzIG1lYW5zIHZlcnNpb24gbWlzbWF0Y2guICBUaGlzIG9mdGVuIGhhcHBlbnMgd2hlbiB0aGUgdXNlcgojIHRyaWVzIHRvIHVzZSBhbiBhbmNpZW50IHZlcnNpb24gb2YgYSB0b29sIG9uIGEgZmlsZSB0aGF0IHJlcXVpcmVzIGEKIyBtaW5pbXVtIHZlcnNpb24uCmlmIHRlc3QgJHN0IC1lcSA2MzsgdGhlbgogIG1zZz0icHJvYmFibHkgdG9vIG9sZCIKZWxpZiB0ZXN0ICRzdCAtZXEgMTI3OyB0aGVuCiAgIyBQcm9ncmFtIHdhcyBtaXNzaW5nLgogIG1zZz0ibWlzc2luZyBvbiB5b3VyIHN5c3RlbSIKZWxzZQogICMgUHJvZ3JhbSB3YXMgZm91bmQgYW5kIGV4ZWN1dGVkLCBidXQgZmFpbGVkLiAgR2l2ZSB1cC4KICBleGl0ICRzdApmaQoKcGVybF9VUkw9aHR0cHM6Ly93d3cucGVybC5vcmcvCmZsZXhfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS93ZXN0ZXMvZmxleApnbnVfc29mdHdhcmVfVVJMPWh0dHBzOi8vd3d3LmdudS5vcmcvc29mdHdhcmUKCnByb2dyYW1fZGV0YWlscyAoKQp7CiAgY2FzZSAkMSBpbgogICAgYWNsb2NhbHxhdXRvbWFrZXxhdXRvcmVjb25mKQogICAgICBlY2hvICJUaGUgJyQxJyBwcm9ncmFtIGlzIHBhcnQgb2YgdGhlIEdOVSBBdXRvbWFrZSBwYWNrYWdlOiIKICAgICAgZWNobyAiPCRnbnVfc29mdHdhcmVfVVJML2F1dG9tYWtlPiIKICAgICAgZWNobyAiSXQgYWxzbyByZXF1aXJlcyBHTlUgQXV0b2NvbmYsIEdOVSBtNCBhbmQgUGVybCBpbiBvcmRlciB0byBydW46IgogICAgICBlY2hvICI8JGdudV9zb2Z0d2FyZV9VUkwvYXV0b2NvbmY+IgogICAgICBlY2hvICI8JGdudV9zb2Z0d2FyZV9VUkwvbTQvPiIKICAgICAgZWNobyAiPCRwZXJsX1VSTD4iCiAgICAgIDs7CiAgICBhdXRvY29uZnxhdXRvbTR0ZXxhdXRvaGVhZGVyKQogICAgICBlY2hvICJUaGUgJyQxJyBwcm9ncmFtIGlzIHBhcnQgb2YgdGhlIEdOVSBBdXRvY29uZiBwYWNrYWdlOiIKICAgICAgZWNobyAiPCRnbnVfc29mdHdhcmVfVVJML2F1dG9jb25mLz4iCiAgICAgIGVjaG8gIkl0IGFsc28gcmVxdWlyZXMgR05VIG00IGFuZCBQZXJsIGluIG9yZGVyIHRvIHJ1bjoiCiAgICAgIGVjaG8gIjwkZ251X3NvZnR3YXJlX1VSTC9tNC8+IgogICAgICBlY2hvICI8JHBlcmxfVVJMPiIKICAgICAgOzsKICAgICopCiAgICAgIDoKICAgICAgOzsKICBlc2FjCn0KCmdpdmVfYWR2aWNlICgpCnsKICAjIE5vcm1hbGl6ZSBwcm9ncmFtIG5hbWUgdG8gY2hlY2sgZm9yLgogIG5vcm1hbGl6ZWRfcHJvZ3JhbT1gZWNobyAiJDEiIHwgc2VkICcKICAgIHMvXmdudS0vLzsgdAogICAgcy9eZ251Ly87IHQKICAgIHMvXmcvLzsgdCdgCgogIHByaW50ZiAnJXNcbicgIickMScgaXMgJG1zZy4iCgogIGNvbmZpZ3VyZV9kZXBzPSInY29uZmlndXJlLmFjJyBvciBtNCBmaWxlcyBpbmNsdWRlZCBieSAnY29uZmlndXJlLmFjJyIKICBhdXRvaGVhZGVyX2RlcHM9IidhY2NvbmZpZy5oJyIKICBhdXRvbWFrZV9kZXBzPSInTWFrZWZpbGUuYW0nIgogIGFjbG9jYWxfZGVwcz0iJ2FjaW5jbHVkZS5tNCciCiAgY2FzZSAkbm9ybWFsaXplZF9wcm9ncmFtIGluCiAgICBhY2xvY2FsKikKICAgICAgZWNobyAiWW91IHNob3VsZCBvbmx5IG5lZWQgaXQgaWYgeW91IG1vZGlmaWVkICRhY2xvY2FsX2RlcHMgb3IiCiAgICAgIGVjaG8gIiRjb25maWd1cmVfZGVwcy4iCiAgICAgIDs7CiAgICBhdXRvY29uZiopCiAgICAgIGVjaG8gIllvdSBzaG91bGQgb25seSBuZWVkIGl0IGlmIHlvdSBtb2RpZmllZCAkY29uZmlndXJlX2RlcHMuIgogICAgICA7OwogICAgYXV0b2dlbiopCiAgICAgIGVjaG8gIllvdSBzaG91bGQgb25seSBuZWVkIGl0IGlmIHlvdSBtb2RpZmllZCBhICcuZGVmJyBvciAnLnRwbCcgZmlsZS4iCiAgICAgIGVjaG8gIllvdSBtYXkgd2FudCB0byBpbnN0YWxsIHRoZSBHTlUgQXV0b0dlbiBwYWNrYWdlOiIKICAgICAgZWNobyAiPCRnbnVfc29mdHdhcmVfVVJML2F1dG9nZW4vPiIKICAgICAgOzsKICAgIGF1dG9oZWFkZXIqKQogICAgICBlY2hvICJZb3Ugc2hvdWxkIG9ubHkgbmVlZCBpdCBpZiB5b3UgbW9kaWZpZWQgJGF1dG9oZWFkZXJfZGVwcyBvciIKICAgICAgZWNobyAiJGNvbmZpZ3VyZV9kZXBzLiIKICAgICAgOzsKICAgIGF1dG9tYWtlKikKICAgICAgZWNobyAiWW91IHNob3VsZCBvbmx5IG5lZWQgaXQgaWYgeW91IG1vZGlmaWVkICRhdXRvbWFrZV9kZXBzIG9yIgogICAgICBlY2hvICIkY29uZmlndXJlX2RlcHMuIgogICAgICA7OwogICAgYXV0b200dGUqKQogICAgICBlY2hvICJZb3UgbWlnaHQgaGF2ZSBtb2RpZmllZCBzb21lIG1haW50YWluZXIgZmlsZXMgdGhhdCByZXF1aXJlIgogICAgICBlY2hvICJ0aGUgJ2F1dG9tNHRlJyBwcm9ncmFtIHRvIGJlIHJlYnVpbHQuIgogICAgICA7OwogICAgYXV0b3JlY29uZiopCiAgICAgIGVjaG8gIllvdSBzaG91bGQgb25seSBuZWVkIGl0IGlmIHlvdSBtb2RpZmllZCAkYWNsb2NhbF9kZXBzIG9yIgogICAgICBlY2hvICIkYXV0b21ha2VfZGVwcyBvciAkYXV0b2hlYWRlcl9kZXBzIG9yICRhdXRvbWFrZV9kZXBzIG9yIgogICAgICBlY2hvICIkY29uZmlndXJlX2RlcHMuIgogICAgICA7OwogICAgYmlzb24qfHlhY2MqKQogICAgICBlY2hvICJZb3Ugc2hvdWxkIG9ubHkgbmVlZCBpdCBpZiB5b3UgbW9kaWZpZWQgYSAnLnknIGZpbGUuIgogICAgICBlY2hvICJZb3UgbWF5IHdhbnQgdG8gaW5zdGFsbCB0aGUgR05VIEJpc29uIHBhY2thZ2U6IgogICAgICBlY2hvICI8JGdudV9zb2Z0d2FyZV9VUkwvYmlzb24vPiIKICAgICAgOzsKICAgIGhlbHAybWFuKikKICAgICAgZWNobyAiWW91IHNob3VsZCBvbmx5IG5lZWQgaXQgaWYgeW91IG1vZGlmaWVkIGEgZGVwZW5kZW5jeSIgXAogICAgICAgICAgICJvZiBhIG1hbiBwYWdlLiIKICAgICAgZWNobyAiWW91IG1heSB3YW50IHRvIGluc3RhbGwgdGhlIEdOVSBIZWxwMm1hbiBwYWNrYWdlOiIKICAgICAgZWNobyAiPCRnbnVfc29mdHdhcmVfVVJML2hlbHAybWFuLz4iCiAgICA7OwogICAgbGV4KnxmbGV4KikKICAgICAgZWNobyAiWW91IHNob3VsZCBvbmx5IG5lZWQgaXQgaWYgeW91IG1vZGlmaWVkIGEgJy5sJyBmaWxlLiIKICAgICAgZWNobyAiWW91IG1heSB3YW50IHRvIGluc3RhbGwgdGhlIEZhc3QgTGV4aWNhbCBBbmFseXplciBwYWNrYWdlOiIKICAgICAgZWNobyAiPCRmbGV4X1VSTD4iCiAgICAgIDs7CiAgICBtYWtlaW5mbyopCiAgICAgIGVjaG8gIllvdSBzaG91bGQgb25seSBuZWVkIGl0IGlmIHlvdSBtb2RpZmllZCBhICcudGV4aScgZmlsZSwgb3IiCiAgICAgIGVjaG8gImFueSBvdGhlciBmaWxlIGluZGlyZWN0bHkgYWZmZWN0aW5nIHRoZSBhc3BlY3Qgb2YgdGhlIG1hbnVhbC4iCiAgICAgIGVjaG8gIllvdSBtaWdodCB3YW50IHRvIGluc3RhbGwgdGhlIFRleGluZm8gcGFja2FnZToiCiAgICAgIGVjaG8gIjwkZ251X3NvZnR3YXJlX1VSTC90ZXhpbmZvLz4iCiAgICAgIGVjaG8gIlRoZSBzcHVyaW91cyBtYWtlaW5mbyBjYWxsIG1pZ2h0IGFsc28gYmUgdGhlIGNvbnNlcXVlbmNlIG9mIgogICAgICBlY2hvICJ1c2luZyBhIGJ1Z2d5ICdtYWtlJyAoQUlYLCBEVSwgSVJJWCksIGluIHdoaWNoIGNhc2UgeW91IG1pZ2h0IgogICAgICBlY2hvICJ3YW50IHRvIGluc3RhbGwgR05VIG1ha2U6IgogICAgICBlY2hvICI8JGdudV9zb2Z0d2FyZV9VUkwvbWFrZS8+IgogICAgICA7OwogICAgcGVybCopCiAgICAgIGVjaG8gIllvdSBzaG91bGQgb25seSBuZWVkIGl0IHRvIHJ1biBHTlUgQXV0b2NvbmYsIEdOVSBBdXRvbWFrZSwgIgogICAgICBlY2hvICIgIGFzc29ydGVkIG90aGVyIHRvb2xzLCBvciBpZiB5b3UgbW9kaWZpZWQgYSBQZXJsIHNvdXJjZSBmaWxlLiIKICAgICAgZWNobyAiWW91IG1heSB3YW50IHRvIGluc3RhbGwgdGhlIFBlcmwgNSBsYW5ndWFnZSBpbnRlcnByZXRlcjoiCiAgICAgIGVjaG8gIjwkcGVybF9VUkw+IgogICAgICA7OwogICAgKikKICAgICAgZWNobyAiWW91IG1pZ2h0IGhhdmUgbW9kaWZpZWQgc29tZSBmaWxlcyB3aXRob3V0IGhhdmluZyB0aGUgcHJvcGVyIgogICAgICBlY2hvICJ0b29scyBmb3IgZnVydGhlciBoYW5kbGluZyB0aGVtLiAgQ2hlY2sgdGhlICdSRUFETUUnIGZpbGUsIGl0IgogICAgICBlY2hvICJvZnRlbiB0ZWxscyB5b3UgYWJvdXQgdGhlIG5lZWRlZCBwcmVyZXF1aXNpdGVzIGZvciBpbnN0YWxsaW5nIgogICAgICBlY2hvICJ0aGlzIHBhY2thZ2UuICBZb3UgbWF5IGFsc28gcGVlayBhdCBhbnkgR05VIGFyY2hpdmUgc2l0ZSwgaW4iCiAgICAgIGVjaG8gImNhc2Ugc29tZSBvdGhlciBwYWNrYWdlIGNvbnRhaW5zIHRoaXMgbWlzc2luZyAnJDEnIHByb2dyYW0uIgogICAgICA7OwogIGVzYWMKICBwcm9ncmFtX2RldGFpbHMgIiRub3JtYWxpemVkX3Byb2dyYW0iCn0KCmdpdmVfYWR2aWNlICIkMSIgfCBzZWQgLWUgJzFzL14vV0FSTklORzogLycgXAogICAgICAgICAgICAgICAgICAgICAgIC1lICcyLCRzL14vICAgICAgICAgLycgPiYyCgojIFByb3BhZ2F0ZSB0aGUgY29ycmVjdCBleGl0IHN0YXR1cyAoZXhwZWN0ZWQgdG8gYmUgMTI3IGZvciBhIHByb2dyYW0KIyBub3QgZm91bmQsIDYzIGZvciBhIHByb2dyYW0gdGhhdCBmYWlsZWQgZHVlIHRvIHZlcnNpb24gbWlzbWF0Y2gpLgpleGl0ICRzdAoKIyBMb2NhbCB2YXJpYWJsZXM6CiMgZXZhbDogKGFkZC1ob29rICdiZWZvcmUtc2F2ZS1ob29rICd0aW1lLXN0YW1wIG5pbCB0KQojIHRpbWUtc3RhbXAtc3RhcnQ6ICJzY3JpcHR2ZXJzaW9uPSIKIyB0aW1lLXN0YW1wLWZvcm1hdDogIiVZLSUwMm0tJTAyZC4lMDJIIgojIHRpbWUtc3RhbXAtdGltZS16b25lOiAiVVRDMCIKIyB0aW1lLXN0YW1wLWVuZDogIjsgIyBVVEMiCiMgRW5kOgo=
+#! /bin/sh
+# Common wrapper for a few potentially missing GNU and other programs.
+
+scriptversion=2025-06-18.21; # UTC
+
+# shellcheck disable=SC2006,SC2268 # we must support pre-POSIX shells
+
+# Copyright (C) 1996-2025 Free Software Foundation, Inc.
+# Originally written by Fran,cois Pinard <pinard@iro.umontreal.ca>, 1996.
+
+# This program is free software; you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation; either version 2, or (at your option)
+# any later version.
+
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+# As a special exception to the GNU General Public License, if you
+# distribute this file as part of a program that contains a
+# configuration script generated by Autoconf, you may include it under
+# the same distribution terms that you use for the rest of that program.
+
+if test $# -eq 0; then
+  echo 1>&2 "Try '$0 --help' for more information"
+  exit 1
+fi
+
+case $1 in
+
+  --is-lightweight)
+    # Used by our autoconf macros to check whether the available missing
+    # script is modern enough.
+    exit 0
+    ;;
+
+  --run)
+    # Back-compat with the calling convention used by older automake.
+    shift
+    ;;
+
+  -h|--h|--he|--hel|--help)
+    echo "\
+$0 [OPTION]... PROGRAM [ARGUMENT]...
+
+Run 'PROGRAM [ARGUMENT]...', returning a proper advice when this fails due
+to PROGRAM being missing or too old.
+
+Options:
+  -h, --help      display this help and exit
+  -v, --version   output version information and exit
+
+Supported PROGRAM values:
+aclocal autoconf autogen  autoheader autom4te automake autoreconf
+bison   flex     help2man lex        makeinfo perl     yacc
+
+Version suffixes to PROGRAM as well as the prefixes 'gnu-', 'gnu', and
+'g' are ignored when checking the name.
+
+Report bugs to <bug-automake@gnu.org>.
+GNU Automake home page: <https://www.gnu.org/software/automake/>.
+General help using GNU software: <https://www.gnu.org/gethelp/>."
+    exit $?
+    ;;
+
+  -v|--v|--ve|--ver|--vers|--versi|--versio|--version)
+    echo "missing (GNU Automake) $scriptversion"
+    exit $?
+    ;;
+
+  -*)
+    echo 1>&2 "$0: unknown '$1' option"
+    echo 1>&2 "Try '$0 --help' for more information"
+    exit 1
+    ;;
+
+esac
+
+# Run the given program, remember its exit status.
+"$@"; st=$?
+
+# If it succeeded, we are done.
+test $st -eq 0 && exit 0
+
+# Also exit now if we it failed (or wasn't found), and '--version' was
+# passed; such an option is passed most likely to detect whether the
+# program is present and works.
+case $2 in --version|--help) exit $st;; esac
+
+# Exit code 63 means version mismatch.  This often happens when the user
+# tries to use an ancient version of a tool on a file that requires a
+# minimum version.
+if test $st -eq 63; then
+  msg="probably too old"
+elif test $st -eq 127; then
+  # Program was missing.
+  msg="missing on your system"
+else
+  # Program was found and executed, but failed.  Give up.
+  exit $st
+fi
+
+perl_URL=https://www.perl.org/
+flex_URL=https://github.com/westes/flex
+gnu_software_URL=https://www.gnu.org/software
+
+program_details ()
+{
+  case $1 in
+    aclocal|automake|autoreconf)
+      echo "The '$1' program is part of the GNU Automake package:"
+      echo "<$gnu_software_URL/automake>"
+      echo "It also requires GNU Autoconf, GNU m4 and Perl in order to run:"
+      echo "<$gnu_software_URL/autoconf>"
+      echo "<$gnu_software_URL/m4/>"
+      echo "<$perl_URL>"
+      ;;
+    autoconf|autom4te|autoheader)
+      echo "The '$1' program is part of the GNU Autoconf package:"
+      echo "<$gnu_software_URL/autoconf/>"
+      echo "It also requires GNU m4 and Perl in order to run:"
+      echo "<$gnu_software_URL/m4/>"
+      echo "<$perl_URL>"
+      ;;
+    *)
+      :
+      ;;
+  esac
+}
+
+give_advice ()
+{
+  # Normalize program name to check for.
+  normalized_program=`echo "$1" | sed '
+    s/^gnu-//; t
+    s/^gnu//; t
+    s/^g//; t'`
+
+  printf '%s\n' "'$1' is $msg."
+
+  configure_deps="'configure.ac' or m4 files included by 'configure.ac'"
+  autoheader_deps="'acconfig.h'"
+  automake_deps="'Makefile.am'"
+  aclocal_deps="'acinclude.m4'"
+  case $normalized_program in
+    aclocal*)
+      echo "You should only need it if you modified $aclocal_deps or"
+      echo "$configure_deps."
+      ;;
+    autoconf*)
+      echo "You should only need it if you modified $configure_deps."
+      ;;
+    autogen*)
+      echo "You should only need it if you modified a '.def' or '.tpl' file."
+      echo "You may want to install the GNU AutoGen package:"
+      echo "<$gnu_software_URL/autogen/>"
+      ;;
+    autoheader*)
+      echo "You should only need it if you modified $autoheader_deps or"
+      echo "$configure_deps."
+      ;;
+    automake*)
+      echo "You should only need it if you modified $automake_deps or"
+      echo "$configure_deps."
+      ;;
+    autom4te*)
+      echo "You might have modified some maintainer files that require"
+      echo "the 'autom4te' program to be rebuilt."
+      ;;
+    autoreconf*)
+      echo "You should only need it if you modified $aclocal_deps or"
+      echo "$automake_deps or $autoheader_deps or $automake_deps or"
+      echo "$configure_deps."
+      ;;
+    bison*|yacc*)
+      echo "You should only need it if you modified a '.y' file."
+      echo "You may want to install the GNU Bison package:"
+      echo "<$gnu_software_URL/bison/>"
+      ;;
+    help2man*)
+      echo "You should only need it if you modified a dependency" \
+           "of a man page."
+      echo "You may want to install the GNU Help2man package:"
+      echo "<$gnu_software_URL/help2man/>"
+    ;;
+    lex*|flex*)
+      echo "You should only need it if you modified a '.l' file."
+      echo "You may want to install the Fast Lexical Analyzer package:"
+      echo "<$flex_URL>"
+      ;;
+    makeinfo*)
+      echo "You should only need it if you modified a '.texi' file, or"
+      echo "any other file indirectly affecting the aspect of the manual."
+      echo "You might want to install the Texinfo package:"
+      echo "<$gnu_software_URL/texinfo/>"
+      echo "The spurious makeinfo call might also be the consequence of"
+      echo "using a buggy 'make' (AIX, DU, IRIX), in which case you might"
+      echo "want to install GNU make:"
+      echo "<$gnu_software_URL/make/>"
+      ;;
+    perl*)
+      echo "You should only need it to run GNU Autoconf, GNU Automake, "
+      echo "  assorted other tools, or if you modified a Perl source file."
+      echo "You may want to install the Perl 5 language interpreter:"
+      echo "<$perl_URL>"
+      ;;
+    *)
+      echo "You might have modified some files without having the proper"
+      echo "tools for further handling them.  Check the 'README' file, it"
+      echo "often tells you about the needed prerequisites for installing"
+      echo "this package.  You may also peek at any GNU archive site, in"
+      echo "case some other package contains this missing '$1' program."
+      ;;
+  esac
+  program_details "$normalized_program"
+}
+
+give_advice "$1" | sed -e '1s/^/WARNING: /' \
+                       -e '2,$s/^/         /' >&2
+
+# Propagate the correct exit status (expected to be 127 for a program
+# not found, 63 for a program that failed due to version mismatch).
+exit $st
+
+# Local variables:
+# eval: (add-hook 'before-save-hook 'time-stamp nil t)
+# time-stamp-start: "scriptversion="
+# time-stamp-format: "%Y-%02m-%02d.%02H"
+# time-stamp-time-zone: "UTC0"
+# time-stamp-end: "; # UTC"
+# End:

@@ -1,1 +1,34 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMQkJfWEJPWF9SQV9FWF9IXw0KI2RlZmluZSBfSEFMQkJfWEJPWF9SQV9FWF9IXw0KI2lmZGVmIEJCXzg4NTJDX1NVUFBPUlQNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0RlZmluZV0gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0VudW1dLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCnN0cnVjdCBydHdfeHBsdGZtX21jc190YWJsZTsNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQp2b2lkIGhhbGJiX3VwdF9tY3NfdGFibGUoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSwgc3RydWN0IHJ0d194cGx0Zm1fbWNzX3RhYmxlICptY3NfdGFibGUpOw0KdTggaGFsYmJfYXJmcl90YWJsZShzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiBpbml0X3JhdGUsIHU4IHN3aXRjaF90YWJsZSk7DQojZW5kaWYNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALBB_XBOX_RA_EX_H_
+#define _HALBB_XBOX_RA_EX_H_
+#ifdef BB_8852C_SUPPORT
+/*@--------------------------[Define] ---------------------------------------*/
+
+
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+
+
+/*@--------------------------[Structure]-------------------------------------*/
+struct rtw_xpltfm_mcs_table;
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+
+void halbb_upt_mcs_table(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i, struct rtw_xpltfm_mcs_table *mcs_table);
+u8 halbb_arfr_table(struct bb_info *bb, u16 init_rate, u8 switch_table);
+#endif
+#endif

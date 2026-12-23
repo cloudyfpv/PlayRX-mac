@@ -1,1 +1,64 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAxNyAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpbmNsdWRlICIuLi9oYWxyZl9wcmVjb21wLmgiDQojaWZkZWYgUkZfODg1MkNfU1VQUE9SVA0KDQp2b2lkIGhhbHJmX2NmZ19yZl9yYWRpb19hXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgdTMyIGFkZHIsIHUzMiBkYXRhKQ0Kew0KCS8qbGFvZCByYWRpbyBhIHRhYmxlKi8NCgloYWxyZl93cmYocmYsIFJGX1BBVEhfQSwgYWRkciwgTUFTS1JGLCBkYXRhKTsNCglSRl9EQkcocmYsIERCR19SRl9JTklULCAiW1JGX2FdICUwOFggJTA4WFxuIiwgYWRkciwgZGF0YSk7DQp9DQoNCnZvaWQgaGFscmZfY2ZnX3JmX3JhZGlvX2JfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCB1MzIgYWRkciwgdTMyIGRhdGEpDQp7DQoJLypsYW9kIHJhZGlvIGIgdGFibGUqLw0KCWhhbHJmX3dyZihyZiwgUkZfUEFUSF9CLCBhZGRyLCBNQVNLUkYsIGRhdGEpOw0KCVJGX0RCRyhyZiwgREJHX1JGX0lOSVQsICJbUkZfYl0gJTA4WCAlMDhYXG4iLCBhZGRyLCBkYXRhKTsNCn0NCg0Kdm9pZCBoYWxyZl9jZmdfcmZfbmN0bF84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIHUzMiBhZGRyLCB1MzIgbWFzaywgdTMyIGRhdGEpDQp7DQovKmxhb2QgTkNUTCB0YWJsZSovDQoJaWYgKGFkZHIgPT0gMHhmZSkNCgkJaGFscmZfZGVsYXlfbXMocmYsIDUwKTsNCgllbHNlIGlmIChhZGRyID09IDB4ZmQpDQoJCWhhbHJmX2RlbGF5X21zKHJmLCA1KTsNCgllbHNlIGlmIChhZGRyID09IDB4ZmMpDQoJCWhhbHJmX2RlbGF5X21zKHJmLCAxKTsNCgllbHNlIGlmIChhZGRyID09IDB4ZmIpDQoJCWhhbHJmX2RlbGF5X3VzKHJmLCA1MCk7DQoJZWxzZSBpZiAoYWRkciA9PSAweGZhKQ0KCQloYWxyZl9kZWxheV91cyhyZiwgNSk7DQoJZWxzZSBpZiAoYWRkciA9PSAweGY5KQ0KCQloYWxyZl9kZWxheV91cyhyZiwgMSk7DQoJZWxzZQ0KCQloYWxyZl93cmVnKHJmLCBhZGRyLCBtYXNrLCBkYXRhKTsNCgkNCglSRl9EQkcocmYsIERCR19SRl9JTklULCAiW1JGS10gJTA4WCAlMDhYXG4iLCBhZGRyLCBkYXRhKTsNCn0NCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2017  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#include "../halrf_precomp.h"
+#ifdef RF_8852C_SUPPORT
+
+void halrf_cfg_rf_radio_a_8852c(struct rf_info *rf, u32 addr, u32 data)
+{
+	/*laod radio a table*/
+	halrf_wrf(rf, RF_PATH_A, addr, MASKRF, data);
+	RF_DBG(rf, DBG_RF_INIT, "[RF_a] %08X %08X\n", addr, data);
+}
+
+void halrf_cfg_rf_radio_b_8852c(struct rf_info *rf, u32 addr, u32 data)
+{
+	/*laod radio b table*/
+	halrf_wrf(rf, RF_PATH_B, addr, MASKRF, data);
+	RF_DBG(rf, DBG_RF_INIT, "[RF_b] %08X %08X\n", addr, data);
+}
+
+void halrf_cfg_rf_nctl_8852c(struct rf_info *rf, u32 addr, u32 mask, u32 data)
+{
+/*laod NCTL table*/
+	if (addr == 0xfe)
+		halrf_delay_ms(rf, 50);
+	else if (addr == 0xfd)
+		halrf_delay_ms(rf, 5);
+	else if (addr == 0xfc)
+		halrf_delay_ms(rf, 1);
+	else if (addr == 0xfb)
+		halrf_delay_us(rf, 50);
+	else if (addr == 0xfa)
+		halrf_delay_us(rf, 5);
+	else if (addr == 0xf9)
+		halrf_delay_us(rf, 1);
+	else
+		halrf_wreg(rf, addr, mask, data);
+	
+	RF_DBG(rf, DBG_RF_INIT, "[RFK] %08X %08X\n", addr, data);
+}
+
+#endif

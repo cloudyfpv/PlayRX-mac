@@ -1,1 +1,24 @@
-IyBsdHZlcnNpb24ubTQgLS0gdmVyc2lvbiBudW1iZXJzCQkJLSotIEF1dG9jb25mIC0qLQojCiMgICBDb3B5cmlnaHQgKEMpIDIwMDQsIDIwMTEtMjAxOSwgMjAyMS0yMDI2IEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwKIyAgIEluYy4KIyAgIFdyaXR0ZW4gYnkgU2NvdHQgSmFtZXMgUmVtbmFudCwgMjAwNAojCiMgVGhpcyBmaWxlIGlzIGZyZWUgc29mdHdhcmU7IHRoZSBGcmVlIFNvZnR3YXJlIEZvdW5kYXRpb24gZ2l2ZXMKIyB1bmxpbWl0ZWQgcGVybWlzc2lvbiB0byBjb3B5IGFuZC9vciBkaXN0cmlidXRlIGl0LCB3aXRoIG9yIHdpdGhvdXQKIyBtb2RpZmljYXRpb25zLCBhcyBsb25nIGFzIHRoaXMgbm90aWNlIGlzIHByZXNlcnZlZC4KCiMgQGNvbmZpZ3VyZV9pbnB1dEAKCiMgc2VyaWFsIDQ1NDcgbHR2ZXJzaW9uLm00CiMgVGhpcyBmaWxlIGlzIHBhcnQgb2YgR05VIExpYnRvb2wKCm00X2RlZmluZShbTFRfUEFDS0FHRV9WRVJTSU9OXSwgWzIuNi4yXSkKbTRfZGVmaW5lKFtMVF9QQUNLQUdFX1JFVklTSU9OXSwgWzIuNi4yXSkKCkFDX0RFRlVOKFtMVFZFUlNJT05fVkVSU0lPTl0sClttYWNyb192ZXJzaW9uPScyLjYuMicKbWFjcm9fcmV2aXNpb249JzIuNi4yJwpfTFRfREVDTCgsIG1hY3JvX3ZlcnNpb24sIDAsIFtXaGljaCByZWxlYXNlIG9mIGxpYnRvb2wubTQgd2FzIHVzZWQ/XSkKX0xUX0RFQ0woLCBtYWNyb19yZXZpc2lvbiwgMCkKXSkK
+# ltversion.m4 -- version numbers			-*- Autoconf -*-
+#
+#   Copyright (C) 2004, 2011-2019, 2021-2026 Free Software Foundation,
+#   Inc.
+#   Written by Scott James Remnant, 2004
+#
+# This file is free software; the Free Software Foundation gives
+# unlimited permission to copy and/or distribute it, with or without
+# modifications, as long as this notice is preserved.
+
+# @configure_input@
+
+# serial 4547 ltversion.m4
+# This file is part of GNU Libtool
+
+m4_define([LT_PACKAGE_VERSION], [2.6.2])
+m4_define([LT_PACKAGE_REVISION], [2.6.2])
+
+AC_DEFUN([LTVERSION_VERSION],
+[macro_version='2.6.2'
+macro_revision='2.6.2'
+_LT_DECL(, macro_version, 0, [Which release of libtool.m4 was used?])
+_LT_DECL(, macro_revision, 0)
+])

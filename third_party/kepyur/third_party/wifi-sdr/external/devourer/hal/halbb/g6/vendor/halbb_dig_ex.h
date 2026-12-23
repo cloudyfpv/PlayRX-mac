@@ -1,1 +1,59 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfRElHX0VYX0hfXw0KI2RlZmluZSBfX0hBTEJCX0RJR19FWF9IX18NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KI2RlZmluZSBESUdfUEFVU0VfSU5GT19TSVpFCTINCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0VudW1dLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCmVudW0gZGlnX29wX21vZGUgew0KCURJR19PUklHSU4JPSAwLA0KI2lmZGVmIEhBTEJCX0RJR19URE1BX1NVUFBPUlQNCglESUdfVERNQQk9IDEsDQoJRElHX1RETUFfQURWCT0gMiwNCiNlbmRpZg0KCURJR19TSU1QTEUJPSAzLA0KCURJR19OT05FDQp9Ow0KDQplbnVtIGRpZ19wYXVzZV9jYXNlIHsNCglQQVVTRV9PRkRNID0gMCwNCglQQVVTRV9PRkRNX0NDSyA9IDENCn07DQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtTdHJ1Y3R1cmVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQpzdHJ1Y3QgYmJfYmtwX2RpZ19pbmZvIHsNCgl1OCBoX3BkX2xvd190aDsNCgl1OCBsX3BkX2xvd190aDsNCglzOCBoX3Jzc2lfbm9jY2FfbG93X3RoOw0KCXM4IGxfcnNzaV9ub2NjYV9sb3dfdGg7DQp9Ow0Kc3RydWN0IGJiX2luZm87DQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1BycHRvdHlwZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCnZvaWQgaGFsYmJfZGlnX21vZGVfdXBkYXRlKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBkaWdfb3BfbW9kZSBtb2RlLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9kaWdfc2ltcGxlKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggcnNzaV9vZnN0KTsNCnU4IGhhbGJiX2dldF9kaWdfaWdpKHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX3F1ZXJ5X2RpZ19pbmZvKHN0cnVjdCBiYl9pbmZvICpiYl8wLCBzdHJ1Y3QgYmJfYmtwX2RpZ19pbmZvICpkaWdfaSwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_DIG_EX_H__
+#define __HALBB_DIG_EX_H__
+
+/*@--------------------------[Define] ---------------------------------------*/
+#define DIG_PAUSE_INFO_SIZE	2
+/*@--------------------------[Enum]------------------------------------------*/
+enum dig_op_mode {
+	DIG_ORIGIN	= 0,
+#ifdef HALBB_DIG_TDMA_SUPPORT
+	DIG_TDMA	= 1,
+	DIG_TDMA_ADV	= 2,
+#endif
+	DIG_SIMPLE	= 3,
+	DIG_NONE
+};
+
+enum dig_pause_case {
+	PAUSE_OFDM = 0,
+	PAUSE_OFDM_CCK = 1
+};
+/*@--------------------------[Structure]-------------------------------------*/
+struct bb_bkp_dig_info {
+	u8 h_pd_low_th;
+	u8 l_pd_low_th;
+	s8 h_rssi_nocca_low_th;
+	s8 l_rssi_nocca_low_th;
+};
+struct bb_info;
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+void halbb_dig_mode_update(struct bb_info *bb, enum dig_op_mode mode, enum phl_phy_idx phy_idx);
+void halbb_dig_simple(struct bb_info *bb, u8 rssi_ofst);
+u8 halbb_get_dig_igi(struct bb_info *bb);
+void halbb_query_dig_info(struct bb_info *bb_0, struct bb_bkp_dig_info *dig_i, enum phl_phy_idx phy_idx);
+#endif

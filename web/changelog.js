@@ -1,1 +1,158 @@
-Ly8g5q+P5Liq5Y+R5biD5YiwIEdpdEh1YiDnmoTniYjmnKzmm7TmlrDlhoXlrrnvvIzmjInmlrDliLDml6fmjpLliJfvvJrnlKjkuo7jgIzmm7TmlrDml6Xlv5fjgI3pobXpnaLvvIzku6Xlj4rmm7TmlrDlkI7mmL7npLrkuIDmrKHnmoTmj5DnpLrjgIIKLy8g5Lit6Ze05p6E5bu655qE54mI5pys5LiN5Y2V54us5YiX5Ye677yM5YW25pS55Yqo5bm25YWl5LiL5LiA5Liq5Y+R5biD5YiwIEdpdEh1YiDnmoTniYjmnKzjgIIKLy8g5pyA5LiK5pa55p2h55uu5a+55bqU5q2j5Zyo5byA5Y+R55qE54mI5pys77yM5YyF5ZCr6Led5LiK5LiA5LiqIEdpdEh1YiDniYjmnKznmoTlhajpg6jmlLnliqjjgIIKLy8g5qC85byP77yaWyduZXcnIHwgJ2JldHRlcicgfCAnZml4ZWQnLCAn6K+05piOJ13vvIjkuKTkuKrlupTnlKjpgJrnlKjvvInvvIzmiJYgWyduZXcnLCAn6K+05piOJywgJ3J4J13vvIjku4UgUGxheSBSWO+8ieOAggoKLy8g5byV55So5LuW5Lq65Luj56CB5oiW5Y+R546w5pe277yM5Zyo6K+l5p2h6K+05piO5Lit6ZmE5LiK5YW2IEdpdEh1YiDkuLvpobXpk77mjqUgW25hbWVdKGh0dHBzOi8vZ2l0aHViLmNvbS9uYW1lKeOAggoKZXhwb3J0IGNvbnN0IFNISVBQRUQgPSB7CiAgcng6IFsnMC45LjIuNDQnLCAnMC45LjIuNTUnLCAnMC45LjIuNjInLCAnMC45LjIuODAnLCAnMC45LjIuMTA4JywgJzAuOS4zLjAxJywgJzAuOS4zLjAzJywgJzAuOS4zLjQzJywgJzAuOS4zLjQ0JywgJzAuOS4zLjQ1JywgJzAuOS4zLjQ2JywgJzAuOS4zLjQ3JywgJzAuOS4zLjY0JywgJzAuOS4zLjY1JywgJzAuOS4zLjY2JywgJzAuOS4zLjc0J10sCn07CgpleHBvcnQgY29uc3QgTE9HID0gWwogIHt2OiAnMC45LjMuNzQnLCBkOiAnMjAyNi0xMi0yMicsIGM6IFsKICAgIFsnbmV3JywgJ0Z1c2lvbu+8iOiejeWQiO+8ie+8muS9v+eUqOe9keWNoeS4pOagueWkqee6v+eahOesrOS6jOenjeaWueW8j+OAguWFiOWIhuWIq+mZjeWZquWGjeebuOWKoO+8jOacieWKqeS6juW8seS/oeWPt+WSjOWimemdoi/lnLDpnaLlj43lsITlnLrmma/vvIzmr5TliIbpm4bmjqXmlLbmm7TogJcgQ1BV44CC5Y+v5Zyo44CM5a6e5pe255S76Z2i44CN6aG15oiW44CM6K6+572uIOKGkiDmjqXmlLbmnLrjgI3kuK3pgInmi6nliIbpm4bmjqXmlLbjgIHono3lkIjmiJbljZXlpKnnur/jgIInXSwKICAgIFsnYmV0dGVyJywgJ+aooeaLn++8muW8seS/oeWPt+S4i+eUu+mdouabtOeos+OAguWZquWjsOmBruS9j+eUu+mdoui1t+Wni+ihjOaXtu+8jOS8muaMiemihOacn+S9jee9rue7mOWItu+8jOS4jeWGjei3s+WKqOaIluS4ouWkseOAguaEn+iwoiBbQXVidXJuXShodHRwczovL2dpdGh1Yi5jb20vQXVidXJuKSDnvJblhpnor6Xnrpfms5XvvIhmcHZEUk9JRO+8ie+8jOS7peWPiiBbVW5jbGUtV2FkZV0oaHR0cHM6Ly9naXRodWIuY29tL1VuY2xlLVdhZGUpIOWwhuWFtuenu+akjeWIsCBQbGF5IFJY44CCJ10sCiAgICBbJ2JldHRlcicsICfmqKHmi5/vvJrlvZPnlLXohJHlpITnkIbkuI3ov4fmnaXogIznn63mmoLkuKLluKfml7bvvIznlLvpnaLkv53mjIHlnKjljp/kvY3kuI3lho3ot7PliqjjgILmhJ/osKIgW1VuY2xlLVdhZGVdKGh0dHBzOi8vZ2l0aHViLmNvbS9VbmNsZS1XYWRlKSDmj5Dkvpvln7rnoYDlrp7njrDjgIInXSwKICAgIFsnbmV3JywgJ+aooeaLn+eUu+mdouS5n+aUr+aMgeOAjOW9leWItuWOn+Wni+S/oeWPt+OAje+8muS/neWtmOS4pOagueWkqee6vyAzIOenkueahOWOn+Wni+S/oeWPt++8jOW4ruWKqeaIkeS7rOe7p+e7reaUuei/m+W8seS/oeWPt+eUu+i0qOOAgiddLAogICAgWydiZXR0ZXInLCAn5qih5ouf77ya6YOo5YiG55u45py65Lya6K6p5pW05bmF55S76Z2i5Lqu5bqm5b+96auY5b+95L2O77yM546w5Zyo5byx5L+h5Y+35LiL55S76Z2i6IO956iz5L2P6ICM5LiN5YaN5o6J5bin44CCJ10sCiAgICBbJ2JldHRlcicsICfmm7TmlrDlkI7nmoTmj5DnpLrnqpflj6Pmm7TlpKfvvIzlubblj6/lkJHkuIvmn6XnnIvmraTliY3miYDmnInmm7TmlrDjgIInXSwKICBdfSwKICB7djogJzAuOS4zLjY2JywgZDogJzIwMjYtMTItMjInLCBjOiBbCiAgICBbJ25ldycsICfmlK/mjIEgVFAtTGluayBBcmNoZXIgVDNVIFBsdXMg5LiOIFQzVSDnvZHljaHvvJrnvZHljaHorr7nva7kvJroh6rliqjlronoo4XlhbbpqbHliqjvvIzlubbmmL7npLrnvZHljaHlkI3np7DjgIInXSwKICAgIFsnZml4ZWQnLCAn5bCa5pyq5re75Yqg55S76Z2i5pe277yMT0JTIOmhteS8muW8leWvvOWIsOOAjOaOpeaUtumAmumBk+OAjemhteOAgicsICdyeCddLAogIF19LAogIHt2OiAnMC45LjMuNjUnLCBkOiAnMjAyNi0xMi0yMicsIGM6IFsKICAgIFsnZml4ZWQnLCAn572R5Y2h5LiN5YaN5LqO57qmIDcg5YiG6ZKf5ZCO5YGc5q2i77yI5pel5b+X5Lit55qEICJzdHJlYW0ga2VlcHMgZmFpbGluZzogZGVhZGxpbmUi77yJ44CC5Y6f5Zug5piv572R5Y2h5LiK6L+Q6KGM5Zu65Lu26L+H5pen44CC5oSf6LCiIFt3aXR3Ml0oaHR0cHM6Ly9naXRodWIuY29tL3dpdHcyKSDlrprkvY3jgIInLCAncngnXSwKICBdfSwKICB7djogJzAuOS4zLjY0JywgZDogJzIwMjYtMTItMjInLCBjOiBbCiAgICBbJ25ldycsICflvJXlr7zorr7nva7vvJrpppbmrKHlronoo4Xml7bpgJrov4fnroDnn63mraXpqqTmo4Dmn6XnvZHljaHjgIHojrflj5bnrKzkuIDluYXnlLvpnaLvvIjlj6/oh6rliqjmkJzntKLnqb/otormnLrpopHngrnvvInjgIHorr7nva7nlLvpnaLlubblsZXnpLogT0JTIOaIliBGUFYgVHJhY2tzaWRlIOaJgOmcgOmFjee9ruOAguavj+S4gOatpemDveWPr+i3s+i/h++8jOmaj+aXtuWPr+S7juOAjOiuvue9riDihpIg5byV5a+86K6+572u44CN6YeN5paw5omT5byA44CCJ10sCiAgICBbJ25ldycsICflvZXliLbvvJrjgIzlrp7ml7bnlLvpnaLjgI3pobXnmoTlvZXliLbmjInpkq7lj6/lsIbmr4/ot6/nlLvpnaLkv53lrZjkuLogTVA0IOaWh+S7tu+8jOW4puiuoeaXtuWZqO+8m+S4jeaMieaMiemSruS4jeS8muW9leWItuOAguebruW9leOAgeeUu+i0qOS4juejgeebmOS4iumZkOWcqOOAjOiuvue9riDihpIg5b2V5Yi244CN5Lit44CCJywgJ3J4J10sCiAgICBbJ25ldycsICflvZXliLbkuI7kv6Hlj7fkuKLlpLHvvJrnlLvpnaLkuK3mlq3ml7bkvJrnrYnlvoXmgaLlpI3vvIgwIOiHsyA2MCDnp5LvvIzpu5jorqQgMTAg56eS77yJ77yM6ZqP5ZCO5L+d5a2Y54mH5q6144CB5Zyo6aG25qCP5o+Q56S677yM5bm25Zyo5L+h5Y+35oGi5aSN5ZCO6Ieq5Yqo5byA5aeL5paw54mH5q6144CCJ10sCiAgICBbJ25ldycsICfjgIzorr7nva4g4oaSIOW9leWItiDihpIg5b2V5Yi25peg5L+h5Y+3L+mbquiKseOAje+8mueUu+mdouaXoOS/oeWPt+aXtuS7jee7p+e7reW9leWItuOAgiddLAogICAgWyduZXcnLCAn44CM6K6+572uIOKGkiDnlLvpnaIg4oaSIOaXoOS/oeWPt+aXtuaYvuekuumbquiKseOAje+8muaooeaLn+eUu+mdouaXoOS/oeWPt+aXtuaYvuekuuaOpeaUtuacuuiHqui6q+eahOmbquiKse+8jOS4juecvOmVnOS4gOiHtOOAgiddLAogICAgWyduZXcnLCAn44CM6K6+572uIOKGkiDnlLvpnaIg4oaSIOabtOa4heaZsOeahOeUu+mdouOAje+8mumZjeS9juWIsOacrOW6lOeUqOWPiuWQjOacuiBPQlMg55qE5Y6L57yp546H44CCJ10sCiAgICBbJ25ldycsICfjgIzorr7nva4g4oaSIOeUu+mdoiDihpIgSERaZXJvIOS/ruWkjeOAje+8muS/ruWkjembtuaVo+mUmeivr+iJsuWdl++8jOS4jeWinuWKoOW7tui/n+OAgiddLAogICAgWyduZXcnLCAn5pSv5oyBIEhEWmVybyAxMDgwcDMw77yM5bm26Ieq5Yqo6K+G5YirIDE2Ojkg55qEIEhEWmVybyDnm7jmnLrjgILmhJ/osKIgW0F1YnVybl0oaHR0cHM6Ly9naXRodWIuY29tL0F1YnVybikg5Y+K5YW26Kej56CB5Zmo77yIZnB2RFJPSUTvvInjgIInXSwKICAgIFsnbmV3JywgJ+W9kyBXaW5kb3dzIOabtOaWsOe7mee9keWNoeijhemUmSBXaS1GaSDpqbHliqjml7bvvIzmr4/kuKrpobXpnaLpg73kvJrmmL7npLrorablkYrjgIInXSwKICAgIFsnbmV3JywgJ+OAjOabtOaWsOaXpeW/l+OAje+8muWIl+WHuuavj+S4queJiOacrOWPiuWFtuaUueWKqO+8jOabtOaWsOWQjuaYvuekuuS4gOasoe+8m+WPr+maj+aXtuS7juS+p+i+ueiPnOWNleaIlueCueWHu+mhtumDqOeJiOacrOWPt+aJk+W8gOOAgiddLAogICAgWydiZXR0ZXInLCAnSERaZXJv77ya5paw6Kej56CB5Zmo5Y+v5qCh5q2j572R5Y2h6Ieq6Lqr5ruk5rOi5Zmo44CB5byx5L+h5Y+35LiL5pu056iz5bm25L2/55So5Y+M5aSp57q/77yI5byA5ZCv5YiG6ZuG5o6l5pS25pe277yJ77yM55S76Z2i6ZSZ6K+v6Imy5Z2X5aSn5bmF5YeP5bCR44CC5oSf6LCiIFtBdWJ1cm5dKGh0dHBzOi8vZ2l0aHViLmNvbS9BdWJ1cm4pIOeahOino+eggeWZqO+8iGZwdkRST0lE77yM5Z+65LqOIFtnaWxhbmtwYW1dKGh0dHBzOi8vZ2l0aHViLmNvbS9naWxhbmtwYW0pIOeahOW3peS9nO+8ieOAgiddLAogICAgWydiZXR0ZXInLCAn5qih5ouf77ya5ZCI5bm25YmN5YWI57K+56Gu5a+56b2Q572R5Y2h55qE5Lik5qC55aSp57q/44CC5oSf6LCiIFtBdWJ1cm5dKGh0dHBzOi8vZ2l0aHViLmNvbS9BdWJ1cm4pIOaPkOS+m+ivpeaWueazle+8iGZwdkRST0lE77yJ44CCJ10sCiAgICBbJ2JldHRlcicsICcxNjo5IOebuOacuuS/neeVmeavj+S4gOihjOeUu+mdou+8jOW8seS/oeWPt+aIluS4ouS/oeWPt+aXtuS7jeS/neaMgSAxNjo544CCJ10sCiAgICBbJ2JldHRlcicsICfjgIznvZHljaHkuI7miavmj4/jgI3mlrDlop4gV2luZG93cyDmm7TmlrDlkI7nvZHljaHlpLHmlYjnmoTliIbmraXkv67lpI3mjIfljZfvvJrmo4Dmn6XpqbHliqjjgIHnp7vpmaTplJnor6/pqbHliqjjgIHph43mlrDphY3nva7nvZHljaHjgILmr4/mnaHlkb3ku6TlnYfmnInlpI3liLbmjInpkq7jgIInXSwKICAgIFsnYmV0dGVyJywgJ+OAjOWunuaXtueUu+mdouOAjeS4iueahOagh+etvuWcqOaYjuS6ruaIluWYiOadgueUu+mdouS4iuabtOaYk+mYheivu+OAgiddLAogICAgWydmaXhlZCcsICdIRFplcm8g55S76Z2i5Zyo5o6l566h56m66Zey572R5Y2h5pe277yM5Y+v6IO95Zue6YCA5Li65qih5ouf5Yi25byP55qE6Zeu6aKY44CCJ10sCiAgXX0sCiAge3Y6ICcwLjkuMy40NycsIGQ6ICcyMDI2LTEyLTA2JywgYzogWwogICAgWydmaXhlZCcsICdIRFplcm8gNzIwcDYwIOS4jeWGjemXqueDgembquiKseW4p++8iE5hbm8gOTAg5LiK5Y+v6KeB77yJ44CCJ10sCiAgXX0sCiAge3Y6ICcwLjkuMy40NicsIGQ6ICcyMDI2LTEyLTA2JywgYzogWwogICAgWyduZXcnLCAnSERaZXJvIDU0MHA2MO+8iOeqhOW4pu+8ie+8jOW6lOeUqOS8muiHquWKqOivhuWIq+aooeW8j+OAgiddLAogIF19LAogIHt2OiAnMC45LjMuNDUnLCBkOiAnMjAyNi0xMi0wNicsIGM6IFsKICAgIFsnbmV3JywgJ0hEWmVybyA5MGZwc++8jOS+i+WmgiBOYW5vIDkw44CCJ10sCiAgXX0sCiAge3Y6ICcwLjkuMy40NCcsIGQ6ICcyMDI2LTEyLTA1JywgYzogWwogICAgWyduZXcnLCAnSERaZXJvIOeUu+mdouaUr+aMgeOAjOW9leWItuWOn+Wni+S/oeWPt+OAje+8muS/neWtmCAxIOenkuWOn+Wni+WwhOmikeS/oeWPt++8jOS+v+S6jumAgumFjeaWsOeahCBIRFplcm8g5qih5byP44CCJ10sCiAgXX0sCiAge3Y6ICcwLjkuMy40MycsIGQ6ICcyMDI2LTEyLTA0JywgYzogWwogICAgWyduZXcnLCAn6aG25qCP5paw5aKeIE9CUyDlvIAv5YWz77ya5LiN5o6o5rWB5pe25riF56m6IE9CUyDmupDlubblgZzmraLlhbbop4bpopHjgIInXSwKICAgIFsnbmV3JywgJ+OAjOaXpeW/l+OAjemhteaYvuekuiBDUFUg5pe26Ze05YiG6YWN77yM5oyJ5q+P6Lev55S76Z2i5YiG5Yir5YiX5Ye644CCJ10sCiAgICBbJ25ldycsICdIRFplcm/vvJrlsIbnlLvpnaLnmoTjgIzliLblvI/jgI3orr7kuLogSERaZXJvIOWNs+WPr+aOpeaUtiBSYWNlYmFuZCDpopHngrnkuIrnmoQgSERaZXJvIOWbvuS8oOOAguaEn+iwoiBbZ2lsYW5rcGFtXShodHRwczovL2dpdGh1Yi5jb20vZ2lsYW5rcGFtKSDmj5Dkvpvop6PnoIHlmajvvIhrZXB5dXLvvInjgIInXSwKICAgIFsnbmV3JywgJzE2Ojkg5qih5ouf55u45py677ya5q+P6Lev55S76Z2i55qE44CM55S76Z2i44CN5Y+v6YCJ6Ieq5Yqo44CBNDozIOaIliAxNjo577yM6Ieq5Yqo5qih5byP5Lya6Lef6ZqP55u45py66Ieq6Lqr55qE5a695bGP5L+h5Y+344CCJ10sCiAgICBbJ25ldycsICcxNjo5IOebuOacuuWPr+mTuua7oSBGUFYgVHJhY2tzaWRlIOaOqOa1geWSjOS9juW7tui/n+eql+WPo+eahOaVtOS4queUu+mdouOAgiddLAogICAgWydiZXR0ZXInLCAn5q+P6Lev55S76Z2i54us56uL5oiQ5Y2h54mH77yM5bCP56qX5Y+j5LiL5Lmf5LiN5Lya6KKr6KOB5YiH44CCJywgJ3J4J10sCiAgICBbJ2JldHRlcicsICforr7nva7pobXvvJrmiYDmnInmjqfku7bmlLblvZLljZXliJfvvIznqoTnqpflj6PkuIvlkITliIbljLrlj5jkuLrpobbpg6jmoIfnrb7jgIInXSwKICAgIFsnYmV0dGVyJywgJ09CUyDpobXkuI7mjqXmlLbpgJrpgZPljaHniYflr7npvZDjgIInLCAncngnXSwKICAgIFsnYmV0dGVyJywgJ+mZjeS9jueUteiEkei0n+aLhe+8mueUu+mdouWOi+e8qeabtOW/q++8jOS4lOS4jeWGjeWQkemakOiXj+mhtemdouWPkemAgeinhumikeOAgiddLAogICAgWydiZXR0ZXInLCAnMTY6OSDnm7jmnLrlnKjjgIzlrp7ml7bnlLvpnaLjgI3pobXojrflvpcgMTY6OSDnmoTmmL7npLrmoLzjgIInXSwKICAgIFsnYmV0dGVyJywgJ+OAjOWunuaXtueUu+mdouOAjeS4iueahOmjnuaJi+WQjeWtl+S4jeWGjeW4pua3seiJsumYtOW9seW6leahhuOAgiddLAogIF19LAogIHt2OiAnMC45LjMuMDYnLCBkOiAnMjAyNi0xMS0yOScsIGM6IFsKICBdfSwKICB7djogJzAuOS4zLjAzJywgZDogJzIwMjYtMTEtMjknLCBjOiBbCiAgICBbJ2JldHRlcicsICfmjIfljZfkuK3lop7liqDkuobpkojlr7kgSW50ZWwgTjEwMCDnrYnovoPmhaLnlLXohJHnmoTlu7rorq7jgIInXSwKICBdfSwKICB7djogJzAuOS4zLjAxJywgZDogJzIwMjYtMTEtMjknLCBjOiBbCiAgICBbJ25ldycsICdMaW51eO+8muahjOmdouerr+aLpeacieeLrOeri+eql+WPo+WPiuW6lOeUqOeoi+W6j+iPnOWNleWFpeWPo+OAgiddLAogICAgWyduZXcnLCAn44CM6K6+572uIOKGkiDmjqXmlLbmnLog4oaSIOWIhuaRiuino+eggeWIsOabtOWkmuaguOW/g+OAje+8jOmdouWQkeaAp+iDvei+g+W8seeahOeUteiEkeOAgiddLAogICAgWydiZXR0ZXInLCAn5omA5pyJ5Lq655qE6Kej56CB6YCf5bqm5o+Q5Y2H57qmIDE0Je+8jOeUu+i0qOS4jeWPmOOAgiddLAogICAgWydmaXhlZCcsICfnlLvotKjmgaLlpI3lubLlh4DvvJroh6ogMC45LjIuMTA4IOi1t+e9keWNoeaOpeaUtueahOW4puWuveaYr+inhumikeaJgOmcgOeahOS4pOWAje+8jOWvvOiHtOmil+eykuS4juW9qeiJsuWZqueCueOAgiddLAogIF19LAogIHt2OiAnMC45LjIuMTA4JywgZDogJzIwMjYtMTEtMjYnLCBjOiBbCiAgICBbJ25ldycsICfjgIzlrp7ml7bnlLvpnaLjgI3pobXnmoQgSEQg5oyJ6ZKu77ya6K6p6Z2Z5q2i6YOo5YiG5pS25pWb77yM5bm25YeP5bCR5L+h5Y+36L6557yY55qE5Zmq5aOw44CCJ10sCiAgICBbJ25ldycsICfjgIzorr7nva4g4oaSIOeUu+mdoiDihpIg5riF5pmwIE9TROOAje+8mk9TRCDmloflrZfmm7TplJDliKnvvIzml6DlvanoibLplbbovrnjgIHml6Dpop3lpJblu7bov5/jgIInXSwKICAgIFsnbmV3JywgJ1VTQiAzIOaBouWkje+8iOOAjOiuvue9riDihpIg5o6l5pS25py644CN77yJ77yaVVNCIOmTvui3r+mUgeatu+eahOe9keWNoeWPr+WwseWcsOaBouWkje+8jOaXoOmcgOmHjeWQr+OAguaEn+iwoiBbQXVidXJuXShodHRwczovL2dpdGh1Yi5jb20vQXVidXJuKSDmib7liLDkv67lpI3mlrnms5XjgIInXSwKICAgIFsnbmV3JywgJ1VTQiDmo4Dmn6XvvIjjgIzorr7nva4g4oaSIOaOpeaUtuacuuOAje+8ie+8mumHh+mbhuavj+Wdl+e9keWNoSAyMCDnp5LmlbDmja7mtYHvvIznlJ/miJDlj6/lpI3liLbnmoTmiqXlkYrjgIInXSwKICBdfSwKICB7djogJzAuOS4yLjgwJywgZDogJzIwMjYtMTEtMjMnLCBjOiBbCiAgICBbJ25ldycsICdQbGF5IFJYIOaUr+aMgSBtYWNPU++8iEFwcGxlIHNpbGljb27vvInkuI4gTGludXjjgIInLCAncngnXSwKICAgIFsnYmV0dGVyJywgJ+enu+mZpOacgOWQjuaui+eVmeeahOW9leWItuiuvue9ru+8mlBsYXkgUlgg5Y+q5pi+56S65a6e5pe26KeG6aKR44CCJywgJ3J4J10sCiAgXX0sCiAge3Y6ICcwLjkuMi43OScsIGQ6ICcyMDI2LTExLTIzJywgYzogWwogIF19LAogIHt2OiAnMC45LjIuNzgnLCBkOiAnMjAyNi0xMS0yMycsIGM6IFsKICAgIFsnbmV3JywgJ+S9juW7tui/n+aooeW8j++8iFdpbmRvd3PvvInvvJrljZXot6/nlLvpnaLni6znq4vnqpflj6PvvIzpgJDooYznu5jliLblubbmmL7npLrlu7bov5/or7vmlbDvvIzlj6/mmoLlgZzlhbbku5bnlLvpnaLjgIInXSwKICAgIFsnYmV0dGVyJywgJ09CUyDmupDlnKjmm7TmlrDlkI7oh6rliqjph43mlrDliqDovb3jgIInXSwKICAgIFsnZml4ZWQnLCAn5L+d5a2Y6L+H56iL5Lit5pat55S15LiN5YaN5riF56m66K6+572u44CCJ10sCiAgICBbJ2ZpeGVkJywgJ+WuieWFqO+8muWxgOWfn+e9keWGheWFtuS7luiuvuWkh+WPquiDveiuv+mXruW6lOeUqOiHqui6q+mhtemdouOAgiddLAogIF19LAogIHt2OiAnMC45LjIuNjInLCBkOiAnMjAyNi0xMS0xOScsIGM6IFsKICAgIFsnbmV3JywgJ+OAjOWunuaXtueUu+mdouOAjemhte+8muWPr+WcqOeUu+mdouagvOS4iuWIh+aNoumikemBk+OAgeeCueOAjCsg6YCJ5oup6aKR6YGT44CN77yM5bm25paw5aKe5YWo5bGP5oyJ6ZKu44CC5oSf6LCiIFRpbmtlcmZveCDkuI4gQXVidXJuIOeahOW7uuiuruOAgiddLAogICAgWydiZXR0ZXInLCAn5YWo5bGP77ya55S76Z2i5bGF5Lit77yM5pyA5ZCO5LiA6KGM6L6D55+t5pe25Lmf5bGF5Lit5pi+56S644CCJ10sCiAgICBbJ2JldHRlcicsICfku43mnInnlLvpnaLpgJrov4fml7bnlKjjgIzlvLHkv6Hlj7fjgI3ku6Pmm7/jgIzml6Dkv6Hlj7fjgI3mj5DnpLrjgIInXSwKICAgIFsnZml4ZWQnLCAnTWFj77ya5LulIFVTQiAyIOWQr+WKqOeahOe9keWNoeS8muiHquWKqOWIh+aNouWIsCBVU0IgM+OAgiddLAogICAgWydmaXhlZCcsICdNYWPvvJrjgIznp7vpmaTjgI3lj4rlhbbku5bnoa7orqTlvLnnqpflj6/mraPluLjlt6XkvZzjgIInXSwKICAgIFsnZml4ZWQnLCAn5aSa6Lev55S76Z2i5YWo5bGP5pe25pi+56S656m655m954Gw5bGP55qE6Zeu6aKY44CCJ10sCiAgICBbJ2ZpeGVkJywgJ+mHjeaWsOaPkuaLlOWQjumZjeS4uiBVU0IgMiDnmoTnvZHljaHkvJrlho3mrKHliIfmjaLliLAgVVNCIDPjgIInXSwKICBdfSwKICB7djogJzAuOS4yLjU1JywgZDogJzIwMjYtMTEtMTgnLCBjOiBbCiAgICBbJ2JldHRlcicsICfovazlj5HoioLngrnvvJrkuLvnlLXohJHorr7nva7nmoTlop7nm4rkvJrlupTnlKjliLDoioLngrnnmoTnvZHljaHjgIInXSwKICAgIFsnYmV0dGVyJywgJ1dpbmRvd3PvvJrnvZHljaHlkK/liqjml7bpl7TnlLHnuqYgNDcg56eS57yp55+t6Iez57qmIDExIOenkuOAgiddLAogICAgWydiZXR0ZXInLCAn6Lez6L+H572R5Y2h6L+f5Yiw55qE5pWw5o2u5Z2X77yM5LiN5YaN6YeN5ZCv5pW05p2h5pWw5o2u5rWB44CCJ10sCiAgICBbJ2ZpeGVkJywgJ+i9rOWPkeiKgueCueWHuueOsOWcqOinhumikea6kOWIl+ihqOS4reOAgiddLAogICAgWydmaXhlZCcsICflronoo4XnqIvluo/lnKjkuJPnlKjnvZHnu5zkuK3mlL7ooYzmiYvmnLrkuI7ovazlj5HoioLngrnpgJrov4cgV2luZG93cyDpmLLngavlopnjgIInXSwKICBdfSwKICB7djogJzAuOS4yLjQ0JywgZDogJzIwMjYtMTEtMTgnLCBjOiBbCiAgICBbJ25ldycsICdQbGF5IFJYIOmmluS4quWFrOW8gOeJiOacrOOAgicsICdyeCddLAogICAgWyduZXcnLCAn5L6n6L656I+c5Y2V5Yqg5YWlIERpc2NvcmQg6ZO+5o6l44CCJ10sCiAgXX0sCiAge3Y6ICcwLjkuMi40MicsIGQ6ICcyMDI2LTExLTE4JywgYzogWwogICAgWyduZXcnLCAn56qX5Y+j5qCH6aKY5LiO6aG25qCP5pi+56S654mI5pys5Y+344CCJ10sCiAgICBbJ25ldycsICflj6/lsIYgVVNCIOinhumikeaOpeaUtuacuuaIlumHh+mbhuWNoeeUqOS9nOS4gOi3r+eUu+mdou+8iFdpbmRvd3PvvInjgIInXSwKICAgIFsnbmV3JywgJ+i9rOWPkeiKgueCue+8muS9v+eUqOWxgOWfn+e9keWGheWPpuS4gOWPsOeUteiEkeeahOe9keWNoeOAgiddLAogICAgWydiZXR0ZXInLCAn44CM5a6e5pe255S76Z2i44CN5o2i55So5paw5Zu+5qCH44CCJywgJ3J4J10sCiAgICBbJ2ZpeGVkJywgJ+enu+mZpOeUu+mdouWQjueri+WNs+eUn+aViOOAgicsICdyeCddLAogICAgWydmaXhlZCcsICdNYWPvvJrph43mlrDlj6/mraPluLjnvJbor5HlubbljIXlkKsgRlBWIFRyYWNrc2lkZSDmjqjmtYHjgIInXSwKICBdfSwKICB7djogJzAuOS4yJywgZDogJzIwMjYtMTEtMTYnLCBjOiBbCiAgICBbJ25ldycsICdGUFYgVHJhY2tzaWRl77ya5q+P6Lev55S76Z2i5L2c5Li654us56uL6KeG6aKR5rWB44CCJ10sCiAgICBbJ25ldycsICfmr4/ot6/nlLvpnaLlnKggV2luZG93cyDkuK3kvZzkuLromZrmi5/mkYTlg4/lpLTvvIzkvpsgRGlzY29yZOOAgU9CUyDnrYnkvb/nlKjjgIInXSwKICBdfSwKICB7djogJzAuOS4xJywgZDogJzIwMjYtMTEtMTYnLCBjOiBbCiAgICBbJ25ldycsICfpgJrov4cgUlRMODgxMkJVIFVTQiBXaS1GaSDnvZHljaHmjqXmlLYgNS44IEdIeiDmqKHmi5/op4bpopHvvIzkuIDlnZfnvZHljaHkuIDot6/vvIzlupTnlKjkuI4gT0JTIOS4reWdh+WPr+S9v+eUqOOAguWfuuS6jiBbZ2lsYW5rcGFtXShodHRwczovL2dpdGh1Yi5jb20vZ2lsYW5rcGFtKe+8iGtlcHl1ciDop4bpopHop6PnoIHvvInjgIFbc25va3Zpc3RdKGh0dHBzOi8vZ2l0aHViLmNvbS9zbm9rdmlzdCnvvIh3aWZpLXNkciDnvZHljaHljp/lp4vkv6Hlj7fvvInkuI4gW09wZW5JUENdKGh0dHBzOi8vZ2l0aHViLmNvbS9PcGVuSVBDKe+8iGRldm91cmVyIOe9keWNoempseWKqO+8ieeahOW3peS9nO+8jOiHtOiwouOAgiddLAogIF19LApdOwoKY29uc3QgcGFydHMgPSB2ID0+IFN0cmluZyh2IHx8ICcnKS5zcGxpdCgnLicpLm1hcChOdW1iZXIpOwovLyA8IDDjgIEw44CBPiAw77ya54mI5pysIGEg5pep5LqO44CB562J5LqO5oiW5pma5LqOIGIKZXhwb3J0IGNvbnN0IGNtcFZlciA9IChhLCBiKSA9PiB7CiAgY29uc3QgeCA9IHBhcnRzKGEpLCB5ID0gcGFydHMoYik7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBNYXRoLm1heCh4Lmxlbmd0aCwgeS5sZW5ndGgpOyBpKyspIHsKICAgIGNvbnN0IGQgPSAoeFtpXSB8fCAwKSAtICh5W2ldIHx8IDApOwogICAgaWYgKGQpIHJldHVybiBkOwogIH0KICByZXR1cm4gMDsKfTsKCi8vIOacrOW6lOeUqOOAjOabtOaWsOaXpeW/l+OAjeaYvuekuueahOWGheWuue+8iCdsZWFndWUnIOaIliAncngn77yJ77yM5oyJ5paw5Yiw5pen5o6S5YiXCmNvbnN0IEtJTkRTID0gWyduZXcnLCAnYmV0dGVyJywgJ2ZpeGVkJ107CmV4cG9ydCBjb25zdCBsb2dGb3IgPSBhcHAgPT4gewogIGNvbnN0IG1pbmUgPSBbLi4uU0hJUFBFRFthcHBdXTsKICBpZiAoY21wVmVyKExPR1swXS52LCBtaW5lW21pbmUubGVuZ3RoIC0gMV0pID4gMCkgbWluZS5wdXNoKExPR1swXS52KTsKICByZXR1cm4gbWluZS5tYXAoKHYsIGkpID0+IHsKICAgIGNvbnN0IHBhcnQgPSBMT0cuZmlsdGVyKGUgPT4gY21wVmVyKGUudiwgdikgPD0gMCAmJiAoIWkgfHwgY21wVmVyKGUudiwgbWluZVtpIC0gMV0pID4gMCkpLnJldmVyc2UoKTsKICAgIGNvbnN0IGMgPSBwYXJ0LmZsYXRNYXAoZSA9PiBlLmMpLmZpbHRlcih4ID0+ICgheFsyXSB8fCB4WzJdID09PSBhcHApICYmIChpIHx8IHhbMF0gPT09ICduZXcnKSk7CiAgICByZXR1cm4ge3YsIGQ6IHBhcnQubGVuZ3RoID8gcGFydFtwYXJ0Lmxlbmd0aCAtIDFdLmQgOiAnJywgYzogS0lORFMuZmxhdE1hcChrID0+IGMuZmlsdGVyKHggPT4geFswXSA9PT0gaykpfTsKICB9KS5maWx0ZXIoZSA9PiBlLmMubGVuZ3RoKS5yZXZlcnNlKCk7Cn07Cg==
+// 每个发布到 GitHub 的版本更新内容，按新到旧排列：用于「更新日志」页面，以及更新后显示一次的提示。
+// 中间构建的版本不单独列出，其改动并入下一个发布到 GitHub 的版本。
+// 最上方条目对应正在开发的版本，包含距上一个 GitHub 版本的全部改动。
+// 格式：['new' | 'better' | 'fixed', '说明']（两个应用通用），或 ['new', '说明', 'rx']（仅 Play RX）。
+
+// 引用他人代码或发现时，在该条说明中附上其 GitHub 主页链接 [name](https://github.com/name)。
+
+export const SHIPPED = {
+  rx: ['0.9.2.44', '0.9.2.55', '0.9.2.62', '0.9.2.80', '0.9.2.108', '0.9.3.01', '0.9.3.03', '0.9.3.43', '0.9.3.44', '0.9.3.45', '0.9.3.46', '0.9.3.47', '0.9.3.64', '0.9.3.65', '0.9.3.66', '0.9.3.74'],
+};
+
+export const LOG = [
+  {v: '0.9.3.74', d: '2026-12-22', c: [
+    ['new', 'Fusion（融合）：使用网卡两根天线的第二种方式。先分别降噪再相加，有助于弱信号和墙面/地面反射场景，比分集接收更耗 CPU。可在「实时画面」页或「设置 → 接收机」中选择分集接收、融合或单天线。'],
+    ['better', '模拟：弱信号下画面更稳。噪声遮住画面起始行时，会按预期位置绘制，不再跳动或丢失。感谢 [Auburn](https://github.com/Auburn) 编写该算法（fpvDROID），以及 [Uncle-Wade](https://github.com/Uncle-Wade) 将其移植到 Play RX。'],
+    ['better', '模拟：当电脑处理不过来而短暂丢帧时，画面保持在原位不再跳动。感谢 [Uncle-Wade](https://github.com/Uncle-Wade) 提供基础实现。'],
+    ['new', '模拟画面也支持「录制原始信号」：保存两根天线 3 秒的原始信号，帮助我们继续改进弱信号画质。'],
+    ['better', '模拟：部分相机会让整幅画面亮度忽高忽低，现在弱信号下画面能稳住而不再掉帧。'],
+    ['better', '更新后的提示窗口更大，并可向下查看此前所有更新。'],
+  ]},
+  {v: '0.9.3.66', d: '2026-12-22', c: [
+    ['new', '支持 TP-Link Archer T3U Plus 与 T3U 网卡：网卡设置会自动安装其驱动，并显示网卡名称。'],
+    ['fixed', '尚未添加画面时，OBS 页会引导到「接收通道」页。', 'rx'],
+  ]},
+  {v: '0.9.3.65', d: '2026-12-22', c: [
+    ['fixed', '网卡不再于约 7 分钟后停止（日志中的 "stream keeps failing: deadline"）。原因是网卡上运行固件过旧。感谢 [witw2](https://github.com/witw2) 定位。', 'rx'],
+  ]},
+  {v: '0.9.3.64', d: '2026-12-22', c: [
+    ['new', '引导设置：首次安装时通过简短步骤检查网卡、获取第一幅画面（可自动搜索穿越机频点）、设置画面并展示 OBS 或 FPV Trackside 所需配置。每一步都可跳过，随时可从「设置 → 引导设置」重新打开。'],
+    ['new', '录制：「实时画面」页的录制按钮可将每路画面保存为 MP4 文件，带计时器；不按按钮不会录制。目录、画质与磁盘上限在「设置 → 录制」中。', 'rx'],
+    ['new', '录制与信号丢失：画面中断时会等待恢复（0 至 60 秒，默认 10 秒），随后保存片段、在顶栏提示，并在信号恢复后自动开始新片段。'],
+    ['new', '「设置 → 录制 → 录制无信号/雪花」：画面无信号时仍继续录制。'],
+    ['new', '「设置 → 画面 → 无信号时显示雪花」：模拟画面无信号时显示接收机自身的雪花，与眼镜一致。'],
+    ['new', '「设置 → 画面 → 更清晰的画面」：降低到本应用及同机 OBS 的压缩率。'],
+    ['new', '「设置 → 画面 → HDZero 修复」：修复零散错误色块，不增加延迟。'],
+    ['new', '支持 HDZero 1080p30，并自动识别 16:9 的 HDZero 相机。感谢 [Auburn](https://github.com/Auburn) 及其解码器（fpvDROID）。'],
+    ['new', '当 Windows 更新给网卡装错 Wi-Fi 驱动时，每个页面都会显示警告。'],
+    ['new', '「更新日志」：列出每个版本及其改动，更新后显示一次；可随时从侧边菜单或点击顶部版本号打开。'],
+    ['better', 'HDZero：新解码器可校正网卡自身滤波器、弱信号下更稳并使用双天线（开启分集接收时），画面错误色块大幅减少。感谢 [Auburn](https://github.com/Auburn) 的解码器（fpvDROID，基于 [gilankpam](https://github.com/gilankpam) 的工作）。'],
+    ['better', '模拟：合并前先精确对齐网卡的两根天线。感谢 [Auburn](https://github.com/Auburn) 提供该方法（fpvDROID）。'],
+    ['better', '16:9 相机保留每一行画面，弱信号或丢信号时仍保持 16:9。'],
+    ['better', '「网卡与扫描」新增 Windows 更新后网卡失效的分步修复指南：检查驱动、移除错误驱动、重新配置网卡。每条命令均有复制按钮。'],
+    ['better', '「实时画面」上的标签在明亮或嘈杂画面上更易阅读。'],
+    ['fixed', 'HDZero 画面在接管空闲网卡时，可能回退为模拟制式的问题。'],
+  ]},
+  {v: '0.9.3.47', d: '2026-12-06', c: [
+    ['fixed', 'HDZero 720p60 不再闪烁雪花帧（Nano 90 上可见）。'],
+  ]},
+  {v: '0.9.3.46', d: '2026-12-06', c: [
+    ['new', 'HDZero 540p60（窄带），应用会自动识别模式。'],
+  ]},
+  {v: '0.9.3.45', d: '2026-12-06', c: [
+    ['new', 'HDZero 90fps，例如 Nano 90。'],
+  ]},
+  {v: '0.9.3.44', d: '2026-12-05', c: [
+    ['new', 'HDZero 画面支持「录制原始信号」：保存 1 秒原始射频信号，便于适配新的 HDZero 模式。'],
+  ]},
+  {v: '0.9.3.43', d: '2026-12-04', c: [
+    ['new', '顶栏新增 OBS 开/关：不推流时清空 OBS 源并停止其视频。'],
+    ['new', '「日志」页显示 CPU 时间分配，按每路画面分别列出。'],
+    ['new', 'HDZero：将画面的「制式」设为 HDZero 即可接收 Raceband 频点上的 HDZero 图传。感谢 [gilankpam](https://github.com/gilankpam) 提供解码器（kepyur）。'],
+    ['new', '16:9 模拟相机：每路画面的「画面」可选自动、4:3 或 16:9，自动模式会跟随相机自身的宽屏信号。'],
+    ['new', '16:9 相机可铺满 FPV Trackside 推流和低延迟窗口的整个画面。'],
+    ['better', '每路画面独立成卡片，小窗口下也不会被裁切。', 'rx'],
+    ['better', '设置页：所有控件收归单列，窄窗口下各分区变为顶部标签。'],
+    ['better', 'OBS 页与接收通道卡片对齐。', 'rx'],
+    ['better', '降低电脑负担：画面压缩更快，且不再向隐藏页面发送视频。'],
+    ['better', '16:9 相机在「实时画面」页获得 16:9 的显示格。'],
+    ['better', '「实时画面」上的飞手名字不再带深色阴影底框。'],
+  ]},
+  {v: '0.9.3.06', d: '2026-11-29', c: [
+  ]},
+  {v: '0.9.3.03', d: '2026-11-29', c: [
+    ['better', '指南中增加了针对 Intel N100 等较慢电脑的建议。'],
+  ]},
+  {v: '0.9.3.01', d: '2026-11-29', c: [
+    ['new', 'Linux：桌面端拥有独立窗口及应用程序菜单入口。'],
+    ['new', '「设置 → 接收机 → 分摊解码到更多核心」，面向性能较弱的电脑。'],
+    ['better', '所有人的解码速度提升约 14%，画质不变。'],
+    ['fixed', '画质恢复干净：自 0.9.2.108 起网卡接收的带宽是视频所需的两倍，导致颗粒与彩色噪点。'],
+  ]},
+  {v: '0.9.2.108', d: '2026-11-26', c: [
+    ['new', '「实时画面」页的 HD 按钮：让静止部分收敛，并减少信号边缘的噪声。'],
+    ['new', '「设置 → 画面 → 清晰 OSD」：OSD 文字更锐利，无彩色镶边、无额外延迟。'],
+    ['new', 'USB 3 恢复（「设置 → 接收机」）：USB 链路锁死的网卡可就地恢复，无需重启。感谢 [Auburn](https://github.com/Auburn) 找到修复方法。'],
+    ['new', 'USB 检查（「设置 → 接收机」）：采集每块网卡 20 秒数据流，生成可复制的报告。'],
+  ]},
+  {v: '0.9.2.80', d: '2026-11-23', c: [
+    ['new', 'Play RX 支持 macOS（Apple silicon）与 Linux。', 'rx'],
+    ['better', '移除最后残留的录制设置：Play RX 只显示实时视频。', 'rx'],
+  ]},
+  {v: '0.9.2.79', d: '2026-11-23', c: [
+  ]},
+  {v: '0.9.2.78', d: '2026-11-23', c: [
+    ['new', '低延迟模式（Windows）：单路画面独立窗口，逐行绘制并显示延迟读数，可暂停其他画面。'],
+    ['better', 'OBS 源在更新后自动重新加载。'],
+    ['fixed', '保存过程中断电不再清空设置。'],
+    ['fixed', '安全：局域网内其他设备只能访问应用自身页面。'],
+  ]},
+  {v: '0.9.2.62', d: '2026-11-19', c: [
+    ['new', '「实时画面」页：可在画面格上切换频道、点「+ 选择频道」，并新增全屏按钮。感谢 Tinkerfox 与 Auburn 的建议。'],
+    ['better', '全屏：画面居中，最后一行较短时也居中显示。'],
+    ['better', '仍有画面通过时用「弱信号」代替「无信号」提示。'],
+    ['fixed', 'Mac：以 USB 2 启动的网卡会自动切换到 USB 3。'],
+    ['fixed', 'Mac：「移除」及其他确认弹窗可正常工作。'],
+    ['fixed', '多路画面全屏时显示空白灰屏的问题。'],
+    ['fixed', '重新插拔后降为 USB 2 的网卡会再次切换到 USB 3。'],
+  ]},
+  {v: '0.9.2.55', d: '2026-11-18', c: [
+    ['better', '转发节点：主电脑设置的增益会应用到节点的网卡。'],
+    ['better', 'Windows：网卡启动时间由约 47 秒缩短至约 11 秒。'],
+    ['better', '跳过网卡迟到的数据块，不再重启整条数据流。'],
+    ['fixed', '转发节点出现在视频源列表中。'],
+    ['fixed', '安装程序在专用网络中放行手机与转发节点通过 Windows 防火墙。'],
+  ]},
+  {v: '0.9.2.44', d: '2026-11-18', c: [
+    ['new', 'Play RX 首个公开版本。', 'rx'],
+    ['new', '侧边菜单加入 Discord 链接。'],
+  ]},
+  {v: '0.9.2.42', d: '2026-11-18', c: [
+    ['new', '窗口标题与顶栏显示版本号。'],
+    ['new', '可将 USB 视频接收机或采集卡用作一路画面（Windows）。'],
+    ['new', '转发节点：使用局域网内另一台电脑的网卡。'],
+    ['better', '「实时画面」换用新图标。', 'rx'],
+    ['fixed', '移除画面后立即生效。', 'rx'],
+    ['fixed', 'Mac：重新可正常编译并包含 FPV Trackside 推流。'],
+  ]},
+  {v: '0.9.2', d: '2026-11-16', c: [
+    ['new', 'FPV Trackside：每路画面作为独立视频流。'],
+    ['new', '每路画面在 Windows 中作为虚拟摄像头，供 Discord、OBS 等使用。'],
+  ]},
+  {v: '0.9.1', d: '2026-11-16', c: [
+    ['new', '通过 RTL8812BU USB Wi-Fi 网卡接收 5.8 GHz 模拟视频，一块网卡一路，应用与 OBS 中均可使用。基于 [gilankpam](https://github.com/gilankpam)（kepyur 视频解码）、[snokvist](https://github.com/snokvist)（wifi-sdr 网卡原始信号）与 [OpenIPC](https://github.com/OpenIPC)（devourer 网卡驱动）的工作，致谢。'],
+  ]},
+];
+
+const parts = v => String(v || '').split('.').map(Number);
+// < 0、0、> 0：版本 a 早于、等于或晚于 b
+export const cmpVer = (a, b) => {
+  const x = parts(a), y = parts(b);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    const d = (x[i] || 0) - (y[i] || 0);
+    if (d) return d;
+  }
+  return 0;
+};
+
+// 本应用「更新日志」显示的内容（'league' 或 'rx'），按新到旧排列
+const KINDS = ['new', 'better', 'fixed'];
+export const logFor = app => {
+  const mine = [...SHIPPED[app]];
+  if (cmpVer(LOG[0].v, mine[mine.length - 1]) > 0) mine.push(LOG[0].v);
+  return mine.map((v, i) => {
+    const part = LOG.filter(e => cmpVer(e.v, v) <= 0 && (!i || cmpVer(e.v, mine[i - 1]) > 0)).reverse();
+    const c = part.flatMap(e => e.c).filter(x => (!x[2] || x[2] === app) && (i || x[0] === 'new'));
+    return {v, d: part.length ? part[part.length - 1].d : '', c: KINDS.flatMap(k => c.filter(x => x[0] === k))};
+  }).filter(e => e.c.length).reverse();
+};

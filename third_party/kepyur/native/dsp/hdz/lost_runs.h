@@ -1,1 +1,37 @@
-Ly8gZnB2RFJPSUQgSERaZXJvOiB0aGUgcnVucyBvZiBwbGFjZWhvbGRlcnMgYW1vbmcgdGhlIHNhbXBsZXMgdGhlIGZyb250IGVuZCB3YXMgbGF0ZWx5IGdpdmVuLg0KI3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y3N0ZGRlZj4NCiNpbmNsdWRlIDxjc3RkaW50Pg0KDQpuYW1lc3BhY2UgaGR6IHsNCg0KLy8gU2FtcGxlcyB0aGF0IG5ldmVyIGNhbWUgcmVhY2ggdGhlIGZyb250IGVuZCBhcyBwbGFjZWhvbGRlcnMgKEZyb250RW5kOjpwdXNoX2xvc3QsIHB1c2hfc3luYydzIGBsb3N0YCksIGEgcnVuIGF0IGENCi8vIHRpbWU6IGEgbG9zdCBiYW5rIG9yIHNldmVyYWwsIG9yIGEgcXVhcnRlciBvZiBvbmUgKGEgYmFuayB0aGUgc3RyZWFtIGhhbmRlZCBvbiB3aXRoIGhvbGVzOiB0d28gb2YgdGhlbSBhIHF1YXJ0ZXINCi8vIGFwYXJ0LCBvciAxNiBzYW1wbGVzIGFwYXJ0IGFjcm9zcyB0d28gYmFua3MpLiBXaG9ldmVyIHJlYWRzIHNhbXBsZXMgYXNrcyB3aGV0aGVyIHBsYWNlaG9sZGVycyBhcmUgYW1vbmcgdGhlbTogdGhlDQovLyBzeW1ib2wgYmVpbmcgdGFrZW4gKHRyYWNrKSwgYW5kIHRoZSA4IHN5bWJvbHMgdGhlIGN5Y2xpYyBwcmVmaXggaXMgYXNrZWQgYWJvdXQgKHByZWZpeF9tb3ZlKS4gVGhvc2UgcmVhY2ggYmFjayA5DQovLyBzeW1ib2xzLCAyLjggYmFua3MgaW4gdGhlIG5hcnJvdyBiYW5kLCB3aGljaCBjYW4gaG9sZCA3IHJ1bnM6IHNvIHRoZSBsYXN0IGtSdW5zIGFyZSBrZXB0LCBub3QgdGhlIGxhc3QgYWxvbmUuDQpjbGFzcyBMb3N0UnVucyB7DQogcHVibGljOg0KICBzdGF0aWMgY29uc3RleHByIGludCBrUnVucyA9IDg7DQogIC8vIGBuYCBwbGFjZWhvbGRlcnMgZnJvbSBzYW1wbGUgYGF0YCBvbiwgYXMgdGhlIGZyb250IGVuZCBjb3VudHMgaXRzIHNhbXBsZXM6IG9uZSBydW4gd2l0aCB0aGUgbGFzdCB3aGVuIHRoZXkgZm9sbG93DQogIC8vIG9uIGZyb20gaXQuDQogIHZvaWQgYWRkKHVpbnQ2NF90IGF0LCBzaXplX3Qgbikgew0KICAgIGlmIChhdCAhPSBydW5zX1tsYXN0X10udG8pIGxhc3RfID0gKGxhc3RfICsgMSkgJSBrUnVucywgcnVuc19bbGFzdF9dLmZyb20gPSBhdDsNCiAgICBydW5zX1tsYXN0X10udG8gPSBhdCArIG47DQogIH0NCiAgLy8gUGxhY2Vob2xkZXJzIGFtb25nIHRoZSBzYW1wbGVzIGZyb20gYGZyb21gIHVwIHRvIGB0b2AuDQogIGJvb2wgYW1vbmcoZG91YmxlIGZyb20sIGRvdWJsZSB0bykgY29uc3Qgew0KICAgIGZvciAoY29uc3QgUnVuICZyIDogcnVuc18pDQogICAgICBpZiAoZnJvbSA8IHN0YXRpY19jYXN0PGRvdWJsZT4oci50bykgJiYgdG8gPiBzdGF0aWNfY2FzdDxkb3VibGU+KHIuZnJvbSkpIHJldHVybiB0cnVlOw0KICAgIHJldHVybiBmYWxzZTsNCiAgfQ0KDQogcHJpdmF0ZToNCiAgc3RydWN0IFJ1biB7DQogICAgdWludDY0X3QgZnJvbSA9IDAsIHRvID0gMDsNCiAgfTsNCiAgUnVuIHJ1bnNfW2tSdW5zXTsNCiAgaW50IGxhc3RfID0gMDsNCn07DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+// fpvDROID HDZero: the runs of placeholders among the samples the front end was lately given.
+#pragma once
+#include <cstddef>
+#include <cstdint>
+
+namespace hdz {
+
+// Samples that never came reach the front end as placeholders (FrontEnd::push_lost, push_sync's `lost`), a run at a
+// time: a lost bank or several, or a quarter of one (a bank the stream handed on with holes: two of them a quarter
+// apart, or 16 samples apart across two banks). Whoever reads samples asks whether placeholders are among them: the
+// symbol being taken (track), and the 8 symbols the cyclic prefix is asked about (prefix_move). Those reach back 9
+// symbols, 2.8 banks in the narrow band, which can hold 7 runs: so the last kRuns are kept, not the last alone.
+class LostRuns {
+ public:
+  static constexpr int kRuns = 8;
+  // `n` placeholders from sample `at` on, as the front end counts its samples: one run with the last when they follow
+  // on from it.
+  void add(uint64_t at, size_t n) {
+    if (at != runs_[last_].to) last_ = (last_ + 1) % kRuns, runs_[last_].from = at;
+    runs_[last_].to = at + n;
+  }
+  // Placeholders among the samples from `from` up to `to`.
+  bool among(double from, double to) const {
+    for (const Run &r : runs_)
+      if (from < static_cast<double>(r.to) && to > static_cast<double>(r.from)) return true;
+    return false;
+  }
+
+ private:
+  struct Run {
+    uint64_t from = 0, to = 0;
+  };
+  Run runs_[kRuns];
+  int last_ = 0;
+};
+
+}  // namespace hdz

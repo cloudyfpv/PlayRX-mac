@@ -1,1 +1,71 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAxNyAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpZm5kZWYgX19IQUxSRl9UWEdBUEtfODg1MkNfSF9fDQojZGVmaW5lIF9fSEFMUkZfVFhHQVBLXzg4NTJDX0hfXw0KDQojaWZkZWYgUkZfODg1MkNfU1VQUE9SVA0KDQojZGVmaW5lIFRYR0FQS19WRVJfODg1MkMgMHgxOQ0KI2RlZmluZSBUWEdBUEtfTkNUTF9GSU5BTF9MSU5FXzg4NTJDIDB4ODAwMA0KDQoNCiNkZWZpbmUgVFhHQVBLX0RCRyAwDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tRGVmaW5lIFBhcmFtZXRlcnMtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KI2RlZmluZSBUWEdBUEtfS0lQX1JFR19OVU1fODg1MkMgNw0KI2RlZmluZSBUWEdBUEtfQkJfUkVHX05VTV84ODUyQyA1DQojZGVmaW5lIFRYR0FQS19SRl9SRUdfTlVNXzg4NTJDIDQNCg0KDQojZGVmaW5lIFRYR0FQS19SRl9QQVRIX01BWF84ODUyQyAyDQoNCg0KI2RlZmluZSBUWEdBUEtfREVCVUdNQVNLXzg4NTJDCQkweDEwMEVFDQoNCiNkZWZpbmUgVFhHQVBfVEJfQUREUl84ODUyQwkJCTB4MTAwMzMNCgkNCiNkZWZpbmUgVFhHQVBfVEJfVkFMXzg4NTJDCQkJMHgxMDAzRg0KDQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tRW5kIERlZmluZSBQYXJhbWV0ZXJzLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCg0KDQovKg0Kdm9pZCBoYWxyZl90eGdhcGtfZW5hYmxlXzg4NTJjDQoJKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0KKi8NCnZvaWQgaGFscmZfdHhnYXBrX3dyaXRlX3RhYmxlX2RlZmF1bHRfODg1MmMNCgkoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSk7DQoNCnZvaWQgaGFscmZfZG9fdHhnYXBrXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0KDQoNCnZvaWQgaGFscmZfdHhnYXBrX2luaXRfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmKTsNCg0KDQojZW5kaWYgLyogUkZfODg1MkNfU1VQUE9SVCAqLw0KI2VuZGlmIC8qI2lmbmRlZiBfX0hBTFJGX1RYR0FQS184ODUyQ19IX18qLw0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2017  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef __HALRF_TXGAPK_8852C_H__
+#define __HALRF_TXGAPK_8852C_H__
+
+#ifdef RF_8852C_SUPPORT
+
+#define TXGAPK_VER_8852C 0x19
+#define TXGAPK_NCTL_FINAL_LINE_8852C 0x8000
+
+
+#define TXGAPK_DBG 0
+/*--------------------------Define Parameters-------------------------------*/
+
+#define TXGAPK_KIP_REG_NUM_8852C 7
+#define TXGAPK_BB_REG_NUM_8852C 5
+#define TXGAPK_RF_REG_NUM_8852C 4
+
+
+#define TXGAPK_RF_PATH_MAX_8852C 2
+
+
+#define TXGAPK_DEBUGMASK_8852C		0x100EE
+
+#define TXGAP_TB_ADDR_8852C			0x10033
+	
+#define TXGAP_TB_VAL_8852C			0x1003F
+
+
+/*---------------------------End Define Parameters----------------------------*/
+
+
+
+/*
+void halrf_txgapk_enable_8852c
+	(struct rf_info *rf, enum phl_phy_idx phy);
+*/
+void halrf_txgapk_write_table_default_8852c
+	(struct rf_info *rf, enum phl_phy_idx phy);
+
+void halrf_do_txgapk_8852c(struct rf_info *rf, enum phl_phy_idx phy);
+
+
+void halrf_txgapk_init_8852c(struct rf_info *rf);
+
+
+#endif /* RF_8852C_SUPPORT */
+#endif /*#ifndef __HALRF_TXGAPK_8852C_H__*/

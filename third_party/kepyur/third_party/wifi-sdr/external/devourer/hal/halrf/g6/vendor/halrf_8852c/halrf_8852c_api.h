@@ -1,1 +1,72 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMUkZfODg1MkNfQVBJX0hfXw0KI2RlZmluZSBfX0hBTFJGXzg4NTJDX0FQSV9IX18NCiNpZmRlZiBSRl84ODUyQ19TVVBQT1JUDQoNCnU4IGhhbHJmX2dldF90aGVybWFsXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSByZl9wYXRoIHJmX3BhdGgpOw0KDQpib29sIGhhbHJmX3NldF9kYmNjXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgYm9vbCBkYmNjX2VuKTsNCg0KdTMyIGhhbHJmX21hY19nZXRfcHdyX3JlZ184ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5LA0KCXUzMiBhZGRyLCB1MzIgbWFzayk7DQoNCnUzMiBoYWxyZl9tYWNfc2V0X3B3cl9yZWdfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSwNCgl1MzIgYWRkciwgdTMyIG1hc2ssIHUzMiB2YWwpOw0KDQp2b2lkIGhhbHJmX3dsYW5fdHhfcG93ZXJfY29udHJvbF84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsDQoJZW51bSBwaGxfcGh5X2lkeCBwaHksIGVudW0gcGhsX3B3cl9jdHJsIHB3cl9jdHJsX2lkeCwNCgl1MzIgdHhfcG93ZXJfdmFsLCBib29sIGVuYWJsZSk7DQoNCmJvb2wgaGFscmZfd2xfdHhfcG93ZXJfY29udHJvbF84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIHUzMiB0eF9wb3dlcl92YWwpOw0KI2lmZGVmIEhBTFJGX1RIRVJNQUxfUFJPVEVDVF9TVVBQT1JUDQpzOCBoYWxyZl9nZXRfdGhlcl9wcm90ZWN0ZWRfdGhyZXNob2xkXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZik7DQojZW5kaWYNCnM4IGhhbHJmX3h0YWxfdHJhY2tpbmdfb2Zmc2V0Xzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0KDQp2b2lkIGhhbHJmX3N5bjFfb25vZmZfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSwgdTggcGF0aCwgYm9vbCBzeW4xX3R1cm5fb24pOw0KDQp2b2lkIGhhbHJmX3R4Y2tfZm9yY2VfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHJmX3BhdGggcGF0aCwgYm9vbCBmb3JjZSwgZW51bSBkYWNfY2sgY2spOw0KDQp2b2lkIGhhbHJmX3J4Y2tfZm9yY2VfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHJmX3BhdGggcGF0aCwgYm9vbCBmb3JjZSwgZW51bSBhZGNfY2sgY2spOw0KDQp2b2lkIGhhbHJmX3NldF9ncGlvXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0KDQp2b2lkIGhhbHJmX3NldF9ncGlvX2J5X2NoXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHksIGVudW0gYmFuZF90eXBlIGJhbmQpOw0KDQp2b2lkIGRvX2JrdXBfa2lwXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgdTggcGF0aCk7DQp2b2lkIGRvX2JrdXBfYmJfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmKTsNCnZvaWQgZG9fYmt1cF9yZl84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIHU4IHBhdGgpOw0Kdm9pZCBkb19yZWxvYWRfa2lwXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgdTggcGF0aCk7DQp2b2lkIGRvX3JlbG9hZF9iYl84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYpOw0Kdm9pZCBkb19yZWxvYWRfcmZfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCB1OCBwYXRoKTsNCnZvaWQgaGFscmZfc2V0X3JlZ3VsYXRpb25fZnJvbV9kcml2ZXJfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCB1OCByZWd1bGF0aW9uX2lkeCk7DQp2b2lkIGhhbHJmX2FkaWVfcG93X2N0cmxfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBib29sIHJmX29mZiwgYm9vbCBvdGhlcnNfb2ZmKTsNCnZvaWQgaGFscmZfYWZlX3Bvd19jdHJsXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgYm9vbCBhZGRhX29mZiwgYm9vbCBwbGxfb2ZmKTsNCiNpZmRlZiBIQUxSRl9NQ0NfREJDQw0KYm9vbCBoYWxyZl9jaGxrX3JlbG9hZF9jaGVja184ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCiNlbmRpZg0KI2VuZGlmDQojZW5kaWYgLyogIF9fSU5DX1BIWURNX0FQSV9IXzg4NTJDX18gKi8NCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALRF_8852C_API_H__
+#define __HALRF_8852C_API_H__
+#ifdef RF_8852C_SUPPORT
+
+u8 halrf_get_thermal_8852c(struct rf_info *rf, enum rf_path rf_path);
+
+bool halrf_set_dbcc_8852c(struct rf_info *rf, bool dbcc_en);
+
+u32 halrf_mac_get_pwr_reg_8852c(struct rf_info *rf, enum phl_phy_idx phy,
+	u32 addr, u32 mask);
+
+u32 halrf_mac_set_pwr_reg_8852c(struct rf_info *rf, enum phl_phy_idx phy,
+	u32 addr, u32 mask, u32 val);
+
+void halrf_wlan_tx_power_control_8852c(struct rf_info *rf,
+	enum phl_phy_idx phy, enum phl_pwr_ctrl pwr_ctrl_idx,
+	u32 tx_power_val, bool enable);
+
+bool halrf_wl_tx_power_control_8852c(struct rf_info *rf, u32 tx_power_val);
+#ifdef HALRF_THERMAL_PROTECT_SUPPORT
+s8 halrf_get_ther_protected_threshold_8852c(struct rf_info *rf);
+#endif
+s8 halrf_xtal_tracking_offset_8852c(struct rf_info *rf, enum phl_phy_idx phy);
+
+void halrf_syn1_onoff_8852c(struct rf_info *rf, enum phl_phy_idx phy, u8 path, bool syn1_turn_on);
+
+void halrf_txck_force_8852c(struct rf_info *rf, enum rf_path path, bool force, enum dac_ck ck);
+
+void halrf_rxck_force_8852c(struct rf_info *rf, enum rf_path path, bool force, enum adc_ck ck);
+
+void halrf_set_gpio_8852c(struct rf_info *rf, enum phl_phy_idx phy);
+
+void halrf_set_gpio_by_ch_8852c(struct rf_info *rf, enum phl_phy_idx phy, enum band_type band);
+
+void do_bkup_kip_8852c(struct rf_info *rf, u8 path);
+void do_bkup_bb_8852c(struct rf_info *rf);
+void do_bkup_rf_8852c(struct rf_info *rf, u8 path);
+void do_reload_kip_8852c(struct rf_info *rf, u8 path);
+void do_reload_bb_8852c(struct rf_info *rf);
+void do_reload_rf_8852c(struct rf_info *rf, u8 path);
+void halrf_set_regulation_from_driver_8852c(struct rf_info *rf, u8 regulation_idx);
+void halrf_adie_pow_ctrl_8852c(struct rf_info *rf, bool rf_off, bool others_off);
+void halrf_afe_pow_ctrl_8852c(struct rf_info *rf, bool adda_off, bool pll_off);
+#ifdef HALRF_MCC_DBCC
+bool halrf_chlk_reload_check_8852c(struct rf_info *rf, enum phl_phy_idx phy);
+#endif
+#endif
+#endif /*  __INC_PHYDM_API_H_8852C__ */

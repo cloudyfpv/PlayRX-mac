@@ -1,1 +1,43 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9IQUxSRl9IV0lNR19IXw0KI2RlZmluZSBfSEFMUkZfSFdJTUdfSF8NCg0KI2RlZmluZSBSQURJT19UT19GV19QQUdFX1NJWkUgNg0KI2RlZmluZSBSQURJT19UT19GV19EQVRBX1NJWkUgNTAwDQoNCnN0cnVjdCBoYWxyZl9yYWRpb19pbmZvIHsNCgl1MzIgd3JpdGVfdGltZXNfYTsNCgl1MzIgd3JpdGVfdGltZXNfYjsNCgl1MzIgcmFkaW9fYV9wYXJhbWV0ZXJbUkFESU9fVE9fRldfUEFHRV9TSVpFXVtSQURJT19UT19GV19EQVRBX1NJWkVdOw0KCXUzMiByYWRpb19iX3BhcmFtZXRlcltSQURJT19UT19GV19QQUdFX1NJWkVdW1JBRElPX1RPX0ZXX0RBVEFfU0laRV07DQoJYm9vbCByYWRpb19hX2Zvcm1fZm9sZGVyOw0KCWJvb2wgcmFkaW9fYl9mb3JtX2ZvbGRlcjsNCglib29sIHJhZGlvX2NfZm9ybV9mb2xkZXI7DQoJYm9vbCByYWRpb19kX2Zvcm1fZm9sZGVyOw0KCWJvb2wgcmFkaW9fZV9mb3JtX2ZvbGRlcjsNCn07DQoNCiNlbmRpZiAvKiAgX0hBTFJGX0hXX0lNR184ODUyQV9IXyAqLw0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef _HALRF_HWIMG_H_
+#define _HALRF_HWIMG_H_
+
+#define RADIO_TO_FW_PAGE_SIZE 6
+#define RADIO_TO_FW_DATA_SIZE 500
+
+struct halrf_radio_info {
+	u32 write_times_a;
+	u32 write_times_b;
+	u32 radio_a_parameter[RADIO_TO_FW_PAGE_SIZE][RADIO_TO_FW_DATA_SIZE];
+	u32 radio_b_parameter[RADIO_TO_FW_PAGE_SIZE][RADIO_TO_FW_DATA_SIZE];
+	bool radio_a_form_folder;
+	bool radio_b_form_folder;
+	bool radio_c_form_folder;
+	bool radio_d_form_folder;
+	bool radio_e_form_folder;
+};
+
+#endif /*  _HALRF_HW_IMG_8852A_H_ */

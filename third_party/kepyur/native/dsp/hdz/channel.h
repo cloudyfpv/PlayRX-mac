@@ -1,1 +1,37 @@
-Ly8gVGhlIGNoYW5uZWwgb2Ygb25lIGFudGVubmEgYXMgdGhlIGVxdWFsaXplcidzIGdhaW5zIChGcm9udEVuZDo6ZXF1YWxpemVfc3ltYm9sKSwgZnJvbSBpdHMgc2NhdHRlcmVkIHBpbG90czoNCi8vIGtlcHl1cidzIGVzdGltYXRlLCB3aXRoIHRoZSBjb21iIGNhcnJpZXIgbmV4dCB0byB0aGUgYWRhcHRlcidzIERDIHRha2VuIGZyb20gaXRzIG5laWdoYm91cnMgYW5kLCBpbiB0aGUgbmFycm93IGJhbmQsDQovLyB0aGUgcm90YXRpb25zIHVud3JhcHBlZCBhbG9uZyB0aGUgY2hhbm5lbCdzIG1lYW4gdHVybiwgYW5kIHRoZSBhZGFwdGVyJ3MgREMgZmlsdGVyIHRha2VuIG91dCBvZiB0aGUgY2FycmllcnMgbmVhciBpdA0KLy8gKGZwdkRST0lEJ3M6IGRvY3MvZGV2ZWxvcG1lbnQubWQsIEhEWmVybywgIlRoZSBhZGFwdGVyJ3MgREMiKS4NCiNwcmFnbWEgb25jZQ0KI2luY2x1ZGUgPGFsZ29yaXRobT4NCg0KI2luY2x1ZGUgImJhbmQuaCINCg0KbmFtZXNwYWNlIGhkeiB7DQoNCi8vIFRoZSBhZGFwdGVyJ3MgREMgYW1vbmcgdGhlIGJhbmQncyBjYXJyaWVyczogd2hlcmUgdGhlIHNhbXBsZXMnIDAgSHogaXMsIGFuZCB0aGUgREMgZmlsdGVyIHRoZXJlICh0aGUgODgxMkJVJ3MgREMNCi8vIGNhbmNlbGxlcik6IGEgaGlnaCBwYXNzIG9mIG9uZSBwb2xlLCB3aGljaCBhIGNhcnJpZXIgdSBjYXJyaWVycyBmcm9tIGl0IGdldHMgYXMgSCA9IGogdSAvIChxICsgaiB1KSwgcSBiZWluZyB0aGUNCi8vIGZpbHRlcidzIGNvcm5lciBpbiBjYXJyaWVycy4gSXQgdHVybnMgdGhlIGNhcnJpZXJzIG5leHQgdG8gdGhlIERDIGJ5IHVwIHRvIDkwIGRlZ3JlZXMsIHRoZSB0d28gc2lkZXMgb3Bwb3NpdGUgd2F5cywNCi8vIGFuZCB0YWtlcyB0aGVpciBwb3dlcjogb25lIGNhcnJpZXIgYXdheSAoMjYga0h6IGluIHRoZSB3aWRlIGJhbmQpIGFib3V0IDMgZEIgYW5kIDQ1IGRlZ3JlZXMgYXQgdGhlIGNvcm5lciBtZWFzdXJlZCBhdA0KLy8gMCBkQiBvZiBnYWluIChmcm9udGVuZC5oIGtEY0Nvcm5lckh6KS4gVGhlIHNjYXR0ZXJlZCBwaWxvdHMgYXJlIDggY2FycmllcnMgYXBhcnQsIHRvbyBmYXIgYXBhcnQgdG8gc2hvdyBpdC4NCnN0cnVjdCBBZGFwdGVyRGMgew0KICBmbG9hdCBhdDsgICAgIC8vIHRoZSBzYW1wbGVzJyAwIEh6IGFzIGEgY2FycmllciBvZiB0aGUgYmFuZCAoRXFJbjo6ZGMpDQogIGZsb2F0IHEgPSAwOyAgLy8gdGhlIGZpbHRlcidzIGNvcm5lciBpbiBjYXJyaWVyczsgMDogdGhlIGZpbHRlciBpcyBsZWZ0IGluIChGcm9udEVuZCdzIGRjX2Nvcm5lcl9oeikNCiAgLy8gVGhlIGZpbHRlciBpcyB1bmRvbmUgYnkgMSAvIEggPSAxIC0gaiBxIC8gdSwgaGVsZCB0byBrTW9zdCBpbiBzaXplOiBuZWFyZXIgdGhlIERDIHRoYW4gcSAvIGtNb3N0IHRoZSBmaWx0ZXIgaGFzDQogIC8vIHRha2VuIG5lYXJseSBhbGwgb2YgdGhlIGNhcnJpZXIsIGFuZCB3aGF0IGlzIGxlZnQgaXMgbW9zdGx5IG5vaXNlLg0KICBzdGF0aWMgY29uc3RleHByIGZsb2F0IGtNb3N0ID0gMzsgIC8vIHwxIC8gSHwgYXQgbW9zdCBzcXJ0KDEwKTogMTAgZEINCiAgLy8gMSAvIEggYXQgY2FycmllciBjIGlzIDEgKyBqIHVuZG8oYyk7IDAgd2l0aCB0aGUgZmlsdGVyIGxlZnQgaW4uDQogIGZsb2F0IHVuZG8oZmxvYXQgYykgY29uc3QgeyByZXR1cm4gcSA+IDAgPyAtc3RkOjpjbGFtcChxIC8gKGMgLSBhdCksIC1rTW9zdCwga01vc3QpIDogMC4wZjsgfQ0KfTsNCg0KLy8gRnJvbSB0aGUgc2NhdHRlcmVkIHBpbG90cycgc3VtcyBvdmVyIHRoZSBjaGFubmVsIHdpbmRvdyAocGVyIGNvbWIgY2FycmllcjogaDIsIHRoZSBwaWxvdHMgc3F1YXJlZCwgc3VtbWVkLCBhbmQgY250LA0KLy8gaG93IG1hbnkpLCBpbiBgYmFuZGAsIHdpdGggdGhlIGFkYXB0ZXIncyBEQyBhdCBkYy4gUGVyIGNvbWIgY2FycmllcjogYW1wICgxMTMsIHRoZSBsYXN0IHJlcGVhdGVkKSBhbmQgdGhlIHJvdGF0aW9uDQovLyAodXIsIHVpKSwgb2YgdGhlIGNoYW5uZWwgd2l0aG91dCB0aGUgREMgZmlsdGVyOyBwZXIgY2FycmllciBvZiB0aGUgYmFuZCAoOCBwZXIgY29tYiBnYXAsIDg5Nik6IGcgPSBleHAoLWkgcm90KSAvDQovLyBhbXBsaXR1ZGUsIHdpdGggdGhlIERDIGZpbHRlciB0YWtlbiBvdXQsIGFuZCB3aXRoIGEyIChvciBudWxsKSB0aGUgYW1wbGl0dWRlIHNxdWFyZWQsIHdpdGhvdXQgdGhlIGZpbHRlciB0b28gKGl0IGlzDQovLyB0aGUgc2FtZSBvbiBib3RoIGFudGVubmFzJyBjYXJyaWVycywgYXQgdGhlIG9uZSBEQyB0aGVpciBzaGFyZWQgc3ludGhlc2l6ZXIgZ2l2ZXMgdGhlbSwgc28gaXQgd291bGQgbm90IG1vdmUgdGhlDQovLyB3ZWlnaHRzIGJldHdlZW4gdGhlbSkuIFRoZSBmaWx0ZXIgaXMgdGFrZW4gb3V0IG9mIHRoZSBjYXJyaWVycyB3aXRoaW4gNjQgb2YgdGhlIERDIChjaGFubmVsLmNwcCBrUmVhY2gpLg0KLy8gKFNlcGFyYXRlIGFycmF5cywgbm90IG9uZSBzdHJ1Y3Qgb2YgdGhlbTogY2xhbmcgdmVjdG9yaXNlcyB0aGUgYTIgbG9vcCBvbmx5IHdoZXJlIGl0IGNhbiBjaGVjayB0aGVtIGFwYXJ0LikNCnZvaWQgY2hhbm5lbF9nYWluKGNvbnN0IGZsb2F0ICpoMnIsIGNvbnN0IGZsb2F0ICpoMmksIGNvbnN0IGZsb2F0ICpjbnQsIEFkYXB0ZXJEYyBkYywgQmFuZCBiYW5kLCBmbG9hdCAqYW1wLCBmbG9hdCAqdXIsDQogICAgICAgICAgICAgICAgICBmbG9hdCAqdWksIGZsb2F0ICpnX3JlLCBmbG9hdCAqZ19pbSwgZmxvYXQgKmEyKTsNCg0KfSAgLy8gbmFtZXNwYWNlIGhkeg0K
+// The channel of one antenna as the equalizer's gains (FrontEnd::equalize_symbol), from its scattered pilots:
+// kepyur's estimate, with the comb carrier next to the adapter's DC taken from its neighbours and, in the narrow band,
+// the rotations unwrapped along the channel's mean turn, and the adapter's DC filter taken out of the carriers near it
+// (fpvDROID's: docs/development.md, HDZero, "The adapter's DC").
+#pragma once
+#include <algorithm>
+
+#include "band.h"
+
+namespace hdz {
+
+// The adapter's DC among the band's carriers: where the samples' 0 Hz is, and the DC filter there (the 8812BU's DC
+// canceller): a high pass of one pole, which a carrier u carriers from it gets as H = j u / (q + j u), q being the
+// filter's corner in carriers. It turns the carriers next to the DC by up to 90 degrees, the two sides opposite ways,
+// and takes their power: one carrier away (26 kHz in the wide band) about 3 dB and 45 degrees at the corner measured at
+// 0 dB of gain (frontend.h kDcCornerHz). The scattered pilots are 8 carriers apart, too far apart to show it.
+struct AdapterDc {
+  float at;     // the samples' 0 Hz as a carrier of the band (EqIn::dc)
+  float q = 0;  // the filter's corner in carriers; 0: the filter is left in (FrontEnd's dc_corner_hz)
+  // The filter is undone by 1 / H = 1 - j q / u, held to kMost in size: nearer the DC than q / kMost the filter has
+  // taken nearly all of the carrier, and what is left is mostly noise.
+  static constexpr float kMost = 3;  // |1 / H| at most sqrt(10): 10 dB
+  // 1 / H at carrier c is 1 + j undo(c); 0 with the filter left in.
+  float undo(float c) const { return q > 0 ? -std::clamp(q / (c - at), -kMost, kMost) : 0.0f; }
+};
+
+// From the scattered pilots' sums over the channel window (per comb carrier: h2, the pilots squared, summed, and cnt,
+// how many), in `band`, with the adapter's DC at dc. Per comb carrier: amp (113, the last repeated) and the rotation
+// (ur, ui), of the channel without the DC filter; per carrier of the band (8 per comb gap, 896): g = exp(-i rot) /
+// amplitude, with the DC filter taken out, and with a2 (or null) the amplitude squared, without the filter too (it is
+// the same on both antennas' carriers, at the one DC their shared synthesizer gives them, so it would not move the
+// weights between them). The filter is taken out of the carriers within 64 of the DC (channel.cpp kReach).
+// (Separate arrays, not one struct of them: clang vectorises the a2 loop only where it can check them apart.)
+void channel_gain(const float *h2r, const float *h2i, const float *cnt, AdapterDc dc, Band band, float *amp, float *ur,
+                  float *ui, float *g_re, float *g_im, float *a2);
+
+}  // namespace hdz

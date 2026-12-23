@@ -1,1 +1,60 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAxNyAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpZm5kZWYgX19IQUxSRl9UWEdBUEtfODg1MkJfSF9fDQojZGVmaW5lIF9fSEFMUkZfVFhHQVBLXzg4NTJCX0hfXw0KDQojaWZkZWYgUkZfODg1MkJfU1VQUE9SVA0KDQojZGVmaW5lIFRYR0FQS19WRVJfODg1MkIgMHgwZA0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tRGVmaW5lIFBhcmFtZXRlcnMtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNkZWZpbmUgVFhHQVBLX1JGX1BBVEhfTUFYXzg4NTJCIDINCg0KI2RlZmluZSBUWEdBUEtfUkZfUkVHX05VTV84ODUyQiAxDQoNCiNkZWZpbmUgVFhHQVBLX0RFQlVHTUFTS184ODUyQgkJMHgxMDBFRQ0KDQojZGVmaW5lIFRYR0FQX1RCX0FERFJfODg1MkIJCQkweDEwMDMzDQoJDQojZGVmaW5lIFRYR0FQX1RCX1ZBTF84ODUyQgkJCTB4MTAwM0YNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tRW5kIERlZmluZSBQYXJhbWV0ZXJzLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCg0KDQoNCnZvaWQgaGFscmZfdHhnYXBrX2VuYWJsZV84ODUyYg0KCShzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCg0Kdm9pZCBoYWxyZl90eGdhcGtfd3JpdGVfdGFibGVfZGVmYXVsdF84ODUyYg0KCShzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCg0Kdm9pZCBoYWxyZl9kb190eGdhcGtfODg1MmIoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSk7DQoNCg0Kdm9pZCBoYWxyZl90eGdhcGtfaW5pdF84ODUyYihzdHJ1Y3QgcmZfaW5mbyAqcmYpOw0KDQojZW5kaWYgLyogUkZfODg1MkJfU1VQUE9SVCAqLw0KI2VuZGlmIC8qI2lmbmRlZiBfX0hBTFJGX1RYR0FQS184ODUyQl9IX18qLw0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2017  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef __HALRF_TXGAPK_8852B_H__
+#define __HALRF_TXGAPK_8852B_H__
+
+#ifdef RF_8852B_SUPPORT
+
+#define TXGAPK_VER_8852B 0x0d
+
+/*--------------------------Define Parameters-------------------------------*/
+#define TXGAPK_RF_PATH_MAX_8852B 2
+
+#define TXGAPK_RF_REG_NUM_8852B 1
+
+#define TXGAPK_DEBUGMASK_8852B		0x100EE
+
+#define TXGAP_TB_ADDR_8852B			0x10033
+	
+#define TXGAP_TB_VAL_8852B			0x1003F
+/*---------------------------End Define Parameters----------------------------*/
+
+
+
+
+void halrf_txgapk_enable_8852b
+	(struct rf_info *rf, enum phl_phy_idx phy);
+
+void halrf_txgapk_write_table_default_8852b
+	(struct rf_info *rf, enum phl_phy_idx phy);
+
+void halrf_do_txgapk_8852b(struct rf_info *rf, enum phl_phy_idx phy);
+
+
+void halrf_txgapk_init_8852b(struct rf_info *rf);
+
+#endif /* RF_8852B_SUPPORT */
+#endif /*#ifndef __HALRF_TXGAPK_8852B_H__*/

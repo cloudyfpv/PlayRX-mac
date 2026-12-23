@@ -1,1 +1,132 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpZm5kZWYgX0hBTEJCX1BNQUNfU0VUVElOR19FWF9IXw0KI2RlZmluZSBfSEFMQkJfUE1BQ19TRVRUSU5HX0VYX0hfDQojaW5jbHVkZSAiaGFsYmJfaWNfaHdfaW5mby5oIg0KI2luY2x1ZGUgImhhbGJiX3BtYWNfc2V0dGluZy5oIg0KDQovKiAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogCQkJICAgc3RydWN0dXJlDQogICAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQoqLw0Kc3RydWN0IGhhbGJiX3BtYWNfaW5mbyB7DQoJdTggZW5fcG1hY190eDoxOyAvKjA6IFBNQUMgVHggT2ZmIDE6IFBNQUMgVHggT24gKi8NCgl1OCBpc19jY2s6MTsNCgl1OCBtb2RlOjM7IC8qMTogUGFja2V0IFRYIDM6Q29udGludW91cyBUWCAqLw0KCXU4IHJzdmQ6MzsNCgl1MTYgdHhfY250Ow0KCXUxNiBwZXJpb2Q7IC8vIHVuaXQ9NTBucw0KCXUxNiB0eF90aW1lOyAvLyB1cw0KCXU4IGR1dHlfY3ljbGU7IC8vIGZvciBmdyB0cmlnLiB0eCB1c2VkDQoJYm9vbCBjY2tfbGJrX2VuOw0KfTsNCg0Kc3RydWN0IGJiX2gyY19md190eF9zZXR0aW5nIHsNCgl1OCBwa3RfY250WzJdOw0KCWJvb2wgdHhfZW47DQoJdTggdHhfdHlwZTsNCgl1OCB0eF9wZXJpb2RbNF07DQoJdTggdHhfdGltZVs0XTsNCgl1OCBkdXR5X2N5Y2xlWzRdOw0KfTsNCg0Kc3RydWN0IGJiX2MyaF9md190eF9ycHQgew0KCWJvb2wgdHhfZG9uZTsNCn07DQoNCnN0cnVjdCBoYWxiYl9sYmtfaW5mbyB7DQoJYm9vbCBpc19kZ3RfbGJrOw0KCXUxNiB0eF9kZWxheTsNCgllbnVtIHJmX3BhdGggdHhfcGF0aDsNCgllbnVtIHJmX3BhdGggcnhfcGF0aDsNCgllbnVtIGNoYW5uZWxfd2lkdGggYnc7DQp9Ow0KDQovKiAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogCQkgICAgIEZ1bmN0aW9uIFByb3RvdHlwZQ0KICAgID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KKi8NCg0Kc3RydWN0IGJiX2luZm87DQoNCnZvaWQgaGFsYmJfc2V0X3BtYWNfdHgoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgaGFsYmJfcG1hY19pbmZvICp0eF9pbmZvLA0KCQkgICAgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0Kdm9pZCBoYWxiYl9zZXRfdG1hY190eChzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCmJvb2wgaGFsYmJfY2ZnX2xiayhzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgbGJrX2VuLCBib29sIGlzX2RndF9sYmssDQoJCSAgIGVudW0gcmZfcGF0aCB0eF9wYXRoLCBlbnVtIHJmX3BhdGggcnhfcGF0aCwNCgkJICAgZW51bSBjaGFubmVsX3dpZHRoIGJ3LCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQpib29sIGhhbGJiX2NmZ19sYmtfY2NrKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBsYmtfZW4sIGJvb2wgaXNfZGd0X2xiaywNCgkJICAgICAgIGVudW0gcmZfcGF0aCB0eF9wYXRoLCBlbnVtIHJmX3BhdGggcnhfcGF0aCwNCgkJICAgICAgIGVudW0gY2hhbm5lbF93aWR0aCBidywgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0Kdm9pZCBoYWxiYl90eF90cmlhbmd1bGFyX2VuKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBlbiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0KYm9vbCBoYWxiYl9zZXRfdHhwd3JfZGJtKHN0cnVjdCBiYl9pbmZvICpiYiwgczE2IHB3cl9kYm0sDQoJCQkgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0KczE2IGhhbGJiX2dldF90eHB3cl9kYm0oc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQpzMTYgaGFsYmJfZ2V0X3R4aW5mb190eHB3cl9kYm0oc3RydWN0IGJiX2luZm8gKmJiKTsNCg0KYm9vbCBoYWxiYl9zZXRfY2NrX3R4cHdyX2lkeChzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiBwd3JfaWR4LA0KCQkJICAgICBlbnVtIHJmX3BhdGggdHhfcGF0aCk7DQoNCnUxNiBoYWxiYl9nZXRfY2NrX3R4cHdyX2lkeChzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcmZfcGF0aCB0eF9wYXRoKTsNCg0KczE2IGhhbGJiX2dldF9jY2tfcmVmX2RibShzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcmZfcGF0aCB0eF9wYXRoKTsNCmJvb2wgaGFsYmJfc2V0X3ZodF9tdV91c2VyX2lkeChzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgZW4sIHU4IGlkeCwNCgkJCSAgICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KYm9vbCBoYWxiYl9zZXRfb2ZkbV90eHB3cl9pZHgoc3RydWN0IGJiX2luZm8gKmJiLCB1MTYgcHdyX2lkeCwNCgkJCSAgICAgIGVudW0gcmZfcGF0aCB0eF9wYXRoKTsNCg0KdTE2IGhhbGJiX2dldF9vZmRtX3R4cHdyX2lkeChzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcmZfcGF0aCB0eF9wYXRoKTsNCg0KczE2IGhhbGJiX2dldF9vZmRtX3JlZl9kYm0oc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggdHhfcGF0aCk7DQoNCmJvb2wgaGFsYmJfY2hrX3R4X2lkbGUoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQp2b2lkIGhhbGJiX2RwZF9ieXBhc3Moc3RydWN0IGJiX2luZm8gKmJiLCBib29sIHBkcF9ieXBhc3MsDQoJCSAgICAgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCnZvaWQgaGFsYmJfYmFja3VwX2luZm8oc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQp2b2lkIGhhbGJiX3Jlc3RvcmVfaW5mbyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCmVudW0gcnR3X2hhbF9zdGF0dXMgaGFsYmJfc2V0X3R4c2Moc3RydWN0IGJiX2luZm8gKmJiLCB1OCB0eHNjLA0KCQkJCSAgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCmVudW0gcnR3X2hhbF9zdGF0dXMgaGFsYmJfc2V0X3R4c2Ioc3RydWN0IGJiX2luZm8gKmJiLCB1OCB0eHNiLA0KCQkJCSAgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCmJvb2wgaGFsYmJfc2V0X2Jzc19jb2xvcihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGJzc19jb2xvciwgDQoJCQkgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0KYm9vbCBoYWxiYl9zZXRfc3RhX2lkKHN0cnVjdCBiYl9pbmZvICpiYiwgdTE2IHN0YV9pZCwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef _HALBB_PMAC_SETTING_EX_H_
+#define _HALBB_PMAC_SETTING_EX_H_
+#include "halbb_ic_hw_info.h"
+#include "halbb_pmac_setting.h"
+
+/*  ============================================================
+ 			   structure
+    ============================================================
+*/
+struct halbb_pmac_info {
+	u8 en_pmac_tx:1; /*0: PMAC Tx Off 1: PMAC Tx On */
+	u8 is_cck:1;
+	u8 mode:3; /*1: Packet TX 3:Continuous TX */
+	u8 rsvd:3;
+	u16 tx_cnt;
+	u16 period; // unit=50ns
+	u16 tx_time; // us
+	u8 duty_cycle; // for fw trig. tx used
+	bool cck_lbk_en;
+};
+
+struct bb_h2c_fw_tx_setting {
+	u8 pkt_cnt[2];
+	bool tx_en;
+	u8 tx_type;
+	u8 tx_period[4];
+	u8 tx_time[4];
+	u8 duty_cycle[4];
+};
+
+struct bb_c2h_fw_tx_rpt {
+	bool tx_done;
+};
+
+struct halbb_lbk_info {
+	bool is_dgt_lbk;
+	u16 tx_delay;
+	enum rf_path tx_path;
+	enum rf_path rx_path;
+	enum channel_width bw;
+};
+
+/*  ============================================================
+ 		     Function Prototype
+    ============================================================
+*/
+
+struct bb_info;
+
+void halbb_set_pmac_tx(struct bb_info *bb, struct halbb_pmac_info *tx_info,
+		       enum phl_phy_idx phy_idx);
+
+void halbb_set_tmac_tx(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+bool halbb_cfg_lbk(struct bb_info *bb, bool lbk_en, bool is_dgt_lbk,
+		   enum rf_path tx_path, enum rf_path rx_path,
+		   enum channel_width bw, enum phl_phy_idx phy_idx);
+
+bool halbb_cfg_lbk_cck(struct bb_info *bb, bool lbk_en, bool is_dgt_lbk,
+		       enum rf_path tx_path, enum rf_path rx_path,
+		       enum channel_width bw, enum phl_phy_idx phy_idx);
+
+void halbb_tx_triangular_en(struct bb_info *bb, bool en, enum phl_phy_idx phy_idx);
+
+bool halbb_set_txpwr_dbm(struct bb_info *bb, s16 pwr_dbm,
+			 enum phl_phy_idx phy_idx);
+
+s16 halbb_get_txpwr_dbm(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+s16 halbb_get_txinfo_txpwr_dbm(struct bb_info *bb);
+
+bool halbb_set_cck_txpwr_idx(struct bb_info *bb, u16 pwr_idx,
+			     enum rf_path tx_path);
+
+u16 halbb_get_cck_txpwr_idx(struct bb_info *bb, enum rf_path tx_path);
+
+s16 halbb_get_cck_ref_dbm(struct bb_info *bb, enum rf_path tx_path);
+bool halbb_set_vht_mu_user_idx(struct bb_info *bb, bool en, u8 idx,
+			       enum phl_phy_idx phy_idx);
+bool halbb_set_ofdm_txpwr_idx(struct bb_info *bb, u16 pwr_idx,
+			      enum rf_path tx_path);
+
+u16 halbb_get_ofdm_txpwr_idx(struct bb_info *bb, enum rf_path tx_path);
+
+s16 halbb_get_ofdm_ref_dbm(struct bb_info *bb, enum rf_path tx_path);
+
+bool halbb_chk_tx_idle(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+void halbb_dpd_bypass(struct bb_info *bb, bool pdp_bypass,
+		      enum phl_phy_idx phy_idx);
+
+void halbb_backup_info(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+void halbb_restore_info(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+enum rtw_hal_status halbb_set_txsc(struct bb_info *bb, u8 txsc,
+				   enum phl_phy_idx phy_idx);
+
+enum rtw_hal_status halbb_set_txsb(struct bb_info *bb, u8 txsb,
+				   enum phl_phy_idx phy_idx);
+
+bool halbb_set_bss_color(struct bb_info *bb, u8 bss_color, 
+			 enum phl_phy_idx phy_idx);
+
+bool halbb_set_sta_id(struct bb_info *bb, u16 sta_id, enum phl_phy_idx phy_idx);
+
+#endif

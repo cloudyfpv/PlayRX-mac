@@ -1,1 +1,74 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfRldPRkxEX0hfXw0KI2RlZmluZSBfX0hBTEJCX0ZXT0ZMRF9IX18NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KI2RlZmluZSBSRjE4UkVHTUFTSyAweDMwZmZmICAvKiBCVzogYml0MTAsMTEsIENoOiBiaXQxNywxNiw5fjAgKi8NCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0VudW1dLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCmVudW0gZndfb2ZsZF90eXBlIHsNCglGV19PRkxEX1BIWV8wX0NSX0lOSVQJPSAwLA0KCUZXX09GTERfRE1fSU5JVAkJPSAxLA0KCUZXX09GTERfQkJfQVBJCQk9IDIsDQoJRldfT0ZMRF9QSFlfMV9DUl9JTklUCT0gOCwNCglGV19PRkxEX1BIWV8xX0RNX0lOSVQJPSA5LA0KCUZXX09GTERfREJDQ19BUEkJPSAxMA0KfTsNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0Kc3RydWN0IGJiX2luZm87DQoNCnN0cnVjdCBmd19jbWRfaW5mbyB7DQoJY2hhciBuYW1lWzE2XTsNCgl1MTYgaWQ7DQp9Ow0KDQpzdGF0aWMgY29uc3Qgc3RydWN0IGZ3X2NtZF9pbmZvIGhhbGJiX2Z3X29mbGRfaW5mb19pW10gPSB7DQoJeyJwaHkwX2NyX2luaXQiLEZXX09GTERfUEhZXzBfQ1JfSU5JVH0sIC8qQGRvIG5vdCBtb3ZlIHRoaXMgZWxlbWVudCB0byBvdGhlciBwb3NpdGlvbiovDQoJeyJkbV9pbml0IiwgRldfT0ZMRF9ETV9JTklUfSwNCgl7ImJiX2FwaSIsCUZXX09GTERfQkJfQVBJfSwgLypAZG8gbm90IG1vdmUgdGhpcyBlbGVtZW50IHRvIG90aGVyIHBvc2l0aW9uKi8NCgl7InBoeTFfY3JfaW5pdCIsIEZXX09GTERfUEhZXzFfQ1JfSU5JVH0sDQoJeyJwaHkxX2RtX2luaXQiLCBGV19PRkxEX1BIWV8xX0RNX0lOSVR9LA0KCXsiZGJjY19jZmciLAlGV19PRkxEX0RCQ0NfQVBJfQ0KfTsNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1BycHRvdHlwZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNpZmRlZiBIQUxCQl9GV19PRkxEX1NVUFBPUlQNCnZvaWQgaGFsYmJfZndvZmxkX2JpdG1hcF9lbihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgZW4sIGVudW0gZndfb2ZsZF90eXBlIGFwcCk7DQp2b2lkIGhhbGJiX2Z3b2ZsZF9iaXRtYXBfaW5pdChzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0KYm9vbCBoYWxiYl9md19zZXRfcmVnKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIGFkZHIsIHUzMiBtYXNrLCB1MzIgdmFsLCB1OCBsYyk7DQpib29sIGhhbGJiX2Z3X3NldF9yZWdfY21uKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIGFkZHIsIHUzMiBtYXNrLCB1MzIgdmFsLA0KCQkJICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgsIHU4IGxjKTsNCmJvb2wgaGFsYmJfZndjZmdfYmJfcGh5Xzg4NTJhXzIoc3RydWN0IGJiX2luZm8gKmJiLCB1MzIgYWRkciwgdTMyIGRhdGEsDQoJCQkgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCmJvb2wgaGFsYmJfZndvZmxkX2J3X2NoXzg4NTJhXzIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBwcmlfY2gsIHU4IGNlbnRyYWxfY2gsDQoJCQkgICAgZW51bSBjaGFubmVsX3dpZHRoIGJ3LCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9md29mbGRfc2V0X3BtYWNfdHhfODg1MmFfMihzdHJ1Y3QgYmJfaW5mbyAqYmIsDQoJCQkgICAgIHN0cnVjdCBoYWxiYl9wbWFjX2luZm8gKnR4X2luZm8sDQoJCQkgICAgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQp2b2lkIGhhbGJiX2Z3b2ZsZF9pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX2Z3X29mbGRfZGJnKHN0cnVjdCBiYl9pbmZvICpiYiwgY2hhciBpbnB1dFtdWzE2XSwgdTMyICpfdXNlZCwNCgkJICAgICAgIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQojZW5kaWYNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_FWOFLD_H__
+#define __HALBB_FWOFLD_H__
+
+/*@--------------------------[Define] ---------------------------------------*/
+#define RF18REGMASK 0x30fff  /* BW: bit10,11, Ch: bit17,16,9~0 */
+/*@--------------------------[Enum]------------------------------------------*/
+enum fw_ofld_type {
+	FW_OFLD_PHY_0_CR_INIT	= 0,
+	FW_OFLD_DM_INIT		= 1,
+	FW_OFLD_BB_API		= 2,
+	FW_OFLD_PHY_1_CR_INIT	= 8,
+	FW_OFLD_PHY_1_DM_INIT	= 9,
+	FW_OFLD_DBCC_API	= 10
+};
+/*@--------------------------[Structure]-------------------------------------*/
+
+struct bb_info;
+
+struct fw_cmd_info {
+	char name[16];
+	u16 id;
+};
+
+static const struct fw_cmd_info halbb_fw_ofld_info_i[] = {
+	{"phy0_cr_init",FW_OFLD_PHY_0_CR_INIT}, /*@do not move this element to other position*/
+	{"dm_init", FW_OFLD_DM_INIT},
+	{"bb_api",	FW_OFLD_BB_API}, /*@do not move this element to other position*/
+	{"phy1_cr_init", FW_OFLD_PHY_1_CR_INIT},
+	{"phy1_dm_init", FW_OFLD_PHY_1_DM_INIT},
+	{"dbcc_cfg",	FW_OFLD_DBCC_API}
+};
+/*@--------------------------[Prptotype]-------------------------------------*/
+#ifdef HALBB_FW_OFLD_SUPPORT
+void halbb_fwofld_bitmap_en(struct bb_info *bb, bool en, enum fw_ofld_type app);
+void halbb_fwofld_bitmap_init(struct bb_info *bb);
+bool halbb_fw_set_reg(struct bb_info *bb, u32 addr, u32 mask, u32 val, u8 lc);
+bool halbb_fw_set_reg_cmn(struct bb_info *bb, u32 addr, u32 mask, u32 val,
+			  enum phl_phy_idx phy_idx, u8 lc);
+bool halbb_fwcfg_bb_phy_8852a_2(struct bb_info *bb, u32 addr, u32 data,
+			    enum phl_phy_idx phy_idx);
+bool halbb_fwofld_bw_ch_8852a_2(struct bb_info *bb, u8 pri_ch, u8 central_ch,
+			    enum channel_width bw, enum phl_phy_idx phy_idx);
+void halbb_fwofld_set_pmac_tx_8852a_2(struct bb_info *bb,
+			     struct halbb_pmac_info *tx_info,
+			     enum phl_phy_idx phy_idx);
+void halbb_fwofld_init(struct bb_info *bb);
+void halbb_fw_ofld_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+		       char *output, u32 *_out_len);
+#endif
+#endif

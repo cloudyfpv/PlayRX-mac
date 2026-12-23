@@ -1,1 +1,88 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfVFNTSV84ODUyQ19IXw0KI2RlZmluZSBfSEFMUkZfVFNTSV84ODUyQ19IXw0KI2lmZGVmIFJGXzg4NTJDX1NVUFBPUlQNCg0KI2RlZmluZSBUU1NJX1ZFUl84ODUyQyAweDMwDQojZGVmaW5lIFRTU0lfUEFUSF9NQVhfODg1MkMgMg0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLURlZmluZSBQYXJhbWV0ZXJzLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1FbmQgRGVmaW5lIFBhcmFtZXRlcnMtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQp2b2lkIGhhbHJmX3Rzc2lfZ2V0X2VmdXNlXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgkJCQkJCWVudW0gcGhsX3BoeV9pZHggcGh5KTsNCmJvb2wgaGFscmZfdHNzaV9jaGVja19lZnVzZV9kYXRhXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgkJCQkJCWVudW0gcGhsX3BoeV9pZHggcGh5KTsNCnZvaWQgaGFscmZfc2V0X3Rzc2lfZGVfZm9yX3R4X3ZlcmlmeV84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsDQoJCQkJZW51bSBwaGxfcGh5X2lkeCBwaHksIHUzMiB0c3NpX2RlLCB1OCBwYXRoKTsNCnZvaWQgaGFscmZfc2V0X3Rzc2lfZGVfb2Zmc2V0Xzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgkJCQllbnVtIHBobF9waHlfaWR4IHBoeSwgdTMyIHRzc2lfZGVfb2Zmc2V0LCB1OCBwYXRoKTsNCnZvaWQgaGFscmZfc2V0X3Rzc2lfZGVfb2Zmc2V0X3plcm9fODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLA0KCQkJCQkJCWVudW0gcGhsX3BoeV9pZHggcGh5KTsNCnZvaWQgaGFscmZfZG9fdHNzaV84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5LCBib29sIGh3dHhfZW4pOw0Kdm9pZCBoYWxyZl9kb190c3NpX3NjYW5fODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSk7DQp2b2lkIGhhbHJmX3Rzc2lfZW5hYmxlXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0Kdm9pZCBoYWxyZl90c3NpX2Rpc2FibGVfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSk7DQpzMzIgaGFscmZfZ2V0X29ubGluZV90c3NpX2RlXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4LA0KCQkJCXU4IHBhdGgsIHMzMiBkYm0sIHMzMiBwdW90KTsNCnZvaWQgaGFscmZfdHNzaV9jY2tfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSwNCgkJCQlib29sIGlzX2Njayk7DQp2b2lkIGhhbHJmX3NldF90c3NpX2F2Z19tcF84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsDQoJCQkJCWVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCwgczMyIHhkYm0pOw0Kdm9pZCBoYWxyZl90c3NpX3NldF9lZnVzZV90b19kZV84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsDQoJCQkJCQllbnVtIHBobF9waHlfaWR4IHBoeSk7DQp2b2lkIGhhbHJmX3Rzc2lfc2V0X2VmdXNlX3RvX3Nsb3BlXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgkJCQkJCWVudW0gcGhsX3BoeV9pZHggcGh5KTsNCnZvaWQgaGFscmZfdHNzaV9kZWZhdWx0X3R4YWdjXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgkJCQkJZW51bSBwaGxfcGh5X2lkeCBwaHksIGJvb2wgZW5hYmxlKTsNCg0Kdm9pZCBoYWxyZl90c3NpX3NjYW5fY2hfc2V0dGluZ184ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsDQoJZW51bSBwaGxfcGh5X2lkeCBwaHksIGVudW0gcmZfcGF0aCBwYXRoKTsNCg0Kdm9pZCBoYWxyZl90c3NpX3NjYW5fY2hfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHJmX3BhdGggcGF0aCk7DQoNCnZvaWQgaGFscmZfdHNzaV9iYWNrdXBfdHhhZ2NfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSwgYm9vbCBlbmFibGUpOw0KDQp1MzIgaGFscmZfdHNzaV9nZXRfZmluYWxfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHJmX3BhdGggcGF0aCk7DQoNCnZvaWQgaGFscmZfdHNzaV9od190eF84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsDQoJCQllbnVtIHBobF9waHlfaWR4IHBoeSwgdTggcGF0aCwgdTE2IGNudCwgczE2IGRibSwgdTMyIHJhdGUsIHU4IGJ3LA0KCQkJYm9vbCBlbmFibGUpOw0KDQp2b2lkIGhhbHJmX3Rzc2lfYW50X29wZW5fODg1MmMoc3RydWN0IHJmX2luZm8gKnJmKTsNCg0Kdm9pZCBoYWxyZl90c3NpX3Nsb3BlX29ub2ZmXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwgdTggdHNzaV9zbG9wZV90eXBlKTsNCg0Kdm9pZCBoYWxyZl9nZXRfdHNzaV9pbmZvXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgkJY2hhciBpbnB1dFtdWzE2XSwgdTMyICpfdXNlZCwgY2hhciAqb3V0cHV0LCB1MzIgKl9vdXRfbGVuKTsNCg0Kdm9pZCBoYWxyZl90c3NpX2RvX3Nsb3BlXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCnUzMiBoYWxyZl90c3NpX2dldF9jd184ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcmZfcGF0aCBwYXRoKTsNCg0Kdm9pZCBoYWxyZl90c3NpX3Nsb3BlX2FwcGx5Xzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgl1MzIgZ2Fpbl9maXJzdCwgdTMyIGdhaW5fc2Vjb25kLA0KCXUzMiBjd19maXJzdCwgdTMyIGN3X3NlY29uZCwgZW51bSByZl9wYXRoIHBhdGgsDQoJdTMyKiBnYWluX2RpZmYsIHUzMiogY3dfZGlmZik7DQoNCnZvaWQgaGFscmZfdHNzaV9jdXJyZW50X3Nsb3BlX2FwcGx5Xzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgl1MzIgZ2Fpbl9kaWZmLCB1MzIgY3dfZGlmZiwgZW51bSByZl9wYXRoIHBhdGgpOw0KDQp2b2lkIGhhbHJmX3Rzc2lfZmluaXNoX3Nsb3BlXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCiNlbmRpZg0KI2VuZGlmCS8qX0hBTFJGX1NFVF9QV1JfVEFCTEVfODg1MkNfSF8qLw==
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_TSSI_8852C_H_
+#define _HALRF_TSSI_8852C_H_
+#ifdef RF_8852C_SUPPORT
+
+#define TSSI_VER_8852C 0x30
+#define TSSI_PATH_MAX_8852C 2
+
+/*@--------------------------Define Parameters-------------------------------*/
+
+
+/*@-----------------------End Define Parameters-----------------------*/
+void halrf_tssi_get_efuse_8852c(struct rf_info *rf,
+						enum phl_phy_idx phy);
+bool halrf_tssi_check_efuse_data_8852c(struct rf_info *rf,
+						enum phl_phy_idx phy);
+void halrf_set_tssi_de_for_tx_verify_8852c(struct rf_info *rf,
+				enum phl_phy_idx phy, u32 tssi_de, u8 path);
+void halrf_set_tssi_de_offset_8852c(struct rf_info *rf,
+				enum phl_phy_idx phy, u32 tssi_de_offset, u8 path);
+void halrf_set_tssi_de_offset_zero_8852c(struct rf_info *rf,
+							enum phl_phy_idx phy);
+void halrf_do_tssi_8852c(struct rf_info *rf, enum phl_phy_idx phy, bool hwtx_en);
+void halrf_do_tssi_scan_8852c(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_tssi_enable_8852c(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_tssi_disable_8852c(struct rf_info *rf, enum phl_phy_idx phy);
+s32 halrf_get_online_tssi_de_8852c(struct rf_info *rf, enum phl_phy_idx phy_idx,
+				u8 path, s32 dbm, s32 puot);
+void halrf_tssi_cck_8852c(struct rf_info *rf, enum phl_phy_idx phy,
+				bool is_cck);
+void halrf_set_tssi_avg_mp_8852c(struct rf_info *rf,
+					enum phl_phy_idx phy_idx, s32 xdbm);
+void halrf_tssi_set_efuse_to_de_8852c(struct rf_info *rf,
+						enum phl_phy_idx phy);
+void halrf_tssi_set_efuse_to_slope_8852c(struct rf_info *rf,
+						enum phl_phy_idx phy);
+void halrf_tssi_default_txagc_8852c(struct rf_info *rf,
+					enum phl_phy_idx phy, bool enable);
+
+void halrf_tssi_scan_ch_setting_8852c(struct rf_info *rf,
+	enum phl_phy_idx phy, enum rf_path path);
+
+void halrf_tssi_scan_ch_8852c(struct rf_info *rf, enum rf_path path);
+
+void halrf_tssi_backup_txagc_8852c(struct rf_info *rf, enum phl_phy_idx phy, bool enable);
+
+u32 halrf_tssi_get_final_8852c(struct rf_info *rf, enum rf_path path);
+
+void halrf_tssi_hw_tx_8852c(struct rf_info *rf,
+			enum phl_phy_idx phy, u8 path, u16 cnt, s16 dbm, u32 rate, u8 bw,
+			bool enable);
+
+void halrf_tssi_ant_open_8852c(struct rf_info *rf);
+
+void halrf_tssi_slope_onoff_8852c(struct rf_info *rf, u8 tssi_slope_type);
+
+void halrf_get_tssi_info_8852c(struct rf_info *rf,
+		char input[][16], u32 *_used, char *output, u32 *_out_len);
+
+void halrf_tssi_do_slope_8852c(struct rf_info *rf);
+
+u32 halrf_tssi_get_cw_8852c(struct rf_info *rf, enum rf_path path);
+
+void halrf_tssi_slope_apply_8852c(struct rf_info *rf,
+	u32 gain_first, u32 gain_second,
+	u32 cw_first, u32 cw_second, enum rf_path path,
+	u32* gain_diff, u32* cw_diff);
+
+void halrf_tssi_current_slope_apply_8852c(struct rf_info *rf,
+	u32 gain_diff, u32 cw_diff, enum rf_path path);
+
+void halrf_tssi_finish_slope_8852c(struct rf_info *rf);
+
+#endif
+#endif	/*_HALRF_SET_PWR_TABLE_8852C_H_*/

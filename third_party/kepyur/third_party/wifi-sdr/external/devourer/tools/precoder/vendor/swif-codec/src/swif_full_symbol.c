@@ -1,1 +1,11 @@
-I2lmZGVmIFdJVEhfTElCTEMNCg0KLyogQSB0ZW1wb3JhcnkgYWRhcHRlciBiYXNlZCBvbiBsaWJsYyAtIG5vIGxvbmdlciB1c2VkICovDQojaW5jbHVkZSAic3dpZl9mdWxsX3N5bWJvbF9sYy5jIg0KDQojZWxzZSAvKiBXSVRIX0xJQkxDICovDQoNCi8qIEEgbmV3IGltcGxlbWVudGF0aW9uIGJhc2VkIG9uIHN3aWZfc3ltYm9sICovDQojaW5jbHVkZSAic3dpZl9mdWxsX3N5bWJvbF9pbXBsLmMiDQoNCiNlbmRpZiAvKiBXSVRIX0xJQkxDICovDQo=
+#ifdef WITH_LIBLC
+
+/* A temporary adapter based on liblc - no longer used */
+#include "swif_full_symbol_lc.c"
+
+#else /* WITH_LIBLC */
+
+/* A new implementation based on swif_symbol */
+#include "swif_full_symbol_impl.c"
+
+#endif /* WITH_LIBLC */

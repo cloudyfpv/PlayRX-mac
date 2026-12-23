@@ -1,1 +1,58 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfVFhHQVBLX0hfDQojZGVmaW5lIF9IQUxSRl9UWEdBUEtfSF8NCiNpbmNsdWRlICJoYWxyZl9oZWFkZXJzLmgiDQoNCiNkZWZpbmUgTlVNCQk0DQoNCmVudW0gdHhnYXBrX2lkIHsNCglUWEdBUEtfVFJBQ0sJPSAweDAwLA0KCVRYR0FQS19QV1IJCT0gMHgwMSwNCglUWEdBUEtfSVFLQksgICAgPSAweDAyLA0KCVRYR0FQS19UUktfVywNCiAgICBUWEdBUEtfUFdSX1csDQogICAgVEFOS19DQUwsDQogICAgVEFOS19XLA0KfTsNCg0KDQpzdHJ1Y3QgaGFscmZfZ2Fwa19pbmZvIHsNCg0KCWJvb2wgaXNfZ2Fwa19pbml0Ow0KCWJvb2wgaXNfZ2Fwa19lbmFibGU7DQovLwl1OCBiYW5kW05VTV07DQoJdTggY2hbTlVNXTsNCi8vCXU4IGJ3W05VTV07CQ0KCXMzMiB0cmFja19kWzJdWzE3XTsNCglzMzIgdHJhY2tfdGFbMl1bMTddOw0KCXMzMiBwb3dlcl9kWzJdWzE3XTsNCglzMzIgcG93ZXJfdGFbMl1bMTddOw0KCXUzMiB0eGdhcGtfdGltZTsNCg0KCWJvb2wJaXNfdHhnYXBrX29rOw0KLy8JdTMyCQlmYWlsY29kZTsNCgl1MzIgICAgIHIweDgwMTBbMl07IC8qIGJlZm9yZSBhbmQgYWZ0ZXIgdHhnYXBrICovDQoJdTMyICAgICB0eGdhcGtfY2hrX2NudFsyXVszXVsyXTsgLyogcGF0aCAqLyAvKiB0cmFjayBwd3IgaXFrYmsqLyAvKiAweGJmZjggMHg4MGZjKi8NCg0KCS8qIHU4IHR4Z2Fwa19tY2NfY2hbMl1bTlVNXTsgKi8NCgkvKiB1OCB0eGdhcGtfdGFibGVfaWR4W05VTV07ICovDQoJdTggdHhnYXBrX21jY19jaFsyXTsgLyogY2hhbm5lbCAqLw0KCXU4IHR4Z2Fwa190YWJsZV9pZHg7DQoNCglib29sIGRfYm5kX29rOw0KfTsNCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_TXGAPK_H_
+#define _HALRF_TXGAPK_H_
+#include "halrf_headers.h"
+
+#define NUM		4
+
+enum txgapk_id {
+	TXGAPK_TRACK	= 0x00,
+	TXGAPK_PWR		= 0x01,
+	TXGAPK_IQKBK    = 0x02,
+	TXGAPK_TRK_W,
+    TXGAPK_PWR_W,
+    TANK_CAL,
+    TANK_W,
+};
+
+
+struct halrf_gapk_info {
+
+	bool is_gapk_init;
+	bool is_gapk_enable;
+//	u8 band[NUM];
+	u8 ch[NUM];
+//	u8 bw[NUM];	
+	s32 track_d[2][17];
+	s32 track_ta[2][17];
+	s32 power_d[2][17];
+	s32 power_ta[2][17];
+	u32 txgapk_time;
+
+	bool	is_txgapk_ok;
+//	u32		failcode;
+	u32     r0x8010[2]; /* before and after txgapk */
+	u32     txgapk_chk_cnt[2][3][2]; /* path */ /* track pwr iqkbk*/ /* 0xbff8 0x80fc*/
+
+	/* u8 txgapk_mcc_ch[2][NUM]; */
+	/* u8 txgapk_table_idx[NUM]; */
+	u8 txgapk_mcc_ch[2]; /* channel */
+	u8 txgapk_table_idx;
+
+	bool d_bnd_ok;
+};
+
+#endif

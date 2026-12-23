@@ -1,1 +1,165 @@
-I2luY2x1ZGUgImNoYW5uZWwuaCINCg0KI2luY2x1ZGUgPGFsZ29yaXRobT4NCiNpbmNsdWRlIDxjbWF0aD4NCiNpbmNsdWRlIDxjc3RyaW5nPg0KDQpuYW1lc3BhY2UgaGR6IHsNCg0KbmFtZXNwYWNlIHsNCg0KLy8gVGhlIGNvbWIgY2FycmllciB3aXRoIGEgbmVpZ2hib3VyIGVhY2ggc2lkZSAoMS4uMTEwKSB3aXRoaW4gMS41IGNhcnJpZXJzIG9mIHRoZSBhZGFwdGVyJ3MgREMgYXQgY2FycmllciBkYywgb3IgLTEuDQovLyBUaGUgODgxMkJVJ3MgREMgY2FuY2VsbGVyIGxlYXZlcyBhIG5vdGNoIGF0IHRoZSBzYW1wbGVzJyAwIEh6IChrRGNDb3JuZXJIejogb25lIHBvbGUsIDMgZEIgZG93biBhdCAyOCBrSHogTUVBU1VSRUQNCi8vIGF0IDAgZEIgb2YgZ2Fpbik6IGEgY29tYiBjYXJyaWVyIG9uZSBjYXJyaWVyIGZyb20gaXQgKDE2LjYga0h6IGluIHRoZSBuYXJyb3cgYmFuZCwgMjYuNCBpbiB0aGUgd2lkZSkgaXMgdHVybmVkIGJ5IHVwDQovLyB0byA3MCBkZWdyZWVzLCB0d28gY2FycmllcnMgb2ZmIGl0IGlzIG5vdCBoYXJtZWQgKGJlZm9yZSB0aGUgZmlsdGVyIHdhcyB0YWtlbiBvdXQ6IHRoZSBzeW50aGV0aWMgbm90Y2ggb2YgNDAga0h6LA0KLy8gdGhlIERDIGF0IGV2ZXJ5IGNhcnJpZXIgZnJvbSAxMDEgdG8gMTMzIGFuZCAtMTMxIHRvIC05OSBpbiB0aGUgbmFycm93IGJhbmQgYW5kIDYxIHRvIDEwMSBpbiB0aGUgd2lkZSwgZWFjaCBhbnRlbm5hDQovLyBzZXR0aW5nOiB3aXRoIGEgY29tYiBjYXJyaWVyIG9uZSBvZmYgdGhlIERDIDAuODkgdG8gMC45OCBvZiB0aGUgZnJhbWVzJyBjZWxscyByaWdodCBvbiBhdmVyYWdlLCBvbiBpdCAwLjk0IHRvIDAuOTksDQovLyB0d28gb3IgbW9yZSBvZmYgMC45OTsgZmlsbGVkLCAwLjk5IGF0IGV2ZXJ5IHBsYWNlKS4gVGhlIERDIGlzIHdoZXJlIHRoZSB0dW5pbmcgYW5kIHRoZSBjYXJyaWVyIGxvb3AgcHV0IGl0DQovLyAoc3RhdHVzKCkncyBjYXJyaWVyOiBvbiB0aGUgb3duZXIncyA1NDBwNjAgcmVjb3JkaW5nIGF0IDExNC45LCB3aGVyZSB0aGUgZ2l2ZW4gb2Zmc2V0IGFsb25lIHNheXMgMTE5LjUpOyBhIGNhcnJpZXINCi8vIGVpdGhlciB3YXkgb25seSBjaGFuZ2VzIHdoaWNoIGlzIGZpbGxlZC4gKFRoZSBiYW5kJ3MgZW5kIGNhcnJpZXJzIGFyZSBuZXZlciB0aGF0IG5lYXI6IHRoZSB0dW5pbmcgcHV0cyB0aGUgREMgd2l0aGluDQovLyAyLjUgTUh6IG9mIHRoZSBjaGFubmVsJ3MgY2VudHJlLikNCmludCBkY19jb21iKGZsb2F0IGRjKSB7DQogIGNvbnN0IGludCBuID0gaW50KHN0ZDo6bHJvdW5kKChkYyArIDQ0NCkgLyA4KSk7ICAvLyB0aGUgY29tYiBjYXJyaWVycyBhcmUgLTQ0NCArIDggbg0KICByZXR1cm4gbiA+IDAgJiYgbiA8IDExMSAmJiBzdGQ6OmFicyhmbG9hdCgtNDQ0ICsgOCAqIG4pIC0gZGMpIDw9IDEuNWYgPyBuIDogLTE7DQp9DQoNCi8vIENhcnJpZXJzIGVpdGhlciBzaWRlIG9mIHRoZSBEQyBpdHMgZmlsdGVyIGlzIHRha2VuIG91dCBvZiAoQWRhcHRlckRjOjp1bmRvKSwgcGlsb3RzIGFuZCBnYWlucyBhbGlrZS4gRmFydGhlciBvdXQgdGhlDQovLyBmaWx0ZXIgdHVybnMgYSBjYXJyaWVyIGJ5IHVuZGVyIHEgLyA2NCwgYWJvdXQgMS41IGRlZ3JlZXMgYXQgdGhlIG1lYXN1cmVkIGNvcm5lciBpbiB0aGUgbmFycm93IGJhbmQgKDEuNyBjYXJyaWVyczsNCi8vIDEuMSBpbiB0aGUgd2lkZSksIGFuZCBjaGFuZ2VzIHRvbyBsaXR0bGUgZnJvbSBvbmUgY29tYiBjYXJyaWVyIHRvIHRoZSBuZXh0IHRvIGJlIGxvc3QgYmV0d2VlbiB0aGUgcGlsb3RzOiB0aGVyZSB0aGUNCi8vIGNoYW5uZWwgZXN0aW1hdGUgaGFzIGl0LCBhcyBpdCBoYXMgdGhlIGNoYW5uZWwuDQpjb25zdGV4cHIgZmxvYXQga1JlYWNoID0gNjQ7DQoNCnN0cnVjdCBUdXJuIHsgIC8vIGV4cChpIHQpDQogIGZsb2F0IHIgPSAxLCBpID0gMDsgIC8vIChubyB0dXJuKQ0KfTsNCg0KLy8gVGhlIGNoYW5uZWwncyB0dXJuIGZyb20gb25lIGNvbWIgY2FycmllciB0byB0aGUgbmV4dCwgb3ZlciB0aGUgYmFuZDogdGhlIHJvdGF0aW9ucycgdHVybnMgc3F1YXJlZCAodGhlaXIgcm9vdHMnDQovLyBzaWducyBkcm9wIG91dCkgc3VtbWVkLCBhbmQgaXRzIGhhbGYgYW5nbGUgKHx0fCA8IHBpIC8gMikuIEl0IGlzIG1vc3RseSB0aGUgRkZUIHdpbmRvdydzIHBsYWNlIGluIHRoZSBwcmVmaXgNCi8vIChNRUFTVVJFRCwgZGVncmVlcyBhIGdhcDogLTQ1IG9uIHRoZSBzeW50aGV0aWMgdHJhbnNtaXR0ZXIncyA1NDBwNjA7IC01MiBhbmQgLTU5IG9uIHRoZSB0d28gYW50ZW5uYXMgb2YgdGhlIG93bmVyJ3MNCi8vIDU0MHA2MCByZWNvcmRpbmcsIC00MiBhbmQgLTU0IG9uIGEgNTQwcDkwIG9uZSkuDQpUdXJuIG1lYW5fdHVybihjb25zdCBmbG9hdCAqdXIsIGNvbnN0IGZsb2F0ICp1aSkgew0KICBmbG9hdCBzciA9IDAsIHNpID0gMDsNCiAgZm9yIChpbnQgbiA9IDA7IG4gPCAxMTE7IG4rKykgew0KICAgIGNvbnN0IGZsb2F0IGFyID0gdXJbbiArIDFdICogdXJbbl0gKyB1aVtuICsgMV0gKiB1aVtuXSwgYWkgPSB1aVtuICsgMV0gKiB1cltuXSAtIHVyW24gKyAxXSAqIHVpW25dOw0KICAgIHNyICs9IGFyICogYXIgLSBhaSAqIGFpLCBzaSArPSAyICogYXIgKiBhaTsNCiAgfQ0KICBjb25zdCBmbG9hdCBtID0gc3RkOjpzcXJ0KHNyICogc3IgKyBzaSAqIHNpKSwgYyA9IG0gPiAwID8gc3IgLyBtIDogMS4wZjsNCiAgcmV0dXJuIHtzdGQ6OnNxcnQoc3RkOjptYXgoMC4wZiwgKDEgKyBjKSAvIDIpKSwgc3RkOjpjb3B5c2lnbihzdGQ6OnNxcnQoc3RkOjptYXgoMC4wZiwgKDEgLSBjKSAvIDIpKSwgc2kpfTsNCn0NCg0KLy8gQ29tYiBjYXJyaWVyIG4gKGRjX2NvbWIncykgdGFrZW4gZnJvbSBpdHMgdHdvIG5laWdoYm91cnM6IHRoZSBEQyBjYW5jZWxsZXIncyBub3RjaCB0dXJucyB0aGUgY2hhbm5lbCB0aGVyZSBieSB1cCB0bw0KLy8gOTAgZGVncmVlcyBhZ2FpbnN0IHRoZW0gKGFuZCB0YWtlcyBtb3N0IG9mIGl0cyBwb3dlciBvbiB0aGUgY2FycmllciBpdHNlbGYpLCBzbyB1bndyYXAgdG9vayB0aGUgcm9vdCBvbiB0aGUgZmFyDQovLyBzaWRlIHRoZXJlIG5vdyBhbmQgdGhlbiwgYW5kIGV2ZXJ5IGNhcnJpZXIgZnJvbSB0aGVyZSB0byB0aGUgYmFuZCdzIGNlbnRyZSB3YXMgZXF1YWxpemVkIHVwc2lkZSBkb3duICh0aGUgY29udGludWFsDQovLyBwaWxvdHMnIHZvdGUgcGVyIGJhbmQgaGFsZiB0aGVuIHR1cm5zIHRoZSBsYXJnZXIgcGFydCByaWdodCkuIEl0cyByb3RhdGlvbiBpcyB0aGUgbWVhbiBvZiBpdHMgbmVpZ2hib3VycycgZWFjaA0KLy8gdHVybmVkIG9uZSBnYXAgdG93YXJkcyBpdCBieSB0aGUgbWVhbiB0dXJuIHQgKHRoZSBmYXIgb25lJ3Mgcm9vdDogdGhlIG9uZSB3aXRoaW4gcGkgLyAyIG9mIHRoZSBuZWFyIG9uZSB0dXJuZWQgYnkgdHdvDQovLyBnYXBzKSwgaXRzIGFtcGxpdHVkZSB0aGVpcnMuDQp2b2lkIGZpbGxfZnJvbV9uZWlnaGJvdXJzKGludCBuLCBUdXJuIHQsIGZsb2F0ICphbXAsIGZsb2F0ICp1ciwgZmxvYXQgKnVpKSB7DQogIGNvbnN0IGludCBhID0gbiAtIDEsIGIgPSBuICsgMTsNCiAgY29uc3QgZmxvYXQgdHIgPSB0LnIsIHRpID0gdC5pLCB0MnIgPSB0ciAqIHRyIC0gdGkgKiB0aSwgdDJpID0gMiAqIHRyICogdGk7DQogIGNvbnN0IGZsb2F0IHMgPSB1cltiXSAqICh1clthXSAqIHQyciAtIHVpW2FdICogdDJpKSArIHVpW2JdICogKHVyW2FdICogdDJpICsgdWlbYV0gKiB0MnIpIDwgMCA/IC0xLjBmIDogMS4wZjsNCiAgY29uc3QgZmxvYXQgcnIgPSB1clthXSAqIHRyIC0gdWlbYV0gKiB0aSArIHMgKiAodXJbYl0gKiB0ciArIHVpW2JdICogdGkpOw0KICBjb25zdCBmbG9hdCByaSA9IHVyW2FdICogdGkgKyB1aVthXSAqIHRyICsgcyAqICh1aVtiXSAqIHRyIC0gdXJbYl0gKiB0aSk7DQogIGNvbnN0IGZsb2F0IG0gPSBzdGQ6OnNxcnQocnIgKiByciArIHJpICogcmkpOw0KICBpZiAobSA+IDApIHVyW25dID0gcnIgLyBtLCB1aVtuXSA9IHJpIC8gbTsNCiAgYW1wW25dID0gKGFtcFthXSArIGFtcFtiXSkgLyAyOw0KfQ0KDQovLyBUaGUgcm90YXRpb25zIHVud3JhcHBlZCBvdmVyIHRoZSBjb21iIGNhcnJpZXJzIChucC51bndyYXAgb2YgdGhlaXIgYW5nbGVzKTogb2YgZWFjaCBjYXJyaWVyJ3MgdHdvIHJvb3RzLCB0aGUgb25lDQovLyB3aXRoaW4gcGkgLyAyIG9mIHRoZSBsYXN0IG9uZSB0dXJuZWQgb24gYnkgdCAobm8gdHVybjogb2YgdGhlIGxhc3Qgb25lIGl0c2VsZiwga2VweXVyJ3M7IGNhbGxlZCB3aXRoIFR1cm57fSwgdGhlDQovLyBjb21waWxlciB0YWtlcyB0aGUgdHVybidzIHByb2R1Y3RzIG91dCkuIEEgcm9vdCBvbiB0aGUgZmFyIHNpZGUgb2YgdGhlIGxhc3Qgb25lIChhcyB0aGF0IHdhcyBmb3VuZCkgZmxpcHMgdGhpcyBvbmUNCi8vIGFuZCB0aGUgcmVzdC4NCnZvaWQgdW53cmFwKGZsb2F0ICp1ciwgZmxvYXQgKnVpLCBUdXJuIHQpIHsNCiAgZmxvYXQgcHIgPSB1clswXSwgcGkgPSB1aVswXSwgc2lnbiA9IDE7DQogIGZvciAoaW50IG4gPSAxOyBuIDwgMTEyOyBuKyspIHsNCiAgICBjb25zdCBmbG9hdCBkID0gKHVyW25dICogcHIgKyB1aVtuXSAqIHBpKSAqIHQuciArICh1aVtuXSAqIHByIC0gdXJbbl0gKiBwaSkgKiB0Lmk7DQogICAgcHIgPSB1cltuXSwgcGkgPSB1aVtuXTsNCiAgICBzaWduID0gZCA8IDAgPyAtc2lnbiA6IHNpZ247DQogICAgdXJbbl0gKj0gc2lnbiwgdWlbbl0gKj0gc2lnbjsNCiAgfQ0KfQ0KDQp9ICAvLyBuYW1lc3BhY2UNCg0Kdm9pZCBjaGFubmVsX2dhaW4oY29uc3QgZmxvYXQgKmgyciwgY29uc3QgZmxvYXQgKmgyaSwgY29uc3QgZmxvYXQgKmNudCwgQWRhcHRlckRjIGRjLCBCYW5kIGJhbmQsIGZsb2F0ICphbXAsIGZsb2F0ICp1ciwNCiAgICAgICAgICAgICAgICAgIGZsb2F0ICp1aSwgZmxvYXQgKmdfcmUsIGZsb2F0ICpnX2ltLCBmbG9hdCAqYTIpIHsNCiAgLy8gdGhlIERDIGZpbHRlciB0YWtlbiBvdXQgb2YgdGhlIHBpbG90cyBmaXJzdCAoaDIgdGltZXMgKDEgLyBIKV4yOiB0aGV5IGFyZSBzcXVhcmVkKSwgc28gdGhhdCB3aGF0IGlzIGludGVycG9sYXRlZA0KICAvLyBiZXR3ZWVuIHRoZW0gaXMgdGhlIGNoYW5uZWwgd2l0aG91dCBpdCwgc21vb3RoIHdoZXJlIHRoZSBmaWx0ZXIgaXMgbm90IChhIGNvbWIgY2FycmllciB3aXRoaW4gMS41IGNhcnJpZXJzIG9mIHRoZQ0KICAvLyBEQyBpcyBmaWxsZWQgZnJvbSBpdHMgbmVpZ2hib3VycyBiZWxvdyBhbGwgdGhlIHNhbWU6IHRoZSBmaWx0ZXIgaGFzIHRha2VuIG1vc3Qgb2YgaXQpDQogIGZsb2F0IG5yWzExMl0sIG5pWzExMl07DQogIGZvciAoaW50IG4gPSAwOyBuIDwgMTEyOyBuKyspIHsNCiAgICBjb25zdCBmbG9hdCBjID0gZmxvYXQoLTQ0NCArIDggKiBuKSwgciA9IHN0ZDo6YWJzKGMgLSBkYy5hdCkgPD0ga1JlYWNoID8gZGMudW5kbyhjKSA6IDAuMGY7DQogICAgbnJbbl0gPSAxIC0gciAqIHIsIG5pW25dID0gMiAqIHI7DQogIH0NCiAgLy8gY2hhbm5lbCBwZXIgY29tYiBjYXJyaWVyIGZyb20gdGhlIHNjYXR0ZXJlZCBwaWxvdHMgKHpeMjogdGhlaXIgc2lnbiBpcyB1bmtub3duKSwgaW50ZXJwb2xhdGVkIG92ZXIgY2FycmllcnM6DQogIC8vIGFtcGxpdHVkZSBzcXJ0IHxoMnwgYW5kIHJvdGF0aW9uIGV4cChpIGEgLyAyKSwgYSA9IGFyZyBoMiB1bndyYXBwZWQgb3ZlciB0aGUgY2FycmllcnMgKG5wLnVud3JhcCksIHdpdGhvdXQNCiAgLy8gYXRhbjI6IHRoZSByb3RhdGlvbiBpcyBhIHNxdWFyZSByb290IG9mIGgyIC8gfGgyfCwgYW5kIHVud3JhcHBpbmcga2VlcHMgbmVpZ2hib3VyaW5nIGFuZ2xlcyB3aXRoaW4gcGksIHNvDQogIC8vIG5laWdoYm91cmluZyByb3RhdGlvbnMgd2l0aGluIHBpIC8gMiBvZiBlYWNoIG90aGVyOiBvZiB0aGUgdHdvIHJvb3RzLCB0aGUgb25lIG5lYXJlciB0aGUgbGFzdA0KICAvLyAoZXZlcnl0aGluZyBwZXIgY29tYiBjYXJyaWVyIGlzIGEgcGxhaW4gZmxvYXQgbG9vcCBvdmVyIGFsbCAxMTIsIHNvIGl0IHZlY3RvcmlzZXMpDQogIGZvciAoaW50IG4gPSAwOyBuIDwgMTEyOyBuKyspIHsNCiAgICBjb25zdCBmbG9hdCBzciA9IGNudFtuXSA+IDAgPyBoMnJbbl0gLyBjbnRbbl0gOiAxLjBmLCBzaSA9IGNudFtuXSA+IDAgPyBoMmlbbl0gLyBjbnRbbl0gOiAwLjBmOw0KICAgIGNvbnN0IGZsb2F0IGhyID0gc3IgKiBucltuXSAtIHNpICogbmlbbl0sIGhpID0gc3IgKiBuaVtuXSArIHNpICogbnJbbl07DQogICAgY29uc3QgZmxvYXQgbSA9IHN0ZDo6c3FydChociAqIGhyICsgaGkgKiBoaSksIGMgPSBtID4gMCA/IGhyIC8gbSA6IDEuMGY7DQogICAgYW1wW25dID0gc3RkOjpzcXJ0KG0pOw0KICAgIHVyW25dID0gc3RkOjpzcXJ0KHN0ZDo6bWF4KDAuMGYsICgxICsgYykgLyAyKSksIHVpW25dID0gc3RkOjpjb3B5c2lnbihzdGQ6OnNxcnQoc3RkOjptYXgoMC4wZiwgKDEgLSBjKSAvIDIpKSwgaGkpOyAgLy8gdGhlIGhhbGYgYW5nbGUNCiAgfQ0KICAvLyBUaGUgY29tYiBjYXJyaWVyIG5leHQgdG8gdGhlIGFkYXB0ZXIncyBEQyBpcyB0YWtlbiBmcm9tIGl0cyBuZWlnaGJvdXJzLiBBbmQgaW4gdGhlIG5hcnJvdyBiYW5kIHRoZSByb3RhdGlvbnMgYXJlDQogIC8vIHVud3JhcHBlZCBhbG9uZyB0aGUgY2hhbm5lbCdzIG1lYW4gdHVybiwgbm90IGFnYWluc3Qgbm8gdHVybjogd2l0aCB0aGUgY2hhbm5lbCB0dXJuaW5nIGJ5IC00NSB0byAtNjAgZGVncmVlcyBhDQogIC8vIGdhcCAoTUVBU1VSRUQ6IC01MiBhbmQgLTU5IG9uIHRoZSBvd25lcidzIDU0MHA2MCByZWNvcmRpbmcncyBhbnRlbm5hcyksIHVud3JhcHBpbmcgYWdhaW5zdCBubyB0dXJuIGhhZCAzMCB0byA0NQ0KICAvLyBkZWdyZWVzIG9uIG9uZSBzaWRlIGJlZm9yZSBpdCB0b29rIHRoZSB3cm9uZyByb290LCBhbmQgbm9pc2UgdG9vayBpdCAoTUVBU1VSRUQgb24gdGhhdCByZWNvcmRpbmcgd2l0aCBub2lzZSBhZGRlZA0KICAvLyB0byA4IGRCLCA4IHNlZWRzLCBDb21iaW5lOiA1NyBmcmFtZXMgb2YgNDcyIHdlbnQgc3RhdGljIGZyb20gYSByb3cgZG93biB3aXRoIHRoZSBjb21iIGNhcnJpZXIgYnkgdGhlIERDIGZpbGxlZA0KICAvLyBhbmQgdGhlIHVud3JhcHBpbmcgYWdhaW5zdCBubyB0dXJuLCBub25lIHdpdGggdGhpcykuIChOb3QgeWV0IGluIHRoZSB3aWRlIGJhbmQ6IHRoZXJlIGl0IG1vdmVkIDE3IG9mIDM3IHJlY29yZGVkDQogIC8vIGNhc2VzLCBtb3N0IGZvciB0aGUgYmV0dGVyIGJ1dCBub3QgYWxsLikNCiAgY29uc3QgaW50IGZpbGwgPSBkY19jb21iKGRjLmF0KTsNCiAgY29uc3QgYm9vbCBhbG9uZyA9IGJhbmQgPT0gQmFuZDo6TmFycm93Ow0KICBjb25zdCBUdXJuIHR1cm4gPSBhbG9uZyB8fCBmaWxsID49IDAgPyBtZWFuX3R1cm4odXIsIHVpKSA6IFR1cm57fTsNCiAgaWYgKGZpbGwgPj0gMCkgZmlsbF9mcm9tX25laWdoYm91cnMoZmlsbCwgdHVybiwgYW1wLCB1ciwgdWkpOw0KICBhbXBbMTEyXSA9IGFtcFsxMTFdOw0KICBpZiAoYWxvbmcpIHVud3JhcCh1ciwgdWksIHR1cm4pOw0KICBlbHNlIHVud3JhcCh1ciwgdWksIFR1cm57fSk7DQogIC8vIGxpbmVhciBpbiBiZXR3ZWVuIGNvbWIgY2FycmllcnMgKG5wLmludGVycCksIGFtcGxpdHVkZSBhbmQgYW5nbGU6IGNhcnJpZXIgaSBvZiBhIGdhcCBvZiA4IGlzIG11bHRpcGxpZWQgYnkNCiAgLy8gZXhwKC1pIHJvdCkgeCBzdGVwXmkgLyBhbXBsaXR1ZGUNCiAgLy8gc3RlcCA9IGV4cCgtaSAocm90W24gKyAxXSAtIHJvdFtuXSkgLyA4KTogdGhlIDh0aCByb290IG9mIHRoZSB0dXJuIHRvIHRoZSBuZXh0IGNvbWIgY2FycmllciAod2l0aGluIHBpIC8gMiwgc28NCiAgLy8gdGhyZWUgaGFsZiBhbmdsZXMpDQogIGZsb2F0IHNyWzExMl0sIHNpWzExMl07DQogIGZvciAoaW50IG4gPSAwOyBuIDwgMTExOyBuKyspIHNyW25dID0gdXJbbiArIDFdICogdXJbbl0gKyB1aVtuICsgMV0gKiB1aVtuXSwgc2lbbl0gPSB1aVtuICsgMV0gKiB1cltuXSAtIHVyW24gKyAxXSAqIHVpW25dOw0KICBzclsxMTFdID0gMSwgc2lbMTExXSA9IDA7DQogIGZvciAoaW50IGsgPSAwOyBrIDwgMzsgaysrKQ0KICAgIGZvciAoaW50IG4gPSAwOyBuIDwgMTEyOyBuKyspIHsNCiAgICAgIGNvbnN0IGZsb2F0IGMgPSBzcltuXTsNCiAgICAgIHNyW25dID0gc3RkOjpzcXJ0KHN0ZDo6bWF4KDAuMGYsICgxICsgYykgLyAyKSksIHNpW25dID0gc3RkOjpjb3B5c2lnbihzdGQ6OnNxcnQoc3RkOjptYXgoMC4wZiwgKDEgLSBjKSAvIDIpKSwgc2lbbl0pOw0KICAgIH0NCiAgLy8gdGhlIGdhaW5zIG9mIGNhcnJpZXJzIDAtMyBhbmQgNC03IG9mIGV2ZXJ5IGdhcCAodGhlIHNlY29uZCBmb3VyIGFyZSB0aGUgZmlyc3QgdGltZXMgc3RlcF40KSwgZm91ciBhdCBhIHRpbWUNCiAgLy8gb3ZlciB0aGUgZ2FwcywgdGhlbiBsYWlkIG91dCBhbG9uZyB0aGUgYmFuZA0KICBmbG9hdCBsb19yWzQ0OF0sIGxvX2lbNDQ4XSwgaGlfcls0NDhdLCBoaV9pWzQ0OF07DQogIGZvciAoaW50IG4gPSAwOyBuIDwgMTEyOyBuKyspIHsNCiAgICBjb25zdCBmbG9hdCBkYSA9IChhbXBbbiArIDFdIC0gYW1wW25dKSAvIDgsIHMxciA9IHNyW25dLCBzMWkgPSAtc2lbbl07DQogICAgY29uc3QgZmxvYXQgczJyID0gczFyICogczFyIC0gczFpICogczFpLCBzMmkgPSAyICogczFyICogczFpLCBzNHIgPSBzMnIgKiBzMnIgLSBzMmkgKiBzMmksIHM0aSA9IDIgKiBzMnIgKiBzMmk7DQogICAgZmxvYXQgcHIgPSB1cltuXSwgcGkgPSAtdWlbbl07DQogICAgZm9yIChpbnQgaSA9IDA7IGkgPCA0OyBpKyspIHsNCiAgICAgIGNvbnN0IGZsb2F0IHFyID0gcHIgKiBzNHIgLSBwaSAqIHM0aSwgcWkgPSBwciAqIHM0aSArIHBpICogczRyOw0KICAgICAgY29uc3QgZmxvYXQgaW52ID0gMS4wZiAvIChhbXBbbl0gKyBkYSAqIGZsb2F0KGkpICsgMWUtMzBmKSwgaW52NCA9IDEuMGYgLyAoYW1wW25dICsgZGEgKiBmbG9hdChpICsgNCkgKyAxZS0zMGYpOw0KICAgICAgbG9fcls0ICogbiArIGldID0gcHIgKiBpbnYsIGxvX2lbNCAqIG4gKyBpXSA9IHBpICogaW52LCBoaV9yWzQgKiBuICsgaV0gPSBxciAqIGludjQsIGhpX2lbNCAqIG4gKyBpXSA9IHFpICogaW52NDsNCiAgICAgIGNvbnN0IGZsb2F0IHQgPSBwciAqIHMxciAtIHBpICogczFpOw0KICAgICAgcGkgPSBwciAqIHMxaSArIHBpICogczFyLCBwciA9IHQ7DQogICAgfQ0KICB9DQogIGZvciAoaW50IG4gPSAwOyBuIDwgMTEyOyBuKyspIHsNCiAgICBzdGQ6Om1lbWNweSgmZ19yZVs4ICogbl0sICZsb19yWzQgKiBuXSwgNCAqIHNpemVvZihmbG9hdCkpLCBzdGQ6Om1lbWNweSgmZ19yZVs4ICogbiArIDRdLCAmaGlfcls0ICogbl0sIDQgKiBzaXplb2YoZmxvYXQpKTsNCiAgICBzdGQ6Om1lbWNweSgmZ19pbVs4ICogbl0sICZsb19pWzQgKiBuXSwgNCAqIHNpemVvZihmbG9hdCkpLCBzdGQ6Om1lbWNweSgmZ19pbVs4ICogbiArIDRdLCAmaGlfaVs0ICogbl0sIDQgKiBzaXplb2YoZmxvYXQpKTsNCiAgfQ0KICAvLyBhbmQgdGhlIERDIGZpbHRlciB0YWtlbiBvdXQgb2YgdGhlIGdhaW5zIG9mIHRoZSBjYXJyaWVycyB3aXRoaW4ga1JlYWNoIG9mIHRoZSBEQzogdGltZXMgMSAvIEgNCiAgaWYgKGRjLnEgPiAwKSB7DQogICAgY29uc3QgaW50IGowID0gc3RkOjptYXgoMCwgaW50KHN0ZDo6Y2VpbChkYy5hdCArIDQ0NCAtIGtSZWFjaCkpKSwgajEgPSBzdGQ6Om1pbig4OTUsIGludChkYy5hdCArIDQ0NCArIGtSZWFjaCkpOw0KICAgIGZvciAoaW50IGogPSBqMDsgaiA8PSBqMTsgaisrKSB7DQogICAgICBjb25zdCBmbG9hdCByID0gZGMudW5kbyhmbG9hdChqIC0gNDQ0KSksIGdyID0gZ19yZVtqXSwgZ2kgPSBnX2ltW2pdOw0KICAgICAgZ19yZVtqXSA9IGdyIC0gZ2kgKiByLCBnX2ltW2pdID0gZ2kgKyBnciAqIHI7DQogICAgfQ0KICB9DQogIGlmIChhMikNCiAgICBmb3IgKGludCBuID0gMDsgbiA8IDExMjsgbisrKSB7DQogICAgICBjb25zdCBmbG9hdCBkYSA9IChhbXBbbiArIDFdIC0gYW1wW25dKSAvIDg7DQogICAgICBmb3IgKGludCBpID0gMDsgaSA8IDg7IGkrKykgYTJbOCAqIG4gKyBpXSA9IChhbXBbbl0gKyBkYSAqIGZsb2F0KGkpKSAqIChhbXBbbl0gKyBkYSAqIGZsb2F0KGkpKTsNCiAgICB9DQp9DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+#include "channel.h"
+
+#include <algorithm>
+#include <cmath>
+#include <cstring>
+
+namespace hdz {
+
+namespace {
+
+// The comb carrier with a neighbour each side (1..110) within 1.5 carriers of the adapter's DC at carrier dc, or -1.
+// The 8812BU's DC canceller leaves a notch at the samples' 0 Hz (kDcCornerHz: one pole, 3 dB down at 28 kHz MEASURED
+// at 0 dB of gain): a comb carrier one carrier from it (16.6 kHz in the narrow band, 26.4 in the wide) is turned by up
+// to 70 degrees, two carriers off it is not harmed (before the filter was taken out: the synthetic notch of 40 kHz,
+// the DC at every carrier from 101 to 133 and -131 to -99 in the narrow band and 61 to 101 in the wide, each antenna
+// setting: with a comb carrier one off the DC 0.89 to 0.98 of the frames' cells right on average, on it 0.94 to 0.99,
+// two or more off 0.99; filled, 0.99 at every place). The DC is where the tuning and the carrier loop put it
+// (status()'s carrier: on the owner's 540p60 recording at 114.9, where the given offset alone says 119.5); a carrier
+// either way only changes which is filled. (The band's end carriers are never that near: the tuning puts the DC within
+// 2.5 MHz of the channel's centre.)
+int dc_comb(float dc) {
+  const int n = int(std::lround((dc + 444) / 8));  // the comb carriers are -444 + 8 n
+  return n > 0 && n < 111 && std::abs(float(-444 + 8 * n) - dc) <= 1.5f ? n : -1;
+}
+
+// Carriers either side of the DC its filter is taken out of (AdapterDc::undo), pilots and gains alike. Farther out the
+// filter turns a carrier by under q / 64, about 1.5 degrees at the measured corner in the narrow band (1.7 carriers;
+// 1.1 in the wide), and changes too little from one comb carrier to the next to be lost between the pilots: there the
+// channel estimate has it, as it has the channel.
+constexpr float kReach = 64;
+
+struct Turn {  // exp(i t)
+  float r = 1, i = 0;  // (no turn)
+};
+
+// The channel's turn from one comb carrier to the next, over the band: the rotations' turns squared (their roots'
+// signs drop out) summed, and its half angle (|t| < pi / 2). It is mostly the FFT window's place in the prefix
+// (MEASURED, degrees a gap: -45 on the synthetic transmitter's 540p60; -52 and -59 on the two antennas of the owner's
+// 540p60 recording, -42 and -54 on a 540p90 one).
+Turn mean_turn(const float *ur, const float *ui) {
+  float sr = 0, si = 0;
+  for (int n = 0; n < 111; n++) {
+    const float ar = ur[n + 1] * ur[n] + ui[n + 1] * ui[n], ai = ui[n + 1] * ur[n] - ur[n + 1] * ui[n];
+    sr += ar * ar - ai * ai, si += 2 * ar * ai;
+  }
+  const float m = std::sqrt(sr * sr + si * si), c = m > 0 ? sr / m : 1.0f;
+  return {std::sqrt(std::max(0.0f, (1 + c) / 2)), std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), si)};
+}
+
+// Comb carrier n (dc_comb's) taken from its two neighbours: the DC canceller's notch turns the channel there by up to
+// 90 degrees against them (and takes most of its power on the carrier itself), so unwrap took the root on the far
+// side there now and then, and every carrier from there to the band's centre was equalized upside down (the continual
+// pilots' vote per band half then turns the larger part right). Its rotation is the mean of its neighbours' each
+// turned one gap towards it by the mean turn t (the far one's root: the one within pi / 2 of the near one turned by two
+// gaps), its amplitude theirs.
+void fill_from_neighbours(int n, Turn t, float *amp, float *ur, float *ui) {
+  const int a = n - 1, b = n + 1;
+  const float tr = t.r, ti = t.i, t2r = tr * tr - ti * ti, t2i = 2 * tr * ti;
+  const float s = ur[b] * (ur[a] * t2r - ui[a] * t2i) + ui[b] * (ur[a] * t2i + ui[a] * t2r) < 0 ? -1.0f : 1.0f;
+  const float rr = ur[a] * tr - ui[a] * ti + s * (ur[b] * tr + ui[b] * ti);
+  const float ri = ur[a] * ti + ui[a] * tr + s * (ui[b] * tr - ur[b] * ti);
+  const float m = std::sqrt(rr * rr + ri * ri);
+  if (m > 0) ur[n] = rr / m, ui[n] = ri / m;
+  amp[n] = (amp[a] + amp[b]) / 2;
+}
+
+// The rotations unwrapped over the comb carriers (np.unwrap of their angles): of each carrier's two roots, the one
+// within pi / 2 of the last one turned on by t (no turn: of the last one itself, kepyur's; called with Turn{}, the
+// compiler takes the turn's products out). A root on the far side of the last one (as that was found) flips this one
+// and the rest.
+void unwrap(float *ur, float *ui, Turn t) {
+  float pr = ur[0], pi = ui[0], sign = 1;
+  for (int n = 1; n < 112; n++) {
+    const float d = (ur[n] * pr + ui[n] * pi) * t.r + (ui[n] * pr - ur[n] * pi) * t.i;
+    pr = ur[n], pi = ui[n];
+    sign = d < 0 ? -sign : sign;
+    ur[n] *= sign, ui[n] *= sign;
+  }
+}
+
+}  // namespace
+
+void channel_gain(const float *h2r, const float *h2i, const float *cnt, AdapterDc dc, Band band, float *amp, float *ur,
+                  float *ui, float *g_re, float *g_im, float *a2) {
+  // the DC filter taken out of the pilots first (h2 times (1 / H)^2: they are squared), so that what is interpolated
+  // between them is the channel without it, smooth where the filter is not (a comb carrier within 1.5 carriers of the
+  // DC is filled from its neighbours below all the same: the filter has taken most of it)
+  float nr[112], ni[112];
+  for (int n = 0; n < 112; n++) {
+    const float c = float(-444 + 8 * n), r = std::abs(c - dc.at) <= kReach ? dc.undo(c) : 0.0f;
+    nr[n] = 1 - r * r, ni[n] = 2 * r;
+  }
+  // channel per comb carrier from the scattered pilots (z^2: their sign is unknown), interpolated over carriers:
+  // amplitude sqrt |h2| and rotation exp(i a / 2), a = arg h2 unwrapped over the carriers (np.unwrap), without
+  // atan2: the rotation is a square root of h2 / |h2|, and unwrapping keeps neighbouring angles within pi, so
+  // neighbouring rotations within pi / 2 of each other: of the two roots, the one nearer the last
+  // (everything per comb carrier is a plain float loop over all 112, so it vectorises)
+  for (int n = 0; n < 112; n++) {
+    const float sr = cnt[n] > 0 ? h2r[n] / cnt[n] : 1.0f, si = cnt[n] > 0 ? h2i[n] / cnt[n] : 0.0f;
+    const float hr = sr * nr[n] - si * ni[n], hi = sr * ni[n] + si * nr[n];
+    const float m = std::sqrt(hr * hr + hi * hi), c = m > 0 ? hr / m : 1.0f;
+    amp[n] = std::sqrt(m);
+    ur[n] = std::sqrt(std::max(0.0f, (1 + c) / 2)), ui[n] = std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), hi);  // the half angle
+  }
+  // The comb carrier next to the adapter's DC is taken from its neighbours. And in the narrow band the rotations are
+  // unwrapped along the channel's mean turn, not against no turn: with the channel turning by -45 to -60 degrees a
+  // gap (MEASURED: -52 and -59 on the owner's 540p60 recording's antennas), unwrapping against no turn had 30 to 45
+  // degrees on one side before it took the wrong root, and noise took it (MEASURED on that recording with noise added
+  // to 8 dB, 8 seeds, Combine: 57 frames of 472 went static from a row down with the comb carrier by the DC filled
+  // and the unwrapping against no turn, none with this). (Not yet in the wide band: there it moved 17 of 37 recorded
+  // cases, most for the better but not all.)
+  const int fill = dc_comb(dc.at);
+  const bool along = band == Band::Narrow;
+  const Turn turn = along || fill >= 0 ? mean_turn(ur, ui) : Turn{};
+  if (fill >= 0) fill_from_neighbours(fill, turn, amp, ur, ui);
+  amp[112] = amp[111];
+  if (along) unwrap(ur, ui, turn);
+  else unwrap(ur, ui, Turn{});
+  // linear in between comb carriers (np.interp), amplitude and angle: carrier i of a gap of 8 is multiplied by
+  // exp(-i rot) x step^i / amplitude
+  // step = exp(-i (rot[n + 1] - rot[n]) / 8): the 8th root of the turn to the next comb carrier (within pi / 2, so
+  // three half angles)
+  float sr[112], si[112];
+  for (int n = 0; n < 111; n++) sr[n] = ur[n + 1] * ur[n] + ui[n + 1] * ui[n], si[n] = ui[n + 1] * ur[n] - ur[n + 1] * ui[n];
+  sr[111] = 1, si[111] = 0;
+  for (int k = 0; k < 3; k++)
+    for (int n = 0; n < 112; n++) {
+      const float c = sr[n];
+      sr[n] = std::sqrt(std::max(0.0f, (1 + c) / 2)), si[n] = std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), si[n]);
+    }
+  // the gains of carriers 0-3 and 4-7 of every gap (the second four are the first times step^4), four at a time
+  // over the gaps, then laid out along the band
+  float lo_r[448], lo_i[448], hi_r[448], hi_i[448];
+  for (int n = 0; n < 112; n++) {
+    const float da = (amp[n + 1] - amp[n]) / 8, s1r = sr[n], s1i = -si[n];
+    const float s2r = s1r * s1r - s1i * s1i, s2i = 2 * s1r * s1i, s4r = s2r * s2r - s2i * s2i, s4i = 2 * s2r * s2i;
+    float pr = ur[n], pi = -ui[n];
+    for (int i = 0; i < 4; i++) {
+      const float qr = pr * s4r - pi * s4i, qi = pr * s4i + pi * s4r;
+      const float inv = 1.0f / (amp[n] + da * float(i) + 1e-30f), inv4 = 1.0f / (amp[n] + da * float(i + 4) + 1e-30f);
+      lo_r[4 * n + i] = pr * inv, lo_i[4 * n + i] = pi * inv, hi_r[4 * n + i] = qr * inv4, hi_i[4 * n + i] = qi * inv4;
+      const float t = pr * s1r - pi * s1i;
+      pi = pr * s1i + pi * s1r, pr = t;
+    }
+  }
+  for (int n = 0; n < 112; n++) {
+    std::memcpy(&g_re[8 * n], &lo_r[4 * n], 4 * sizeof(float)), std::memcpy(&g_re[8 * n + 4], &hi_r[4 * n], 4 * sizeof(float));
+    std::memcpy(&g_im[8 * n], &lo_i[4 * n], 4 * sizeof(float)), std::memcpy(&g_im[8 * n + 4], &hi_i[4 * n], 4 * sizeof(float));
+  }
+  // and the DC filter taken out of the gains of the carriers within kReach of the DC: times 1 / H
+  if (dc.q > 0) {
+    const int j0 = std::max(0, int(std::ceil(dc.at + 444 - kReach))), j1 = std::min(895, int(dc.at + 444 + kReach));
+    for (int j = j0; j <= j1; j++) {
+      const float r = dc.undo(float(j - 444)), gr = g_re[j], gi = g_im[j];
+      g_re[j] = gr - gi * r, g_im[j] = gi + gr * r;
+    }
+  }
+  if (a2)
+    for (int n = 0; n < 112; n++) {
+      const float da = (amp[n + 1] - amp[n]) / 8;
+      for (int i = 0; i < 8; i++) a2[8 * n + i] = (amp[n] + da * float(i)) * (amp[n] + da * float(i));
+    }
+}
+
+}  // namespace hdz

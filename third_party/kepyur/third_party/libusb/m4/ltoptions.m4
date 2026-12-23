@@ -1,1 +1,519 @@
-IyBIZWxwZXIgZnVuY3Rpb25zIGZvciBvcHRpb24gaGFuZGxpbmcuICAgICAgICAgICAgICAgICAgICAtKi0gQXV0b2NvbmYgLSotCiMKIyAgIENvcHlyaWdodCAoQykgMjAwNC0yMDA1LCAyMDA3LTIwMDksIDIwMTEtMjAxOSwgMjAyMS0yMDI2IEZyZWUKIyAgIFNvZnR3YXJlIEZvdW5kYXRpb24sIEluYy4KIyAgIFdyaXR0ZW4gYnkgR2FyeSBWLiBWYXVnaGFuLCAyMDA0CiMKIyBUaGlzIGZpbGUgaXMgZnJlZSBzb2Z0d2FyZTsgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiBnaXZlcwojIHVubGltaXRlZCBwZXJtaXNzaW9uIHRvIGNvcHkgYW5kL29yIGRpc3RyaWJ1dGUgaXQsIHdpdGggb3Igd2l0aG91dAojIG1vZGlmaWNhdGlvbnMsIGFzIGxvbmcgYXMgdGhpcyBub3RpY2UgaXMgcHJlc2VydmVkLgoKIyBzZXJpYWwgMTIgbHRvcHRpb25zLm00CgojIFRoaXMgaXMgdG8gaGVscCBhY2xvY2FsIGZpbmQgdGhlc2UgbWFjcm9zLCBhcyBpdCBjYW4ndCBzZWUgbTRfZGVmaW5lLgpBQ19ERUZVTihbTFRPUFRJT05TX1ZFUlNJT05dLCBbbTRfaWYoWzFdKV0pCgoKIyBfTFRfTUFOR0xFX09QVElPTihNQUNSTy1OQU1FLCBPUFRJT04tTkFNRSkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KbTRfZGVmaW5lKFtfTFRfTUFOR0xFX09QVElPTl0sCltbX0xUX09QVElPTl9dbTRfYnBhdHN1YnN0KCQxX18kMiwgW1teYS16QS1aMC05X11dLCBbX10pXSkKCgojIF9MVF9TRVRfT1BUSU9OKE1BQ1JPLU5BTUUsIE9QVElPTi1OQU1FKQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIFNldCBvcHRpb24gT1BUSU9OLU5BTUUgZm9yIG1hY3JvIE1BQ1JPLU5BTUUsIGFuZCBpZiB0aGVyZSBpcyBhCiMgbWF0Y2hpbmcgaGFuZGxlciBkZWZpbmVkLCBkaXNwYXRjaCB0byBpdC4gIE90aGVyIE9QVElPTi1OQU1FcyBhcmUKIyBzYXZlZCBhcyBhIGZsYWcuCm00X2RlZmluZShbX0xUX1NFVF9PUFRJT05dLApbbTRfZGVmaW5lKF9MVF9NQU5HTEVfT1BUSU9OKFskMV0sIFskMl0pKWRubAptNF9pZmRlZihfTFRfTUFOR0xFX0RFRlVOKFskMV0sIFskMl0pLAogICAgICAgIF9MVF9NQU5HTEVfREVGVU4oWyQxXSwgWyQyXSksCiAgICBbbTRfd2FybmluZyhbVW5rbm93biAkMSBvcHRpb24gJyQyJ10pXSlbXWRubApdKQoKCiMgX0xUX0lGX09QVElPTihNQUNSTy1OQU1FLCBPUFRJT04tTkFNRSwgSUYtU0VULCBbSUYtTk9ULVNFVF0pCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgRXhlY3V0ZSBJRi1TRVQgaWYgT1BUSU9OIGlzIHNldCwgSUYtTk9ULVNFVCBvdGhlcndpc2UuCm00X2RlZmluZShbX0xUX0lGX09QVElPTl0sClttNF9pZmRlZihfTFRfTUFOR0xFX09QVElPTihbJDFdLCBbJDJdKSwgWyQzXSwgWyQ0XSldKQoKCiMgX0xUX1VOTEVTU19PUFRJT05TKE1BQ1JPLU5BTUUsIE9QVElPTi1MSVNULCBJRi1OT1QtU0VUKQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBFeGVjdXRlIElGLU5PVC1TRVQgdW5sZXNzIGFsbCBvcHRpb25zIGluIE9QVElPTi1MSVNUIGZvciBNQUNSTy1OQU1FCiMgYXJlIHNldC4KbTRfZGVmaW5lKFtfTFRfVU5MRVNTX09QVElPTlNdLApbbTRfZm9yZWFjaChbX0xUX09wdGlvbl0sIG00X3NwbGl0KG00X25vcm1hbGl6ZShbJDJdKSksCgkgICAgW200X2lmZGVmKF9MVF9NQU5HTEVfT1BUSU9OKFskMV0sIF9MVF9PcHRpb24pLAoJCSAgICAgIFttNF9kZWZpbmUoWyQwX2ZvdW5kXSldKV0pW11kbmwKbTRfaWZkZWYoWyQwX2ZvdW5kXSwgW200X3VuZGVmaW5lKFskMF9mb3VuZF0pXSwgWyQzCl0pW11kbmwKXSkKCgojIF9MVF9TRVRfT1BUSU9OUyhNQUNSTy1OQU1FLCBPUFRJT04tTElTVCkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgT1BUSU9OLUxJU1QgaXMgYSBzcGFjZS1zZXBhcmF0ZWQgbGlzdCBvZiBMaWJ0b29sIG9wdGlvbnMgYXNzb2NpYXRlZAojIHdpdGggTUFDUk8tTkFNRS4gIElmIGFueSBPUFRJT04gaGFzIGEgbWF0Y2hpbmcgaGFuZGxlciBkZWNsYXJlZCB3aXRoCiMgTFRfT1BUSU9OX0RFRklORSwgZGlzcGF0Y2ggdG8gdGhhdCBtYWNybzsgb3RoZXJ3aXNlIGNvbXBsYWluIGFib3V0CiMgdGhlIHVua25vd24gb3B0aW9uIGFuZCBleGl0LgptNF9kZWZ1bihbX0xUX1NFVF9PUFRJT05TXSwKWyMgU2V0IG9wdGlvbnMKbTRfZm9yZWFjaChbX0xUX09wdGlvbl0sIG00X3NwbGl0KG00X25vcm1hbGl6ZShbJDJdKSksCiAgICBbX0xUX1NFVF9PUFRJT04oWyQxXSwgX0xUX09wdGlvbildKQoKbTRfaWYoWyQxXSxbTFRfSU5JVF0sWwogIGRubAogIGRubCBTaW1wbHkgc2V0IHNvbWUgZGVmYXVsdCB2YWx1ZXMgKGkuZSBvZmYpIGlmIGJvb2xlYW4gb3B0aW9ucyB3ZXJlIG5vdAogIGRubCBzcGVjaWZpZWQ6CiAgX0xUX1VOTEVTU19PUFRJT05TKFtMVF9JTklUXSwgW2Rsb3Blbl0sIFtlbmFibGVfZGxvcGVuPW5vCiAgXSkKICBfTFRfVU5MRVNTX09QVElPTlMoW0xUX0lOSVRdLCBbd2luMzItZGxsXSwgW2VuYWJsZV93aW4zMl9kbGw9bm8KICBdKQogIGRubAogIGRubCBJZiBubyByZWZlcmVuY2Ugd2FzIG1hZGUgdG8gdmFyaW91cyBwYWlycyBvZiBvcHBvc2luZyBvcHRpb25zLCB0aGVuCiAgZG5sIHdlIHJ1biB0aGUgZGVmYXVsdCBtb2RlIGhhbmRsZXIgZm9yIHRoZSBwYWlyLiAgRm9yIGV4YW1wbGUsIGlmIG5laXRoZXIKICBkbmwgJ3NoYXJlZCcgbm9yICdkaXNhYmxlLXNoYXJlZCcgd2FzIHBhc3NlZCwgd2UgZW5hYmxlIGJ1aWxkaW5nIG9mIHNoYXJlZAogIGRubCBhcmNoaXZlcyBieSBkZWZhdWx0OgogIF9MVF9VTkxFU1NfT1BUSU9OUyhbTFRfSU5JVF0sIFtzaGFyZWQgZGlzYWJsZS1zaGFyZWRdLCBbX0xUX0VOQUJMRV9TSEFSRURdKQogIF9MVF9VTkxFU1NfT1BUSU9OUyhbTFRfSU5JVF0sIFtzdGF0aWMgZGlzYWJsZS1zdGF0aWNdLCBbX0xUX0VOQUJMRV9TVEFUSUNdKQogIF9MVF9VTkxFU1NfT1BUSU9OUyhbTFRfSU5JVF0sIFtwaWMtb25seSBuby1waWNdLCBbX0xUX1dJVEhfUElDXSkKICBfTFRfVU5MRVNTX09QVElPTlMoW0xUX0lOSVRdLCBbY3h4LXN0ZGxpYiBuby1jeHgtc3RkbGliXSwgW19MVF9FTkFCTEVfQ1hYX1NURExJQl0pCiAgX0xUX1VOTEVTU19PUFRJT05TKFtMVF9JTklUXSwgW2Zhc3QtaW5zdGFsbCBkaXNhYmxlLWZhc3QtaW5zdGFsbF0sCgkJICAgW19MVF9FTkFCTEVfRkFTVF9JTlNUQUxMXSkKICBfTFRfVU5MRVNTX09QVElPTlMoW0xUX0lOSVRdLCBbYWl4LXNvbmFtZT1haXggYWl4LXNvbmFtZT1ib3RoIGFpeC1zb25hbWU9c3ZyNF0sCgkJICAgW19MVF9XSVRIX0FJWF9TT05BTUUoW2FpeF0pXSkKICBdKQpdKSMgX0xUX1NFVF9PUFRJT05TCgoKIyMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tICMjCiMjIE1hY3JvcyB0byBoYW5kbGUgTFRfSU5JVCBvcHRpb25zLiAjIwojIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gIyMKCiMgX0xUX01BTkdMRV9ERUZVTihNQUNSTy1OQU1FLCBPUFRJT04tTkFNRSkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQptNF9kZWZpbmUoW19MVF9NQU5HTEVfREVGVU5dLApbW19MVF9PUFRJT05fREVGVU5fXW00X2JwYXRzdWJzdChtNF90b3VwcGVyKFskMV9fJDJdKSwgW1teQS1aMC05X11dLCBbX10pXSkKCgojIExUX09QVElPTl9ERUZJTkUoTUFDUk8tTkFNRSwgT1BUSU9OLU5BTUUsIENPREUpCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KbTRfZGVmaW5lKFtMVF9PUFRJT05fREVGSU5FXSwKW200X2RlZmluZShfTFRfTUFOR0xFX0RFRlVOKFskMV0sIFskMl0pLCBbJDNdKVtdZG5sCl0pIyBMVF9PUFRJT05fREVGSU5FCgoKIyBkbG9wZW4KIyAtLS0tLS0KTFRfT1BUSU9OX0RFRklORShbTFRfSU5JVF0sIFtkbG9wZW5dLCBbZW5hYmxlX2Rsb3Blbj15ZXMKXSkKCkFVX0RFRlVOKFtBQ19MSUJUT09MX0RMT1BFTl0sCltfTFRfU0VUX09QVElPTihbTFRfSU5JVF0sIFtkbG9wZW5dKQpBQ19ESUFHTk9TRShbb2Jzb2xldGVdLApbJDA6IFJlbW92ZSB0aGlzIHdhcm5pbmcgYW5kIHRoZSBjYWxsIHRvIF9MVF9TRVRfT1BUSU9OIHdoZW4geW91CnB1dCB0aGUgJ2Rsb3Blbicgb3B0aW9uIGludG8gTFRfSU5JVCdzIGZpcnN0IHBhcmFtZXRlci5dKQpdKQoKZG5sIGFjbG9jYWwtMS40IGJhY2t3YXJkcyBjb21wYXRpYmlsaXR5OgpkbmwgQUNfREVGVU4oW0FDX0xJQlRPT0xfRExPUEVOXSwgW10pCgoKIyB3aW4zMi1kbGwKIyAtLS0tLS0tLS0KIyBEZWNsYXJlIHBhY2thZ2Ugc3VwcG9ydCBmb3IgYnVpbGRpbmcgd2luMzIgZGxsJ3MuCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbd2luMzItZGxsXSwKW2VuYWJsZV93aW4zMl9kbGw9eWVzCgpjYXNlICRob3N0IGluCiotKi1jeWd3aW4qIHwgKi0qLW1pbmd3KiB8ICotKi13aW5kb3dzKiB8ICotKi1wdzMyKiB8ICotKi1jZWdjYyopCiAgQUNfQ0hFQ0tfVE9PTChBUywgYXMsIGZhbHNlKQogIEFDX0NIRUNLX1RPT0woRExMVE9PTCwgZGxsdG9vbCwgZmFsc2UpCiAgQUNfQ0hFQ0tfVE9PTChPQkpEVU1QLCBvYmpkdW1wLCBmYWxzZSkKICA7Owplc2FjCgp0ZXN0IC16ICIkQVMiICYmIEFTPWFzCl9MVF9ERUNMKFtdLCBbQVNdLCAgICAgIFsxXSwgW0Fzc2VtYmxlciBwcm9ncmFtXSlkbmwKCnRlc3QgLXogIiRETExUT09MIiAmJiBETExUT09MPWRsbHRvb2wKX0xUX0RFQ0woW10sIFtETExUT09MXSwgWzFdLCBbRExMIGNyZWF0aW9uIHByb2dyYW1dKWRubAoKdGVzdCAteiAiJE9CSkRVTVAiICYmIE9CSkRVTVA9b2JqZHVtcApfTFRfREVDTChbXSwgW09CSkRVTVBdLCBbMV0sIFtPYmplY3QgZHVtcGVyIHByb2dyYW1dKWRubApdKSMgd2luMzItZGxsCgpBVV9ERUZVTihbQUNfTElCVE9PTF9XSU4zMl9ETExdLApbQUNfUkVRVUlSRShbQUNfQ0FOT05JQ0FMX0hPU1RdKWRubApfTFRfU0VUX09QVElPTihbTFRfSU5JVF0sIFt3aW4zMi1kbGxdKQpBQ19ESUFHTk9TRShbb2Jzb2xldGVdLApbJDA6IFJlbW92ZSB0aGlzIHdhcm5pbmcgYW5kIHRoZSBjYWxsIHRvIF9MVF9TRVRfT1BUSU9OIHdoZW4geW91CnB1dCB0aGUgJ3dpbjMyLWRsbCcgb3B0aW9uIGludG8gTFRfSU5JVCdzIGZpcnN0IHBhcmFtZXRlci5dKQpdKQoKZG5sIGFjbG9jYWwtMS40IGJhY2t3YXJkcyBjb21wYXRpYmlsaXR5OgpkbmwgQUNfREVGVU4oW0FDX0xJQlRPT0xfV0lOMzJfRExMXSwgW10pCgoKIyBfTFRfRU5BQkxFX1NIQVJFRChbREVGQVVMVF0pCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIGltcGxlbWVudCB0aGUgLS1lbmFibGUtc2hhcmVkIGZsYWcsIGFuZCBzdXBwb3J0cyB0aGUgJ3NoYXJlZCcgYW5kCiMgJ2Rpc2FibGUtc2hhcmVkJyBMVF9JTklUIG9wdGlvbnMuCiMgREVGQVVMVCBpcyBlaXRoZXIgJ3llcycgb3IgJ25vJy4gIElmIG9taXR0ZWQsIGl0IGRlZmF1bHRzIHRvICd5ZXMnLgptNF9kZWZpbmUoW19MVF9FTkFCTEVfU0hBUkVEXSwKW200X2RlZmluZShbX0xUX0VOQUJMRV9TSEFSRURfREVGQVVMVF0sIFttNF9pZigkMSwgbm8sIG5vLCB5ZXMpXSlkbmwKQUNfQVJHX0VOQUJMRShbc2hhcmVkXSwKICAgIFtBU19IRUxQX1NUUklORyhbLS1lbmFibGUtc2hhcmVkQDw6QD1QS0dTQDo+QF0sCglbYnVpbGQgc2hhcmVkIGxpYnJhcmllcyBAPDpAZGVmYXVsdD1dX0xUX0VOQUJMRV9TSEFSRURfREVGQVVMVFtAOj5AXSldLAogICAgW3A9JHtQQUNLQUdFLWRlZmF1bHR9CiAgICBjYXNlICRlbmFibGV2YWwgaW4KICAgIHllcykgZW5hYmxlX3NoYXJlZD15ZXMgOzsKICAgIG5vKSBlbmFibGVfc2hhcmVkPW5vIDs7CiAgICAqKQogICAgICBlbmFibGVfc2hhcmVkPW5vCiAgICAgICMgTG9vayBhdCB0aGUgYXJndW1lbnQgd2UgZ290LiAgV2UgdXNlIGFsbCB0aGUgY29tbW9uIGxpc3Qgc2VwYXJhdG9ycy4KICAgICAgbHRfc2F2ZV9pZnM9JElGUzsgSUZTPSRJRlMkUEFUSF9TRVBBUkFUT1IsCiAgICAgIGZvciBwa2cgaW4gJGVuYWJsZXZhbDsgZG8KCUlGUz0kbHRfc2F2ZV9pZnMKCWlmIHRlc3QgIlgkcGtnIiA9ICJYJHAiOyB0aGVuCgkgIGVuYWJsZV9zaGFyZWQ9eWVzCglmaQogICAgICBkb25lCiAgICAgIElGUz0kbHRfc2F2ZV9pZnMKICAgICAgOzsKICAgIGVzYWNdLAogICAgW2VuYWJsZV9zaGFyZWQ9XV9MVF9FTkFCTEVfU0hBUkVEX0RFRkFVTFQpCgogICAgX0xUX0RFQ0woW2J1aWxkX2xpYnRvb2xfbGlic10sIFtlbmFibGVfc2hhcmVkXSwgWzBdLAoJW1doZXRoZXIgb3Igbm90IHRvIGJ1aWxkIHNoYXJlZCBsaWJyYXJpZXNdKQpdKSMgX0xUX0VOQUJMRV9TSEFSRUQKCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbc2hhcmVkXSwgW19MVF9FTkFCTEVfU0hBUkVEKFt5ZXNdKV0pCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbZGlzYWJsZS1zaGFyZWRdLCBbX0xUX0VOQUJMRV9TSEFSRUQoW25vXSldKQoKIyBPbGQgbmFtZXM6CkFDX0RFRlVOKFtBQ19FTkFCTEVfU0hBUkVEXSwKW19MVF9TRVRfT1BUSU9OKFtMVF9JTklUXSwgbTRfaWYoWyQxXSwgW25vXSwgW2Rpc2FibGUtXSlbc2hhcmVkXSkKXSkKCkFDX0RFRlVOKFtBQ19ESVNBQkxFX1NIQVJFRF0sCltfTFRfU0VUX09QVElPTihbTFRfSU5JVF0sIFtkaXNhYmxlLXNoYXJlZF0pCl0pCgpBVV9ERUZVTihbQU1fRU5BQkxFX1NIQVJFRF0sIFtBQ19FTkFCTEVfU0hBUkVEKCRAKV0pCkFVX0RFRlVOKFtBTV9ESVNBQkxFX1NIQVJFRF0sIFtBQ19ESVNBQkxFX1NIQVJFRCgkQCldKQoKZG5sIGFjbG9jYWwtMS40IGJhY2t3YXJkcyBjb21wYXRpYmlsaXR5OgpkbmwgQUNfREVGVU4oW0FNX0VOQUJMRV9TSEFSRURdLCBbXSkKZG5sIEFDX0RFRlVOKFtBTV9ESVNBQkxFX1NIQVJFRF0sIFtdKQoKCgojIF9MVF9FTkFCTEVfU1RBVElDKFtERUZBVUxUXSkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgaW1wbGVtZW50IHRoZSAtLWVuYWJsZS1zdGF0aWMgZmxhZywgYW5kIHN1cHBvcnQgdGhlICdzdGF0aWMnIGFuZAojICdkaXNhYmxlLXN0YXRpYycgTFRfSU5JVCBvcHRpb25zLgojIERFRkFVTFQgaXMgZWl0aGVyICd5ZXMnIG9yICdubycuICBJZiBvbWl0dGVkLCBpdCBkZWZhdWx0cyB0byAneWVzJy4KbTRfZGVmaW5lKFtfTFRfRU5BQkxFX1NUQVRJQ10sClttNF9kZWZpbmUoW19MVF9FTkFCTEVfU1RBVElDX0RFRkFVTFRdLCBbbTRfaWYoJDEsIG5vLCBubywgeWVzKV0pZG5sCkFDX0FSR19FTkFCTEUoW3N0YXRpY10sCiAgICBbQVNfSEVMUF9TVFJJTkcoWy0tZW5hYmxlLXN0YXRpY0A8OkA9UEtHU0A6PkBdLAoJW2J1aWxkIHN0YXRpYyBsaWJyYXJpZXMgQDw6QGRlZmF1bHQ9XV9MVF9FTkFCTEVfU1RBVElDX0RFRkFVTFRbQDo+QF0pXSwKICAgIFtwPSR7UEFDS0FHRS1kZWZhdWx0fQogICAgY2FzZSAkZW5hYmxldmFsIGluCiAgICB5ZXMpIGVuYWJsZV9zdGF0aWM9eWVzIDs7CiAgICBubykgZW5hYmxlX3N0YXRpYz1ubyA7OwogICAgKikKICAgICBlbmFibGVfc3RhdGljPW5vCiAgICAgICMgTG9vayBhdCB0aGUgYXJndW1lbnQgd2UgZ290LiAgV2UgdXNlIGFsbCB0aGUgY29tbW9uIGxpc3Qgc2VwYXJhdG9ycy4KICAgICAgbHRfc2F2ZV9pZnM9JElGUzsgSUZTPSRJRlMkUEFUSF9TRVBBUkFUT1IsCiAgICAgIGZvciBwa2cgaW4gJGVuYWJsZXZhbDsgZG8KCUlGUz0kbHRfc2F2ZV9pZnMKCWlmIHRlc3QgIlgkcGtnIiA9ICJYJHAiOyB0aGVuCgkgIGVuYWJsZV9zdGF0aWM9eWVzCglmaQogICAgICBkb25lCiAgICAgIElGUz0kbHRfc2F2ZV9pZnMKICAgICAgOzsKICAgIGVzYWNdLAogICAgW2VuYWJsZV9zdGF0aWM9XV9MVF9FTkFCTEVfU1RBVElDX0RFRkFVTFQpCgogICAgX0xUX0RFQ0woW2J1aWxkX29sZF9saWJzXSwgW2VuYWJsZV9zdGF0aWNdLCBbMF0sCglbV2hldGhlciBvciBub3QgdG8gYnVpbGQgc3RhdGljIGxpYnJhcmllc10pCl0pIyBfTFRfRU5BQkxFX1NUQVRJQwoKTFRfT1BUSU9OX0RFRklORShbTFRfSU5JVF0sIFtzdGF0aWNdLCBbX0xUX0VOQUJMRV9TVEFUSUMoW3llc10pXSkKTFRfT1BUSU9OX0RFRklORShbTFRfSU5JVF0sIFtkaXNhYmxlLXN0YXRpY10sIFtfTFRfRU5BQkxFX1NUQVRJQyhbbm9dKV0pCgojIE9sZCBuYW1lczoKQUNfREVGVU4oW0FDX0VOQUJMRV9TVEFUSUNdLApbX0xUX1NFVF9PUFRJT04oW0xUX0lOSVRdLCBtNF9pZihbJDFdLCBbbm9dLCBbZGlzYWJsZS1dKVtzdGF0aWNdKQpdKQoKQUNfREVGVU4oW0FDX0RJU0FCTEVfU1RBVElDXSwKW19MVF9TRVRfT1BUSU9OKFtMVF9JTklUXSwgW2Rpc2FibGUtc3RhdGljXSkKXSkKCkFVX0RFRlVOKFtBTV9FTkFCTEVfU1RBVElDXSwgW0FDX0VOQUJMRV9TVEFUSUMoJEApXSkKQVVfREVGVU4oW0FNX0RJU0FCTEVfU1RBVElDXSwgW0FDX0RJU0FCTEVfU1RBVElDKCRAKV0pCgpkbmwgYWNsb2NhbC0xLjQgYmFja3dhcmRzIGNvbXBhdGliaWxpdHk6CmRubCBBQ19ERUZVTihbQU1fRU5BQkxFX1NUQVRJQ10sIFtdKQpkbmwgQUNfREVGVU4oW0FNX0RJU0FCTEVfU1RBVElDXSwgW10pCgoKCiMgX0xUX0VOQUJMRV9GQVNUX0lOU1RBTEwoW0RFRkFVTFRdKQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBpbXBsZW1lbnQgdGhlIC0tZW5hYmxlLWZhc3QtaW5zdGFsbCBmbGFnLCBhbmQgc3VwcG9ydCB0aGUgJ2Zhc3QtaW5zdGFsbCcKIyBhbmQgJ2Rpc2FibGUtZmFzdC1pbnN0YWxsJyBMVF9JTklUIG9wdGlvbnMuCiMgREVGQVVMVCBpcyBlaXRoZXIgJ3llcycgb3IgJ25vJy4gIElmIG9taXR0ZWQsIGl0IGRlZmF1bHRzIHRvICd5ZXMnLgptNF9kZWZpbmUoW19MVF9FTkFCTEVfRkFTVF9JTlNUQUxMXSwKW200X2RlZmluZShbX0xUX0VOQUJMRV9GQVNUX0lOU1RBTExfREVGQVVMVF0sIFttNF9pZigkMSwgbm8sIG5vLCB5ZXMpXSlkbmwKQUNfQVJHX0VOQUJMRShbZmFzdC1pbnN0YWxsXSwKICAgIFtBU19IRUxQX1NUUklORyhbLS1lbmFibGUtZmFzdC1pbnN0YWxsQDw6QD1QS0dTQDo+QF0sCiAgICBbb3B0aW1pemUgZm9yIGZhc3QgaW5zdGFsbGF0aW9uIEA8OkBkZWZhdWx0PV1fTFRfRU5BQkxFX0ZBU1RfSU5TVEFMTF9ERUZBVUxUW0A6PkBdKV0sCiAgICBbcD0ke1BBQ0tBR0UtZGVmYXVsdH0KICAgIGNhc2UgJGVuYWJsZXZhbCBpbgogICAgeWVzKSBlbmFibGVfZmFzdF9pbnN0YWxsPXllcyA7OwogICAgbm8pIGVuYWJsZV9mYXN0X2luc3RhbGw9bm8gOzsKICAgICopCiAgICAgIGVuYWJsZV9mYXN0X2luc3RhbGw9bm8KICAgICAgIyBMb29rIGF0IHRoZSBhcmd1bWVudCB3ZSBnb3QuICBXZSB1c2UgYWxsIHRoZSBjb21tb24gbGlzdCBzZXBhcmF0b3JzLgogICAgICBsdF9zYXZlX2lmcz0kSUZTOyBJRlM9JElGUyRQQVRIX1NFUEFSQVRPUiwKICAgICAgZm9yIHBrZyBpbiAkZW5hYmxldmFsOyBkbwoJSUZTPSRsdF9zYXZlX2lmcwoJaWYgdGVzdCAiWCRwa2ciID0gIlgkcCI7IHRoZW4KCSAgZW5hYmxlX2Zhc3RfaW5zdGFsbD15ZXMKCWZpCiAgICAgIGRvbmUKICAgICAgSUZTPSRsdF9zYXZlX2lmcwogICAgICA7OwogICAgZXNhY10sCiAgICBbZW5hYmxlX2Zhc3RfaW5zdGFsbD1dX0xUX0VOQUJMRV9GQVNUX0lOU1RBTExfREVGQVVMVCkKCl9MVF9ERUNMKFtmYXN0X2luc3RhbGxdLCBbZW5hYmxlX2Zhc3RfaW5zdGFsbF0sIFswXSwKCSBbV2hldGhlciBvciBub3QgdG8gb3B0aW1pemUgZm9yIGZhc3QgaW5zdGFsbGF0aW9uXSlkbmwKXSkjIF9MVF9FTkFCTEVfRkFTVF9JTlNUQUxMCgpMVF9PUFRJT05fREVGSU5FKFtMVF9JTklUXSwgW2Zhc3QtaW5zdGFsbF0sIFtfTFRfRU5BQkxFX0ZBU1RfSU5TVEFMTChbeWVzXSldKQpMVF9PUFRJT05fREVGSU5FKFtMVF9JTklUXSwgW2Rpc2FibGUtZmFzdC1pbnN0YWxsXSwgW19MVF9FTkFCTEVfRkFTVF9JTlNUQUxMKFtub10pXSkKCiMgT2xkIG5hbWVzOgpBVV9ERUZVTihbQUNfRU5BQkxFX0ZBU1RfSU5TVEFMTF0sCltfTFRfU0VUX09QVElPTihbTFRfSU5JVF0sIG00X2lmKFskMV0sIFtub10sIFtkaXNhYmxlLV0pW2Zhc3QtaW5zdGFsbF0pCkFDX0RJQUdOT1NFKFtvYnNvbGV0ZV0sClskMDogUmVtb3ZlIHRoaXMgd2FybmluZyBhbmQgdGhlIGNhbGwgdG8gX0xUX1NFVF9PUFRJT04gd2hlbiB5b3UgcHV0CnRoZSAnZmFzdC1pbnN0YWxsJyBvcHRpb24gaW50byBMVF9JTklUJ3MgZmlyc3QgcGFyYW1ldGVyLl0pCl0pCgpBVV9ERUZVTihbQUNfRElTQUJMRV9GQVNUX0lOU1RBTExdLApbX0xUX1NFVF9PUFRJT04oW0xUX0lOSVRdLCBbZGlzYWJsZS1mYXN0LWluc3RhbGxdKQpBQ19ESUFHTk9TRShbb2Jzb2xldGVdLApbJDA6IFJlbW92ZSB0aGlzIHdhcm5pbmcgYW5kIHRoZSBjYWxsIHRvIF9MVF9TRVRfT1BUSU9OIHdoZW4geW91IHB1dAp0aGUgJ2Rpc2FibGUtZmFzdC1pbnN0YWxsJyBvcHRpb24gaW50byBMVF9JTklUJ3MgZmlyc3QgcGFyYW1ldGVyLl0pCl0pCgpkbmwgYWNsb2NhbC0xLjQgYmFja3dhcmRzIGNvbXBhdGliaWxpdHk6CmRubCBBQ19ERUZVTihbQUNfRU5BQkxFX0ZBU1RfSU5TVEFMTF0sIFtdKQpkbmwgQUNfREVGVU4oW0FNX0RJU0FCTEVfRkFTVF9JTlNUQUxMXSwgW10pCgoKIyBfTFRfV0lUSF9BSVhfU09OQU1FKFtERUZBVUxUXSkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgaW1wbGVtZW50IHRoZSAtLWVuYWJsZS1haXgtc29uYW1lIGNvbmZpZ3VyZSBvcHRpb24sIGFuZCBzdXBwb3J0IHRoZQojIGBhaXgtc29uYW1lPWFpeCcgYW5kIGBhaXgtc29uYW1lPWJvdGgnIGFuZCBgYWl4LXNvbmFtZT1zdnI0JyBMVF9JTklUIG9wdGlvbnMuCiMgREVGQVVMVCBpcyBlaXRoZXIgYGFpeCcsIGBib3RoJywgb3IgYHN2cjQnLiAgSWYgb21pdHRlZCwgaXQgZGVmYXVsdHMgdG8gYGFpeCcuCm00X2RlZmluZShbX0xUX1dJVEhfQUlYX1NPTkFNRV0sClttNF9kZWZpbmUoW19MVF9XSVRIX0FJWF9TT05BTUVfREVGQVVMVF0sIFttNF9pZigkMSwgc3ZyNCwgc3ZyNCwgbTRfaWYoJDEsIGJvdGgsIGJvdGgsIGFpeCkpXSlkbmwKc2hhcmVkX2FyY2hpdmVfbWVtYmVyX3NwZWM9CmNhc2UgJGhvc3QsJGVuYWJsZV9zaGFyZWQgaW4KcG93ZXIqLSotYWl4W1s1LTldXSoseWVzKQogIEFDX01TR19DSEVDS0lORyhbd2hpY2ggdmFyaWFudCBvZiBzaGFyZWQgbGlicmFyeSB2ZXJzaW9uaW5nIHRvIHByb3ZpZGVdKQogIEFDX0FSR19FTkFCTEUoW2FpeC1zb25hbWVdLAogICAgW0FTX0hFTFBfU1RSSU5HKFstLWVuYWJsZS1haXgtc29uYW1lPWFpeHxzdnI0fGJvdGhdLAogICAgICBbc2hhcmVkIGxpYnJhcnkgdmVyc2lvbmluZyAoYWthICJTT05BTUUiKSB2YXJpYW50IHRvIHByb3ZpZGUgb24gQUlYLCBAPDpAZGVmYXVsdD1dX0xUX1dJVEhfQUlYX1NPTkFNRV9ERUZBVUxUW0A6PkAuXSldLAogICAgW2Nhc2UgJGVuYWJsZXZhbCBpbgogICAgIGFpeHxzdnI0fGJvdGgpCiAgICAgICA7OwogICAgICopCiAgICAgICBBQ19NU0dfRVJST1IoW1Vua25vd24gYXJndW1lbnQgdG8gLS1lbmFibGUtYWl4LXNvbmFtZV0pCiAgICAgICA7OwogICAgIGVzYWMKICAgICBsdF9jdl93aXRoX2FpeF9zb25hbWU9JGVuYWJsZV9haXhfc29uYW1lXSwKICAgIFtfQUNfRU5BQkxFX0lGKFt3aXRoXSwgW2FpeC1zb25hbWVdLAogICAgICAgIFtjYXNlICR3aXRodmFsIGluCiAgICAgICAgIGFpeHxzdnI0fGJvdGgpCiAgICAgICAgICAgOzsKICAgICAgICAgKikKICAgICAgICAgICBBQ19NU0dfRVJST1IoW1Vua25vd24gYXJndW1lbnQgdG8gLS13aXRoLWFpeC1zb25hbWVdKQogICAgICAgICAgIDs7CiAgICAgICAgIGVzYWMKICAgICAgICAgbHRfY3Zfd2l0aF9haXhfc29uYW1lPSR3aXRoX2FpeF9zb25hbWVdLAogICAgICAgIFtBQ19DQUNIRV9WQUwoW2x0X2N2X3dpdGhfYWl4X3NvbmFtZV0sCiAgICAgICAgICAgW2x0X2N2X3dpdGhfYWl4X3NvbmFtZT1dX0xUX1dJVEhfQUlYX1NPTkFNRV9ERUZBVUxUKV0pCiAgICAgZW5hYmxlX2FpeF9zb25hbWU9JGx0X2N2X3dpdGhfYWl4X3NvbmFtZV0pCiAgd2l0aF9haXhfc29uYW1lPSRlbmFibGVfYWl4X3NvbmFtZQogIEFDX01TR19SRVNVTFQoWyR3aXRoX2FpeF9zb25hbWVdKQogIGlmIHRlc3QgYWl4ICE9ICIkd2l0aF9haXhfc29uYW1lIjsgdGhlbgogICAgIyBGb3IgdGhlIEFJWCB3YXkgb2YgbXVsdGlsaWIsIHdlIG5hbWUgdGhlIHNoYXJlZCBhcmNoaXZlIG1lbWJlcgogICAgIyBiYXNlZCBvbiB0aGUgYml0d2lkdGggdXNlZCwgdHJhZGl0aW9uYWxseSAnc2hyLm8nIG9yICdzaHJfNjQubycsCiAgICAjIGFuZCAnc2hyLmltcCcgb3IgJ3Nocl82NC5pbXAnLCByZXNwZWN0aXZlbHksIGZvciB0aGUgSW1wb3J0IEZpbGUuCiAgICAjIEV2ZW4gd2hlbiBHTlUgY29tcGlsZXJzIGlnbm9yZSBPQkpFQ1RfTU9ERSBidXQgbmVlZCAnLW1haXg2NCcgZmxhZywKICAgICMgdGhlIEFJWCB0b29sY2hhaW4gd29ya3MgYmV0dGVyIHdpdGggT0JKRUNUX01PREUgc2V0IChkZWZhdWx0IDMyKS4KICAgIGlmIHRlc3QgNjQgPSAiJHtPQkpFQ1RfTU9ERS0zMn0iOyB0aGVuCiAgICAgIHNoYXJlZF9hcmNoaXZlX21lbWJlcl9zcGVjPXNocl82NAogICAgZWxzZQogICAgICBzaGFyZWRfYXJjaGl2ZV9tZW1iZXJfc3BlYz1zaHIKICAgIGZpCiAgZmkKICA7Owpwb3dlciotKi1haXhbWzUtOV1dKiwnJykKICBBQ19NU0dfV0FSTihbZm9yICRob3N0LCBzcGVjaWZ5IGlmIGJ1aWxkaW5nIHNoYXJlZCBsaWJyYXJpZXMgZm9yIHZlcnNpb25pbmcgKHN2cjR8Ym90aCldKQogIEFDX01TR19DSEVDS0lORyhbd2hpY2ggdmFyaWFudCBvZiBzaGFyZWQgbGlicmFyeSB2ZXJzaW9uaW5nIHRvIHByb3ZpZGVdKQogIHdpdGhfYWl4X3NvbmFtZT1haXgKICBBQ19NU0dfUkVTVUxUKFsoZGVmYXVsdCkgJHdpdGhfYWl4X3NvbmFtZV0pCiAgOzsKKikKICBBQ19NU0dfQ0hFQ0tJTkcoW3doaWNoIHZhcmlhbnQgb2Ygc2hhcmVkIGxpYnJhcnkgdmVyc2lvbmluZyB0byBwcm92aWRlXSkKICB3aXRoX2FpeF9zb25hbWU9YWl4CiAgQUNfTVNHX1JFU1VMVChbKGRlZmF1bHQpICR3aXRoX2FpeF9zb25hbWVdKQogIDs7CmVzYWMKCl9MVF9ERUNMKFtdLCBbc2hhcmVkX2FyY2hpdmVfbWVtYmVyX3NwZWNdLCBbMF0sCiAgICBbU2hhcmVkIGFyY2hpdmUgbWVtYmVyIGJhc2VuYW1lLCBmb3IgZmlsZW5hbWUgYmFzZWQgc2hhcmVkIGxpYnJhcnkgdmVyc2lvbmluZyBvbiBBSVhdKWRubApdKSMgX0xUX1dJVEhfQUlYX1NPTkFNRQoKTFRfT1BUSU9OX0RFRklORShbTFRfSU5JVF0sIFthaXgtc29uYW1lPWFpeF0sIFtfTFRfV0lUSF9BSVhfU09OQU1FKFthaXhdKV0pCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbYWl4LXNvbmFtZT1ib3RoXSwgW19MVF9XSVRIX0FJWF9TT05BTUUoW2JvdGhdKV0pCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbYWl4LXNvbmFtZT1zdnI0XSwgW19MVF9XSVRIX0FJWF9TT05BTUUoW3N2cjRdKV0pCgoKIyBfTFRfV0lUSF9QSUMoW01PREVdKQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgaW1wbGVtZW50IHRoZSAtLWVuYWJsZS1waWMgZmxhZywgYW5kIHN1cHBvcnQgdGhlICdwaWMtb25seScgYW5kICduby1waWMnCiMgTFRfSU5JVCBvcHRpb25zLgojIE1PREUgaXMgZWl0aGVyICd5ZXMnIG9yICdubycuICBJZiBvbWl0dGVkLCBpdCBkZWZhdWx0cyB0byAnYm90aCcuCm00X2RlZmluZShbX0xUX1dJVEhfUElDXSwKW0FDX0FSR19FTkFCTEUoW3BpY10sCiAgICBbQVNfSEVMUF9TVFJJTkcoWy0tZW5hYmxlLXBpY0A8OkA9UEtHU0A6PkBdLAoJW3RyeSB0byB1c2Ugb25seSBQSUMvbm9uLVBJQyBvYmplY3RzIEA8OkBkZWZhdWx0PXVzZSBib3RoQDo+QF0pXSwKICAgIFtsdF9wPSR7UEFDS0FHRS1kZWZhdWx0fQogICAgIGNhc2UgJGVuYWJsZXZhbCBpbgogICAgIHllc3xubykgcGljX21vZGU9JGVuYWJsZXZhbCA7OwogICAgICopCiAgICAgICBwaWNfbW9kZT1kZWZhdWx0CiAgICAgICAjIExvb2sgYXQgdGhlIGFyZ3VtZW50IHdlIGdvdC4gIFdlIHVzZSBhbGwgdGhlIGNvbW1vbiBsaXN0IHNlcGFyYXRvcnMuCiAgICAgICBsdF9zYXZlX2lmcz0kSUZTOyBJRlM9JElGUyRQQVRIX1NFUEFSQVRPUiwKICAgICAgIGZvciBsdF9wa2cgaW4gJGVuYWJsZXZhbDsgZG8KCSBJRlM9JGx0X3NhdmVfaWZzCgkgaWYgdGVzdCAiWCRsdF9wa2ciID0gIlgkbHRfcCI7IHRoZW4KCSAgIHBpY19tb2RlPXllcwoJIGZpCiAgICAgICBkb25lCiAgICAgICBJRlM9JGx0X3NhdmVfaWZzCiAgICAgICA7OwogICAgIGVzYWNdLAogICAgW2RubCBDb250aW51ZSB0byBzdXBwb3J0IC0td2l0aC1waWMgYW5kIC0td2l0aG91dC1waWMsIGZvciBiYWNrd2FyZAogICAgIGRubCBjb21wYXRpYmlsaXR5LgogICAgIF9BQ19FTkFCTEVfSUYoW3dpdGhdLCBbcGljXSwKCVtsdF9wPSR7UEFDS0FHRS1kZWZhdWx0fQoJIGNhc2UgJHdpdGh2YWwgaW4KCSB5ZXN8bm8pIHBpY19tb2RlPSR3aXRodmFsIDs7CgkgKikKCSAgIHBpY19tb2RlPWRlZmF1bHQKCSAgICMgTG9vayBhdCB0aGUgYXJndW1lbnQgd2UgZ290LiAgV2UgdXNlIGFsbCB0aGUgY29tbW9uIGxpc3Qgc2VwYXJhdG9ycy4KCSAgIGx0X3NhdmVfaWZzPSRJRlM7IElGUz0kSUZTJFBBVEhfU0VQQVJBVE9SLAoJICAgZm9yIGx0X3BrZyBpbiAkd2l0aHZhbDsgZG8KCSAgICAgSUZTPSRsdF9zYXZlX2lmcwoJICAgICBpZiB0ZXN0ICJYJGx0X3BrZyIgPSAiWCRsdF9wIjsgdGhlbgoJICAgICAgIHBpY19tb2RlPXllcwoJICAgICBmaQoJICAgZG9uZQoJICAgSUZTPSRsdF9zYXZlX2lmcwoJICAgOzsKCSBlc2FjXSwKCVtwaWNfbW9kZT1tNF9kZWZhdWx0KFskMV0sIFtkZWZhdWx0XSldKV0KICAgICkKCl9MVF9ERUNMKFtdLCBbcGljX21vZGVdLCBbMF0sIFtXaGF0IHR5cGUgb2Ygb2JqZWN0cyB0byBidWlsZF0pZG5sCl0pIyBfTFRfV0lUSF9QSUMKCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbcGljLW9ubHldLCBbX0xUX1dJVEhfUElDKFt5ZXNdKV0pCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbbm8tcGljXSwgW19MVF9XSVRIX1BJQyhbbm9dKV0pCgojIE9sZCBuYW1lOgpBVV9ERUZVTihbQUNfTElCVE9PTF9QSUNNT0RFXSwKW19MVF9TRVRfT1BUSU9OKFtMVF9JTklUXSwgW3BpYy1vbmx5XSkKQUNfRElBR05PU0UoW29ic29sZXRlXSwKWyQwOiBSZW1vdmUgdGhpcyB3YXJuaW5nIGFuZCB0aGUgY2FsbCB0byBfTFRfU0VUX09QVElPTiB3aGVuIHlvdQpwdXQgdGhlICdwaWMtb25seScgb3B0aW9uIGludG8gTFRfSU5JVCdzIGZpcnN0IHBhcmFtZXRlci5dKQpdKQoKZG5sIGFjbG9jYWwtMS40IGJhY2t3YXJkcyBjb21wYXRpYmlsaXR5OgpkbmwgQUNfREVGVU4oW0FDX0xJQlRPT0xfUElDTU9ERV0sIFtdKQoKCiMgX0xUX0VOQUJMRV9DWFhfU1RETElCKFtNT0RFXSkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLQojIGltcGxlbWVudCB0aGUgLS1lbmFibGUtY3h4LXN0ZGxpYiBmbGFnLCBhbmQgc3VwcG9ydCB0aGUgJ2N4eC1zdGRsaWInIGFuZCAnbm8tY3h4LXN0ZGxpYicKIyBMVF9JTklUIG9wdGlvbnMuCiMgTU9ERSBpcyBlaXRoZXIgJ3llcycgb3IgJ25vJy4gIElmIG9taXR0ZWQsIGl0IGRlZmF1bHRzIHRvICdubycuCm00X2RlZmluZShbX0xUX0VOQUJMRV9DWFhfU1RETElCXSwKW200X2RlZmluZShbX0xUX0VOQUJMRV9DWFhfU1RETElCX0RFRkFVTFRdLCBbbTRfaWYoJDEsIHllcywgeWVzLCBubyldKWRubApzdGRsaWJmbGFnPS1ub3N0ZGxpYgpBQ19BUkdfRU5BQkxFKFtjeHgtc3RkbGliXSwKICAgIFtBU19IRUxQX1NUUklORyhbLS1lbmFibGUtY3h4LXN0ZGxpYkA8OkA9UEtHU0A6PkBdLAoJICBbbGV0IHRoZSBjb21waWxlciBmcm9udGVuZCBkZWNpZGUgd2hhdCBzdGFuZGFyZCBsaWJyYXJpZXMgdG8gbGluayB3aGVuIGJ1aWxkaW5nIEMrKyBzaGFyZWQgbGlicmFyaWVzIGFuZCBtb2R1bGVzIEA8OkBkZWZhdWx0PV1fTFRfRU5BQkxFX0NYWF9TVERMSUJfREVGQVVMVFtAOj5AXSldLAogICAgW3A9JHtQQUNLQUdFLWRlZmF1bHR9CiAgICBjYXNlICRlbmFibGV2YWwgaW4KICAgIHllcykgZW5hYmxlX2N4eF9zdGRsaWI9eWVzIDs7CiAgICBubykgZW5hYmxlX2N4eF9zdGRsaWI9bm8gOzsKICAgICopCiAgICAgZW5hYmxlX2N4eF9zdGRsaWI9bm8KICAgICAgIyBMb29rIGF0IHRoZSBhcmd1bWVudCB3ZSBnb3QuICBXZSB1c2UgYWxsIHRoZSBjb21tb24gbGlzdCBzZXBhcmF0b3JzLgogICAgICBsdF9zYXZlX2lmcz0kSUZTOyBJRlM9JElGUyRQQVRIX1NFUEFSQVRPUiwKICAgICAgZm9yIHBrZyBpbiAkZW5hYmxldmFsOyBkbwoJSUZTPSRsdF9zYXZlX2lmcwoJaWYgdGVzdCAiWCRwa2ciID0gIlgkcCI7IHRoZW4KCSAgZW5hYmxlX2N4eF9zdGRsaWI9eWVzCglmaQogICAgICBkb25lCiAgICAgIElGUz0kbHRfc2F2ZV9pZnMKICAgICAgOzsKICAgIGVzYWNdLAogICAgW2VuYWJsZV9jeHhfc3RkbGliPV1fTFRfRU5BQkxFX0NYWF9TVERMSUJfREVGQVVMVCkKCmlmIHRlc3QgeWVzID0gIiRlbmFibGVfY3h4X3N0ZGxpYiI7IHRoZW4KICBzdGRsaWJmbGFnPQpmaQoKX0xUX0RFQ0woW10sIFtlbmFibGVfY3h4X3N0ZGxpYl0sIFswXSwgW1doZXRoZXIgdG8gbGV0IHRoZSBjb21waWxlciBmcm9udGVuZCBkZWNpZGUgd2hhdCBzdGFuZGFyZCBsaWJyYXJpZXMgdG8gbGluayB3aGVuIGJ1aWxkaW5nIEMrKyBzaGFyZWQgbGlicmFyaWVzIGFuZCBtb2R1bGVzXSlkbmwKX0xUX0RFQ0woW10sIFtzdGRsaWJmbGFnXSwgWzBdLCBbRmxhZyB1c2VkIGZvciBzcGVjaWZ5aW5nIG5vdCB0byBsaW5rIHN0YW5kYXJkIGxpYnJhcmllc10pZG5sCl0pIyBfTFRfRU5BQkxFX0NYWF9TVERMSUIKCkxUX09QVElPTl9ERUZJTkUoW0xUX0lOSVRdLCBbY3h4LXN0ZGxpYl0sIFtfTFRfRU5BQkxFX0NYWF9TVERMSUIoW3llc10pXSkKTFRfT1BUSU9OX0RFRklORShbTFRfSU5JVF0sIFtuby1jeHgtc3RkbGliXSwgW19MVF9FTkFCTEVfQ1hYX1NURExJQihbbm9dKV0pCgoKIyMgLS0tLS0tLS0tLS0tLS0tLS0gIyMKIyMgTFRETF9JTklUIE9wdGlvbnMgIyMKIyMgLS0tLS0tLS0tLS0tLS0tLS0gIyMKCm00X2RlZmluZShbX0xURExfTU9ERV0sIFtdKQpMVF9PUFRJT05fREVGSU5FKFtMVERMX0lOSVRdLCBbbm9ucmVjdXJzaXZlXSwKCQkgW200X2RlZmluZShbX0xURExfTU9ERV0sIFtub25yZWN1cnNpdmVdKV0pCkxUX09QVElPTl9ERUZJTkUoW0xURExfSU5JVF0sIFtyZWN1cnNpdmVdLAoJCSBbbTRfZGVmaW5lKFtfTFRETF9NT0RFXSwgW3JlY3Vyc2l2ZV0pXSkKTFRfT1BUSU9OX0RFRklORShbTFRETF9JTklUXSwgW3N1YnByb2plY3RdLAoJCSBbbTRfZGVmaW5lKFtfTFRETF9NT0RFXSwgW3N1YnByb2plY3RdKV0pCgptNF9kZWZpbmUoW19MVERMX1RZUEVdLCBbXSkKTFRfT1BUSU9OX0RFRklORShbTFRETF9JTklUXSwgW2luc3RhbGxhYmxlXSwKCQkgW200X2RlZmluZShbX0xURExfVFlQRV0sIFtpbnN0YWxsYWJsZV0pXSkKTFRfT1BUSU9OX0RFRklORShbTFRETF9JTklUXSwgW2NvbnZlbmllbmNlXSwKCQkgW200X2RlZmluZShbX0xURExfVFlQRV0sIFtjb252ZW5pZW5jZV0pXSkK
+# Helper functions for option handling.                    -*- Autoconf -*-
+#
+#   Copyright (C) 2004-2005, 2007-2009, 2011-2019, 2021-2026 Free
+#   Software Foundation, Inc.
+#   Written by Gary V. Vaughan, 2004
+#
+# This file is free software; the Free Software Foundation gives
+# unlimited permission to copy and/or distribute it, with or without
+# modifications, as long as this notice is preserved.
+
+# serial 12 ltoptions.m4
+
+# This is to help aclocal find these macros, as it can't see m4_define.
+AC_DEFUN([LTOPTIONS_VERSION], [m4_if([1])])
+
+
+# _LT_MANGLE_OPTION(MACRO-NAME, OPTION-NAME)
+# ------------------------------------------
+m4_define([_LT_MANGLE_OPTION],
+[[_LT_OPTION_]m4_bpatsubst($1__$2, [[^a-zA-Z0-9_]], [_])])
+
+
+# _LT_SET_OPTION(MACRO-NAME, OPTION-NAME)
+# ---------------------------------------
+# Set option OPTION-NAME for macro MACRO-NAME, and if there is a
+# matching handler defined, dispatch to it.  Other OPTION-NAMEs are
+# saved as a flag.
+m4_define([_LT_SET_OPTION],
+[m4_define(_LT_MANGLE_OPTION([$1], [$2]))dnl
+m4_ifdef(_LT_MANGLE_DEFUN([$1], [$2]),
+        _LT_MANGLE_DEFUN([$1], [$2]),
+    [m4_warning([Unknown $1 option '$2'])])[]dnl
+])
+
+
+# _LT_IF_OPTION(MACRO-NAME, OPTION-NAME, IF-SET, [IF-NOT-SET])
+# ------------------------------------------------------------
+# Execute IF-SET if OPTION is set, IF-NOT-SET otherwise.
+m4_define([_LT_IF_OPTION],
+[m4_ifdef(_LT_MANGLE_OPTION([$1], [$2]), [$3], [$4])])
+
+
+# _LT_UNLESS_OPTIONS(MACRO-NAME, OPTION-LIST, IF-NOT-SET)
+# -------------------------------------------------------
+# Execute IF-NOT-SET unless all options in OPTION-LIST for MACRO-NAME
+# are set.
+m4_define([_LT_UNLESS_OPTIONS],
+[m4_foreach([_LT_Option], m4_split(m4_normalize([$2])),
+	    [m4_ifdef(_LT_MANGLE_OPTION([$1], _LT_Option),
+		      [m4_define([$0_found])])])[]dnl
+m4_ifdef([$0_found], [m4_undefine([$0_found])], [$3
+])[]dnl
+])
+
+
+# _LT_SET_OPTIONS(MACRO-NAME, OPTION-LIST)
+# ----------------------------------------
+# OPTION-LIST is a space-separated list of Libtool options associated
+# with MACRO-NAME.  If any OPTION has a matching handler declared with
+# LT_OPTION_DEFINE, dispatch to that macro; otherwise complain about
+# the unknown option and exit.
+m4_defun([_LT_SET_OPTIONS],
+[# Set options
+m4_foreach([_LT_Option], m4_split(m4_normalize([$2])),
+    [_LT_SET_OPTION([$1], _LT_Option)])
+
+m4_if([$1],[LT_INIT],[
+  dnl
+  dnl Simply set some default values (i.e off) if boolean options were not
+  dnl specified:
+  _LT_UNLESS_OPTIONS([LT_INIT], [dlopen], [enable_dlopen=no
+  ])
+  _LT_UNLESS_OPTIONS([LT_INIT], [win32-dll], [enable_win32_dll=no
+  ])
+  dnl
+  dnl If no reference was made to various pairs of opposing options, then
+  dnl we run the default mode handler for the pair.  For example, if neither
+  dnl 'shared' nor 'disable-shared' was passed, we enable building of shared
+  dnl archives by default:
+  _LT_UNLESS_OPTIONS([LT_INIT], [shared disable-shared], [_LT_ENABLE_SHARED])
+  _LT_UNLESS_OPTIONS([LT_INIT], [static disable-static], [_LT_ENABLE_STATIC])
+  _LT_UNLESS_OPTIONS([LT_INIT], [pic-only no-pic], [_LT_WITH_PIC])
+  _LT_UNLESS_OPTIONS([LT_INIT], [cxx-stdlib no-cxx-stdlib], [_LT_ENABLE_CXX_STDLIB])
+  _LT_UNLESS_OPTIONS([LT_INIT], [fast-install disable-fast-install],
+		   [_LT_ENABLE_FAST_INSTALL])
+  _LT_UNLESS_OPTIONS([LT_INIT], [aix-soname=aix aix-soname=both aix-soname=svr4],
+		   [_LT_WITH_AIX_SONAME([aix])])
+  ])
+])# _LT_SET_OPTIONS
+
+
+## --------------------------------- ##
+## Macros to handle LT_INIT options. ##
+## --------------------------------- ##
+
+# _LT_MANGLE_DEFUN(MACRO-NAME, OPTION-NAME)
+# -----------------------------------------
+m4_define([_LT_MANGLE_DEFUN],
+[[_LT_OPTION_DEFUN_]m4_bpatsubst(m4_toupper([$1__$2]), [[^A-Z0-9_]], [_])])
+
+
+# LT_OPTION_DEFINE(MACRO-NAME, OPTION-NAME, CODE)
+# -----------------------------------------------
+m4_define([LT_OPTION_DEFINE],
+[m4_define(_LT_MANGLE_DEFUN([$1], [$2]), [$3])[]dnl
+])# LT_OPTION_DEFINE
+
+
+# dlopen
+# ------
+LT_OPTION_DEFINE([LT_INIT], [dlopen], [enable_dlopen=yes
+])
+
+AU_DEFUN([AC_LIBTOOL_DLOPEN],
+[_LT_SET_OPTION([LT_INIT], [dlopen])
+AC_DIAGNOSE([obsolete],
+[$0: Remove this warning and the call to _LT_SET_OPTION when you
+put the 'dlopen' option into LT_INIT's first parameter.])
+])
+
+dnl aclocal-1.4 backwards compatibility:
+dnl AC_DEFUN([AC_LIBTOOL_DLOPEN], [])
+
+
+# win32-dll
+# ---------
+# Declare package support for building win32 dll's.
+LT_OPTION_DEFINE([LT_INIT], [win32-dll],
+[enable_win32_dll=yes
+
+case $host in
+*-*-cygwin* | *-*-mingw* | *-*-windows* | *-*-pw32* | *-*-cegcc*)
+  AC_CHECK_TOOL(AS, as, false)
+  AC_CHECK_TOOL(DLLTOOL, dlltool, false)
+  AC_CHECK_TOOL(OBJDUMP, objdump, false)
+  ;;
+esac
+
+test -z "$AS" && AS=as
+_LT_DECL([], [AS],      [1], [Assembler program])dnl
+
+test -z "$DLLTOOL" && DLLTOOL=dlltool
+_LT_DECL([], [DLLTOOL], [1], [DLL creation program])dnl
+
+test -z "$OBJDUMP" && OBJDUMP=objdump
+_LT_DECL([], [OBJDUMP], [1], [Object dumper program])dnl
+])# win32-dll
+
+AU_DEFUN([AC_LIBTOOL_WIN32_DLL],
+[AC_REQUIRE([AC_CANONICAL_HOST])dnl
+_LT_SET_OPTION([LT_INIT], [win32-dll])
+AC_DIAGNOSE([obsolete],
+[$0: Remove this warning and the call to _LT_SET_OPTION when you
+put the 'win32-dll' option into LT_INIT's first parameter.])
+])
+
+dnl aclocal-1.4 backwards compatibility:
+dnl AC_DEFUN([AC_LIBTOOL_WIN32_DLL], [])
+
+
+# _LT_ENABLE_SHARED([DEFAULT])
+# ----------------------------
+# implement the --enable-shared flag, and supports the 'shared' and
+# 'disable-shared' LT_INIT options.
+# DEFAULT is either 'yes' or 'no'.  If omitted, it defaults to 'yes'.
+m4_define([_LT_ENABLE_SHARED],
+[m4_define([_LT_ENABLE_SHARED_DEFAULT], [m4_if($1, no, no, yes)])dnl
+AC_ARG_ENABLE([shared],
+    [AS_HELP_STRING([--enable-shared@<:@=PKGS@:>@],
+	[build shared libraries @<:@default=]_LT_ENABLE_SHARED_DEFAULT[@:>@])],
+    [p=${PACKAGE-default}
+    case $enableval in
+    yes) enable_shared=yes ;;
+    no) enable_shared=no ;;
+    *)
+      enable_shared=no
+      # Look at the argument we got.  We use all the common list separators.
+      lt_save_ifs=$IFS; IFS=$IFS$PATH_SEPARATOR,
+      for pkg in $enableval; do
+	IFS=$lt_save_ifs
+	if test "X$pkg" = "X$p"; then
+	  enable_shared=yes
+	fi
+      done
+      IFS=$lt_save_ifs
+      ;;
+    esac],
+    [enable_shared=]_LT_ENABLE_SHARED_DEFAULT)
+
+    _LT_DECL([build_libtool_libs], [enable_shared], [0],
+	[Whether or not to build shared libraries])
+])# _LT_ENABLE_SHARED
+
+LT_OPTION_DEFINE([LT_INIT], [shared], [_LT_ENABLE_SHARED([yes])])
+LT_OPTION_DEFINE([LT_INIT], [disable-shared], [_LT_ENABLE_SHARED([no])])
+
+# Old names:
+AC_DEFUN([AC_ENABLE_SHARED],
+[_LT_SET_OPTION([LT_INIT], m4_if([$1], [no], [disable-])[shared])
+])
+
+AC_DEFUN([AC_DISABLE_SHARED],
+[_LT_SET_OPTION([LT_INIT], [disable-shared])
+])
+
+AU_DEFUN([AM_ENABLE_SHARED], [AC_ENABLE_SHARED($@)])
+AU_DEFUN([AM_DISABLE_SHARED], [AC_DISABLE_SHARED($@)])
+
+dnl aclocal-1.4 backwards compatibility:
+dnl AC_DEFUN([AM_ENABLE_SHARED], [])
+dnl AC_DEFUN([AM_DISABLE_SHARED], [])
+
+
+
+# _LT_ENABLE_STATIC([DEFAULT])
+# ----------------------------
+# implement the --enable-static flag, and support the 'static' and
+# 'disable-static' LT_INIT options.
+# DEFAULT is either 'yes' or 'no'.  If omitted, it defaults to 'yes'.
+m4_define([_LT_ENABLE_STATIC],
+[m4_define([_LT_ENABLE_STATIC_DEFAULT], [m4_if($1, no, no, yes)])dnl
+AC_ARG_ENABLE([static],
+    [AS_HELP_STRING([--enable-static@<:@=PKGS@:>@],
+	[build static libraries @<:@default=]_LT_ENABLE_STATIC_DEFAULT[@:>@])],
+    [p=${PACKAGE-default}
+    case $enableval in
+    yes) enable_static=yes ;;
+    no) enable_static=no ;;
+    *)
+     enable_static=no
+      # Look at the argument we got.  We use all the common list separators.
+      lt_save_ifs=$IFS; IFS=$IFS$PATH_SEPARATOR,
+      for pkg in $enableval; do
+	IFS=$lt_save_ifs
+	if test "X$pkg" = "X$p"; then
+	  enable_static=yes
+	fi
+      done
+      IFS=$lt_save_ifs
+      ;;
+    esac],
+    [enable_static=]_LT_ENABLE_STATIC_DEFAULT)
+
+    _LT_DECL([build_old_libs], [enable_static], [0],
+	[Whether or not to build static libraries])
+])# _LT_ENABLE_STATIC
+
+LT_OPTION_DEFINE([LT_INIT], [static], [_LT_ENABLE_STATIC([yes])])
+LT_OPTION_DEFINE([LT_INIT], [disable-static], [_LT_ENABLE_STATIC([no])])
+
+# Old names:
+AC_DEFUN([AC_ENABLE_STATIC],
+[_LT_SET_OPTION([LT_INIT], m4_if([$1], [no], [disable-])[static])
+])
+
+AC_DEFUN([AC_DISABLE_STATIC],
+[_LT_SET_OPTION([LT_INIT], [disable-static])
+])
+
+AU_DEFUN([AM_ENABLE_STATIC], [AC_ENABLE_STATIC($@)])
+AU_DEFUN([AM_DISABLE_STATIC], [AC_DISABLE_STATIC($@)])
+
+dnl aclocal-1.4 backwards compatibility:
+dnl AC_DEFUN([AM_ENABLE_STATIC], [])
+dnl AC_DEFUN([AM_DISABLE_STATIC], [])
+
+
+
+# _LT_ENABLE_FAST_INSTALL([DEFAULT])
+# ----------------------------------
+# implement the --enable-fast-install flag, and support the 'fast-install'
+# and 'disable-fast-install' LT_INIT options.
+# DEFAULT is either 'yes' or 'no'.  If omitted, it defaults to 'yes'.
+m4_define([_LT_ENABLE_FAST_INSTALL],
+[m4_define([_LT_ENABLE_FAST_INSTALL_DEFAULT], [m4_if($1, no, no, yes)])dnl
+AC_ARG_ENABLE([fast-install],
+    [AS_HELP_STRING([--enable-fast-install@<:@=PKGS@:>@],
+    [optimize for fast installation @<:@default=]_LT_ENABLE_FAST_INSTALL_DEFAULT[@:>@])],
+    [p=${PACKAGE-default}
+    case $enableval in
+    yes) enable_fast_install=yes ;;
+    no) enable_fast_install=no ;;
+    *)
+      enable_fast_install=no
+      # Look at the argument we got.  We use all the common list separators.
+      lt_save_ifs=$IFS; IFS=$IFS$PATH_SEPARATOR,
+      for pkg in $enableval; do
+	IFS=$lt_save_ifs
+	if test "X$pkg" = "X$p"; then
+	  enable_fast_install=yes
+	fi
+      done
+      IFS=$lt_save_ifs
+      ;;
+    esac],
+    [enable_fast_install=]_LT_ENABLE_FAST_INSTALL_DEFAULT)
+
+_LT_DECL([fast_install], [enable_fast_install], [0],
+	 [Whether or not to optimize for fast installation])dnl
+])# _LT_ENABLE_FAST_INSTALL
+
+LT_OPTION_DEFINE([LT_INIT], [fast-install], [_LT_ENABLE_FAST_INSTALL([yes])])
+LT_OPTION_DEFINE([LT_INIT], [disable-fast-install], [_LT_ENABLE_FAST_INSTALL([no])])
+
+# Old names:
+AU_DEFUN([AC_ENABLE_FAST_INSTALL],
+[_LT_SET_OPTION([LT_INIT], m4_if([$1], [no], [disable-])[fast-install])
+AC_DIAGNOSE([obsolete],
+[$0: Remove this warning and the call to _LT_SET_OPTION when you put
+the 'fast-install' option into LT_INIT's first parameter.])
+])
+
+AU_DEFUN([AC_DISABLE_FAST_INSTALL],
+[_LT_SET_OPTION([LT_INIT], [disable-fast-install])
+AC_DIAGNOSE([obsolete],
+[$0: Remove this warning and the call to _LT_SET_OPTION when you put
+the 'disable-fast-install' option into LT_INIT's first parameter.])
+])
+
+dnl aclocal-1.4 backwards compatibility:
+dnl AC_DEFUN([AC_ENABLE_FAST_INSTALL], [])
+dnl AC_DEFUN([AM_DISABLE_FAST_INSTALL], [])
+
+
+# _LT_WITH_AIX_SONAME([DEFAULT])
+# ----------------------------------
+# implement the --enable-aix-soname configure option, and support the
+# `aix-soname=aix' and `aix-soname=both' and `aix-soname=svr4' LT_INIT options.
+# DEFAULT is either `aix', `both', or `svr4'.  If omitted, it defaults to `aix'.
+m4_define([_LT_WITH_AIX_SONAME],
+[m4_define([_LT_WITH_AIX_SONAME_DEFAULT], [m4_if($1, svr4, svr4, m4_if($1, both, both, aix))])dnl
+shared_archive_member_spec=
+case $host,$enable_shared in
+power*-*-aix[[5-9]]*,yes)
+  AC_MSG_CHECKING([which variant of shared library versioning to provide])
+  AC_ARG_ENABLE([aix-soname],
+    [AS_HELP_STRING([--enable-aix-soname=aix|svr4|both],
+      [shared library versioning (aka "SONAME") variant to provide on AIX, @<:@default=]_LT_WITH_AIX_SONAME_DEFAULT[@:>@.])],
+    [case $enableval in
+     aix|svr4|both)
+       ;;
+     *)
+       AC_MSG_ERROR([Unknown argument to --enable-aix-soname])
+       ;;
+     esac
+     lt_cv_with_aix_soname=$enable_aix_soname],
+    [_AC_ENABLE_IF([with], [aix-soname],
+        [case $withval in
+         aix|svr4|both)
+           ;;
+         *)
+           AC_MSG_ERROR([Unknown argument to --with-aix-soname])
+           ;;
+         esac
+         lt_cv_with_aix_soname=$with_aix_soname],
+        [AC_CACHE_VAL([lt_cv_with_aix_soname],
+           [lt_cv_with_aix_soname=]_LT_WITH_AIX_SONAME_DEFAULT)])
+     enable_aix_soname=$lt_cv_with_aix_soname])
+  with_aix_soname=$enable_aix_soname
+  AC_MSG_RESULT([$with_aix_soname])
+  if test aix != "$with_aix_soname"; then
+    # For the AIX way of multilib, we name the shared archive member
+    # based on the bitwidth used, traditionally 'shr.o' or 'shr_64.o',
+    # and 'shr.imp' or 'shr_64.imp', respectively, for the Import File.
+    # Even when GNU compilers ignore OBJECT_MODE but need '-maix64' flag,
+    # the AIX toolchain works better with OBJECT_MODE set (default 32).
+    if test 64 = "${OBJECT_MODE-32}"; then
+      shared_archive_member_spec=shr_64
+    else
+      shared_archive_member_spec=shr
+    fi
+  fi
+  ;;
+power*-*-aix[[5-9]]*,'')
+  AC_MSG_WARN([for $host, specify if building shared libraries for versioning (svr4|both)])
+  AC_MSG_CHECKING([which variant of shared library versioning to provide])
+  with_aix_soname=aix
+  AC_MSG_RESULT([(default) $with_aix_soname])
+  ;;
+*)
+  AC_MSG_CHECKING([which variant of shared library versioning to provide])
+  with_aix_soname=aix
+  AC_MSG_RESULT([(default) $with_aix_soname])
+  ;;
+esac
+
+_LT_DECL([], [shared_archive_member_spec], [0],
+    [Shared archive member basename, for filename based shared library versioning on AIX])dnl
+])# _LT_WITH_AIX_SONAME
+
+LT_OPTION_DEFINE([LT_INIT], [aix-soname=aix], [_LT_WITH_AIX_SONAME([aix])])
+LT_OPTION_DEFINE([LT_INIT], [aix-soname=both], [_LT_WITH_AIX_SONAME([both])])
+LT_OPTION_DEFINE([LT_INIT], [aix-soname=svr4], [_LT_WITH_AIX_SONAME([svr4])])
+
+
+# _LT_WITH_PIC([MODE])
+# --------------------
+# implement the --enable-pic flag, and support the 'pic-only' and 'no-pic'
+# LT_INIT options.
+# MODE is either 'yes' or 'no'.  If omitted, it defaults to 'both'.
+m4_define([_LT_WITH_PIC],
+[AC_ARG_ENABLE([pic],
+    [AS_HELP_STRING([--enable-pic@<:@=PKGS@:>@],
+	[try to use only PIC/non-PIC objects @<:@default=use both@:>@])],
+    [lt_p=${PACKAGE-default}
+     case $enableval in
+     yes|no) pic_mode=$enableval ;;
+     *)
+       pic_mode=default
+       # Look at the argument we got.  We use all the common list separators.
+       lt_save_ifs=$IFS; IFS=$IFS$PATH_SEPARATOR,
+       for lt_pkg in $enableval; do
+	 IFS=$lt_save_ifs
+	 if test "X$lt_pkg" = "X$lt_p"; then
+	   pic_mode=yes
+	 fi
+       done
+       IFS=$lt_save_ifs
+       ;;
+     esac],
+    [dnl Continue to support --with-pic and --without-pic, for backward
+     dnl compatibility.
+     _AC_ENABLE_IF([with], [pic],
+	[lt_p=${PACKAGE-default}
+	 case $withval in
+	 yes|no) pic_mode=$withval ;;
+	 *)
+	   pic_mode=default
+	   # Look at the argument we got.  We use all the common list separators.
+	   lt_save_ifs=$IFS; IFS=$IFS$PATH_SEPARATOR,
+	   for lt_pkg in $withval; do
+	     IFS=$lt_save_ifs
+	     if test "X$lt_pkg" = "X$lt_p"; then
+	       pic_mode=yes
+	     fi
+	   done
+	   IFS=$lt_save_ifs
+	   ;;
+	 esac],
+	[pic_mode=m4_default([$1], [default])])]
+    )
+
+_LT_DECL([], [pic_mode], [0], [What type of objects to build])dnl
+])# _LT_WITH_PIC
+
+LT_OPTION_DEFINE([LT_INIT], [pic-only], [_LT_WITH_PIC([yes])])
+LT_OPTION_DEFINE([LT_INIT], [no-pic], [_LT_WITH_PIC([no])])
+
+# Old name:
+AU_DEFUN([AC_LIBTOOL_PICMODE],
+[_LT_SET_OPTION([LT_INIT], [pic-only])
+AC_DIAGNOSE([obsolete],
+[$0: Remove this warning and the call to _LT_SET_OPTION when you
+put the 'pic-only' option into LT_INIT's first parameter.])
+])
+
+dnl aclocal-1.4 backwards compatibility:
+dnl AC_DEFUN([AC_LIBTOOL_PICMODE], [])
+
+
+# _LT_ENABLE_CXX_STDLIB([MODE])
+# --------------------
+# implement the --enable-cxx-stdlib flag, and support the 'cxx-stdlib' and 'no-cxx-stdlib'
+# LT_INIT options.
+# MODE is either 'yes' or 'no'.  If omitted, it defaults to 'no'.
+m4_define([_LT_ENABLE_CXX_STDLIB],
+[m4_define([_LT_ENABLE_CXX_STDLIB_DEFAULT], [m4_if($1, yes, yes, no)])dnl
+stdlibflag=-nostdlib
+AC_ARG_ENABLE([cxx-stdlib],
+    [AS_HELP_STRING([--enable-cxx-stdlib@<:@=PKGS@:>@],
+	  [let the compiler frontend decide what standard libraries to link when building C++ shared libraries and modules @<:@default=]_LT_ENABLE_CXX_STDLIB_DEFAULT[@:>@])],
+    [p=${PACKAGE-default}
+    case $enableval in
+    yes) enable_cxx_stdlib=yes ;;
+    no) enable_cxx_stdlib=no ;;
+    *)
+     enable_cxx_stdlib=no
+      # Look at the argument we got.  We use all the common list separators.
+      lt_save_ifs=$IFS; IFS=$IFS$PATH_SEPARATOR,
+      for pkg in $enableval; do
+	IFS=$lt_save_ifs
+	if test "X$pkg" = "X$p"; then
+	  enable_cxx_stdlib=yes
+	fi
+      done
+      IFS=$lt_save_ifs
+      ;;
+    esac],
+    [enable_cxx_stdlib=]_LT_ENABLE_CXX_STDLIB_DEFAULT)
+
+if test yes = "$enable_cxx_stdlib"; then
+  stdlibflag=
+fi
+
+_LT_DECL([], [enable_cxx_stdlib], [0], [Whether to let the compiler frontend decide what standard libraries to link when building C++ shared libraries and modules])dnl
+_LT_DECL([], [stdlibflag], [0], [Flag used for specifying not to link standard libraries])dnl
+])# _LT_ENABLE_CXX_STDLIB
+
+LT_OPTION_DEFINE([LT_INIT], [cxx-stdlib], [_LT_ENABLE_CXX_STDLIB([yes])])
+LT_OPTION_DEFINE([LT_INIT], [no-cxx-stdlib], [_LT_ENABLE_CXX_STDLIB([no])])
+
+
+## ----------------- ##
+## LTDL_INIT Options ##
+## ----------------- ##
+
+m4_define([_LTDL_MODE], [])
+LT_OPTION_DEFINE([LTDL_INIT], [nonrecursive],
+		 [m4_define([_LTDL_MODE], [nonrecursive])])
+LT_OPTION_DEFINE([LTDL_INIT], [recursive],
+		 [m4_define([_LTDL_MODE], [recursive])])
+LT_OPTION_DEFINE([LTDL_INIT], [subproject],
+		 [m4_define([_LTDL_MODE], [subproject])])
+
+m4_define([_LTDL_TYPE], [])
+LT_OPTION_DEFINE([LTDL_INIT], [installable],
+		 [m4_define([_LTDL_TYPE], [installable])])
+LT_OPTION_DEFINE([LTDL_INIT], [convenience],
+		 [m4_define([_LTDL_TYPE], [convenience])])

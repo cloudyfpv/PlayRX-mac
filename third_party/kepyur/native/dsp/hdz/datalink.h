@@ -1,1 +1,57 @@
-Ly8gVGhlIGRhdGEgbGluazogd2hhdCB0aGUgVlRYIHNlbmRzIGJlc2lkZSB0aGUgcGljdHVyZSAoaXRzIHN0YXR1cywgdGhlIGZsaWdodCBjb250cm9sbGVyJ3MgT1NEIGNoYXJhY3RlcnMpLg0KLy8gU3RyZWFtaW5nIHBvcnQgb2Ygc3Bpa2Uvb3NkLnB5OyB0aGUgbGF5ZXJzIGFyZSBpbiBzcGlrZS9SRUFETUUubWQgIlRoZSBkYXRhIGxpbmsiLg0KI3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8Y29tcGxleD4NCiNpbmNsdWRlIDxjc3RkZGVmPg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQoNCm5hbWVzcGFjZSBoZHogew0KDQpzdHJ1Y3QgT3NkIHsNCiAgc3RhdGljIGNvbnN0ZXhwciBpbnQgQ09MUyA9IDUzLCBST1dTID0gMjA7ICAvLyB0aGUgbGFyZ2VzdCBzY3JlZW4NCiAgdWludDMyX3Qgc2VyaWFsID0gMDsgICAgICAgICAgICAgLy8gY2hhbmdlcyB3aGVuZXZlciB0aGUgc2NyZWVuIChjb2xzLCByb3dzLCBjZWxsKSBkb2VzDQogIGludCBjb2xzID0gMCwgcm93cyA9IDA7ICAgICAgICAgIC8vIDAgeCAwIHVudGlsIGFuIE9TRCByb3cgYXJyaXZlcywgdGhlbiB0aGUgZ29nZ2xlcycgNTAgeCAxOCAoYSAzMCB4IDE2IGdyaWQgaXMNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gbGFpZCBvdXQgb24gaXQgYXMgdGhleSBkbykgb3IgNTMgeCAyMA0KICB1aW50MTZfdCBjZWxsW1JPV1NdW0NPTFNdID0ge307ICAvLyBjaGFyYWN0ZXIgY29kZSwgKyAyNTYgZm9yIHRoZSBzZWNvbmQgZm9udCBwYWdlOyAwID0gZW1wdHkNCiAgYm9vbCBoYXZlX3N0YXR1cyA9IGZhbHNlOw0KICB1aW50OF90IHN0YXR1c1sxNV0gPSB7fTsgICAgICAgICAvLyB0aGUgc3RhdHVzIHBhY2tldDogdmlkZW8gZm9ybWF0LCBGQyBuYW1lICg0KSwgY291bnRlciwgMHg4MCArIHRlbXBlcmF0dXJlDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIGxldmVsLCBmb250LCAwLCBjYW1lcmEgaWQsIGZjIGxvY2ssIHJhdGlvICgweGFhID0gNDozKSwgZmlybXdhcmUgdmVyc2lvbiAoMykNCiAgdW5zaWduZWQgc3RhdHVzX3JlcGVhdHMgPSAwOyAgICAgLy8gc3RhdHVzIHBhY2tldHMgaW4gYSByb3cgd2hvc2UgdmlkZW8gZm9ybWF0IGJ5dGUgd2FzIHRoZSBzYW1lLCBzaW5jZSBhIHJlc2V0DQogIHVpbnQ2NF90IHBhY2tldHMgPSAwLCBiYWQgPSAwOyAgIC8vIHBhY2tldHMgd2l0aCBib3RoIGNoZWNrc3VtcyByaWdodDsgaGVhZGVycyB0aGF0IGZhaWxlZA0KfTsNCg0KY2xhc3MgRGF0YUxpbmsgew0KIHB1YmxpYzoNCiAgRGF0YUxpbmsoKTsNCiAgLy8gTG9jayBsb3N0IG9yIGZvdW5kOiBmb3JnZXQgdGhlIHN0cmVhbS4gVGhlIHNjcmVlbiBzdGF5cyAoYSB3ZWFrIHNpZ25hbCBsb3NlcyBsb2NrIG9mdGVuLCBhbmQgZXZlcnkgcm93IGlzDQogIC8vIHNlbnQgYWdhaW4gd2l0aGluIGEgc2Vjb25kLCBlbXB0eSBvbmVzIHRvbyk7IHdob2V2ZXIgc2hvd3MgaXQgaGlkZXMgaXQgd2hpbGUgdGhlcmUgaXMgbm8gc2lnbmFsLg0KICB2b2lkIHJlc2V0KCk7DQogIC8vIGNhcnJpZXJzIC05LCAtMTAsIC0xMSBvZiBvbmUgc3ltYm9sLCBlcXVhbGl6ZWQgYXMgdGhlIHBpY3R1cmUncyBjZWxscyBhcmUgKHBvaW50cyBvbiB0aGUgZGlhZ29uYWxzKQ0KICB2b2lkIHB1c2goY29uc3Qgc3RkOjpjb21wbGV4PGZsb2F0PiAqYyk7DQogIGNvbnN0IE9zZCAmb3NkKCkgY29uc3QgeyByZXR1cm4gb3NkXzsgfQ0KDQogcHJpdmF0ZToNCiAgdm9pZCBjZWxsKGZsb2F0IHN1LCBmbG9hdCBzdik7DQogIHZvaWQgYml0KHVpbnQ4X3QgYik7DQogIHZvaWQgYmxvY2soKTsNCiAgdm9pZCBieXRlKHVpbnQ4X3Qgdik7DQogIHZvaWQgcGFja2V0KHVpbnQ4X3QgdHlwZSwgY29uc3QgdWludDhfdCAqZCwgaW50IG4pOw0KDQogIC8vIFZpdGVyYmkgKEsgPSA3LCBvdXRwdXRzIDEzMyBhbmQgMTcxIG9jdGFsIHBlciBpbnB1dCBiaXQpLCBkZWNpZGVkIDY0IGNlbGxzIGJhY2ssIGEgYmxvY2sncyB3b3J0aCBhdCBhIHRpbWUNCiAgc3RhdGljIGNvbnN0ZXhwciBpbnQgSElTVCA9IDI1NiwgTEFHID0gNjQ7DQogIGZsb2F0IHBtX1s2NF07DQogIHVpbnQ2NF90IGhpc3RfW0hJU1RdOyAgLy8gcGVyIGNlbGw6IGJpdCBzID0gc3RhdGUgcyB3YXMgcmVhY2hlZCBmcm9tIGl0cyB1cHBlciBwcmVkZWNlc3Nvcg0KICB1aW50NjRfdCBuXyA9IDA7ICAgICAgIC8vIGNlbGxzIHRha2VuIGluDQogIC8vIGJsb2NrcyBvZiAxMjggYml0cw0KICBib29sIHN5bmNlZF8gPSBmYWxzZTsNCiAgdWludDhfdCByaW5nX1sxMDI0XTsgICAvLyB0aGUgbGFzdCA4IGJsb2Nrcycgd29ydGggb2YgYml0cywgd2hpbGUgbG9va2luZyBmb3IgdGhlIHN5bmMgd29yZHMNCiAgdWludDY0X3QgbmJfID0gMDsNCiAgdWludDhfdCBibGtfWzEyOF07DQogIGludCBmaWxsXyA9IDAsIHBsYWNlXyA9IDAsIHBvbF8gPSAwLCBiYWRfc3luY18gPSAwOw0KICAvLyBwYWNrZXRzDQogIHVpbnQ4X3QgYnVmX1sxMjhdOw0KICBpbnQgbmJ1Zl8gPSAwOw0KICBPc2Qgb3NkXzsNCn07DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+// The data link: what the VTX sends beside the picture (its status, the flight controller's OSD characters).
+// Streaming port of spike/osd.py; the layers are in spike/README.md "The data link".
+#pragma once
+#include <complex>
+#include <cstddef>
+#include <cstdint>
+
+namespace hdz {
+
+struct Osd {
+  static constexpr int COLS = 53, ROWS = 20;  // the largest screen
+  uint32_t serial = 0;             // changes whenever the screen (cols, rows, cell) does
+  int cols = 0, rows = 0;          // 0 x 0 until an OSD row arrives, then the goggles' 50 x 18 (a 30 x 16 grid is
+                                   // laid out on it as they do) or 53 x 20
+  uint16_t cell[ROWS][COLS] = {};  // character code, + 256 for the second font page; 0 = empty
+  bool have_status = false;
+  uint8_t status[15] = {};         // the status packet: video format, FC name (4), counter, 0x80 + temperature
+                                   // level, font, 0, camera id, fc lock, ratio (0xaa = 4:3), firmware version (3)
+  unsigned status_repeats = 0;     // status packets in a row whose video format byte was the same, since a reset
+  uint64_t packets = 0, bad = 0;   // packets with both checksums right; headers that failed
+};
+
+class DataLink {
+ public:
+  DataLink();
+  // Lock lost or found: forget the stream. The screen stays (a weak signal loses lock often, and every row is
+  // sent again within a second, empty ones too); whoever shows it hides it while there is no signal.
+  void reset();
+  // carriers -9, -10, -11 of one symbol, equalized as the picture's cells are (points on the diagonals)
+  void push(const std::complex<float> *c);
+  const Osd &osd() const { return osd_; }
+
+ private:
+  void cell(float su, float sv);
+  void bit(uint8_t b);
+  void block();
+  void byte(uint8_t v);
+  void packet(uint8_t type, const uint8_t *d, int n);
+
+  // Viterbi (K = 7, outputs 133 and 171 octal per input bit), decided 64 cells back, a block's worth at a time
+  static constexpr int HIST = 256, LAG = 64;
+  float pm_[64];
+  uint64_t hist_[HIST];  // per cell: bit s = state s was reached from its upper predecessor
+  uint64_t n_ = 0;       // cells taken in
+  // blocks of 128 bits
+  bool synced_ = false;
+  uint8_t ring_[1024];   // the last 8 blocks' worth of bits, while looking for the sync words
+  uint64_t nb_ = 0;
+  uint8_t blk_[128];
+  int fill_ = 0, place_ = 0, pol_ = 0, bad_sync_ = 0;
+  // packets
+  uint8_t buf_[128];
+  int nbuf_ = 0;
+  Osd osd_;
+};
+
+}  // namespace hdz

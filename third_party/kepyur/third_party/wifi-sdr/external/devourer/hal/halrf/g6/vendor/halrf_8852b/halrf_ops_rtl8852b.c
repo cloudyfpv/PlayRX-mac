@@ -1,1 +1,50 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMyAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaW5jbHVkZSAiLi4vaGFscmZfcHJlY29tcC5oIg0KI2lmZGVmIFJGXzg4NTJCX1NVUFBPUlQNCg0Kc3RhdGljIHN0cnVjdCBoYWxyZl9yZmtfb3BzIHJma19vcHNfODg1MmI9IHsNCgkub3BzX3J4X2RjayA9IGhhbHJmX3J4X2Rja184ODUyYiwNCgkub3BzX2RvX3R4Z2FwayA9IGhhbHJmX2RvX3R4Z2Fwa184ODUyYiwNCgkub3BzX3Rzc2lfZGlzYWJsZSA9IGhhbHJmX3Rzc2lfZGlzYWJsZV84ODUyYiwNCgkub3BzX2RvX3Rzc2kgPSBoYWxyZl9kb190c3NpXzg4NTJiLA0KCS5vcHNfZHBrID0gaGFscmZfZHBrXzg4NTJiLA0KCS5vcHNfZGFjayA9IGhhbHJmX2RhY19jYWxfODg1MmIsDQoJLm9wc19sb190ZXN0ID0gaGFscmZfbG9fdGVzdF84ODUyYiwNCgkub3BzX2NvbmZpZ19yYWRpb190b19mdyA9IGhhbHJmX2NvbmZpZ184ODUyYl9yYWRpb190b19mdywJDQoJLm9wc190eGdhcGtfd190YWJsZV9kZWZhdWx0ID0gaGFscmZfdHhnYXBrX3dyaXRlX3RhYmxlX2RlZmF1bHRfODg1MmIsDQoJLm9wc190eGdhcGtfZW5hYmxlID0gaGFscmZfdHhnYXBrX2VuYWJsZV84ODUyYiwNCgkub3BzX3R4Z2Fwa19pbml0ID0gaGFscmZfdHhnYXBrX2luaXRfODg1MmIsDQojaWZkZWYgSEFMUkZfTUNDX0RCQ0MNCgkub3BzX2NobGtfcmVsb2FkX2NoZWNrID0gaGFscmZfY2hsa19yZWxvYWRfY2hlY2tfODg1MmIsDQojZW5kaWYNCn07DQoNCnZvaWQgcmZfc2V0X29wc184ODUyYihzdHJ1Y3QgcmZfaW5mbyAqcmYpIHsNCg0KCXJmLT5yZl9yZmtfb3BzID0gJnJma19vcHNfODg1MmI7DQp9DQoNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2023  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#include "../halrf_precomp.h"
+#ifdef RF_8852B_SUPPORT
+
+static struct halrf_rfk_ops rfk_ops_8852b= {
+	.ops_rx_dck = halrf_rx_dck_8852b,
+	.ops_do_txgapk = halrf_do_txgapk_8852b,
+	.ops_tssi_disable = halrf_tssi_disable_8852b,
+	.ops_do_tssi = halrf_do_tssi_8852b,
+	.ops_dpk = halrf_dpk_8852b,
+	.ops_dack = halrf_dac_cal_8852b,
+	.ops_lo_test = halrf_lo_test_8852b,
+	.ops_config_radio_to_fw = halrf_config_8852b_radio_to_fw,	
+	.ops_txgapk_w_table_default = halrf_txgapk_write_table_default_8852b,
+	.ops_txgapk_enable = halrf_txgapk_enable_8852b,
+	.ops_txgapk_init = halrf_txgapk_init_8852b,
+#ifdef HALRF_MCC_DBCC
+	.ops_chlk_reload_check = halrf_chlk_reload_check_8852b,
+#endif
+};
+
+void rf_set_ops_8852b(struct rf_info *rf) {
+
+	rf->rf_rfk_ops = &rfk_ops_8852b;
+}
+
+#endif

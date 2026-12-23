@@ -1,1 +1,183 @@
-LyoqDQogKiBAZGVmZ3JvdXAgICAgU1dpRi1Db2RlYw0KICogQGluZ3JvdXAgICAgIHN3aWYtY29kZWMtbGluZWFyDQogKiBAYnJpZWYgICAgICAgYW4gb3Blbi1zb3VyY2Ugc2xpZGluZyB3aW5kb3cgRkVDIGNvZGVjIGluIEMgKGxpbmVhciBvcGVyYXRpb25zKQ0KICogQHsNCiAqDQogKiBAZmlsZQ0KICogQGJyaWVmICAgICAgIEEgImZ1bGwgc3ltYm9sIiBpcyBhIHN5bWJvbCB3aXRoIGEgZnVsbCBzcGVjaWZpY2F0aW9uIG9mDQogKiAgICAgICAgICAgICAgd2hhdCBpdCByZXByZXNlbnRzLCBlLmcuIGFuIGVuY29kaW5nIGhlYWRlci4NCiAqDQogKiBAYXV0aG9yICAgICAgT3VtYWltYSBBdHRpYSA8b3VtYWltYS5hdHRpYUBpbnJpYS5mcj4NCiAqLw0KDQovKioNCiAqIFNXaUYgQ29kZWM6IA0KICogaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvc3dpZi1jb2RlYw0KICovDQoNCiNpZm5kZWYgX19TV0lGX0ZVTExfU1lNQk9MX0hfXw0KI2RlZmluZSBfX1NXSUZfRlVMTF9TWU1CT0xfSF9fDQoNCiNpZmRlZiBfX2NwbHVzcGx1cw0KZXh0ZXJuICJDIiB7DQojZW5kaWYNCg0KLyogVGhlcmUgd2VyZSBpbml0aWFsbHkgdHdvIGRlc2lnbmVkIGltcGxlbWVudGF0aW9ucyBvZiB0aGUgZnVsbF9zeW1ib2wNCiAqIC0gb25lIHJlaW1wbGVtZW50ZWQgaW4gc3dpZl9mdWxsX3N5bWJvbF9pbXBsLmMgKERFRkFVTFQgT05FKQ0KICogLSBvbmUgYXMgd3JhcHBlciBvbiB0b3Agb2YgbGlibGMgKE5PIExPTkdFUiBVU0VELCBmaXhlZCBzaXplLCBubyBtYWxsb2MpDQogKi8NCiAgDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qKg0KICogQSBzeW1ib2wgKGUuZy4gYSBwYWNrZXQsIGNvZGVkIG9mIG5vdCwgc2VlbiBhcyBhbiBhcnJheSBvZiBHRih4eCkgY29lZnMuDQogKi8NCnR5cGVkZWYgc3RydWN0IHNfc3dpZl9mdWxsX3N5bWJvbF90IHN3aWZfZnVsbF9zeW1ib2xfdDsNCg0KLyoqDQogKiBBIHNldCBvZiBzeW1ib2xzLiBZb3UgY2FuIGFkZCBzeW1ib2xzLCByZW1vdmUgc3ltYm9scywgZXRjLg0KICovDQp0eXBlZGVmIHN0cnVjdCBzX3N3aWZfZnVsbF9zeW1ib2xfc2V0X3Qgc3dpZl9mdWxsX3N5bWJvbF9zZXRfdDsNCg0KLyoqDQogKiBVc2VkIGZvciBhIG5vbi1zcGVjaWZpZWQvbm9uLWV4aXN0aW5nIHZhbHVlIG9mIHN5bWJvbF9pZA0KICovDQojZGVmaW5lIFNZTUJPTF9JRF9OT05FIDB4ZmZmZmZmZmZ1bA0KDQovKioNCiAqIEFuIGlkZW50aWZpZXIgZm9yIGEgc291cmNlIHN5bWJvbCAoc291cmNlIHN5bWJvbCBpbmRleCkNCiAqLw0KdHlwZWRlZiB1aW50MzJfdCBzeW1ib2xfaWRfdDsNCiAgICANCi8qKg0KICogQGJyaWVmIENyZWF0ZSBhIGZ1bGxfc3ltYm9sIGZyb20gYSBzb3VyY2Ugc3ltYm9sDQogKi8NCnN3aWZfZnVsbF9zeW1ib2xfdCAqZnVsbF9zeW1ib2xfY3JlYXRlX2Zyb21fc291cmNlDQoodWludDMyX3Qgc3ltYm9sX2lkLCB1aW50OF90ICpzeW1ib2xfZGF0YSwgdWludDMyX3Qgc3ltYm9sX3NpemUpOw0KDQovKioNCiAqIEBicmllZiBDcmVhdGUgYSBmdWxsX3N5bWJvbCBmcm9tIGEgc2V0IG9mIGNvZWZmaWljZW50cyBhbmQgYSBzeW1ib2wNCiAqICAgICAgICB0eXBpY2FsbHkgdGhpcyBpcyBwcm92aWRlZCBmcm9tIGEgcmVjZWl2ZWQgcmVwYWlyIHBhY2tldA0KICovDQpzd2lmX2Z1bGxfc3ltYm9sX3QgKmZ1bGxfc3ltYm9sX2NyZWF0ZQ0KKHVpbnQ4X3QgKnN5bWJvbF9jb2VmX3RhYmxlLCB1aW50MzJfdCBtaW5fc3ltYm9sX2lkLCB1aW50MzJfdCBuYl9zeW1ib2xfaWQsDQogdWludDhfdCAqc3ltYm9sX2RhdGEsIHVpbnQzMl90IHN5bWJvbF9zaXplKTsNCg0KLyoqDQogKiBAYnJpZWYgR2V0IHRoZSBzaXplIG9mIHRoZSBkYXRhDQogKi8NCnVpbnQzMl90IGZ1bGxfc3ltYm9sX2dldF9zaXplKHN3aWZfZnVsbF9zeW1ib2xfdCAqZnVsbF9zeW1ib2wpOw0KDQovKioNCiAqIEBicmllZiBHZXQgdGhlIG1pbmltdW0gc291cmNlIGluZGV4IHRoYXQgYXBwZWFycyBpbiB0aGUgc3ltYm9sDQogKiAgICAgICAgcmV0dXJucyBTWU1CT0xfSURfTk9ORSBpZiB0aGVyZSBpcyBub25lIChlLmcuIHN5bWJvbCBpcyAwKQ0KICovDQp1aW50MzJfdCBmdWxsX3N5bWJvbF9nZXRfbWluX3N5bWJvbF9pZChzd2lmX2Z1bGxfc3ltYm9sX3QgKmZ1bGxfc3ltYm9sKTsNCg0KLyoqDQogKiBAYnJpZWYgR2V0IHRoZSBtYXhpbXVtIHNvdXJjZSBpbmRleCB0aGF0IGFwcGVhcnMgaW4gdGhlIHN5bWJvbA0KICogICAgICAgIHJldHVybnMgU1lNQk9MX0lEX05PTkUgaWYgdGhlcmUgaXMgbm9uZSAoZS5nLiBzeW1ib2wgaXMgMCkNCiAqLw0KdWludDMyX3QgZnVsbF9zeW1ib2xfZ2V0X21heF9zeW1ib2xfaWQoc3dpZl9mdWxsX3N5bWJvbF90ICpmdWxsX3N5bWJvbCk7DQoNCi8qKg0KICogQGJyaWVmIEdldCB0aGUgc3ltYm9sICdkYXRhJy4gcmVzdWx0X2RhdGEgc2hvdWxkIGJlIGEgcG9pbnRlciB0byBhDQogKiAgICAgICAgYSBibG9jayBvZiBtZW1vcnkgb2Ygc2l6ZSBhdCBsZWFzdCBmdWxsX3N5bWJvbF9nZXRfc2l6ZShmdWxsX3N5bWJvbCkNCiAqLw0Kdm9pZCBmdWxsX3N5bWJvbF9nZXRfZGF0YQ0KKHN3aWZfZnVsbF9zeW1ib2xfdCAqZnVsbF9zeW1ib2wsIHVpbnQ4X3QgKnJlc3VsdF9kYXRhKTsNCg0KDQovKioNCiAqIEBicmllZiBHZXQgdGhlIGNvZWZmaWNpZW50IGNvcnJlc3BvbmRpbmcgdG8gdGhlIHNwZWNpZmllZCBzeW1ib2wgaWRlbnRpZmllcg0KICovDQp1aW50OF90IGZ1bGxfc3ltYm9sX2dldF9jb2VmDQooc3dpZl9mdWxsX3N5bWJvbF90ICpmdWxsX3N5bWJvbCwgdWludDMyX3Qgc3ltYm9sX2lkKTsNCg0KLyoqDQogKiBAYnJpZWYgUmV0dXJuIHRoZSBudW1iZXIgb2YgY29lZmZpY2llbnRzIHByZXNlbnQgaW4gdGhlIHN5bWJvbA0KICogICAgICAgIChtYXggc3ltYm9sIGlkIC0gbWluIHN5bWJvbCBpZCkrMTsNCiAqICAgICAgICBOb3RlOiByZXR1cm5zIHplcm8gaWYgdGhlcmUgYXJlIG5vbmUgKGUuZy4gc3ltYm9sIGlzIHplcm8pDQogKi8NCnN0YXRpYyBpbmxpbmUgdWludDMyX3QgZnVsbF9zeW1ib2xfY291bnRfY29lZihzd2lmX2Z1bGxfc3ltYm9sX3QgKmZ1bGxfc3ltYm9sKQ0Kew0KICAgIHVpbnQzMl90IG1pbl9zeW1ib2xfaWQgPSBmdWxsX3N5bWJvbF9nZXRfbWluX3N5bWJvbF9pZChmdWxsX3N5bWJvbCk7IA0KICAgIHVpbnQzMl90IG1heF9zeW1ib2xfaWQgPSBmdWxsX3N5bWJvbF9nZXRfbWF4X3N5bWJvbF9pZChmdWxsX3N5bWJvbCk7DQoNCiAgICBpZiAobWluX3N5bWJvbF9pZCA9PSBTWU1CT0xfSURfTk9ORSkgew0KICAgICAgICByZXR1cm4gMDsNCiAgICB9IGVsc2Ugew0KICAgICAgICByZXR1cm4gbWF4X3N5bWJvbF9pZC1taW5fc3ltYm9sX2lkKzE7DQogICAgfQ0KfQ0KDQovKioNCiAqIEBicmllZiBSZXR1cm5zIHdoZXRoZXIgdGhlIHN5bWJvbCBpcyBhbiBlbXB0eSBzeW1ib2wNCiAqLw0Kc3RhdGljIGlubGluZSBib29sIGZ1bGxfc3ltYm9sX2lzX3plcm8oc3dpZl9mdWxsX3N5bWJvbF90ICpmdWxsX3N5bWJvbCkNCnsNCiAgICByZXR1cm4gZnVsbF9zeW1ib2xfZ2V0X21pbl9zeW1ib2xfaWQoZnVsbF9zeW1ib2wpID09IFNZTUJPTF9JRF9OT05FOw0KfQ0KDQovKioNCiAqIEBicmllZiBSZXR1cm5zIHdoZXRoZXIgdGhlIHN5bWJvbCBpcyBhbiBlbXB0eSBzeW1ib2wNCiAqLw0Kc3RhdGljIGlubGluZSBib29sIGZ1bGxfc3ltYm9sX2hhc19vbmVfaWQoc3dpZl9mdWxsX3N5bWJvbF90ICpmdWxsX3N5bWJvbCkNCnsNCiAgcmV0dXJuICghZnVsbF9zeW1ib2xfaXNfemVybyhmdWxsX3N5bWJvbCkpDQogICAgJiYgKGZ1bGxfc3ltYm9sX2dldF9taW5fc3ltYm9sX2lkKGZ1bGxfc3ltYm9sKQ0KCT09IGZ1bGxfc3ltYm9sX2dldF9tYXhfc3ltYm9sX2lkKGZ1bGxfc3ltYm9sKSk7DQp9DQoNCiANCi8qKg0KICogQGJyaWVmIFJlbGVhc2UgYSBmdWxsX3N5bWJvbA0KICovDQp2b2lkIGZ1bGxfc3ltYm9sX2ZyZWUoc3dpZl9mdWxsX3N5bWJvbF90ICpzd2lmX2Z1bGxfc3ltYm9sKTsNCg0KLyoqDQogKiBAYnJpZWYgQ3JlYXRlIGEgbmV3ICh1bmxpbmtlZCkgY29weSBvZiBhIGZ1bGxfc3ltYm9sDQogKi8NCnN3aWZfZnVsbF9zeW1ib2xfdCAqZnVsbF9zeW1ib2xfY2xvbmUoc3dpZl9mdWxsX3N5bWJvbF90ICpzd2lmX2Z1bGxfc3ltYm9sKTsNCg0KLyoqDQogKiBAYnJpZWYgRHVtcCBhIGZ1bGwgc3ltYm9sIG9uIGEgRklMRQ0KICovICAgIA0Kdm9pZCBmdWxsX3N5bWJvbF9kdW1wKHN3aWZfZnVsbF9zeW1ib2xfdCAqZnVsbF9zeW1ib2wsIEZJTEUgKm91dCk7DQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KLyoqDQogKiBAYnJpZWYgQ3JlYXRlIGEgZnVsbF9zeW1ib2wgc2V0LCB0aGF0IHdpbGwgYmUgdXNlZCB0byBkbyBnYXVzc2lhbiBlbGltaW5hdGlvbg0KICovDQpzd2lmX2Z1bGxfc3ltYm9sX3NldF90ICpmdWxsX3N5bWJvbF9zZXRfYWxsb2Modm9pZCk7DQoNCi8qKg0KICogQGJyaWVmIEZyZWUgYSBmdWxsX3N5bWJvbCBzZXQNCiAqLw0Kdm9pZCBmdWxsX3N5bWJvbF9zZXRfZnJlZShzd2lmX2Z1bGxfc3ltYm9sX3NldF90ICpzZXQpOw0KDQoNCi8qKg0KICogQGJyaWVmIEFkZCBhIGZ1bGxfc3ltYm9sIHRvIGEgcGFja2V0IHNldC4NCiAqIA0KICogR2F1c3NpYW4gZWxpbWluYXRpb24gY2FuIG9jY3VyLg0KICogVGV0dXJuIHRoZSBwaXZvdCBhc3NvY2lhdGVkIHRvIHRoZSBuZXcgZnVsbF9zeW1ib2wgDQogKiBvciBTWU1CT0xfSURfTk9ORSBpZiBkZXBlbmRlbnQgKGUuZy4gcmVkdW5kYW50KSBwYWNrZXQNCiAqLw0KdWludDMyX3QgZnVsbF9zeW1ib2xfc2V0X2FkZA0KKHN3aWZfZnVsbF9zeW1ib2xfc2V0X3QgKnNldCwgc3dpZl9mdWxsX3N5bWJvbF90ICpmdWxsX3N5bWJvbCk7DQoNCnN0YXRpYyBpbmxpbmUgYm9vbCBmdWxsX3N5bWJvbF9pbmNsdWRlc19pZChzd2lmX2Z1bGxfc3ltYm9sX3QqIHN5bWJvbCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzeW1ib2xfaWRfdCBpZCk7DQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KI2lmZGVmIF9fY3BsdXNwbHVzDQp9DQojZW5kaWYNCg0KI2VuZGlmIC8qIF9fU1dJRl9GVUxMX1NZTUJPTF9IX18gKi8NCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCi8qKiBAfSAqLw0K
+/**
+ * @defgroup    SWiF-Codec
+ * @ingroup     swif-codec-linear
+ * @brief       an open-source sliding window FEC codec in C (linear operations)
+ * @{
+ *
+ * @file
+ * @brief       A "full symbol" is a symbol with a full specification of
+ *              what it represents, e.g. an encoding header.
+ *
+ * @author      Oumaima Attia <oumaima.attia@inria.fr>
+ */
+
+/**
+ * SWiF Codec: 
+ * https://github.com/irtf-nwcrg/swif-codec
+ */
+
+#ifndef __SWIF_FULL_SYMBOL_H__
+#define __SWIF_FULL_SYMBOL_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/* There were initially two designed implementations of the full_symbol
+ * - one reimplemented in swif_full_symbol_impl.c (DEFAULT ONE)
+ * - one as wrapper on top of liblc (NO LONGER USED, fixed size, no malloc)
+ */
+  
+/*---------------------------------------------------------------------------*/
+
+/**
+ * A symbol (e.g. a packet, coded of not, seen as an array of GF(xx) coefs.
+ */
+typedef struct s_swif_full_symbol_t swif_full_symbol_t;
+
+/**
+ * A set of symbols. You can add symbols, remove symbols, etc.
+ */
+typedef struct s_swif_full_symbol_set_t swif_full_symbol_set_t;
+
+/**
+ * Used for a non-specified/non-existing value of symbol_id
+ */
+#define SYMBOL_ID_NONE 0xfffffffful
+
+/**
+ * An identifier for a source symbol (source symbol index)
+ */
+typedef uint32_t symbol_id_t;
+    
+/**
+ * @brief Create a full_symbol from a source symbol
+ */
+swif_full_symbol_t *full_symbol_create_from_source
+(uint32_t symbol_id, uint8_t *symbol_data, uint32_t symbol_size);
+
+/**
+ * @brief Create a full_symbol from a set of coeffiicents and a symbol
+ *        typically this is provided from a received repair packet
+ */
+swif_full_symbol_t *full_symbol_create
+(uint8_t *symbol_coef_table, uint32_t min_symbol_id, uint32_t nb_symbol_id,
+ uint8_t *symbol_data, uint32_t symbol_size);
+
+/**
+ * @brief Get the size of the data
+ */
+uint32_t full_symbol_get_size(swif_full_symbol_t *full_symbol);
+
+/**
+ * @brief Get the minimum source index that appears in the symbol
+ *        returns SYMBOL_ID_NONE if there is none (e.g. symbol is 0)
+ */
+uint32_t full_symbol_get_min_symbol_id(swif_full_symbol_t *full_symbol);
+
+/**
+ * @brief Get the maximum source index that appears in the symbol
+ *        returns SYMBOL_ID_NONE if there is none (e.g. symbol is 0)
+ */
+uint32_t full_symbol_get_max_symbol_id(swif_full_symbol_t *full_symbol);
+
+/**
+ * @brief Get the symbol 'data'. result_data should be a pointer to a
+ *        a block of memory of size at least full_symbol_get_size(full_symbol)
+ */
+void full_symbol_get_data
+(swif_full_symbol_t *full_symbol, uint8_t *result_data);
+
+
+/**
+ * @brief Get the coefficient corresponding to the specified symbol identifier
+ */
+uint8_t full_symbol_get_coef
+(swif_full_symbol_t *full_symbol, uint32_t symbol_id);
+
+/**
+ * @brief Return the number of coefficients present in the symbol
+ *        (max symbol id - min symbol id)+1;
+ *        Note: returns zero if there are none (e.g. symbol is zero)
+ */
+static inline uint32_t full_symbol_count_coef(swif_full_symbol_t *full_symbol)
+{
+    uint32_t min_symbol_id = full_symbol_get_min_symbol_id(full_symbol); 
+    uint32_t max_symbol_id = full_symbol_get_max_symbol_id(full_symbol);
+
+    if (min_symbol_id == SYMBOL_ID_NONE) {
+        return 0;
+    } else {
+        return max_symbol_id-min_symbol_id+1;
+    }
+}
+
+/**
+ * @brief Returns whether the symbol is an empty symbol
+ */
+static inline bool full_symbol_is_zero(swif_full_symbol_t *full_symbol)
+{
+    return full_symbol_get_min_symbol_id(full_symbol) == SYMBOL_ID_NONE;
+}
+
+/**
+ * @brief Returns whether the symbol is an empty symbol
+ */
+static inline bool full_symbol_has_one_id(swif_full_symbol_t *full_symbol)
+{
+  return (!full_symbol_is_zero(full_symbol))
+    && (full_symbol_get_min_symbol_id(full_symbol)
+	== full_symbol_get_max_symbol_id(full_symbol));
+}
+
+ 
+/**
+ * @brief Release a full_symbol
+ */
+void full_symbol_free(swif_full_symbol_t *swif_full_symbol);
+
+/**
+ * @brief Create a new (unlinked) copy of a full_symbol
+ */
+swif_full_symbol_t *full_symbol_clone(swif_full_symbol_t *swif_full_symbol);
+
+/**
+ * @brief Dump a full symbol on a FILE
+ */    
+void full_symbol_dump(swif_full_symbol_t *full_symbol, FILE *out);
+
+/*---------------------------------------------------------------------------*/
+
+/**
+ * @brief Create a full_symbol set, that will be used to do gaussian elimination
+ */
+swif_full_symbol_set_t *full_symbol_set_alloc(void);
+
+/**
+ * @brief Free a full_symbol set
+ */
+void full_symbol_set_free(swif_full_symbol_set_t *set);
+
+
+/**
+ * @brief Add a full_symbol to a packet set.
+ * 
+ * Gaussian elimination can occur.
+ * Teturn the pivot associated to the new full_symbol 
+ * or SYMBOL_ID_NONE if dependent (e.g. redundant) packet
+ */
+uint32_t full_symbol_set_add
+(swif_full_symbol_set_t *set, swif_full_symbol_t *full_symbol);
+
+static inline bool full_symbol_includes_id(swif_full_symbol_t* symbol,
+                                           symbol_id_t id);
+
+/*---------------------------------------------------------------------------*/
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __SWIF_FULL_SYMBOL_H__ */
+/*---------------------------------------------------------------------------*/
+/** @} */

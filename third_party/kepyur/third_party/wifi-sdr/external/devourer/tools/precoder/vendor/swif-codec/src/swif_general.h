@@ -1,1 +1,109 @@
-LyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAqIENvcHlyaWdodCAyMDEzLTIwMTcgSW5yaWENCiAqDQogKiBQZXJtaXNzaW9uIGlzIGhlcmVieSBncmFudGVkLCBmcmVlIG9mIGNoYXJnZSwgdG8gYW55IHBlcnNvbiBvYnRhaW5pbmcNCiAqIGEgY29weSBvZiB0aGlzIHNvZnR3YXJlIGFuZCBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gZmlsZXMgKHRoZQ0KICogIlNvZnR3YXJlIiksIHRvIGRlYWwgaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZw0KICogd2l0aG91dCBsaW1pdGF0aW9uIHRoZSByaWdodHMgdG8gdXNlLCBjb3B5LCBtb2RpZnksIG1lcmdlLCBwdWJsaXNoLA0KICogZGlzdHJpYnV0ZSwgc3VibGljZW5zZSwgYW5kL29yIHNlbGwgY29waWVzIG9mIHRoZSBTb2Z0d2FyZSwgYW5kIHRvDQogKiBwZXJtaXQgcGVyc29ucyB0byB3aG9tIHRoZSBTb2Z0d2FyZSBpcyBmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8NCiAqIHRoZSBmb2xsb3dpbmcgY29uZGl0aW9uczoNCiAqIA0KICogVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUNCiAqIGluY2x1ZGVkIGluIGFsbCBjb3BpZXMgb3Igc3Vic3RhbnRpYWwgcG9ydGlvbnMgb2YgdGhlIFNvZnR3YXJlLg0KICoNCiAqIFRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELA0KICogRVhQUkVTUyBPUiBJTVBMSUVELCBJTkNMVURJTkcgQlVUIE5PVCBMSU1JVEVEIFRPIFRIRSBXQVJSQU5USUVTIE9GDQogKiBNRVJDSEFOVEFCSUxJVFksIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFIEFORA0KICogTk9OSU5GUklOR0VNRU5ULiBJTiBOTyBFVkVOVCBTSEFMTCBUSEUgQVVUSE9SUyBPUiBDT1BZUklHSFQgSE9MREVSUyBCRQ0KICogTElBQkxFIEZPUiBBTlkgQ0xBSU0sIERBTUFHRVMgT1IgT1RIRVIgTElBQklMSVRZLCBXSEVUSEVSIElOIEFOIEFDVElPTg0KICogT0YgQ09OVFJBQ1QsIFRPUlQgT1IgT1RIRVJXSVNFLCBBUklTSU5HIEZST00sIE9VVCBPRiBPUiBJTiBDT05ORUNUSU9ODQogKiBXSVRIIFRIRSBTT0ZUV0FSRSBPUiBUSEUgVVNFIE9SIE9USEVSIERFQUxJTkdTIElOIFRIRSBTT0ZUV0FSRS4NCiAqLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KLyoqDQogKiBAZGVmZ3JvdXAgICAgU1dpRi1Db2RlYw0KICogQGluZ3JvdXAgICAgIHN3aWYtY29kZWMtYmFzZQ0KICogQGJyaWVmICAgICAgIGFuIG9wZW4tc291cmNlIHNsaWRpbmcgd2luZG93IEZFQyBjb2RlYyBpbiBDDQogKiBAew0KICoNCiAqIEBmaWxlDQogKiBAYnJpZWYgICBHZW5lcmFsIGRlZmluaXRpb25zIGFuZCBtYWNyb3MNCiAqDQogKiBAYXV0aG9yICBDZWRyaWMgQWRqaWggPGNlZHJpYy5hZGppaEBpbnJpYS5mcj4NCiAqIEBhdXRob3IgIFZpbmNlbnQgUm9jYQ0KICovDQoNCiNpZm5kZWYgX19TV0lGX0dFTkVSQUxfSF9fDQojZGVmaW5lIF9fU1dJRl9HRU5FUkFMX0hfXw0KDQojaWZkZWYgX19jcGx1c3BsdXMNCmV4dGVybiAiQyIgew0KI2VuZGlmDQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KI2luY2x1ZGUgPHN0ZGludC5oPg0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNkZWZpbmUgQkVHSU5fTUFDUk8gZG8gew0KI2RlZmluZSBFTkRfTUFDUk8gfSB3aGlsZSgwKQ0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNkZWZpbmUgQklUU19QRVJfQllURSA4DQojZGVmaW5lIExPRzJfQklUU19QRVJfQllURSAzDQoNCiNkZWZpbmUgQk9PTF9GQUxTRSAwDQojZGVmaW5lIEJPT0xfVFJVRSAgMQ0KDQojZGVmaW5lIFJFUVVJUkUoLi4uKSBBU1NFUlQoX19WQV9BUkdTX18pDQoNCiNkZWZpbmUgU1RBVElDX0VOU1VSRV9FUVVBTChuYW1lLGEsYikgXA0KICBzdHJ1Y3QgbmFtZSB7IGNoYXIgbDFbKGEpLShiKV07IGNoYXIgbDJbKGIpLShhKV07IH07DQoNCiNkZWZpbmUgTUFYKGEsYikgKChhKSA+IChiKSA/IChhKSA6IChiKSkNCiNkZWZpbmUgTUlOKGEsYikgKChhKSA8IChiKSA/IChhKSA6IChiKSkNCg0Kc3RhdGljIGlubGluZSB1aW50MTZfdCBtaW5fZXhjZXB0KHVpbnQxNl90IHYxLCB1aW50MTZfdCB2MiwgdWludDE2X3QgaWdub3JlZCkNCnsNCiAgaWYgKHYxID09IGlnbm9yZWQpIA0KICAgIHJldHVybiB2MjsNCiAgaWYgKHYyID09IGlnbm9yZWQpDQogICAgcmV0dXJuIHYxOw0KICByZXR1cm4gTUlOKHYxLCB2Mik7DQp9DQoNCnN0YXRpYyBpbmxpbmUgdWludDE2X3QgbWF4X2V4Y2VwdCh1aW50MTZfdCB2MSwgdWludDE2X3QgdjIsIHVpbnQxNl90IGlnbm9yZWQpDQp7DQogIGlmICh2MSA9PSBpZ25vcmVkKSANCiAgICByZXR1cm4gdjI7DQogIGlmICh2MiA9PSBpZ25vcmVkKQ0KICAgIHJldHVybiB2MTsNCiAgcmV0dXJuIE1BWCh2MSwgdjIpOw0KfQ0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNpZmRlZiBERUJVRw0KI2RlZmluZSBERUJVR19QUklOVCguLi4pIGRvIHsgZnByaW50Ziggc3RkZXJyLCBfX1ZBX0FSR1NfXyApOyB9IHdoaWxlKDApDQojZWxzZQ0KI2RlZmluZSBERUJVR19QUklOVCguLi4pIGRvIHt9IHdoaWxlKDApDQojZW5kaWYNCg0Kc3RhdGljIGlubGluZSB2b2lkIERFQlVHX0RVTVAodm9pZCAqZGF0YSwgdW5zaWduZWQgaW50IGRhdGFfc2l6ZSkNCnsNCiAgICAgICAgZm9yICh1bnNpZ25lZCBpbnQgaj0wOyBqPGRhdGFfc2l6ZTsgaisrKQ0KICAgICAgICAgICAgICAgIERFQlVHX1BSSU5UKCIgJTAyeCIsICgodWludDhfdCAqKShkYXRhKSlbal0pOw0KfQ0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNpZmRlZiBfX2NwbHVzcGx1cw0KfQ0KI2VuZGlmDQoNCiNlbmRpZiAvKiBfX1NXSUZfR0VORVJBTF9IX18gKi8NCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCi8qKiBAfSAqLw0K
+/*---------------------------------------------------------------------------
+ * Copyright 2013-2017 Inria
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining
+ * a copy of this software and associated documentation files (the
+ * "Software"), to deal in the Software without restriction, including
+ * without limitation the rights to use, copy, modify, merge, publish,
+ * distribute, sublicense, and/or sell copies of the Software, and to
+ * permit persons to whom the Software is furnished to do so, subject to
+ * the following conditions:
+ * 
+ * The above copyright notice and this permission notice shall be
+ * included in all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ * EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ * MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ * NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ * LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ * OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ * WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ *---------------------------------------------------------------------------*/
+
+/**
+ * @defgroup    SWiF-Codec
+ * @ingroup     swif-codec-base
+ * @brief       an open-source sliding window FEC codec in C
+ * @{
+ *
+ * @file
+ * @brief   General definitions and macros
+ *
+ * @author  Cedric Adjih <cedric.adjih@inria.fr>
+ * @author  Vincent Roca
+ */
+
+#ifndef __SWIF_GENERAL_H__
+#define __SWIF_GENERAL_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/*---------------------------------------------------------------------------*/
+
+#include <stdint.h>
+
+/*---------------------------------------------------------------------------*/
+
+#define BEGIN_MACRO do {
+#define END_MACRO } while(0)
+
+/*---------------------------------------------------------------------------*/
+
+#define BITS_PER_BYTE 8
+#define LOG2_BITS_PER_BYTE 3
+
+#define BOOL_FALSE 0
+#define BOOL_TRUE  1
+
+#define REQUIRE(...) ASSERT(__VA_ARGS__)
+
+#define STATIC_ENSURE_EQUAL(name,a,b) \
+  struct name { char l1[(a)-(b)]; char l2[(b)-(a)]; };
+
+#define MAX(a,b) ((a) > (b) ? (a) : (b))
+#define MIN(a,b) ((a) < (b) ? (a) : (b))
+
+static inline uint16_t min_except(uint16_t v1, uint16_t v2, uint16_t ignored)
+{
+  if (v1 == ignored) 
+    return v2;
+  if (v2 == ignored)
+    return v1;
+  return MIN(v1, v2);
+}
+
+static inline uint16_t max_except(uint16_t v1, uint16_t v2, uint16_t ignored)
+{
+  if (v1 == ignored) 
+    return v2;
+  if (v2 == ignored)
+    return v1;
+  return MAX(v1, v2);
+}
+
+/*---------------------------------------------------------------------------*/
+
+#ifdef DEBUG
+#define DEBUG_PRINT(...) do { fprintf( stderr, __VA_ARGS__ ); } while(0)
+#else
+#define DEBUG_PRINT(...) do {} while(0)
+#endif
+
+static inline void DEBUG_DUMP(void *data, unsigned int data_size)
+{
+        for (unsigned int j=0; j<data_size; j++)
+                DEBUG_PRINT(" %02x", ((uint8_t *)(data))[j]);
+}
+
+/*---------------------------------------------------------------------------*/
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __SWIF_GENERAL_H__ */
+/*---------------------------------------------------------------------------*/
+/** @} */

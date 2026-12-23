@@ -1,1 +1,60 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfREFDS19IXw0KI2RlZmluZSBfSEFMUkZfREFDS19IXw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLURlZmluZSBQYXJhbWV0ZXJzLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCmVudW0gaGFscmZfZGFja19kensNCglEWl9BRERDSzBfVElNRU9VVAk9IEJJVCgwKSwNCglEWl9EQURDSzBfVElNRU9VVAk9IEJJVCgxKSwNCglEWl9NU0JLMF9USU1FT1VUCT0gQklUKDIpLA0KCURaX0FERENLMV9USU1FT1VUCT0gQklUKDE2KSwNCglEWl9EQURDSzFfVElNRU9VVAk9IEJJVCgxNyksDQoJRFpfTVNCSzFfVElNRU9VVAk9IEJJVCgxOCksDQp9Ow0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1FbmQgRGVmaW5lIFBhcmFtZXRlcnMtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCnN0cnVjdCBoYWxyZl9kYWNrX3JwdCB7DQoJdTggbXNia19kWzJdWzJdWzE2XTsNCgl1OCBkYWRja19kWzJdWzJdOwkJLypwYXRoL0lRKi8NCgl1MTYgYWRkY2tfZFsyXVsyXTsJLypwYXRoL0lRKi8NCgl1MTYgYmlhc2tfZFsyXVsyXTsJCS8qcGF0aC9JUSovDQoJdTggYWRkY2tfdGltZW91dF9zMDogMTsNCgl1OCBhZGRja190aW1lb3V0X3MxOiAxOw0KCXU4IGRhZGNrX3RpbWVvdXRfczA6IDE7DQoJdTggZGFkY2tfdGltZW91dF9zMTogMTsNCgl1OCBtc2JrX3RpbWVvdXRfczA6IDE7DQoJdTggbXNia190aW1lb3V0X3MxOiAxOw0KCXU4IGRhY2tfZmFpbDogMTsNCgl1OCByc3ZkOiAxOw0KfTsNCg0Kc3RydWN0IGhhbHJmX2RhY2tfaW5mbyB7DQoJYm9vbCBkYWNrX2RvbmU7DQoJdTggbXNia19kWzJdWzJdWzE2XTsNCgl1OCBkYWRja19kWzJdWzJdOwkJLypwYXRoL0lRKi8NCgl1MTYgYWRkY2tfZFsyXVsyXTsJLypwYXRoL0lRKi8NCgl1MTYgYmlhc2tfZFsyXVsyXTsJCS8qcGF0aC9JUSovDQoJdTMyIGRhY2tfY250Ow0KCXUzMiBkYWNrX3RpbWU7DQoJYm9vbCBhZGRja190aW1lb3V0WzJdOw0KCWJvb2wgZGFkY2tfdGltZW91dFsyXTsNCglib29sIG1zYmtfdGltZW91dFsyXTsNCglib29sIGRhY2tfZmFpbDsNCglzdHJ1Y3QgaGFscmZfZGFja19ycHQgZGFja19ycHQ7DQp9Ow0KDQojZW5kaWY=
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_DACK_H_
+#define _HALRF_DACK_H_
+
+/*@--------------------------Define Parameters-------------------------------*/
+
+enum halrf_dack_dz{
+	DZ_ADDCK0_TIMEOUT	= BIT(0),
+	DZ_DADCK0_TIMEOUT	= BIT(1),
+	DZ_MSBK0_TIMEOUT	= BIT(2),
+	DZ_ADDCK1_TIMEOUT	= BIT(16),
+	DZ_DADCK1_TIMEOUT	= BIT(17),
+	DZ_MSBK1_TIMEOUT	= BIT(18),
+};
+/*@-----------------------End Define Parameters-----------------------*/
+
+struct halrf_dack_rpt {
+	u8 msbk_d[2][2][16];
+	u8 dadck_d[2][2];		/*path/IQ*/
+	u16 addck_d[2][2];	/*path/IQ*/
+	u16 biask_d[2][2];		/*path/IQ*/
+	u8 addck_timeout_s0: 1;
+	u8 addck_timeout_s1: 1;
+	u8 dadck_timeout_s0: 1;
+	u8 dadck_timeout_s1: 1;
+	u8 msbk_timeout_s0: 1;
+	u8 msbk_timeout_s1: 1;
+	u8 dack_fail: 1;
+	u8 rsvd: 1;
+};
+
+struct halrf_dack_info {
+	bool dack_done;
+	u8 msbk_d[2][2][16];
+	u8 dadck_d[2][2];		/*path/IQ*/
+	u16 addck_d[2][2];	/*path/IQ*/
+	u16 biask_d[2][2];		/*path/IQ*/
+	u32 dack_cnt;
+	u32 dack_time;
+	bool addck_timeout[2];
+	bool dadck_timeout[2];
+	bool msbk_timeout[2];
+	bool dack_fail;
+	struct halrf_dack_rpt dack_rpt;
+};
+
+#endif

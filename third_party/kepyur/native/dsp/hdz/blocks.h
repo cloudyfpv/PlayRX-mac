@@ -1,1 +1,129 @@
-Ly8gQmxvY2sgZGVjb2RlcjogcGljdHVyZSBzdHJlYW0gKG9uZSBieXRlIHBlciBjZWxsKSAtPiBEQ1QgY29lZmZpY2llbnRzIC0+IGZyYW1lLiBQb3J0IG9mIHNwaWtlL3RodW1iLnB5Lg0KI3ByYWdtYSBvbmNlDQojaW5jbHVkZSA8YWxnb3JpdGhtPg0KI2luY2x1ZGUgPGF0b21pYz4NCiNpbmNsdWRlIDxjc3RkZGVmPg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQojaW5jbHVkZSA8dmVjdG9yPg0KDQojaW5jbHVkZSAibW9kZS5oIg0KDQpuYW1lc3BhY2UgaGR6IHsNCg0KLy8gT25lIHVuaXQgb2YgNjIgY2VsbHMgLT4gdGhlIHN0cmVhbSBiaXRzIG9mIGl0cyB0d28gbHVtYSBibG9ja3MgKDIyIGNlbGxzKSBhbmQgaXRzIGNocm9tYSBoYWx2ZXMgKENiID0gY2VsbHMNCi8vIDQ0LTUyLCBDciA9IDUzLTYxKTogcGVyIGJsb2NrIHRoZSBzaWduIGJpdHMgY2VsbCBieSBjZWxsIChJIHRoZW4gUSksIHRoZW4gdGhlIGlubmVyL291dGVyIGJpdHMgdGhlIHNhbWUgd2F5Lg0Kdm9pZCB1bml0X2JpdHMoY29uc3QgdWludDhfdCAqY2VsbHMsIHVpbnQ4X3QgbHVtYVsyXVs4OF0sIHVpbnQ4X3QgY2hyb21hWzJdWzM2XSk7DQoNCi8vIEEgYmxvY2sncyBzdHJlYW0gYml0cyAoMCBvciAxKSAtPiA2NCBEQ1QgY29lZmZpY2llbnRzIGluIHppZ3phZyBvcmRlcjogZXhhY3QgaW50ZWdlcnMsIHRoZSBsdW1hJ3MgZmlyc3QgMzIgYW5kIHRoZQ0KLy8gY29sb3VyJ3MgZmlyc3QgMTYsIDAgd2hlcmUgbm90IHNlbnQuICh0aHVtYi5sdW1hX2NvZWZmaWNpZW50cyAvIGNocm9tYV9jb2VmZmljaWVudHMgZm9yIHRoZSBtZWFucyBvbmx5OiB0aGUgb3RoZXINCi8vIHZhbHVlcyBhcmUgYXMgdGhlIGdvZ2dsZXMgZHJhdyB0aGVtLCBibG9ja3MuY3BwIGx1bWEuKSBBIGJsb2NrIG9mIGEgdW5pdCBvZiBga2luZGA6IDQgeCBraW5kLmx1bWEgb3IgNCB4DQovLyBraW5kLmNocm9tYSBiaXRzICg3MjBwNjAnczogODggYW5kIDM2KSwgcGFzdCB3aGljaCBldmVyeSBiaXQgcmVhZHMgMCwgYXMgZGVjb2RlX3Jvd3MgcmVhZHMgdGhhdCBraW5kJ3MgYmxvY2tzLg0Kdm9pZCBsdW1hX2NvZWZmaWNpZW50cyhjb25zdCB1aW50OF90ICpiaXRzLCBpbnQzMl90IG91dFs2NF0sIGNvbnN0IFVuaXQgJmtpbmQpOw0Kdm9pZCBjaHJvbWFfY29lZmZpY2llbnRzKGNvbnN0IHVpbnQ4X3QgKmJpdHMsIGludDMyX3Qgb3V0WzY0XSwgY29uc3QgVW5pdCAma2luZCk7DQoNCi8vIEhpZGluZyB3aGF0IHdhcyByZWNlaXZlZCBiYWRseS4gRXZlcnkgYmxvY2sgaXMgY29kZWQgYWxvbmUgYW5kIHRoZSBwaWN0dXJlIGhhcyBubyBlcnJvciBjb3JyZWN0aW9uLCBzbyBhIHdyb25nIGJpdA0KLy8gc3BvaWxzIG9uZSBibG9jayBvZiBvbmUgZnJhbWUgYW5kIG5vdGhpbmcgZWxzZTogYSBibG9jayBkZWNvZGVkIGZyb20gY2VsbHMgdGhlIHJhZGlvIHdhcyB1bnN1cmUgb2YgZmxhc2hlcyBmb3IgYQ0KLy8gZnJhbWUuIFdpdGggYSBIaWRlLCBkZWNvZGVfcm93cyBzaG93cyBzdWNoIGEgYmxvY2sgYXMgaXQgd2FzIGxhc3Qgc2hvd24gaW5zdGVhZDogZnJvbSB0aGUgY2VsbHMgaXQgd2FzIHNob3duIGZyb20NCi8vIHRoZW4sIHdoaWNoIHRoZSBIaWRlIGtlZXBzLiBIb3cgbXVjaCBhIGJsb2NrIGlzIHRvIGJlIGRvdWJ0ZWQgaXMgdGhlIGRhbWFnZSBpdHMgd3JvbmcgYml0cyBhcmUgZXhwZWN0ZWQgdG8gZG86IGVhY2gNCi8vIGRvdWJ0ZWQgYml0IChpdHMgY2VsbCdzIGRvdWJ0cywgZG91YnQuaCBrU2lnbkRvdWJ0LCBrTGV2ZWxEb3VidCksIGF0IGEgY2hhbmNlIG9mIDAuMiwgdGltZXMgd2hhdCBpdCB3b3VsZCBkbyB0bw0KLy8gdGhlIGJsb2NrIGFzIHRoZSBwYXJzZSByZWFkcyBpdCAoYSBiaXQgb2YgYSB2YWx1ZSdzIHNpemUgbW92ZXMgdGhlIHZhbHVlIGJ5IGl0cyBwbGFjZSdzIHdvcnRoIG9mIHN0ZXBzLCBhIHNpZ24gYml0DQovLyBieSB0d2ljZSB0aGUgdmFsdWUsIGEgYml0IHRoZSBibG9jayBkb2VzIG5vdCByZWFkIGJ5IG5vdGhpbmcsIGEgYml0IG9mIGl0cyBoZWFkZXIsIHdoaWNoIG1vdmVzIGV2ZXJ5IGZpZWxkIGFmdGVyIGl0LA0KLy8gYnkgd2hhdCBzdWNoIGEgYml0IGRvZXMgb24gYXZlcmFnZSksIGFzIHRoZSBSTVMgY2hhbmdlIG9mIHRoZSBibG9jaydzIHBpeGVscywgaW4gbGV2ZWxzLg0KLy8gQSB1bml0IGlzIGZvdXIgYmxvY2tzIGNvZGVkIGFwYXJ0LCB0d28gb2YgbHVtYSBzaWRlIGJ5IHNpZGUgYW5kIGl0cyBDYiBhbmQgQ3Igb3ZlciBib3RoLiBPZiB0aG9zZSBhcmUga2VwdDoNCi8vIC0gYWxsIG9mIGFuIDggeCA4IGhhbGYgKGl0cyBsdW1hIGJsb2NrIGFuZCB0aGUgdW5pdCdzIGNvbG91cikgd2hlbiB0aGUgZGFtYWdlIG9mIGl0cyBsdW1hIGJsb2NrIGFuZCBvZiB0aGUgdW5pdCdzIHR3bw0KLy8gICBjb2xvdXIgYmxvY2tzIGNvbWVzIHRvIG1vcmUgdGhhbiBgbGltaXRgOiBub2lzZSBjb21lcyBpbiBidXJzdHMsIGFuZCB3aGVyZSBhIHVuaXQncyBjb2xvdXIgaXMgaW4gZG91YnQgaXRzIGx1bWEgaXMNCi8vICAgd3JvbmcgbW9yZSBvZnRlbiB0aGFuIGl0cyBvd24gZG91YnRzIHNheS4gQSBsdW1hIGJsb2NrIGF0IG1vc3Qga0hpZGVGcmFtZXMgZnJhbWVzIGluIGEgcm93OiB0aGVuIGl0IGlzIHNob3duDQovLyAgIHdoYXRldmVyIGl0cyBjZWxscywgc28gdGhhdCBubyBwYXJ0IG9mIHRoZSBwaWN0dXJlIHN0YW5kcyBzdGlsbCBmb3IgbG9uZy4NCi8vIC0gYSBjb2xvdXIgYmxvY2sgYWxvbmUgd2hlbiBpdHMgb3duIGRhbWFnZSBpcyBvdmVyIGBjb2xvdXJgLCB0aGUgbHVtYSBzaG93biBhcyBpdCBjYW1lOiBhIGNvbG91ciBhIGZldyBmcmFtZXMgb2xkDQovLyAgIHNob3dzIGZhciBsZXNzIHRoYW4gYSBibG9jayB0aGF0IHN0YW5kcyBzdGlsbCwgc28gaXQgaXMga2VwdCBvbiBsZXNzIGRvdWJ0IGFuZCBsb25nZXIsIGtIaWRlQ29sb3VyRnJhbWVzIGluIGEgcm93Ow0KLy8gICBhbmQgb24gdGhlIGRvdWJ0cyBvZiBpdHMgY2VsbHMnIG93biBjYXJyaWVycyAoa1NpZ25Eb3VidENhcnJpZXIsIGtMZXZlbERvdWJ0Q2FycmllciksIHdoaWNoIHRoZSBmaXJzdCBydWxlIGxlYXZlcw0KLy8gICBvdXQ6IGEgY2FycmllciB0aGF0IGlzIGFsd2F5cyBiYWQgaGFzIHRoZSBzYW1lIGJsb2NrcycgY2VsbHMgaW4gZXZlcnkgZnJhbWUsIGFuZCB0aGV5IHdvdWxkIGJlIGtlcHQgYWdhaW4gYW5kDQovLyAgIGFnYWluLg0KLy8gQSBjb2xvdXIgYmxvY2sgdGhhdCB3b3VsZCBiZSBrZXB0IGlzIHNob3duIGFsbCB0aGUgc2FtZSB3aGVuIGl0IGlzIGFzIHRoZSBvbmUgc2hvd24sIG9yIGFzIHRoZSBvbmUgdGhhdCBjYW1lIHRoZQ0KLy8gZnJhbWUgYmVmb3JlICh3aXRoaW4ga0hpZGVBZ3JlZSBsZXZlbHMsIFJNUyk6IHR3byByZWNlcHRpb25zIGRvIG5vdCBnbyB3cm9uZyBhbGlrZSwgc28gaXQgaXMgcmlnaHQsIGFuZCB0aGUgc2NlbmUncw0KLy8gY29sb3VyIGhhcyBzdGF5ZWQgb3IgaGFzIG1vdmVkIG9uLiBXaXRob3V0IHRoYXQgYSBibG9jayBkb3VidGVkIGluIGV2ZXJ5IGZyYW1lLCBhcyB0aG9zZSBvbiBhIGJhZCBjYXJyaWVyIGFyZSwgd2FzDQovLyBrZXB0IGJsaW5kbHksIGFuZCB3aGF0IHdhcyBzaG93biB3aGVuIGl0cyB0dXJuIGNhbWUsIGFzIG9mdGVuIHdyb25nIGFzIGFueSwgc3Rvb2QgZm9yIGZyYW1lcy4gKDIwOiBhIGNvbG91ciBibG9jaw0KLy8gdGhhdCBpcyByaWdodCBtb3ZlcyBieSBtb3JlIHRoYW4gMTAgZnJvbSBmcmFtZSB0byBmcmFtZSBpbiBhIGZsaWdodDsgYXQgNDUgd3Jvbmcgb25lcyBwYXNzIGZvciBpdC4pDQovLyBDZWxscyBwYXN0IHRoZSBlbmQgb2YgdGhlIHN0cmVhbSBjb3VudCBhcyBkb3VidGVkLiBNZWFzdXJlZCBvbiB0aGUgYXBwJ3MgcmVjb3JkaW5ncyAoZG9jcy9kZXZlbG9wbWVudC5tZCwgSERaZXJvLA0KLy8gIkhpZGluZyBibG9ja3MgcmVjZWl2ZWQgYmFkbHkiKS4NCmNvbnN0ZXhwciBpbnQga0hpZGVGcmFtZXMgPSAyLCBrSGlkZUNvbG91ckZyYW1lcyA9IDQ7DQpjb25zdGV4cHIgZmxvYXQga0hpZGVMaW1pdCA9IDY0LCBrSGlkZUNvbG91ciA9IDIwOyAgLy8gbGV2ZWxzIG9mIGRhbWFnZSBleHBlY3RlZA0KY29uc3RleHByIGZsb2F0IGtIaWRlQWdyZWUgPSAyMDsgICAgICAgICAgICAgICAgICAgIC8vIGxldmVscyBhcGFydCwgUk1TDQpjb25zdGV4cHIgdWludDhfdCBrSGlkZU5vdGhpbmcgPSAyNTU7ICAgICAgICAgICAgICAgLy8gYW4gYWdlIHRoYXQga2VlcHMgbm90aGluZzogbm8gcGljdHVyZSBiZWZvcmUgaXQNCmNvbnN0ZXhwciBpbnQga01heFVuaXRzID0gTUFYX1cgLyAxNjsgICAgICAgICAgICAgICAvLyB1bml0cyBhIHJvdywgYW5kIGNlbGxzIGEgdW5pdCwgb2YgYW55IG1vZGUNCmNvbnN0ZXhwciBpbnQga01heFVuaXRDZWxscyA9IGxhcmdlc3QoW10oY29uc3QgTW9kZSAmbSkgeyByZXR1cm4gbS51bml0LmNlbGxzKCk7IH0pOw0KLy8gV2hhdCBhIEhpZGUganVkZ2VkLCBhZGRlZCB1cCAoZGVjb2RlX3Jvd3MgYWRkcyBlYWNoIGNhbGwncyByb3dzLCBmcm9tIGFueSB0aHJlYWQpOiB0aGUgYmxvY2tzIGl0IGRlY29kZWQgKGZvdXIgYSB1bml0KSwNCi8vIGFuZCBvZiB0aG9zZSB0aGUgb25lcyBpdHMgcnVsZSBmaW5kcyByZWNlaXZlZCBiYWRseSwgd2hldGhlciBrZXB0IG9yIHNob3duIGFsbCB0aGUgc2FtZSAoa0hpZGVGcmFtZXMsDQovLyBrSGlkZUNvbG91ckZyYW1lcywga0hpZGVBZ3JlZSk6IGEgbHVtYSBibG9jayBvZiBhIGhhbGYgb3ZlciB0aGUgbGltaXQsIGEgY29sb3VyIGJsb2NrIG92ZXIgaXRzIG93biBsaW1pdCBvciBvZiBhIHVuaXQNCi8vIHdpdGggc3VjaCBhIGhhbGYuIENlbGxzIHBhc3QgdGhlIGVuZCBvZiB0aGUgc3RyZWFtIGFyZSByZWNlaXZlZCBiYWRseSB0b28uIChUaGUgYXBwJ3MgY291bnQgb2YgY29ycnVwdCBibG9ja3MuKQ0Kc3RydWN0IEhpZGVDb3VudCB7DQogIHN0ZDo6YXRvbWljPHVpbnQ2NF90PiBibG9ja3N7MH0sIGJhZHswfTsNCn07DQpzdHJ1Y3QgSGlkZSB7DQogIC8vIFBlciB1bml0IG9mIHRoZSBwaWN0dXJlIChtb2RlLnVuaXRzIGEgcm93KSwgZnJvbSB0aGUgZmlyc3Qgcm93IGRlY29kZV9yb3dzIGlzIGdpdmVuOg0KICB1aW50OF90ICphZ2U7ICAgIC8vIDQgZWFjaDogZnJhbWVzIGluIGEgcm93IGl0cyB0d28gbHVtYSBibG9ja3MsIGl0cyBDYiBhbmQgaXRzIENyIGhhdmUgYmVlbiBrZXB0IChrSGlkZU5vdGhpbmc6IG5vbmUpDQogIHVpbnQ4X3QgKnNob3duOyAgLy8gbW9kZS51bml0LmNlbGxzKCkgZWFjaDogaXRzIGNlbGxzIGFzIGVhY2ggb2YgdGhvc2UgYmxvY2tzIHdhcyBsYXN0IHNob3duDQogIHVpbnQ4X3QgKmNhbWU7ICAgLy8gdGhlIHNhbWU6IGEgY29sb3VyIGJsb2NrJ3MgY2VsbHMgYXMgdGhleSBsYXN0IGNhbWUsIHdoZXJlIGl0IHdhcyBrZXB0IGluc3RlYWQNCiAgZmxvYXQgbGltaXQgPSBrSGlkZUxpbWl0LCBjb2xvdXIgPSBrSGlkZUNvbG91cjsNCiAgSGlkZUNvdW50ICpjb3VudCA9IG51bGxwdHI7ICAvLyB3aGVyZSB3aGF0IGl0IGp1ZGdlcyBpcyBhZGRlZCB1cDsgbnVsbDogbm93aGVyZQ0KfTsNCi8vIEEgSGlkZSdzIG1lbW9yeTogdGhhdCBvZiB0aGUgbGFzdCBwaWN0dXJlIGRlY29kZWQgd2l0aCBpdCwgb2Ygd2hpY2hldmVyIG1vZGUuDQpjbGFzcyBIaWRlU3RhdGUgew0KIHB1YmxpYzoNCiAgLy8gVGhlIEhpZGUgZm9yIGRlY29kZV9yb3dzIGdpdmVuIGBtb2RlYCdzIHJvd3Mgcm93MCA8PSByIDwgcm93MSAodGhlIGNlbGxzIGFuZCB0aGUgcGl4ZWxzIGZyb20gcm93MCdzKS4gQSBwaWN0dXJlIG9mDQogIC8vIGFub3RoZXIgbW9kZSB0aGFuIHRoZSBsYXN0IGhhcyBub3RoaW5nIGJlZm9yZSBpdDogbm9uZSBvZiBpdCBpcyBrZXB0Lg0KICAvLyBBIHBpY3R1cmUgY29tZXMgd2hvbGUgb3IgaW4gc3RyaXBzIChGcm9udEVuZDo6c2V0X3N0cmlwcyksIHRvcCB0byBib3R0b206IHJvd3MgdGhhdCBkbyBub3QgZm9sbG93IG9uIGZyb20gdGhlIGxhc3QNCiAgLy8gc3RyaXAncyBiZWdpbiBhbm90aGVyLiBUaGUgbWVtb3J5IGlzIG9mIGZpbmlzaGVkIHBpY3R1cmVzIGFsb25lICh0aG9zZSB3aG9zZSBsYXN0IHJvdyBjYW1lKTogd2hhdCB0aGUgc3RyaXBzIG9mIGENCiAgLy8gcGljdHVyZSB0aGF0IG5ldmVyIGZpbmlzaGVkIChpdHMgZnJhbWUgZ2l2ZW4gdXAgcGFydHdheSkgbGVmdCBpbiBpdCBpcyB0YWtlbiBiYWNrIHdoZW4gdGhlIG5leHQgYmVnaW5zLCBhcyBhDQogIC8vIGRlY29kZXIgb2Ygd2hvbGUgZnJhbWVzIG5ldmVyIGhhZCB0aGVtLCBzbyB0aGF0IHN0cmlwcyBhbmQgd2hvbGUgZnJhbWVzIGdpdmUgdGhlIHNhbWUgcGljdHVyZXMuIChUaGVpciByb3dzIHN0YXkNCiAgLy8gb24gdGhlIHNjcmVlbiB1bnRpbCB0aGUgbmV4dCBwaWN0dXJlJ3MgY292ZXIgdGhlbSwgYW5kIGJsb2NrcyBrZXB0IHRoZXJlIGFyZSB0aGVuIGFzIHRoZSBwaWN0dXJlIGJlZm9yZSBoYWQgdGhlbS4pDQogIC8vIEEgc3RyaXAncyByb3dzIGFyZSBzZXQgYXNpZGUgZm9yIHRoYXQgYXMgdGhleSBhcmUgYmVmb3JlIGl0IGlzIGRlY29kZWQ6IGEgZnJhbWUgZ2l2ZW4gd2hvbGUgY29zdHMgbm8gY29weS4NCiAgSGlkZSBmcm9tKGNvbnN0IE1vZGUgJm1vZGUsIGludCByb3cwLCBpbnQgcm93MSwgZmxvYXQgbGltaXQgPSBrSGlkZUxpbWl0LCBmbG9hdCBjb2xvdXIgPSBrSGlkZUNvbG91cikgew0KICAgIGlmICgmbW9kZSAhPSBtb2RlXykgY2xlYXIoKSwgbW9kZV8gPSAmbW9kZTsNCiAgICBpZiAodG9fICYmIHJvdzAgIT0gdG9fKSBub3dfLnRha2UoYmVmb3JlXywgbW9kZSwgZnJvbV8sIHRvXyksIHRvXyA9IDA7ICAvLyB0aGUgcGljdHVyZSB1bmRlciB3YXkgbmV2ZXIgZmluaXNoZWQNCiAgICBpZiAocm93MSA8IG1vZGUucm93cykgeyAgLy8gYSBzdHJpcCwgYW5kIG5vdCBpdHMgcGljdHVyZSdzIGxhc3QNCiAgICAgIGJlZm9yZV8udGFrZShub3dfLCBtb2RlLCByb3cwLCByb3cxKTsNCiAgICAgIGlmICghdG9fKSBmcm9tXyA9IHJvdzA7DQogICAgICB0b18gPSByb3cxOw0KICAgIH0gZWxzZSB7DQogICAgICB0b18gPSAwOw0KICAgIH0NCiAgICBjb25zdCBzaXplX3QgdSA9IHNpemVfdChyb3cwKSAqIG1vZGUudW5pdHMsIGMgPSBzaXplX3QobW9kZS51bml0LmNlbGxzKCkpICogdTsNCiAgICByZXR1cm4ge25vd18uYWdlLmRhdGEoKSArIDQgKiB1LCBub3dfLnNob3duLmRhdGEoKSArIGMsIG5vd18uY2FtZS5kYXRhKCkgKyBjLCBsaW1pdCwgY29sb3VyfTsNCiAgfQ0KICAvLyBOb3RoaW5nIGJlZm9yZSB0aGUgbmV4dCBwaWN0dXJlOiB3aGF0IGlzIGtlcHQgaXMgZGVjb2RlZCBhZ2FpbiBmcm9tIHRoZSBjZWxscyBpdCB3YXMgbGFzdCBzaG93biBmcm9tLCB3aGljaCBhcmUNCiAgLy8gb2YgYSBwaWN0dXJlIGxvbmcgZ29uZSBhZnRlciBvbmUgZGVjb2RlZCB3aXRob3V0IHRoZSBIaWRlIChoZHpfd2F0Y2guY3BwOiBoaWRpbmcgb2ZmKS4NCiAgdm9pZCBjbGVhcigpIHsgc3RkOjpmaWxsKG5vd18uYWdlLmJlZ2luKCksIG5vd18uYWdlLmVuZCgpLCBrSGlkZU5vdGhpbmcpLCB0b18gPSAwOyB9DQoNCiBwcml2YXRlOg0KICBzdHJ1Y3QgTWVtb3J5IHsgIC8vIHdoYXQgYSBIaWRlIHBvaW50cyBpbnRvIChhZ2UsIHNob3duLCBjYW1lKSwgZm9yIGV2ZXJ5IHVuaXQgb2YgdGhlIGxhcmdlc3QgcGljdHVyZQ0KICAgIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGFnZSA9IHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+KHNpemVfdChNQVhfUk9XUykgKiBrTWF4VW5pdHMgKiA0KTsNCiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBzaG93biA9IHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+KHNpemVfdChNQVhfUk9XUykgKiBrTWF4VW5pdHMgKiBrTWF4VW5pdENlbGxzKSwgY2FtZSA9IHNob3duOw0KICAgIC8vIGBtb2RlYCdzIHJvd3Mgcm93MCA8PSByIDwgcm93MSBhcyBgb2AgaGFzIHRoZW0NCiAgICB2b2lkIHRha2UoY29uc3QgTWVtb3J5ICZvLCBjb25zdCBNb2RlICZtb2RlLCBpbnQgcm93MCwgaW50IHJvdzEpIHsNCiAgICAgIGNvbnN0IHNpemVfdCB1ID0gc2l6ZV90KHJvdzApICogbW9kZS51bml0cywgbiA9IHNpemVfdChyb3cxIC0gcm93MCkgKiBtb2RlLnVuaXRzLCBjID0gc2l6ZV90KG1vZGUudW5pdC5jZWxscygpKTsNCiAgICAgIHN0ZDo6Y29weV9uKG8uYWdlLmJlZ2luKCkgKyA0ICogdSwgNCAqIG4sIGFnZS5iZWdpbigpICsgNCAqIHUpOw0KICAgICAgc3RkOjpjb3B5X24oby5zaG93bi5iZWdpbigpICsgYyAqIHUsIGMgKiBuLCBzaG93bi5iZWdpbigpICsgYyAqIHUpOw0KICAgICAgc3RkOjpjb3B5X24oby5jYW1lLmJlZ2luKCkgKyBjICogdSwgYyAqIG4sIGNhbWUuYmVnaW4oKSArIGMgKiB1KTsNCiAgICB9DQogIH07DQogIE1lbW9yeSBub3dfOyAgICAgLy8gdGhlIHBpY3R1cmVzJywgYXMgZGVjb2RlX3Jvd3MgbGVhdmVzIGl0DQogIE1lbW9yeSBiZWZvcmVfOyAgLy8gcm93cyBmcm9tXyA8PSByIDwgdG9fIGFzIHRoZXkgd2VyZSBiZWZvcmUgdGhlIHBpY3R1cmUgdW5kZXIgd2F5J3Mgc3RyaXBzDQogIGNvbnN0IE1vZGUgKm1vZGVfID0gbnVsbHB0cjsNCiAgaW50IGZyb21fID0gMCwgdG9fID0gMDsgIC8vIHRoZSByb3dzIG9mIHRoZSBwaWN0dXJlIHVuZGVyIHdheSBnaXZlbiBzbyBmYXIsIGluIHN0cmlwcyAodG9fIDA6IG5vbmUgdW5kZXIgd2F5KQ0KfTsNCg0KLy8gT25lIGZyYW1lJ3MgcGljdHVyZSBzdHJlYW0gKG5fY2VsbHMgYnl0ZXMsIHNlbmRpbmcgb3JkZXIpLCBpbiB1bml0cyBvZiBtb2RlLnVuaXQuY2VsbHMoKSBjZWxscyAoMTA4MHAzMCdzIGJsb2NrcyBhcmUNCi8vIHNtYWxsZXI6IG1vZGUuaCkgLT4gbW9kZS53IHggbW9kZS5oIHggNCBieXRlcyBSLCBHLCBCLCAyNTU6IHRodW1iLnJnYiwgYnV0IGZvciB0aGUgdmFsdWVzIG9mIHRoZSBjb2VmZmljaWVudHMNCi8vIChibG9ja3MuY3BwIGx1bWEpIGFuZCB0aGUgY29sb3VyIGF0IGVhY2ggcGl4ZWwncyBwbGFjZSAoRGN0IGQyKS4gQ2VsbHMgcGFzdCBuX2NlbGxzIGRlY29kZSBhcyB6ZXJvIGJpdHMuDQovLyBwcm9mIChvcHRpb25hbCk6IHNlY29uZHMgc3BlbnQgaW4gdGhlIGJsb2NrcyAocGFyc2UgKyBpbnZlcnNlIERDVCkgYW5kIGluIHRoZSBjb2xvdXIgY29udmVyc2lvbiBhcmUgYWRkZWQgdG8gaXQuDQovLyBoaWRlIChvcHRpb25hbCk6IGJsb2NrcyByZWNlaXZlZCBiYWRseSBhcmUgc2hvd24gYXMgdGhleSB3ZXJlIGxhc3Qgc2hvd24gKEhpZGUpLg0Kc3RydWN0IFByb2ZpbGU7DQp2b2lkIGRlY29kZV9mcmFtZShjb25zdCBNb2RlICZtb2RlLCBjb25zdCB1aW50OF90ICpjZWxscywgc2l6ZV90IG5fY2VsbHMsIHVpbnQ4X3QgKnJnYngsIFByb2ZpbGUgKnByb2YgPSBudWxscHRyLA0KICAgICAgICAgICAgICAgICAgY29uc3QgSGlkZSAqaGlkZSA9IG51bGxwdHIpOw0KLy8gVGhlIHNhbWUgZm9yIHBpY3R1cmUgcm93cyByb3cwIDw9IHIgPCByb3cxIG9ubHkgKDggbGluZXMgZWFjaCwgbW9kZS5yb3dzIGluIGEgZnJhbWUpLiBSb3dzIGRvIG5vdCBkZXBlbmQgb24gZWFjaA0KLy8gb3RoZXI6IHRocmVhZHMgbWF5IGRlY29kZSBkaWZmZXJlbnQgcm93cyBvZiBvbmUgZnJhbWUgYXQgdGhlIHNhbWUgdGltZS4NCnZvaWQgZGVjb2RlX3Jvd3MoY29uc3QgTW9kZSAmbW9kZSwgY29uc3QgdWludDhfdCAqY2VsbHMsIHNpemVfdCBuX2NlbGxzLCB1aW50OF90ICpyZ2J4LCBpbnQgcm93MCwgaW50IHJvdzEsDQogICAgICAgICAgICAgICAgIFByb2ZpbGUgKnByb2YgPSBudWxscHRyLCBjb25zdCBIaWRlICpoaWRlID0gbnVsbHB0cik7DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+// Block decoder: picture stream (one byte per cell) -> DCT coefficients -> frame. Port of spike/thumb.py.
+#pragma once
+#include <algorithm>
+#include <atomic>
+#include <cstddef>
+#include <cstdint>
+#include <vector>
+
+#include "mode.h"
+
+namespace hdz {
+
+// One unit of 62 cells -> the stream bits of its two luma blocks (22 cells) and its chroma halves (Cb = cells
+// 44-52, Cr = 53-61): per block the sign bits cell by cell (I then Q), then the inner/outer bits the same way.
+void unit_bits(const uint8_t *cells, uint8_t luma[2][88], uint8_t chroma[2][36]);
+
+// A block's stream bits (0 or 1) -> 64 DCT coefficients in zigzag order: exact integers, the luma's first 32 and the
+// colour's first 16, 0 where not sent. (thumb.luma_coefficients / chroma_coefficients for the means only: the other
+// values are as the goggles draw them, blocks.cpp luma.) A block of a unit of `kind`: 4 x kind.luma or 4 x
+// kind.chroma bits (720p60's: 88 and 36), past which every bit reads 0, as decode_rows reads that kind's blocks.
+void luma_coefficients(const uint8_t *bits, int32_t out[64], const Unit &kind);
+void chroma_coefficients(const uint8_t *bits, int32_t out[64], const Unit &kind);
+
+// Hiding what was received badly. Every block is coded alone and the picture has no error correction, so a wrong bit
+// spoils one block of one frame and nothing else: a block decoded from cells the radio was unsure of flashes for a
+// frame. With a Hide, decode_rows shows such a block as it was last shown instead: from the cells it was shown from
+// then, which the Hide keeps. How much a block is to be doubted is the damage its wrong bits are expected to do: each
+// doubted bit (its cell's doubts, doubt.h kSignDoubt, kLevelDoubt), at a chance of 0.2, times what it would do to
+// the block as the parse reads it (a bit of a value's size moves the value by its place's worth of steps, a sign bit
+// by twice the value, a bit the block does not read by nothing, a bit of its header, which moves every field after it,
+// by what such a bit does on average), as the RMS change of the block's pixels, in levels.
+// A unit is four blocks coded apart, two of luma side by side and its Cb and Cr over both. Of those are kept:
+// - all of an 8 x 8 half (its luma block and the unit's colour) when the damage of its luma block and of the unit's two
+//   colour blocks comes to more than `limit`: noise comes in bursts, and where a unit's colour is in doubt its luma is
+//   wrong more often than its own doubts say. A luma block at most kHideFrames frames in a row: then it is shown
+//   whatever its cells, so that no part of the picture stands still for long.
+// - a colour block alone when its own damage is over `colour`, the luma shown as it came: a colour a few frames old
+//   shows far less than a block that stands still, so it is kept on less doubt and longer, kHideColourFrames in a row;
+//   and on the doubts of its cells' own carriers (kSignDoubtCarrier, kLevelDoubtCarrier), which the first rule leaves
+//   out: a carrier that is always bad has the same blocks' cells in every frame, and they would be kept again and
+//   again.
+// A colour block that would be kept is shown all the same when it is as the one shown, or as the one that came the
+// frame before (within kHideAgree levels, RMS): two receptions do not go wrong alike, so it is right, and the scene's
+// colour has stayed or has moved on. Without that a block doubted in every frame, as those on a bad carrier are, was
+// kept blindly, and what was shown when its turn came, as often wrong as any, stood for frames. (20: a colour block
+// that is right moves by more than 10 from frame to frame in a flight; at 45 wrong ones pass for it.)
+// Cells past the end of the stream count as doubted. Measured on the app's recordings (docs/development.md, HDZero,
+// "Hiding blocks received badly").
+constexpr int kHideFrames = 2, kHideColourFrames = 4;
+constexpr float kHideLimit = 64, kHideColour = 20;  // levels of damage expected
+constexpr float kHideAgree = 20;                    // levels apart, RMS
+constexpr uint8_t kHideNothing = 255;               // an age that keeps nothing: no picture before it
+constexpr int kMaxUnits = MAX_W / 16;               // units a row, and cells a unit, of any mode
+constexpr int kMaxUnitCells = largest([](const Mode &m) { return m.unit.cells(); });
+// What a Hide judged, added up (decode_rows adds each call's rows, from any thread): the blocks it decoded (four a unit),
+// and of those the ones its rule finds received badly, whether kept or shown all the same (kHideFrames,
+// kHideColourFrames, kHideAgree): a luma block of a half over the limit, a colour block over its own limit or of a unit
+// with such a half. Cells past the end of the stream are received badly too. (The app's count of corrupt blocks.)
+struct HideCount {
+  std::atomic<uint64_t> blocks{0}, bad{0};
+};
+struct Hide {
+  // Per unit of the picture (mode.units a row), from the first row decode_rows is given:
+  uint8_t *age;    // 4 each: frames in a row its two luma blocks, its Cb and its Cr have been kept (kHideNothing: none)
+  uint8_t *shown;  // mode.unit.cells() each: its cells as each of those blocks was last shown
+  uint8_t *came;   // the same: a colour block's cells as they last came, where it was kept instead
+  float limit = kHideLimit, colour = kHideColour;
+  HideCount *count = nullptr;  // where what it judges is added up; null: nowhere
+};
+// A Hide's memory: that of the last picture decoded with it, of whichever mode.
+class HideState {
+ public:
+  // The Hide for decode_rows given `mode`'s rows row0 <= r < row1 (the cells and the pixels from row0's). A picture of
+  // another mode than the last has nothing before it: none of it is kept.
+  // A picture comes whole or in strips (FrontEnd::set_strips), top to bottom: rows that do not follow on from the last
+  // strip's begin another. The memory is of finished pictures alone (those whose last row came): what the strips of a
+  // picture that never finished (its frame given up partway) left in it is taken back when the next begins, as a
+  // decoder of whole frames never had them, so that strips and whole frames give the same pictures. (Their rows stay
+  // on the screen until the next picture's cover them, and blocks kept there are then as the picture before had them.)
+  // A strip's rows are set aside for that as they are before it is decoded: a frame given whole costs no copy.
+  Hide from(const Mode &mode, int row0, int row1, float limit = kHideLimit, float colour = kHideColour) {
+    if (&mode != mode_) clear(), mode_ = &mode;
+    if (to_ && row0 != to_) now_.take(before_, mode, from_, to_), to_ = 0;  // the picture under way never finished
+    if (row1 < mode.rows) {  // a strip, and not its picture's last
+      before_.take(now_, mode, row0, row1);
+      if (!to_) from_ = row0;
+      to_ = row1;
+    } else {
+      to_ = 0;
+    }
+    const size_t u = size_t(row0) * mode.units, c = size_t(mode.unit.cells()) * u;
+    return {now_.age.data() + 4 * u, now_.shown.data() + c, now_.came.data() + c, limit, colour};
+  }
+  // Nothing before the next picture: what is kept is decoded again from the cells it was last shown from, which are
+  // of a picture long gone after one decoded without the Hide (hdz_watch.cpp: hiding off).
+  void clear() { std::fill(now_.age.begin(), now_.age.end(), kHideNothing), to_ = 0; }
+
+ private:
+  struct Memory {  // what a Hide points into (age, shown, came), for every unit of the largest picture
+    std::vector<uint8_t> age = std::vector<uint8_t>(size_t(MAX_ROWS) * kMaxUnits * 4);
+    std::vector<uint8_t> shown = std::vector<uint8_t>(size_t(MAX_ROWS) * kMaxUnits * kMaxUnitCells), came = shown;
+    // `mode`'s rows row0 <= r < row1 as `o` has them
+    void take(const Memory &o, const Mode &mode, int row0, int row1) {
+      const size_t u = size_t(row0) * mode.units, n = size_t(row1 - row0) * mode.units, c = size_t(mode.unit.cells());
+      std::copy_n(o.age.begin() + 4 * u, 4 * n, age.begin() + 4 * u);
+      std::copy_n(o.shown.begin() + c * u, c * n, shown.begin() + c * u);
+      std::copy_n(o.came.begin() + c * u, c * n, came.begin() + c * u);
+    }
+  };
+  Memory now_;     // the pictures', as decode_rows leaves it
+  Memory before_;  // rows from_ <= r < to_ as they were before the picture under way's strips
+  const Mode *mode_ = nullptr;
+  int from_ = 0, to_ = 0;  // the rows of the picture under way given so far, in strips (to_ 0: none under way)
+};
+
+// One frame's picture stream (n_cells bytes, sending order), in units of mode.unit.cells() cells (1080p30's blocks are
+// smaller: mode.h) -> mode.w x mode.h x 4 bytes R, G, B, 255: thumb.rgb, but for the values of the coefficients
+// (blocks.cpp luma) and the colour at each pixel's place (Dct d2). Cells past n_cells decode as zero bits.
+// prof (optional): seconds spent in the blocks (parse + inverse DCT) and in the colour conversion are added to it.
+// hide (optional): blocks received badly are shown as they were last shown (Hide).
+struct Profile;
+void decode_frame(const Mode &mode, const uint8_t *cells, size_t n_cells, uint8_t *rgbx, Profile *prof = nullptr,
+                  const Hide *hide = nullptr);
+// The same for picture rows row0 <= r < row1 only (8 lines each, mode.rows in a frame). Rows do not depend on each
+// other: threads may decode different rows of one frame at the same time.
+void decode_rows(const Mode &mode, const uint8_t *cells, size_t n_cells, uint8_t *rgbx, int row0, int row1,
+                 Profile *prof = nullptr, const Hide *hide = nullptr);
+
+}  // namespace hdz

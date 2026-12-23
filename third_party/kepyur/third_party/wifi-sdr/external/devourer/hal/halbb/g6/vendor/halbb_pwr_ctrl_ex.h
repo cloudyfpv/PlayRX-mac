@@ -1,1 +1,47 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfUFdSX0NUUkxfRVhfSF9fDQojZGVmaW5lIF9fSEFMQkJfUFdSX0NUUkxfRVhfSF9fDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0VudW1dLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCmVudW0gdHNzaV9iYW5kZWRnZV9jZmcgew0KCVRTU0lfQkFOREVER0VfRkxBVCA9IDAsDQoJVFNTSV9CQU5ERURHRV9MT1cgID0gMSwNCglUU1NJX0JBTkRFREdFX01JRCAgPSAyLA0KCVRTU0lfQkFOREVER0VfSElHSCA9IDMNCn07DQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtEZWZpbmVdIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCmJvb2wgaGFsYmJfc2V0X3B3cl91bF90Yl9vZnN0KHN0cnVjdCBiYl9pbmZvICpiYiwgczE2IHB3X29mc3QsDQoJCQkgICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9wd3JfY3RybF90eHB3cl9jZmcoc3RydWN0IGJiX2luZm8gKmJiLCBzOCBwd3JfbHYxLCBzOCBwd3JfbHYyLCBzOCBwd3JfbHYzKTsNCnZvaWQgaGFsYmJfcHdyX2N0cmxfdGhfY2ZnKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggdGhfbHYxLCB1OCB0aF9sdjIsIHU4IHRoX2x2Myk7DQp2b2lkIGhhbGJiX3B3cl9jdHJsX3RoX2luX25vaXNlX2NmZyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IHRoX2x2MSwgdTggdGhfbHYyLCB1OCB0aF9sdjMpOw0KI2lmZGVmIEhBTEJCX1BXUl9DVFJMX1NVUFBPUlQNCnZvaWQgaGFsYmJfdHNzaV9jdHJsX3NldF9iYW5kZWRnZV9jZmcoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgsDQoJCQkJCQllbnVtIHRzc2lfYmFuZGVkZ2VfY2ZnIGJhbmRlZGdlX2NmZyk7DQojZW5kaWYNCnZvaWQgaGFsYmJfcHdyX2N0cmxfYWJpbGl0eV9zZXQoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuYWJsZSk7DQojZW5kaWY=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_PWR_CTRL_EX_H__
+#define __HALBB_PWR_CTRL_EX_H__
+
+/*@--------------------------[Enum]------------------------------------------*/
+enum tssi_bandedge_cfg {
+	TSSI_BANDEDGE_FLAT = 0,
+	TSSI_BANDEDGE_LOW  = 1,
+	TSSI_BANDEDGE_MID  = 2,
+	TSSI_BANDEDGE_HIGH = 3
+};
+/*@--------------------------[Define] ---------------------------------------*/
+
+bool halbb_set_pwr_ul_tb_ofst(struct bb_info *bb, s16 pw_ofst,
+			      enum phl_phy_idx phy_idx);
+void halbb_pwr_ctrl_txpwr_cfg(struct bb_info *bb, s8 pwr_lv1, s8 pwr_lv2, s8 pwr_lv3);
+void halbb_pwr_ctrl_th_cfg(struct bb_info *bb, u8 th_lv1, u8 th_lv2, u8 th_lv3);
+void halbb_pwr_ctrl_th_in_noise_cfg(struct bb_info *bb, u8 th_lv1, u8 th_lv2, u8 th_lv3);
+#ifdef HALBB_PWR_CTRL_SUPPORT
+void halbb_tssi_ctrl_set_bandedge_cfg(struct bb_info *bb, enum phl_phy_idx phy_idx,
+						enum tssi_bandedge_cfg bandedge_cfg);
+#endif
+void halbb_pwr_ctrl_ability_set(struct bb_info *bb, bool enable);
+#endif

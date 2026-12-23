@@ -1,1 +1,144 @@
-Ly8gQW5hbG9nUlggZmVlZHM6IHRoZSBsYXRlc3QgcGljdHVyZSBvZiBldmVyeSBwaWxvdCBzbG90LCBhbmQgYSBzbWFsbCBIVFRQIHNlcnZlciB0aGF0IGhhbmRzIHRoZW0gdG8gT0JTLgovLwovLyAgIC9mZWVkcyAgICAgICAgICAgIGluZGV4OiBldmVyeSBzbG90IHdpdGggaXRzIE9CUyBVUkwKLy8gICAvcGlsb3QvTiAgICAgICAgICBhIHBhZ2UgZm9yIGFuIE9CUyBCcm93c2VyIFNvdXJjZTogdGhlIHZpZGVvLCB0aGUgcGlsb3QncyBuYW1lLCBOTyBTSUdOQUwgd2hlbiB0aGVyZSBpcyBub25lCi8vICAgICAgICAgICAgICAgICAgICAgKD9uYW1lPTAgaGlkZXMgdGhlIG5hbWUgdGFnKQovLyAgIC9mZWVkL04ubWpwZyAgICAgIHRoZSB2aWRlbyBhcyBNSlBFRyAobXVsdGlwYXJ0L3gtbWl4ZWQtcmVwbGFjZSksIGZvciBhbnkgcGxheWVyIHRoYXQgdGFrZXMgYSBVUkwKLy8gICAvc25hcHNob3QvTi5qcGcgICBvbmUgZnJhbWUKLy8gICAvYXBpL3Nsb3RzICAgICAgICBKU09OOiBzbG90LCBuYW1lLCBjaGFubmVsLCBNSHosIGxpdmUsIGxvY2tlZAovLwovLyBTbG90cyBhcmUgbnVtYmVyZWQgMS4ua01heFNsb3RzIGFuZCBrZWVwIHRoZWlyIG51bWJlciB3aGlsZSB0aGUgcGlsb3QgaW4gdGhlbSBjaGFuZ2VzLCBzbyBPQlMgaXMgc2V0IHVwCi8vIG9uY2UgcGVyIHNsb3QgYW5kIHRoZSByYWNlIGRpcmVjdG9yIHN3YXBzIHBpbG90cyBiZXR3ZWVuIGhlYXRzLgojcHJhZ21hIG9uY2UKI2luY2x1ZGUgPGF0b21pYz4KI2luY2x1ZGUgPGNvbmRpdGlvbl92YXJpYWJsZT4KI2luY2x1ZGUgPGNzdGRpbnQ+CiNpbmNsdWRlIDxkZXF1ZT4KI2luY2x1ZGUgPGZpbGVzeXN0ZW0+CiNpbmNsdWRlIDxmdW5jdGlvbmFsPgojaW5jbHVkZSA8bWVtb3J5PgojaW5jbHVkZSA8bXV0ZXg+CiNpbmNsdWRlIDxzdHJpbmc+CiNpbmNsdWRlIDx0aHJlYWQ+CiNpbmNsdWRlIDx2ZWN0b3I+CgpuYW1lc3BhY2UgYXJ4IHsKCmNvbnN0ZXhwciBpbnQga01heFNsb3RzID0gODsKCnN0cnVjdCBTbG90SW5mbyB7CiAgYm9vbCB1c2VkID0gZmFsc2U7CiAgc3RkOjpzdHJpbmcgbmFtZSwgY2hhbm5lbDsKICBkb3VibGUgbWh6ID0gMDsKICBib29sIGxvY2tlZCA9IGZhbHNlOwp9OwoKY2xhc3MgRmVlZFNlcnZlciB7CnB1YmxpYzoKICBGZWVkU2VydmVyKCk7CiAgfkZlZWRTZXJ2ZXIoKTsKCiAgLy8gTGlzdGVuIG9uIDEyNy4wLjAuMTpwb3J0IChsYW4gPSB0cnVlOiBldmVyeSBpbnRlcmZhY2UsIGZvciBPQlMgb24gYW5vdGhlciBQQykuIFRocm93cyBvbiBmYWlsdXJlLgogIHZvaWQgc3RhcnQoaW50IHBvcnQsIGJvb2wgbGFuKTsKICB2b2lkIHN0b3AoKTsKICBpbnQgcG9ydCgpIGNvbnN0IHsgcmV0dXJuIF9wb3J0OyB9CiAgYm9vbCBsYW4oKSBjb25zdCB7IHJldHVybiBfbGFuOyB9CiAgc3RkOjpzdHJpbmcgdXJsKGludCBzbG90KSBjb25zdDsgIC8vIGh0dHA6Ly9sb2NhbGhvc3Q6UE9SVC9waWxvdC9OCgogIC8vIEEgZGVjb2RlZCBwaWN0dXJlIGZvciBhIHNsb3QgKEIsIEcsIFIsIHggcGVyIHBpeGVsKSwgZnJvbSBhbnkgdGhyZWFkLiBDb3BpZXMgaXQuCiAgdm9pZCBwdXNoKGludCBzbG90LCBjb25zdCB1aW50OF90ICpiZ3J4LCBpbnQgdywgaW50IGgpOwogIHZvaWQgc2V0X2luZm8oaW50IHNsb3QsIGNvbnN0IFNsb3RJbmZvICZpbmZvKTsKICB2b2lkIGNsZWFyKGludCBzbG90KTsgIC8vIHRoZSBwaWxvdCBsZWZ0OiBubyBwaWN0dXJlLCBubyBpbmZvCgogIC8vIExpdmUgZXZlbnRzIGZvciB0aGUgVUkgYW5kIG92ZXJsYXlzOiAvd3MvZXZlbnRzLCBvbmUgdGV4dCBtZXNzYWdlIChKU09OKSBwZXIgZXZlbnQsIGZyb20gYW55IHRocmVhZC4KICAvLyBBIGNsaWVudCB0aGF0IGNvbm5lY3RzIGdldHMgdGhlIGV2ZW50cyBmcm9tIHRoZW4gb247IHRoZSBsYXN0IGZldyBhcmUga2VwdCBmb3Igc2xvdyByZWFkZXJzLgogIHZvaWQgcHVibGlzaChjb25zdCBzdGQ6OnN0cmluZyAmanNvbik7CgogIC8vIEV4dHJhIHJvdXRlcyAodGhlIGFwcCdzIEFQSSBhbmQgcGFnZXMpLCB0cmllZCBiZWZvcmUgdGhlIGJ1aWx0LWluIG9uZXMgb24gdGhlIHNlcnZlcidzIHRocmVhZHMuCiAgLy8gUmV0dXJuIHRydWUgd2hlbiBoYW5kbGVkOyBmaWxsIHN0YXR1cyAoIjIwMCBPSyIpLCBjb250ZW50IHR5cGUgYW5kIGJvZHkuCiAgdXNpbmcgSGFuZGxlciA9IHN0ZDo6ZnVuY3Rpb248Ym9vbChjb25zdCBzdGQ6OnN0cmluZyAmbWV0aG9kLCBjb25zdCBzdGQ6OnN0cmluZyAmcGF0aCwgY29uc3Qgc3RkOjpzdHJpbmcgJmJvZHksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGQ6OnN0cmluZyAmc3RhdHVzLCBzdGQ6OnN0cmluZyAmdHlwZSwgc3RkOjpzdHJpbmcgJm91dCk+OwogIHZvaWQgc2V0X2hhbmRsZXIoSGFuZGxlciBoKSB7IF9oYW5kbGVyID0gc3RkOjptb3ZlKGgpOyB9ICAvLyBiZWZvcmUgc3RhcnQoKQogIC8vIEZlZWQgbm9kZSAoc3JjL2NhcHR1cmUvbmV0X2ZlZWQuaCk6IEdFVCAvbm9kZS9zdHJlYW0vTiBzdHJlYW1zIHNsb3QgTidzIHBpY3R1cmVzLCBnYXRlIGxldmVscyBhbmQgc3RhdHVzIHRvIGEKICAvLyByYWNlIFBDLiBsZXZlbHMoc2xvdCwgY3Vyc29yLCBvdXQpIGFwcGVuZHMgdGhlIGxldmVscyBuZXdlciB0aGFuIGN1cnNvciAoY3Vyc29yIDwgMDogZnJvbSBub3cgb24pIGFzCiAgLy8gMTYtYnl0ZSBwb2ludHMgKGRvdWJsZSB0LCBmbG9hdCBhLCBmbG9hdCBiKSBhbmQgbW92ZXMgdGhlIGN1cnNvcjsgc3RhdHVzKHNsb3QpIGlzIGEgSlNPTiB0ZXh0LiBVbnNldDogNDA0LgogIHVzaW5nIE5vZGVMZXZlbHMgPSBzdGQ6OmZ1bmN0aW9uPHZvaWQoaW50IHNsb3QsIGRvdWJsZSAmY3Vyc29yLCBzdGQ6OnZlY3Rvcjx1aW50OF90PiAmb3V0KT47CiAgdXNpbmcgTm9kZVN0YXR1cyA9IHN0ZDo6ZnVuY3Rpb248c3RkOjpzdHJpbmcoaW50IHNsb3QpPjsKICB2b2lkIHNldF9ub2RlKE5vZGVMZXZlbHMgbGV2ZWxzLCBOb2RlU3RhdHVzIHN0YXR1cywgc3RkOjpmdW5jdGlvbjxkb3VibGUoKT4gbm93KSB7CiAgICBfbm9kZV9sZXZlbHMgPSBzdGQ6Om1vdmUobGV2ZWxzKSwgX25vZGVfc3RhdHVzID0gc3RkOjptb3ZlKHN0YXR1cyksIF9ub2RlX25vdyA9IHN0ZDo6bW92ZShub3cpOwogIH0KICBpbnQgbm9kZV9jbGllbnRzKGludCBzbG90KSBjb25zdCB7IHJldHVybiBzbG90ID49IDEgJiYgc2xvdCA8PSBrTWF4U2xvdHMgPyBfbm9kZV9zdHJlYW1zW3Nsb3RdLmxvYWQoKSA6IDA7IH0KCiAgLy8gVGhlIE9CUyBwYWdlcyAoL3dzL2ZlZWQ/b2JzPTEsIHNlbnQgYnkgcGFnZXMgd2l0aCBib2R5LmJyb2FkY2FzdCk6IG9mZiA9IHRoZXkgZ2V0IG5vIHBpY3R1cmVzLCBzbyBub3RoaW5nIGlzCiAgLy8gSlBFRy1lbmNvZGVkIGZvciB0aGVtLiBUaGUgYXBwIHdpbmRvdyBhbmQgb3RoZXIgcGxheWVycyBhcmUgbm90IGFmZmVjdGVkLgogIHZvaWQgc2V0X2Jyb2FkY2FzdChib29sIG9uKTsKICBib29sIGJyb2FkY2FzdCgpIGNvbnN0IHsgcmV0dXJuIF9icm9hZGNhc3QubG9hZCgpOyB9CgogIC8vIFNoYXJwZXIgcGljdHVyZXMgKGxpZ2h0ZXIgSlBFRyBjb21wcmVzc2lvbiwgdHdpY2UgdGhlIGNvbG91ciBkZXRhaWwpIHRvIHBsYXllcnMgb24gdGhpcyBjb21wdXRlcjogdGhlIGFwcCB3aW5kb3cKICAvLyBhbmQgT0JTLiB+Mi40IHRpbWVzIHRoZSBkYXRhLCBzbyBvdGhlciBkZXZpY2VzIG9uIHRoZSBuZXR3b3JrIGFuZCByYWNlIFBDcyAoZmVlZCBub2Rlcykga2VlcCB0aGUgc3RhbmRhcmQgb25lcy4KICB2b2lkIHNldF9zaGFycChib29sIG9uKSB7IF9zaGFycCA9IG9uOyB9Cgpwcml2YXRlOgogIHN0ZDo6YXRvbWljPGJvb2w+IF9icm9hZGNhc3R7dHJ1ZX0sIF9zaGFycHt0cnVlfTsKICAvLyB3aG8gdGFrZXMgcGljdHVyZXMgbm93IChXZWJTb2NrZXQgYW5kIE1KUEVHIHBsYXllcnMsIGZlZWQgbm9kZXM7IE9CUyBwYWdlcyBvbmx5IHdoaWxlIGJyb2FkY2FzdCgpKS4gV2l0aCBub25lLAogIC8vIHB1c2goKSBrZWVwcyBvbmx5IGEgZmV3IHBpY3R1cmVzIGEgc2Vjb25kIChmb3IgL3NuYXBzaG90IGFuZCB0aGUgZmlyc3QgcGljdHVyZSBvZiBhIG5ldyBwbGF5ZXIpLgogIHN0ZDo6YXRvbWljPGludD4gX3ZpZXdlcnN7MH0sIF9vYnNfdmlld2Vyc3swfTsKICBib29sIHdhdGNoZWQoKSBjb25zdCB7IHJldHVybiBfdmlld2Vycy5sb2FkKCkgPiAwIHx8IChfYnJvYWRjYXN0LmxvYWQoKSAmJiBfb2JzX3ZpZXdlcnMubG9hZCgpID4gMCk7IH0KICBOb2RlTGV2ZWxzIF9ub2RlX2xldmVsczsKICBOb2RlU3RhdHVzIF9ub2RlX3N0YXR1czsKICBzdGQ6OmZ1bmN0aW9uPGRvdWJsZSgpPiBfbm9kZV9ub3c7CiAgc3RkOjphdG9taWM8aW50PiBfbm9kZV9zdHJlYW1zW2tNYXhTbG90cyArIDFdID0ge307CiAgdm9pZCBzZXJ2ZV9ub2RlKHVpbnRwdHJfdCBzb2NrLCBpbnQgc2xvdCk7CiAgSGFuZGxlciBfaGFuZGxlcjsKICBzdHJ1Y3QgU2xvdCB7CiAgICBzdGQ6Om11dGV4IG07CiAgICBzdGQ6OmNvbmRpdGlvbl92YXJpYWJsZSBjdjsKICAgIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGJncng7CiAgICBpbnQgdyA9IDAsIGggPSAwOwogICAgdWludDY0X3Qgc2VxID0gMDsKICAgIGludDY0X3QgdF9tcyA9IDA7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBqcGVnWzJdOyAgLy8gb2YgZnJhbWUgYGpwZWdfc2VxYCwgZW5jb2RlZCBvbiBkZW1hbmQ6IFswXSBzdGFuZGFyZCwgWzFdIHNoYXJwZXIKICAgIHVpbnQ2NF90IGpwZWdfc2VxWzJdID0ge307CiAgICBTbG90SW5mbyBpbmZvOwogIH07CiAgdm9pZCBhY2NlcHRfbG9vcCgpOwogIHZvaWQgc2VydmUodWludHB0cl90IHNvY2spOwogIHZvaWQgc2VydmVfbWpwZWcodWludHB0cl90IHNvY2ssIGludCBzbG90KTsKICAvLyAvd3MvZmVlZD9zbG90cz0xLDIsMzogV2ViU29ja2V0LCBvbmUgYmluYXJ5IG1lc3NhZ2UgcGVyIG5ldyBwaWN0dXJlOiBbc2xvdCBieXRlXVtKUEVHXS4gT25lIGNvbm5lY3Rpb24KICAvLyBjYXJyaWVzIGFueSBudW1iZXIgb2YgcGlsb3RzIChicm93c2VycyBhbGxvdyBvbmx5IDYgcGxhaW4gSFRUUCBzdHJlYW1zIHBlciBzZXJ2ZXIsIFdlYlNvY2tldHMgbWFueSBtb3JlKS4KICB2b2lkIHNlcnZlX3dzKHVpbnRwdHJfdCBzb2NrLCBjb25zdCBzdGQ6OnN0cmluZyAma2V5LCBjb25zdCBzdGQ6OnZlY3RvcjxpbnQ+ICZzbG90cywgYm9vbCBvYnMpOwogIHZvaWQgc2VydmVfZXZlbnRzKHVpbnRwdHJfdCBzb2NrLCBjb25zdCBzdGQ6OnN0cmluZyAma2V5KTsKICBjb25zdCBzdGQ6OnZlY3Rvcjx1aW50OF90PiAmYmxhbmsoKTsgIC8vIGEgYmxhY2sgSlBFRywgZW5jb2RlZCBvbiBmaXJzdCB1c2UgKG9uIGEgc2VydmVyIHRocmVhZDogQ09NKQogIC8vIFRoZSBzbG90J3MgY3VycmVudCBmcmFtZSBhcyBKUEVHIChlbmNvZGluZyBpdCBvbmNlIHBlciBmcmFtZSwgd2hvZXZlciBhc2tzIGZpcnN0KTsgZmFsc2UgaWYgbm9uZS4KICBib29sIGpwZWdfb2YoaW50IHNsb3QsIHVpbnQ2NF90ICZzZXEsIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+ICZvdXQsIGJvb2wgc2hhcnAgPSBmYWxzZSk7CiAgc3RkOjpzdHJpbmcgc2xvdHNfanNvbigpOwogIHN0ZDo6c3RyaW5nIGluZGV4X2h0bWwoKTsKICBzdGQ6OnN0cmluZyBwaWxvdF9odG1sKGludCBzbG90LCBib29sIHNob3dfbmFtZSk7CgogIFNsb3QgX3Nsb3RzW2tNYXhTbG90cyArIDFdOwogIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IF9ibGFua19qcGVnOyAgLy8gc2VudCB3aGlsZSBhIHNsb3QgaGFzIG5vIHBpY3R1cmUsIHNvIHBsYXllcnMga2VlcCB0aGUgc3RyZWFtIG9wZW4KICBzdGQ6Om9uY2VfZmxhZyBfYmxhbmtfb25jZTsKICAvLyAic29tZSBzbG90IGhhcyBhIG5ldyBwaWN0dXJlIiAoV2ViU29ja2V0IHNlbmRlcnMgd2FpdCBvbiBpdCkKICBzdGQ6Om11dGV4IF9hbnlfbTsKICBzdGQ6OmNvbmRpdGlvbl92YXJpYWJsZSBfYW55X2N2OwogIHVpbnQ2NF90IF9hbnlfc2VxID0gMDsKICB2b2lkIG5vdGlmeV9hbnkoKTsKICBzdGQ6Om11dGV4IF9ldl9tOwogIHN0ZDo6Y29uZGl0aW9uX3ZhcmlhYmxlIF9ldl9jdjsKICBzdGQ6OmRlcXVlPHN0ZDo6cGFpcjx1aW50NjRfdCwgc3RkOjpzdHJpbmc+PiBfZXY7ICAvLyAobnVtYmVyLCBtZXNzYWdlKSwgdGhlIGxhc3QgNjQKICB1aW50NjRfdCBfZXZfc2VxID0gMDsKICBpbnQgX3BvcnQgPSAwOwogIGJvb2wgX2xhbiA9IGZhbHNlOwogIHVpbnRwdHJfdCBfbGlzdGVuID0gfnVpbnRwdHJfdCgwKTsKICBzdGQ6OmF0b21pYzxib29sPiBfc3RvcHtmYWxzZX07CiAgc3RkOjp0aHJlYWQgX2FjY2VwdG9yOwogIHN0ZDo6bXV0ZXggX2NtOwogIHN0ZDo6dmVjdG9yPHN0ZDo6dGhyZWFkPiBfdGhyZWFkczsKICBzdGQ6OnZlY3Rvcjx1aW50cHRyX3Q+IF9zb2NrczsKfTsKCi8vIEpQRUctZW5jb2RlIEIsIEcsIFIsIHggcGl4ZWxzIChsaWJqcGVnLXR1cmJvOyBXaW5kb3dzIHdpdGhvdXQgaXQ6IFdJQykuIHF1YWxpdHkgMC4uMS4KLy8gY29sb3VyXzQyMjogdGhlIGNvbG91ciBrZXB0IG9uIGV2ZXJ5IGxpbmUgKDQ6MjoyKSBpbnN0ZWFkIG9mIGV2ZXJ5IG90aGVyICg0OjI6MCkuCmJvb2wgZW5jb2RlX2pwZWcoY29uc3QgdWludDhfdCAqYmdyeCwgaW50IHcsIGludCBoLCBmbG9hdCBxdWFsaXR5LCBzdGQ6OnZlY3Rvcjx1aW50OF90PiAmb3V0LCBib29sIGNvbG91cl80MjIgPSBmYWxzZSk7Cgp9ICAvLyBuYW1lc3BhY2UgYXJ4Cg==
+// AnalogRX feeds: the latest picture of every pilot slot, and a small HTTP server that hands them to OBS.
+//
+//   /feeds            index: every slot with its OBS URL
+//   /pilot/N          a page for an OBS Browser Source: the video, the pilot's name, NO SIGNAL when there is none
+//                     (?name=0 hides the name tag)
+//   /feed/N.mjpg      the video as MJPEG (multipart/x-mixed-replace), for any player that takes a URL
+//   /snapshot/N.jpg   one frame
+//   /api/slots        JSON: slot, name, channel, MHz, live, locked
+//
+// Slots are numbered 1..kMaxSlots and keep their number while the pilot in them changes, so OBS is set up
+// once per slot and the race director swaps pilots between heats.
+#pragma once
+#include <atomic>
+#include <condition_variable>
+#include <cstdint>
+#include <deque>
+#include <filesystem>
+#include <functional>
+#include <memory>
+#include <mutex>
+#include <string>
+#include <thread>
+#include <vector>
+
+namespace arx {
+
+constexpr int kMaxSlots = 8;
+
+struct SlotInfo {
+  bool used = false;
+  std::string name, channel;
+  double mhz = 0;
+  bool locked = false;
+};
+
+class FeedServer {
+public:
+  FeedServer();
+  ~FeedServer();
+
+  // Listen on 127.0.0.1:port (lan = true: every interface, for OBS on another PC). Throws on failure.
+  void start(int port, bool lan);
+  void stop();
+  int port() const { return _port; }
+  bool lan() const { return _lan; }
+  std::string url(int slot) const;  // http://localhost:PORT/pilot/N
+
+  // A decoded picture for a slot (B, G, R, x per pixel), from any thread. Copies it.
+  void push(int slot, const uint8_t *bgrx, int w, int h);
+  void set_info(int slot, const SlotInfo &info);
+  void clear(int slot);  // the pilot left: no picture, no info
+
+  // Live events for the UI and overlays: /ws/events, one text message (JSON) per event, from any thread.
+  // A client that connects gets the events from then on; the last few are kept for slow readers.
+  void publish(const std::string &json);
+
+  // Extra routes (the app's API and pages), tried before the built-in ones on the server's threads.
+  // Return true when handled; fill status ("200 OK"), content type and body.
+  using Handler = std::function<bool(const std::string &method, const std::string &path, const std::string &body,
+                                     std::string &status, std::string &type, std::string &out)>;
+  void set_handler(Handler h) { _handler = std::move(h); }  // before start()
+  // Feed node (src/capture/net_feed.h): GET /node/stream/N streams slot N's pictures, gate levels and status to a
+  // race PC. levels(slot, cursor, out) appends the levels newer than cursor (cursor < 0: from now on) as
+  // 16-byte points (double t, float a, float b) and moves the cursor; status(slot) is a JSON text. Unset: 404.
+  using NodeLevels = std::function<void(int slot, double &cursor, std::vector<uint8_t> &out)>;
+  using NodeStatus = std::function<std::string(int slot)>;
+  void set_node(NodeLevels levels, NodeStatus status, std::function<double()> now) {
+    _node_levels = std::move(levels), _node_status = std::move(status), _node_now = std::move(now);
+  }
+  int node_clients(int slot) const { return slot >= 1 && slot <= kMaxSlots ? _node_streams[slot].load() : 0; }
+
+  // The OBS pages (/ws/feed?obs=1, sent by pages with body.broadcast): off = they get no pictures, so nothing is
+  // JPEG-encoded for them. The app window and other players are not affected.
+  void set_broadcast(bool on);
+  bool broadcast() const { return _broadcast.load(); }
+
+  // Sharper pictures (lighter JPEG compression, twice the colour detail) to players on this computer: the app window
+  // and OBS. ~2.4 times the data, so other devices on the network and race PCs (feed nodes) keep the standard ones.
+  void set_sharp(bool on) { _sharp = on; }
+
+private:
+  std::atomic<bool> _broadcast{true}, _sharp{true};
+  // who takes pictures now (WebSocket and MJPEG players, feed nodes; OBS pages only while broadcast()). With none,
+  // push() keeps only a few pictures a second (for /snapshot and the first picture of a new player).
+  std::atomic<int> _viewers{0}, _obs_viewers{0};
+  bool watched() const { return _viewers.load() > 0 || (_broadcast.load() && _obs_viewers.load() > 0); }
+  NodeLevels _node_levels;
+  NodeStatus _node_status;
+  std::function<double()> _node_now;
+  std::atomic<int> _node_streams[kMaxSlots + 1] = {};
+  void serve_node(uintptr_t sock, int slot);
+  Handler _handler;
+  struct Slot {
+    std::mutex m;
+    std::condition_variable cv;
+    std::vector<uint8_t> bgrx;
+    int w = 0, h = 0;
+    uint64_t seq = 0;
+    int64_t t_ms = 0;
+    std::vector<uint8_t> jpeg[2];  // of frame `jpeg_seq`, encoded on demand: [0] standard, [1] sharper
+    uint64_t jpeg_seq[2] = {};
+    SlotInfo info;
+  };
+  void accept_loop();
+  void serve(uintptr_t sock);
+  void serve_mjpeg(uintptr_t sock, int slot);
+  // /ws/feed?slots=1,2,3: WebSocket, one binary message per new picture: [slot byte][JPEG]. One connection
+  // carries any number of pilots (browsers allow only 6 plain HTTP streams per server, WebSockets many more).
+  void serve_ws(uintptr_t sock, const std::string &key, const std::vector<int> &slots, bool obs);
+  void serve_events(uintptr_t sock, const std::string &key);
+  const std::vector<uint8_t> &blank();  // a black JPEG, encoded on first use (on a server thread: COM)
+  // The slot's current frame as JPEG (encoding it once per frame, whoever asks first); false if none.
+  bool jpeg_of(int slot, uint64_t &seq, std::vector<uint8_t> &out, bool sharp = false);
+  std::string slots_json();
+  std::string index_html();
+  std::string pilot_html(int slot, bool show_name);
+
+  Slot _slots[kMaxSlots + 1];
+  std::vector<uint8_t> _blank_jpeg;  // sent while a slot has no picture, so players keep the stream open
+  std::once_flag _blank_once;
+  // "some slot has a new picture" (WebSocket senders wait on it)
+  std::mutex _any_m;
+  std::condition_variable _any_cv;
+  uint64_t _any_seq = 0;
+  void notify_any();
+  std::mutex _ev_m;
+  std::condition_variable _ev_cv;
+  std::deque<std::pair<uint64_t, std::string>> _ev;  // (number, message), the last 64
+  uint64_t _ev_seq = 0;
+  int _port = 0;
+  bool _lan = false;
+  uintptr_t _listen = ~uintptr_t(0);
+  std::atomic<bool> _stop{false};
+  std::thread _acceptor;
+  std::mutex _cm;
+  std::vector<std::thread> _threads;
+  std::vector<uintptr_t> _socks;
+};
+
+// JPEG-encode B, G, R, x pixels (libjpeg-turbo; Windows without it: WIC). quality 0..1.
+// colour_422: the colour kept on every line (4:2:2) instead of every other (4:2:0).
+bool encode_jpeg(const uint8_t *bgrx, int w, int h, float quality, std::vector<uint8_t> &out, bool colour_422 = false);
+
+}  // namespace arx

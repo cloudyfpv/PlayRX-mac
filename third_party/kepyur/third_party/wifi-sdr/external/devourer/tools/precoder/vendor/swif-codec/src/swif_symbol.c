@@ -1,1 +1,119 @@
-LyoqDQogKiBTV2lGIENvZGVjOiBhbiBvcGVuLXNvdXJjZSBzbGlkaW5nIHdpbmRvdyBGRUMgY29kZWMgaW4gQw0KICogaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvc3dpZi1jb2RlYw0KICovDQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KI2luY2x1ZGUgPGFzc2VydC5oPg0KI2luY2x1ZGUgInN3aWZfc3ltYm9sLmgiDQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KI2luY2x1ZGUgInN3aWZfdGFibGUtbXVsLWdmMjU2LmMiDQoNCi8qIGdmMjU2X2FkZCBhbmQgZ2YyNTZfc3ViIGFyZSBpbmxpbmUgKi8NCg0KdWludDhfdCBnZjI1Nl9tdWwodWludDhfdCBhLCB1aW50OF90IGIpDQp7DQogICAgcmV0dXJuIGdmMjU2X211bF90YWJsZVthXVtiXTsNCn0NCg0KdWludDhfdCBnZjI1Nl9pbnYodWludDhfdCBhKQ0Kew0KICAgIHJldHVybiBnZjI1Nl9pbnZfdGFibGVbYV07IA0KfQ0KDQp1aW50OF90IGdmMjU2X2Rpdih1aW50OF90IGEsIHVpbnQ4X3QgYikNCnsNCiAgICByZXR1cm4gZ2YyNTZfbXVsKGEsIGdmMjU2X2ludihiKSk7DQp9DQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KLyoqDQogKiBAYnJpZWYgVGFrZSBhIHN5bWJvbCBhbmQgYWRkIGFub3RoZXIgc3ltYm9sIG11bHRpcGxpZWQgYnkgYSANCiAqICAgICAgICBjb2VmZmljaWVudCwgZS5nLiBwZXJmb3JtcyB0aGUgZXF1aXZhbGVudCBvZjogcDEgKz0gY29lZiAqIHAyDQogKiBAcGFyYW1baW5dICBzeW1ib2wxICBGaXJzdCBzeW1ib2wgKHRvIHdoaWNoIGNvZWYqc3ltYm9sMiB3aWxsIGJlIGFkZGVkKQ0KICogQHBhcmFtW2luXSAgY29lZiAgICAgQ29lZmZpY2llbnQgYnkgd2hpY2ggdGhlIHNlY29uZCBwYWNrZXQgaXMgbXVsdGlwbGllZA0KICogQHBhcmFtW2luXSAgc3ltYm9sMiAgU2Vjb25kIHN5bWJvbA0KICogQHBhcmFtW291dF0gcmVzdWx0ICAgU3ltYm9sIHdoZXJlIHRoZSByZXN1bHQgaXMgc3RvcmVkDQogKi8NCnZvaWQgc3ltYm9sX2FkZF9zY2FsZWQNCih2b2lkICpzeW1ib2wxLCB1aW50OF90IGNvZWYsIHZvaWQgKnN5bWJvbDIsIHVpbnQzMl90IHN5bWJvbF9zaXplKQ0Kew0KICAgIHVpbnQ4X3QgKmRhdGExID0gKHVpbnQ4X3QgKikgc3ltYm9sMTsNCiAgICB1aW50OF90ICpkYXRhMiA9ICh1aW50OF90ICopIHN5bWJvbDI7DQogICAgZm9yICh1aW50MzJfdCBpPTA7IGk8c3ltYm9sX3NpemU7IGkrKykgew0KICAgICAgICBkYXRhMVtpXSBePSBnZjI1Nl9tdWwoY29lZiwgZGF0YTJbaV0pOw0KICAgIH0NCn0NCg0KLyoqDQogKiBAYnJpZWYgVGFrZSBhIHN5bWJvbCBhbmQgYWRkIGFub3RoZXIgc3ltYm9sIHRvIGl0LA0KICogICAgICAgIGUuZy4gcGVyZm9ybXMgdGhlIGVxdWl2YWxlbnQgb2Y6IHJlc3VsdCA9IHN5bWJvbDEgKyBzeW1ib2wyDQogKiBAcGFyYW1baW5dICBzeW1ib2wxICBGaXJzdCBzeW1ib2wgKHRvIHdoaWNoIHN5bWJvbDIgd2lsbCBiZSBhZGRlZCkNCiAqIEBwYXJhbVtpbl0gIHN5bWJvbDIgIFNlY29uZCBzeW1ib2wNCiAqIEBwYXJhbVtvdXRdIHJlc3VsdCAgIFN5bWJvbCB3aGVyZSB0aGUgcmVzdWx0IGlzIHN0b3JlZA0KICovDQp2b2lkIHN5bWJvbF9hZGQNCih2b2lkICpzeW1ib2wxLCB2b2lkICpzeW1ib2wyLCB1aW50MzJfdCBzeW1ib2xfc2l6ZSwgdWludDhfdCogcmVzdWx0KQ0Kew0KICAgIHVpbnQ4X3QgKmRhdGExID0gKHVpbnQ4X3QgKikgc3ltYm9sMTsNCiAgICB1aW50OF90ICpkYXRhMiA9ICh1aW50OF90ICopIHN5bWJvbDI7DQogICAgZm9yICh1aW50MzJfdCBpPTA7IGk8c3ltYm9sX3NpemU7IGkrKykgew0KICAgICAgICByZXN1bHRbaV0gPSBnZjI1Nl9hZGQoZGF0YTFbaV0sIGRhdGEyW2ldKTsNCiAgICB9DQp9DQoNCi8qKg0KICogQGJyaWVmIFRha2UgYSBzeW1ib2wgYW5kIHN1YnRyYWN0IGFub3RoZXIgc3ltYm9sIHRvIGl0LA0KICogICAgICAgIGUuZy4gcGVyZm9ybXMgdGhlIGVxdWl2YWxlbnQgb2Y6IHJlc3VsdCA9IHAxIC0gcDINCiAqIEBwYXJhbVtpbl0gIHN5bWJvbDEgIEZpcnN0IHN5bWJvbCAodG8gd2hpY2ggc3ltYm9sMiB3aWxsIGJlIHN1YnRyYWN0ZWQpDQogKiBAcGFyYW1baW5dICBzeW1ib2wyICBTZWNvbmQgc3ltYm9sDQogKiBAcGFyYW1bb3V0XSByZXN1bHQgICBTeW1ib2wgd2hlcmUgdGhlIHJlc3VsdCBpcyBzdG9yZWQNCiAqLw0KLyogU2FtZSBhcyBhZGRpZHRpb24gZm9yIEdGKDJeOCkgKi8NCnZvaWQgc3ltYm9sX3N1Yg0KKHZvaWQgKnN5bWJvbDEsIHZvaWQgKnN5bWJvbDIsIHVpbnQzMl90IHN5bWJvbF9zaXplLCB1aW50OF90KiByZXN1bHQpDQp7DQogICAgc3ltYm9sX2FkZChzeW1ib2wxLCBzeW1ib2wyLCBzeW1ib2xfc2l6ZSwgcmVzdWx0KTsNCn0NCg0KLyoqDQogKiBAYnJpZWYgVGFrZSBhIHN5bWJvbCBhbmQgbXVsdGlwbHkgaXQgYnkgYSBjb2VmZmljaWVudCwNCiAqICAgICAgICBlLmcuIHBlcmZvcm1zIHRoZSBlcXVpdmFsZW50IG9mOiByZXN1bHQgPSBjb2VmICogcDEgDQogKiBAcGFyYW1baW5dICBzeW1ib2wxICBJbml0aWFsIHN5bWJvbA0KICogQHBhcmFtW2luXSAgY29lZmYgICAgQ29lZmZpY2llbnQgYnkgd2hpY2ggdGhlIHN5bWJvbCBpcyBtdWx0aXBsaWVkIChzY2FsZWQpDQogKiBAcGFyYW1bb3V0XSByZXN1bHQgICBTeW1ib2wgd2hlcmUgdGhlIHJlc3VsdCBpcyBzdG9yZWQNCiAqLw0Kdm9pZCBzeW1ib2xfbXVsDQoodm9pZCAqc3ltYm9sMSwgdWludDhfdCBjb2VmZiwgdWludDMyX3Qgc3ltYm9sX3NpemUsIHVpbnQ4X3QqIHJlc3VsdCkNCnsNCiAgICBpZiAoY29lZmYgPT0gMCkgew0KCW1lbXNldChyZXN1bHQsIDAsIHN5bWJvbF9zaXplKTsNCglyZXR1cm47DQogICAgfQ0KICAgIHVpbnQ4X3QgKmRhdGEgPSAodWludDhfdCAqKSBzeW1ib2wxOw0KICAgIGZvciAodWludDMyX3QgaT0wOyBpPHN5bWJvbF9zaXplOyBpKyspIHsNCiAgICAgICAgcmVzdWx0W2ldID0gZ2YyNTZfbXVsKGNvZWZmLCBkYXRhW2ldKTsNCiAgICB9DQp9DQoNCi8qKg0KICogQGJyaWVmIFRha2UgYSBzeW1ib2wgYW5kIGRpdmlkZSBpdCBieSBhIGNvZWZmaWNpZW50LCANCiAqICAgICAgICAgZS5nLiBwZXJmb3JtcyB0aGUgZXF1aXZhbGVudCBvZjogcmVzdWx0ID0gKDEvY29lZmYpICogcDENCiAqIEBwYXJhbVtpbl0gIHN5bWJvbDEgIEluaXRpYWwgc3ltYm9sDQogKiBAcGFyYW1baW5dICBjb2VmZiAgICBDb2VmZmljaWVudCBieSB3aGljaCB0aGUgc3ltYm9sIGlzIGRpdmlkZWQNCiAqIEBwYXJhbVtvdXRdIHJlc3VsdCAgIFN5bWJvbCB3aGVyZSB0aGUgcmVzdWx0IGlzIHN0b3JlZA0KICovDQp2b2lkIHN5bWJvbF9kaXYNCih2b2lkICpzeW1ib2wxLCAgdWludDMyX3Qgc3ltYm9sX3NpemUsIHVpbnQ4X3QgY29lZmYsIHVpbnQ4X3QqIHJlc3VsdCkNCnsNCiAgICBhc3NlcnQoY29lZmYgIT0gMCk7DQogICAgdWludDhfdCAqZGF0YSA9ICh1aW50OF90ICopIHN5bWJvbDE7DQogICAgZm9yICh1aW50MzJfdCBpPTA7IGk8c3ltYm9sX3NpemU7IGkrKykgew0KICAgICAgICByZXN1bHRbaV0gPSBnZjI1Nl9kaXYoZGF0YVtpXSwgY29lZmYpOw0KICAgIH0NCn0NCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg==
+/**
+ * SWiF Codec: an open-source sliding window FEC codec in C
+ * https://github.com/irtf-nwcrg/swif-codec
+ */
+
+/*---------------------------------------------------------------------------*/
+
+#include <assert.h>
+#include "swif_symbol.h"
+
+/*---------------------------------------------------------------------------*/
+
+#include "swif_table-mul-gf256.c"
+
+/* gf256_add and gf256_sub are inline */
+
+uint8_t gf256_mul(uint8_t a, uint8_t b)
+{
+    return gf256_mul_table[a][b];
+}
+
+uint8_t gf256_inv(uint8_t a)
+{
+    return gf256_inv_table[a]; 
+}
+
+uint8_t gf256_div(uint8_t a, uint8_t b)
+{
+    return gf256_mul(a, gf256_inv(b));
+}
+
+/*---------------------------------------------------------------------------*/
+
+/**
+ * @brief Take a symbol and add another symbol multiplied by a 
+ *        coefficient, e.g. performs the equivalent of: p1 += coef * p2
+ * @param[in]  symbol1  First symbol (to which coef*symbol2 will be added)
+ * @param[in]  coef     Coefficient by which the second packet is multiplied
+ * @param[in]  symbol2  Second symbol
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_add_scaled
+(void *symbol1, uint8_t coef, void *symbol2, uint32_t symbol_size)
+{
+    uint8_t *data1 = (uint8_t *) symbol1;
+    uint8_t *data2 = (uint8_t *) symbol2;
+    for (uint32_t i=0; i<symbol_size; i++) {
+        data1[i] ^= gf256_mul(coef, data2[i]);
+    }
+}
+
+/**
+ * @brief Take a symbol and add another symbol to it,
+ *        e.g. performs the equivalent of: result = symbol1 + symbol2
+ * @param[in]  symbol1  First symbol (to which symbol2 will be added)
+ * @param[in]  symbol2  Second symbol
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_add
+(void *symbol1, void *symbol2, uint32_t symbol_size, uint8_t* result)
+{
+    uint8_t *data1 = (uint8_t *) symbol1;
+    uint8_t *data2 = (uint8_t *) symbol2;
+    for (uint32_t i=0; i<symbol_size; i++) {
+        result[i] = gf256_add(data1[i], data2[i]);
+    }
+}
+
+/**
+ * @brief Take a symbol and subtract another symbol to it,
+ *        e.g. performs the equivalent of: result = p1 - p2
+ * @param[in]  symbol1  First symbol (to which symbol2 will be subtracted)
+ * @param[in]  symbol2  Second symbol
+ * @param[out] result   Symbol where the result is stored
+ */
+/* Same as addidtion for GF(2^8) */
+void symbol_sub
+(void *symbol1, void *symbol2, uint32_t symbol_size, uint8_t* result)
+{
+    symbol_add(symbol1, symbol2, symbol_size, result);
+}
+
+/**
+ * @brief Take a symbol and multiply it by a coefficient,
+ *        e.g. performs the equivalent of: result = coef * p1 
+ * @param[in]  symbol1  Initial symbol
+ * @param[in]  coeff    Coefficient by which the symbol is multiplied (scaled)
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_mul
+(void *symbol1, uint8_t coeff, uint32_t symbol_size, uint8_t* result)
+{
+    if (coeff == 0) {
+	memset(result, 0, symbol_size);
+	return;
+    }
+    uint8_t *data = (uint8_t *) symbol1;
+    for (uint32_t i=0; i<symbol_size; i++) {
+        result[i] = gf256_mul(coeff, data[i]);
+    }
+}
+
+/**
+ * @brief Take a symbol and divide it by a coefficient, 
+ *         e.g. performs the equivalent of: result = (1/coeff) * p1
+ * @param[in]  symbol1  Initial symbol
+ * @param[in]  coeff    Coefficient by which the symbol is divided
+ * @param[out] result   Symbol where the result is stored
+ */
+void symbol_div
+(void *symbol1,  uint32_t symbol_size, uint8_t coeff, uint8_t* result)
+{
+    assert(coeff != 0);
+    uint8_t *data = (uint8_t *) symbol1;
+    for (uint32_t i=0; i<symbol_size; i++) {
+        result[i] = gf256_div(data[i], coeff);
+    }
+}
+/*---------------------------------------------------------------------------*/

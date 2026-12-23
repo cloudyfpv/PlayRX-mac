@@ -1,1 +1,21 @@
-Ly8gRm91ciBmbG9hdHMgKG9yIDMyLWJpdCB3aG9sZSBudW1iZXJzKSBhdCBhIHRpbWUsIGJ5IHRoZSBjb21waWxlcnMnIG93biB2ZWN0b3IgdHlwZSAoR0NDIGFuZCBDbGFuZywgU1NFMiBhbmQgTkVPTg0KLy8gYWxpa2U7IG5vIGludHJpbnNpY3MpLg0KLy8gT25seSBmb3IgdGhlIHNob3J0IGxvb3BzIG9mIGZpeGVkIGxlbmd0aCB0aGF0IHRoZSBjb21waWxlcnMgZG8gbm90IHZlY3RvcmlzZSByZWxpYWJseSAoQ2xhbmcgdW5yb2xscyBhIGxvb3Agb2YNCi8vIDMyIGZpcnN0IGFuZCB0aGVuIGxlYXZlcyBpdCBzY2FsYXIpOyBldmVyeXRoaW5nIGVsc2UgaW4gZHNwLyBpcyBwbGFpbiBsb29wcyBvdmVyIHN0cmFpZ2h0IGFycmF5cy4NCiNwcmFnbWEgb25jZQ0KI2luY2x1ZGUgPGNzdGRpbnQ+DQoNCm5hbWVzcGFjZSBoZHogew0KDQp0eXBlZGVmIGZsb2F0IGY0IF9fYXR0cmlidXRlX18oKHZlY3Rvcl9zaXplKDE2KSkpOw0KdHlwZWRlZiBpbnQzMl90IGk0IF9fYXR0cmlidXRlX18oKHZlY3Rvcl9zaXplKDE2KSkpOw0KDQppbmxpbmUgZjQgbG9hZDQoY29uc3QgZmxvYXQgKnApIHsNCiAgZjQgdjsNCiAgX19idWlsdGluX21lbWNweSgmdiwgcCwgc2l6ZW9mIHYpOw0KICByZXR1cm4gdjsNCn0NCmlubGluZSBmbG9hdCBzdW00KGY0IHYpIHsgcmV0dXJuICh2WzBdICsgdlsxXSkgKyAodlsyXSArIHZbM10pOyB9DQppbmxpbmUgdm9pZCBzdG9yZTQoZmxvYXQgKnAsIGY0IHYpIHsgX19idWlsdGluX21lbWNweShwLCAmdiwgc2l6ZW9mIHYpOyB9DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+// Four floats (or 32-bit whole numbers) at a time, by the compilers' own vector type (GCC and Clang, SSE2 and NEON
+// alike; no intrinsics).
+// Only for the short loops of fixed length that the compilers do not vectorise reliably (Clang unrolls a loop of
+// 32 first and then leaves it scalar); everything else in dsp/ is plain loops over straight arrays.
+#pragma once
+#include <cstdint>
+
+namespace hdz {
+
+typedef float f4 __attribute__((vector_size(16)));
+typedef int32_t i4 __attribute__((vector_size(16)));
+
+inline f4 load4(const float *p) {
+  f4 v;
+  __builtin_memcpy(&v, p, sizeof v);
+  return v;
+}
+inline float sum4(f4 v) { return (v[0] + v[1]) + (v[2] + v[3]); }
+inline void store4(float *p, f4 v) { __builtin_memcpy(p, &v, sizeof v); }
+
+}  // namespace hdz

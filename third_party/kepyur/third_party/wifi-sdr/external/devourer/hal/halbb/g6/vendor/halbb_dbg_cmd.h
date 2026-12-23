@@ -1,1 +1,84 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMQkJfREJHX0NNRF9IXw0KI2RlZmluZSBfSEFMQkJfREJHX0NNRF9IXw0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KI2RlZmluZQlNQVhfQVJHQwkJMjANCiNkZWZpbmUJTUFYX0FSR1YJCTE2DQoNCiNpZiAxDQojZGVmaW5lIEhBTEJCX1NDQU4gX29zX3NzY2FuZg0KI2RlZmluZSBEQ01EX0RFQ0lNQUwJIiVkIg0KI2RlZmluZSBEQ01EX0hFWAkiJXgiDQojZGVmaW5lIERDTURfSEVYNjQJIiVsbHgiDQojZGVmaW5lIERDTURfQ0hBUgkiJXMiDQojZWxzZQ0KI2RlZmluZSBIQUxCQl9TQ0FOIGhhbGJiX3NjYW5mDQplbnVtIGJiX3NjYW5mX3R5cGUNCnsNCglEQ01EX0RFQ0lNQUwJPSAxLA0KCURDTURfSEVYCT0gMiwNCglEQ01EX0NIQVIJPSAzLA0KfTsNCiNlbmRpZg0KDQojZGVmaW5lIERDTURfU0NBTl9MSU1JVCAxMA0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQogDQplbnVtIGJiX3NjYW5mX3R5cGUNCnsNCglEQ01EMl9ERUNJTUFMCT0gMSwNCglEQ01EMl9IRVgJPSAyLA0KCURDTUQyX0NIQVIJPSAzLA0KfTsNCg0KIGVudW0gRldCQl9EQkdfQ09NUF9TRVQgew0KCUZXQkJEQkdfSDJDID0gQklUMCwNCglGV0JCREJHX1JBID0gQklUOCwNCglGV0JCREJHX1JVQSA9IEJJVDE2LA0KICAgIEZXQkJEQkdfVUxQV1JfQ1RSTCA9IEJJVDI0LA0KICAgIEZXQkJEQkdfVUxSQSA9IEJJVDI1LA0KfTsNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bU3RydWN0dXJlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQpzdHJ1Y3QgYmJfZWNob19jbWRfaW5mbyB7DQoJdTggY21kX3NpemU7DQoJZW51bSBwaGxfcGh5X2lkeCBlY2hvX3BoeV9pZHg7DQp9Ow0KDQpzdHJ1Y3QgYmJfZndfZGJnX2Ntbl9pbmZvIHsNCgl1OCBmd19kYmdfY29tcFs0XTsNCgl1OCBmd19kYmdfdHJhY2U7DQoJdTggZndfY21uX2luZm87DQoJdTggZndfcnR5X3JwdF9jdHJsOw0KCXU4IHJzdmQwOw0KfTsNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0Kc3RydWN0IGJiX2luZm87DQp2b2lkIGhhbGJiX2RiZ3BvcnRfZHVtcF9hbGwoc3RydWN0IGJiX2luZm8gKmJiLCB1MzIgKl91c2VkLCBjaGFyICpvdXRwdXQsDQoJCQkgICAgdTMyICpfb3V0X2xlbik7DQoNCnZvaWQgaGFsYmJfZGJncG9ydF9kYmcoc3RydWN0IGJiX2luZm8gKmJiLCBjaGFyIGlucHV0W11bMTZdLCB1MzIgKl91c2VkLA0KCQkJIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQp2b2lkIGhhbGJiX3NjYW5mKGNoYXIgKmluLCBlbnVtIGJiX3NjYW5mX3R5cGUgdHlwZSwgdTMyICpvdXQpOw0Kdm9pZCBoYWxiYl9jbWRfcGFyc2VyX2luaXQoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfZndfZGJnKHN0cnVjdCBiYl9pbmZvICpiYiwgY2hhciBpbnB1dFtdWzE2XSwgdTMyICpfdXNlZCwNCgkJCSBjaGFyICpvdXRwdXQsIHUzMiAqX291dF9sZW4pOw0Kdm9pZCBoYWxiYl9scHNfY2hfaW5mb19kYmcoc3RydWN0IGJiX2luZm8gKmJiLCBjaGFyIGlucHV0W11bMTZdLCB1MzIgKl91c2VkLA0KCQkJICAgY2hhciAqb3V0cHV0LCB1MzIgKl9vdXRfbGVuKTsNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALBB_DBG_CMD_H_
+#define _HALBB_DBG_CMD_H_
+/*@--------------------------[Define] ---------------------------------------*/
+#define	MAX_ARGC		20
+#define	MAX_ARGV		16
+
+#if 1
+#define HALBB_SCAN _os_sscanf
+#define DCMD_DECIMAL	"%d"
+#define DCMD_HEX	"%x"
+#define DCMD_HEX64	"%llx"
+#define DCMD_CHAR	"%s"
+#else
+#define HALBB_SCAN halbb_scanf
+enum bb_scanf_type
+{
+	DCMD_DECIMAL	= 1,
+	DCMD_HEX	= 2,
+	DCMD_CHAR	= 3,
+};
+#endif
+
+#define DCMD_SCAN_LIMIT 10
+
+/*@--------------------------[Enum]------------------------------------------*/
+ 
+enum bb_scanf_type
+{
+	DCMD2_DECIMAL	= 1,
+	DCMD2_HEX	= 2,
+	DCMD2_CHAR	= 3,
+};
+
+ enum FWBB_DBG_COMP_SET {
+	FWBBDBG_H2C = BIT0,
+	FWBBDBG_RA = BIT8,
+	FWBBDBG_RUA = BIT16,
+    FWBBDBG_ULPWR_CTRL = BIT24,
+    FWBBDBG_ULRA = BIT25,
+};
+
+/*@--------------------------[Structure]-------------------------------------*/
+
+struct bb_echo_cmd_info {
+	u8 cmd_size;
+	enum phl_phy_idx echo_phy_idx;
+};
+
+struct bb_fw_dbg_cmn_info {
+	u8 fw_dbg_comp[4];
+	u8 fw_dbg_trace;
+	u8 fw_cmn_info;
+	u8 fw_rty_rpt_ctrl;
+	u8 rsvd0;
+};
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+struct bb_info;
+void halbb_dbgport_dump_all(struct bb_info *bb, u32 *_used, char *output,
+			    u32 *_out_len);
+
+void halbb_dbgport_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+			 char *output, u32 *_out_len);
+void halbb_scanf(char *in, enum bb_scanf_type type, u32 *out);
+void halbb_cmd_parser_init(struct bb_info *bb);
+void halbb_fw_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+			 char *output, u32 *_out_len);
+void halbb_lps_ch_info_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+			   char *output, u32 *_out_len);
+#endif

@@ -1,1 +1,123 @@
-Ly8gU3RhdGljOiB3aGF0IGFuIGFuYWxvZyBzY3JlZW4gc2hvd3Mgd2l0aCBubyBzaWduYWwuIFdoaWxlIHRoZSBkZWNvZGVyIGhhcyBubyBsb2NrLCB0aGUgcmVjZWl2ZXIncyBvd24gZGVtb2R1bGF0ZWQKLy8gc2FtcGxlcyBhcmUgZHJhd24gYXMgdGhleSBjb21lLCBvbiBhIGZyZWUtcnVubmluZyBsaW5lIGdyaWQ6IHNub3csIGFuZCB3aGF0ZXZlciBpcyBsZWZ0IG9mIGEgd2VhayBwaWN0dXJlIChyb2xsaW5nCi8vIG9yIHNsYW50ZWQsIGFzIG5vdGhpbmcgaXMgc3luY2hyb25pc2VkKS4gR3JleTogYSBzZXQgd2l0aG91dCBhIGNvbG91ciBidXJzdCBzaG93cyBubyBjb2xvdXIuCi8vIE9uZSB0aHJlYWQgKHRoZSBkZWNvZGVyJ3MpLiBPZmYgY29zdHMgbm90aGluZy4KI3ByYWdtYSBvbmNlCiNpbmNsdWRlIDxhbGdvcml0aG0+CiNpbmNsdWRlIDxhdG9taWM+CiNpbmNsdWRlIDxjbWF0aD4KI2luY2x1ZGUgPGNzdGRpbnQ+CiNpbmNsdWRlIDx2ZWN0b3I+CgojaW5jbHVkZSAidmlkZW8uaCIKCm5hbWVzcGFjZSBhcnggewoKY2xhc3MgU25vdyB7CnB1YmxpYzoKICBzdGF0aWMgY29uc3RleHByIGludCBrVyA9IDcyMDsKCiAgLy8gV2hpY2ggdG8gc2hvdywgdGhlIGRlY29kZXIncyBwaWN0dXJlcyBvciBzdGF0aWM/IEl0cyB3b3JkIHRoYXQgaXQgaXMgbG9ja2VkIGlzIG5vdCBlbm91Z2g6IG5vaXNlIHBhc3NlcyBmb3IgYQogIC8vIHBpY3R1cmUgbm93IGFuZCB0aGVuIGZvciBhIGZldyBsaW5lcywgYW5kIG9uIGEgdmVyeSB3ZWFrIHNpZ25hbCBpdCBmb2xsb3dzIHRoZSBsaW5lcyBidXQgY29tcGxldGVzIG9ubHkgYSBwaWN0dXJlCiAgLy8gb3IgdHdvIGEgc2Vjb25kLiBTbzogYSBmaWVsZCdzIHdvcnRoIG9mIGxpbmVzIG1vc3RseSBpbiBzeW5jLCBhbmQgcGljdHVyZXMgYXJyaXZpbmcgc3RlYWRpbHkuIFN0YXRpYyBydW5zIHVudGlsCiAgLy8gdGhlbiwgYW5kIGlzIGJhY2sgYXQgb25jZSB3aGVuIHRoZSBsb2NrIGdvZXMsIG9yIGFmdGVyIGtTdGFsbFMgd2l0aG91dCBhIHBpY3R1cmUuCiAgLy8gcGljdHVyZSgpOiB0aGUgZGVjb2RlciBoYXMgb25lIChhbnkgdGhyZWFkKS4gdHJ1ZSA9IHNob3cgaXQuCiAgYm9vbCBwaWN0dXJlKCkgewogICAgX2NhbWUrKzsKICAgIHJldHVybiBfc2hvd247CiAgfQogIGJvb2wgc2hvd24oKSBjb25zdCB7IHJldHVybiBfc2hvd247IH0KICB2b2lkIHJlc2V0KCkgeyBfc2hvd24gPSB0cnVlLCBfc3RyZWFrID0gMCwgX3NpbmNlID0gMDsgfSAgLy8gc3RhdGljIHN3aXRjaGVkIG9mZjogZXZlcnkgcGljdHVyZSBjb3VudHMKICAvLyBBZnRlciBlYWNoIGJsb2NrIG9mIG4gc2FtcGxlcyBoYXMgYmVlbiBkZWNvZGVkCiAgdm9pZCB1cGRhdGUoY29uc3Qga3A6OkRlY29kZXJTdGF0cyAmcywgc2l6ZV90IG4sIGRvdWJsZSBmcykgewogICAgY29uc3QgYm9vbCBzdXJlID0gIXMuYWNxdWlyaW5nICYmIHMubGluZXMgPj0gMjUwICYmIHMubG9ja19yZWNlbnQgPj0ga1N1cmU7CiAgICBpZiAoc3VyZSkgX3BhbCA9IHMuc3RkX25hbWVbMF0gPT0gJ1AnOyAgLy8gc3RhdGljIGlzIHRoZSBzaXplIHRoZSBsYXN0IHJlYWwgcGljdHVyZSB3YXMKICAgIF9nb29kID0gIXMuYWNxdWlyaW5nICYmIChfZ29vZCB8fCBzdXJlKTsKICAgIF9zaW5jZSArPSBuIC8gZnM7CiAgICBpZiAoY29uc3QgaW50IGMgPSBfY2FtZS5leGNoYW5nZSgwKSkgX3N0cmVhayArPSBjLCBfc2luY2UgPSAwOwogICAgaWYgKCFfZ29vZCB8fCBfc2luY2UgPiAoX3Nob3duID8ga1N0YWxsUyA6IDAuMDUpKSBfc3RyZWFrID0gMDsKICAgIF9zaG93bl9zID0gX3Nob3duID8gX3Nob3duX3MgKyBuIC8gZnMgOiAwOwogICAgaWYgKF9zaG93bl9zID4gMikgX25lZWQgPSA0OwogICAgaWYgKCFfZ29vZCkgX3Nob3duID0gZmFsc2UsIF9uZWVkID0gNDsKICAgIGVsc2UgaWYgKF9zaG93biAmJiBfc2luY2UgPiBrU3RhbGxTKSBfc2hvd24gPSBmYWxzZSwgX25lZWQgPSAzMDsgIC8vIHN0dXR0ZXJpbmc6IGRvbid0IGZsaXAgYmFjayBhbmQgZm9ydGgKICAgIGVsc2UgaWYgKF9zdHJlYWsgPj0gX25lZWQpIF9zaG93biA9IHRydWU7CiAgfQogIHN0YXRpYyBjb25zdGV4cHIgZG91YmxlIGtTdGFsbFMgPSAwLjE7CiAgc3RhdGljIGNvbnN0ZXhwciBmbG9hdCBrU3VyZSA9IDAuNDJmOwoKICAvLyBUaGUgbmV4dCBzYW1wbGVzIChNSHosIGF0IGZzKSwgYWZ0ZXIgdXBkYXRlKCkuIGxpbmVzIChvcHRpb25hbCk6IGVhY2ggbGluZSBhcyBpdCBpcyBkcmF3biwgZm9yIHRoZSBsb3cgbGF0ZW5jeSB3aW5kb3cuCiAgdm9pZCBmZWVkKGNvbnN0IGZsb2F0ICpkLCBzaXplX3QgbiwgZG91YmxlIGZzLCBkb3VibGUgdF9zLCBjb25zdCBrcDo6RnJhbWVTaW5rICZmcmFtZSwgY29uc3Qga3A6OkxpbmVTaW5rICpsaW5lcykgewogICAgaWYgKF9zaG93bikgcmV0dXJuOwogICAgY29uc3Qga3A6OlZpZGVvU3RkICZzdGQgPSBfcGFsID8ga3A6OmtQYWwgOiBrcDo6a050c2M7CiAgICBpZiAoX2ZzICE9IGZzIHx8IF9zdGQgIT0gJnN0ZCkgc3RhcnQoZnMsIHN0ZCk7CiAgICBmb3IgKHNpemVfdCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAvLyB0d28gb25lLXBvbGUgbG93LXBhc3NlcyBhdCB+NCBNSHo6IGEgdmlkZW8gYW1wbGlmaWVyJ3MgYmFuZHdpZHRoLCBzbyB0aGUgZ3JhaW4gaXMgYSBwaXhlbCBvciB0d28gd2lkZQogICAgICBfbDEgKz0gX2sgKiAoZFtpXSAtIF9sMSk7CiAgICAgIF9sMiArPSBfayAqIChfbDEgLSBfbDIpOwogICAgICBpZiAoKGkgJiAxNSkgPT0gMCkgX3N1bSArPSBfbDIsIF9zdW0yICs9IHN0YXRpY19jYXN0PGRvdWJsZT4oX2wyKSAqIF9sMiwgX2NudCsrOwogICAgICBpZiAoX3ggPj0gX2EwICYmIF9weCA8IGtXICYmIF9yb3cgPCBfc3RkLT5hY3RpdmUpIHsKICAgICAgICB3aGlsZSAoX3B4IDwga1cgJiYgX3ggPj0gX2EwICsgX3B4ICogX3N0ZXApIF9saW5lW19weCsrXSA9IF9sMjsKICAgICAgfQogICAgICBfeCArPSAxOwogICAgICBpZiAoX3ggPj0gX1QpIHsKICAgICAgICBfeCAtPSBfVDsKICAgICAgICBlbmRfbGluZSh0X3MsIGZyYW1lLCBsaW5lcyk7CiAgICAgIH0KICAgIH0KICB9Cgpwcml2YXRlOgogIHZvaWQgc3RhcnQoZG91YmxlIGZzLCBjb25zdCBrcDo6VmlkZW9TdGQgJnN0ZCkgewogICAgX2ZzID0gZnMsIF9zdGQgPSAmc3RkOwogICAgX1QgPSBzdGQuVF91cyAqIDFlLTYgKiBmcywgX2EwID0gc3RkLmEwX3VzICogMWUtNiAqIGZzLCBfc3RlcCA9IHN0ZC5hd191cyAqIDFlLTYgKiBmcyAvIGtXOwogICAgX2sgPSBzdGF0aWNfY2FzdDxmbG9hdD4oMSAtIHN0ZDo6ZXhwKC0yICogMy4xNDE1OTI2NSAqIDRlNiAvIGZzKSk7CiAgICBfbGluZS5hc3NpZ24oa1csIDAuZik7CiAgICBfcGljLmFzc2lnbihzdGF0aWNfY2FzdDxzaXplX3Q+KGtXKSAqIHN0ZC5hY3RpdmUgKiAyICogNCwgMCk7CiAgICBfeCA9IDAsIF9weCA9IDAsIF9yb3cgPSAwLCBfZmllbGQgPSAwOwogIH0KICB2b2lkIGVuZF9saW5lKGRvdWJsZSB0X3MsIGNvbnN0IGtwOjpGcmFtZVNpbmsgJmZyYW1lLCBjb25zdCBrcDo6TGluZVNpbmsgKmxpbmVzKSB7CiAgICBpZiAoX3JvdyA8IF9zdGQtPmFjdGl2ZSAmJiBfcHggPT0ga1cpIHsKICAgICAgLy8gYmxhY2sgdG8gd2hpdGUgb3ZlciArLTIgc3RhbmRhcmQgZGV2aWF0aW9ucyBvZiB3aGF0IGlzIGNvbWluZyBpbiAoYXQgbGVhc3Qgd2hhdCBhIHBsYWluIHBpY3R1cmUgc3BhbnMpCiAgICAgIGNvbnN0IGZsb2F0IGxvID0gX21lYW4gLSAyICogX3NkLCBnID0gMjU1LmYgLyAoNCAqIF9zZCk7CiAgICAgIHVpbnQ4X3QgKnAgPSBfcGljLmRhdGEoKSArIHN0YXRpY19jYXN0PHNpemVfdD4oX2ZpZWxkID09IDAgPyAyICogX3JvdyArIDEgOiAyICogX3JvdykgKiBrVyAqIDQ7CiAgICAgIGZvciAoaW50IHggPSAwOyB4IDwga1c7IHgrKykgewogICAgICAgIGNvbnN0IHVpbnQ4X3QgdiA9IHN0YXRpY19jYXN0PHVpbnQ4X3Q+KHN0ZDo6Y2xhbXAoKF9saW5lW3hdIC0gbG8pICogZywgMC5mLCAyNTUuZikpOwogICAgICAgIHBbNCAqIHhdID0gcFs0ICogeCArIDFdID0gcFs0ICogeCArIDJdID0gdjsKICAgICAgICBwWzQgKiB4ICsgM10gPSAweGZmOwogICAgICB9CiAgICAgIGlmIChsaW5lcyAmJiAqbGluZXMpICgqbGluZXMpKGtwOjpMaW5le3AsIGtXLCBfcm93LCBfZmllbGQsIF9zdGQtPmFjdGl2ZSwgX3N0ZCwgdF9zfSk7CiAgICB9CiAgICBfcHggPSAwOwogICAgaWYgKCsrX3JvdyA8IChfc3RkID09ICZrcDo6a1BhbCA/IDMxMiA6IDI2MikgKyBfZmllbGQpIHJldHVybjsgIC8vIDI2Mi41IC8gMzEyLjUgbGluZXMgYSBmaWVsZAogICAgX3JvdyA9IDA7CiAgICBfZmllbGQgXj0gMTsKICAgIGlmIChfY250KSB7CiAgICAgIGNvbnN0IGRvdWJsZSBtID0gX3N1bSAvIF9jbnQsIHZhciA9IHN0ZDo6bWF4KDAuMCwgX3N1bTIgLyBfY250IC0gbSAqIG0pOwogICAgICBjb25zdCBmbG9hdCBzZCA9IHN0ZDo6bWF4KDAuNGYsIHN0YXRpY19jYXN0PGZsb2F0PihzdGQ6OnNxcnQodmFyKSkpOwogICAgICBjb25zdCBmbG9hdCBhID0gX2xldmVscyA/IDAuMmYgOiAxLmY7CiAgICAgIF9tZWFuICs9IGEgKiAoc3RhdGljX2Nhc3Q8ZmxvYXQ+KG0pIC0gX21lYW4pLCBfc2QgKz0gYSAqIChzZCAtIF9zZCk7CiAgICAgIF9sZXZlbHMgPSB0cnVlOwogICAgICBfc3VtID0gX3N1bTIgPSAwLCBfY250ID0gMDsKICAgIH0KICAgIGlmIChmcmFtZSkgZnJhbWUoa3A6OkZyYW1le19waWMuZGF0YSgpLCBrVywgX3N0ZC0+YWN0aXZlICogMiwgX3N0ZH0pOwogIH0KCiAgZG91YmxlIF9mcyA9IDAsIF9UID0gMCwgX2EwID0gMCwgX3N0ZXAgPSAxOwogIGNvbnN0IGtwOjpWaWRlb1N0ZCAqX3N0ZCA9IG51bGxwdHI7CiAgZmxvYXQgX2sgPSAxLCBfbDEgPSAwLCBfbDIgPSAwLCBfbWVhbiA9IDAsIF9zZCA9IDEuNWY7CiAgYm9vbCBfbGV2ZWxzID0gZmFsc2U7CiAgZG91YmxlIF9zdW0gPSAwLCBfc3VtMiA9IDA7CiAgdWludDY0X3QgX2NudCA9IDA7CiAgc3RkOjphdG9taWM8Ym9vbD4gX3Nob3due3RydWV9OwogIHN0ZDo6YXRvbWljPGludD4gX2NhbWV7MH07ICAgIC8vIHRoZSBkZWNvZGVyJ3MgcGljdHVyZXMgc2luY2UgdGhlIGxhc3QgdXBkYXRlKCkKICBpbnQgX3N0cmVhayA9IDA7ICAgICAgICAgICAgICAvLyAuLi4gaW4gYSByb3csIHdpdGhvdXQgYSBnYXAKICBpbnQgX25lZWQgPSA0OyAgICAgICAgICAgICAgICAvLyAuLi4gdGhpcyBtYW55IHRvIGdvIGJhY2sgdG8gdGhlbQogIGRvdWJsZSBfc2luY2UgPSAwLCBfc2hvd25fcyA9IDA7ICAvLyBzZWNvbmRzIHNpbmNlIHRoZSBsYXN0OyBzZWNvbmRzIHRoZXkgaGF2ZSBiZWVuIHNob3duCiAgYm9vbCBfZ29vZCA9IHRydWUsIF9wYWwgPSBmYWxzZTsKICBkb3VibGUgX3ggPSAwOyAgICAgICAgICAgICAgICAvLyBzYW1wbGUgd2l0aGluIHRoZSBsaW5lCiAgaW50IF9weCA9IDAsIF9yb3cgPSAwLCBfZmllbGQgPSAwOwogIHN0ZDo6dmVjdG9yPGZsb2F0PiBfbGluZTsKICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBfcGljOyAgICAvLyBib3RoIGZpZWxkcycgbGluZXMsIGVhY2ggaW4gaXRzIG93biBwbGFjZQp9OwoKfSAgLy8gbmFtZXNwYWNlIGFyeAo=
+// Static: what an analog screen shows with no signal. While the decoder has no lock, the receiver's own demodulated
+// samples are drawn as they come, on a free-running line grid: snow, and whatever is left of a weak picture (rolling
+// or slanted, as nothing is synchronised). Grey: a set without a colour burst shows no colour.
+// One thread (the decoder's). Off costs nothing.
+#pragma once
+#include <algorithm>
+#include <atomic>
+#include <cmath>
+#include <cstdint>
+#include <vector>
+
+#include "video.h"
+
+namespace arx {
+
+class Snow {
+public:
+  static constexpr int kW = 720;
+
+  // Which to show, the decoder's pictures or static? Its word that it is locked is not enough: noise passes for a
+  // picture now and then for a few lines, and on a very weak signal it follows the lines but completes only a picture
+  // or two a second. So: a field's worth of lines mostly in sync, and pictures arriving steadily. Static runs until
+  // then, and is back at once when the lock goes, or after kStallS without a picture.
+  // picture(): the decoder has one (any thread). true = show it.
+  bool picture() {
+    _came++;
+    return _shown;
+  }
+  bool shown() const { return _shown; }
+  void reset() { _shown = true, _streak = 0, _since = 0; }  // static switched off: every picture counts
+  // After each block of n samples has been decoded
+  void update(const kp::DecoderStats &s, size_t n, double fs) {
+    const bool sure = !s.acquiring && s.lines >= 250 && s.lock_recent >= kSure;
+    if (sure) _pal = s.std_name[0] == 'P';  // static is the size the last real picture was
+    _good = !s.acquiring && (_good || sure);
+    _since += n / fs;
+    if (const int c = _came.exchange(0)) _streak += c, _since = 0;
+    if (!_good || _since > (_shown ? kStallS : 0.05)) _streak = 0;
+    _shown_s = _shown ? _shown_s + n / fs : 0;
+    if (_shown_s > 2) _need = 4;
+    if (!_good) _shown = false, _need = 4;
+    else if (_shown && _since > kStallS) _shown = false, _need = 30;  // stuttering: don't flip back and forth
+    else if (_streak >= _need) _shown = true;
+  }
+  static constexpr double kStallS = 0.1;
+  static constexpr float kSure = 0.42f;
+
+  // The next samples (MHz, at fs), after update(). lines (optional): each line as it is drawn, for the low latency window.
+  void feed(const float *d, size_t n, double fs, double t_s, const kp::FrameSink &frame, const kp::LineSink *lines) {
+    if (_shown) return;
+    const kp::VideoStd &std = _pal ? kp::kPal : kp::kNtsc;
+    if (_fs != fs || _std != &std) start(fs, std);
+    for (size_t i = 0; i < n; i++) {
+      // two one-pole low-passes at ~4 MHz: a video amplifier's bandwidth, so the grain is a pixel or two wide
+      _l1 += _k * (d[i] - _l1);
+      _l2 += _k * (_l1 - _l2);
+      if ((i & 15) == 0) _sum += _l2, _sum2 += static_cast<double>(_l2) * _l2, _cnt++;
+      if (_x >= _a0 && _px < kW && _row < _std->active) {
+        while (_px < kW && _x >= _a0 + _px * _step) _line[_px++] = _l2;
+      }
+      _x += 1;
+      if (_x >= _T) {
+        _x -= _T;
+        end_line(t_s, frame, lines);
+      }
+    }
+  }
+
+private:
+  void start(double fs, const kp::VideoStd &std) {
+    _fs = fs, _std = &std;
+    _T = std.T_us * 1e-6 * fs, _a0 = std.a0_us * 1e-6 * fs, _step = std.aw_us * 1e-6 * fs / kW;
+    _k = static_cast<float>(1 - std::exp(-2 * 3.14159265 * 4e6 / fs));
+    _line.assign(kW, 0.f);
+    _pic.assign(static_cast<size_t>(kW) * std.active * 2 * 4, 0);
+    _x = 0, _px = 0, _row = 0, _field = 0;
+  }
+  void end_line(double t_s, const kp::FrameSink &frame, const kp::LineSink *lines) {
+    if (_row < _std->active && _px == kW) {
+      // black to white over +-2 standard deviations of what is coming in (at least what a plain picture spans)
+      const float lo = _mean - 2 * _sd, g = 255.f / (4 * _sd);
+      uint8_t *p = _pic.data() + static_cast<size_t>(_field == 0 ? 2 * _row + 1 : 2 * _row) * kW * 4;
+      for (int x = 0; x < kW; x++) {
+        const uint8_t v = static_cast<uint8_t>(std::clamp((_line[x] - lo) * g, 0.f, 255.f));
+        p[4 * x] = p[4 * x + 1] = p[4 * x + 2] = v;
+        p[4 * x + 3] = 0xff;
+      }
+      if (lines && *lines) (*lines)(kp::Line{p, kW, _row, _field, _std->active, _std, t_s});
+    }
+    _px = 0;
+    if (++_row < (_std == &kp::kPal ? 312 : 262) + _field) return;  // 262.5 / 312.5 lines a field
+    _row = 0;
+    _field ^= 1;
+    if (_cnt) {
+      const double m = _sum / _cnt, var = std::max(0.0, _sum2 / _cnt - m * m);
+      const float sd = std::max(0.4f, static_cast<float>(std::sqrt(var)));
+      const float a = _levels ? 0.2f : 1.f;
+      _mean += a * (static_cast<float>(m) - _mean), _sd += a * (sd - _sd);
+      _levels = true;
+      _sum = _sum2 = 0, _cnt = 0;
+    }
+    if (frame) frame(kp::Frame{_pic.data(), kW, _std->active * 2, _std});
+  }
+
+  double _fs = 0, _T = 0, _a0 = 0, _step = 1;
+  const kp::VideoStd *_std = nullptr;
+  float _k = 1, _l1 = 0, _l2 = 0, _mean = 0, _sd = 1.5f;
+  bool _levels = false;
+  double _sum = 0, _sum2 = 0;
+  uint64_t _cnt = 0;
+  std::atomic<bool> _shown{true};
+  std::atomic<int> _came{0};    // the decoder's pictures since the last update()
+  int _streak = 0;              // ... in a row, without a gap
+  int _need = 4;                // ... this many to go back to them
+  double _since = 0, _shown_s = 0;  // seconds since the last; seconds they have been shown
+  bool _good = true, _pal = false;
+  double _x = 0;                // sample within the line
+  int _px = 0, _row = 0, _field = 0;
+  std::vector<float> _line;
+  std::vector<uint8_t> _pic;    // both fields' lines, each in its own place
+};
+
+}  // namespace arx

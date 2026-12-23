@@ -1,1 +1,48 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfU05JRl9IX18NCiNkZWZpbmUgX19IQUxCQl9TTklGX0hfXw0KDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0RlZmluZV0gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRW51bV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtTdHJ1Y3R1cmVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQpzdHJ1Y3QgYmJfc25pZl9jcl9pbmZvIHsNCgkvKiBiYW5kZWRnZSBjaGFubmVsICovDQoJdTMyIHJfZGNjbF80X3N5bmNfZW47IC8vRENDTDRTWU5DX0VOX0EyDQoJdTMyIHJfZGNjbF80X3N5bmNfZW5fbTsNCn07DQoNCnN0cnVjdCBiYl9pbmZvOw0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0Kdm9pZCBoYWxiYl9jcl9jZmdfc25pZl9pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQpib29sIGhhbGJiX3NuaWZmZXJfcGh5X3N0cyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHN0cnVjdCBwaHlzdHNfcmVzdWx0ICpycHQsDQoJCQkgICB1MzIgcGh5c3RzX2JpdG1hcCwgc3RydWN0IHBoeXN0c19yeGQgKmRlc2MpOw0Kdm9pZCBoYWxiYl9zbmlmZmVyX3BoeV9zdHNfaW5pdChzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0Kdm9pZCBoYWxiYl9zbmlmX2RiZyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIGNoYXIgaW5wdXRbXVsxNl0sIHUzMiAqX3VzZWQsDQoJCSAgICBjaGFyICpvdXRwdXQsIHUzMiAqX291dF9sZW4pOw0KI2VuZGlm
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_SNIF_H__
+#define __HALBB_SNIF_H__
+
+
+/*@--------------------------[Define] ---------------------------------------*/
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+/*@--------------------------[Structure]-------------------------------------*/
+struct bb_snif_cr_info {
+	/* bandedge channel */
+	u32 r_dccl_4_sync_en; //DCCL4SYNC_EN_A2
+	u32 r_dccl_4_sync_en_m;
+};
+
+struct bb_info;
+/*@--------------------------[Prptotype]-------------------------------------*/
+void halbb_cr_cfg_snif_init(struct bb_info *bb);
+bool halbb_sniffer_phy_sts(struct bb_info *bb, struct physts_result *rpt,
+			   u32 physts_bitmap, struct physts_rxd *desc);
+void halbb_sniffer_phy_sts_init(struct bb_info *bb);
+void halbb_snif_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+		    char *output, u32 *_out_len);
+#endif

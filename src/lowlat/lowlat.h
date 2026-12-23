@@ -1,1 +1,80 @@
-Ly8gQW5hbG9nUlggbG93IGxhdGVuY3kgbW9kZSAoV2luZG93cyk6IG9uZSBwaWxvdCdzIHBpY3R1cmUgaW4gaXRzIG93biBEaXJlY3QzRCAxMSB3aW5kb3csIGRyYXduIGxpbmUgYnkgbGluZS4KLy8KLy8gVGhlIHVzdWFsIHBhdGggd2FpdHMgZm9yIGEgd2hvbGUgZmllbGQsIGNvbnZlcnRzIGl0LCBhbmQgc2VuZHMgaXQgdG8gdGhlIGFwcCB3aW5kb3cgYXMgYSBwaWN0dXJlIChhIGZyYW1lIG9yCi8vIG1vcmUgb2YgZGVsYXkgYmVmb3JlIGFueXRoaW5nIHNob3dzKS4gSGVyZSBldmVyeSBsaW5lIGdvZXMgaW50byB0aGUgd2luZG93J3MgcGljdHVyZSB0aGUgbW9tZW50IHRoZSBkZWNvZGVyIGhhcwovLyBkcmF3biBpdCAoa3A6OkxpbmVTaW5rKSwgYW5kIHRoZSB3aW5kb3cgcHJlc2VudHMgbWFueSB0aW1lcyBwZXIgZmllbGQgd2l0aCB0ZWFyaW5nIGFsbG93ZWQ6IHRoZSBzY3JlZW4gc2hvd3MgdGhlCi8vIG5ld2VzdCBsaW5lcyBhcyBzb29uIGFzIGl0IHNjYW5zIHRoZW0gb3V0LiBGdWxsIHNjcmVlbiAoRjExIC8gZG91YmxlLWNsaWNrKSBsZXRzIFdpbmRvd3MgaGFuZCB0aGUgd2luZG93IHN0cmFpZ2h0Ci8vIHRvIHRoZSBkaXNwbGF5IChubyBjb21wb3NpdG9yIGZyYW1lIGluIGJldHdlZW4pOiB0aGUgbG93ZXN0IGxhdGVuY3kuCi8vCi8vIE9uZSB3aW5kb3csIGZvciBvbmUgc2xvdCBhdCBhIHRpbWUuIGxpbmUoKSBpcyBjYWxsZWQgZnJvbSB0aGUgZGVjb2RlciB0aHJlYWRzOyBldmVyeXRoaW5nIGVsc2UgZnJvbSBhbnkgdGhyZWFkLgojcHJhZ21hIG9uY2UKI2luY2x1ZGUgPGF0b21pYz4KI2luY2x1ZGUgPGNzdGRpbnQ+CiNpbmNsdWRlIDxtdXRleD4KI2luY2x1ZGUgPHN0cmluZz4KI2luY2x1ZGUgPHRocmVhZD4KI2luY2x1ZGUgPHZlY3Rvcj4KCiNpbmNsdWRlICJ2aWRlby5oIgoKbmFtZXNwYWNlIGFyeCB7CgpjbGFzcyBMb3dMYXRXaW5kb3cgewpwdWJsaWM6CiAgTG93TGF0V2luZG93KCkgPSBkZWZhdWx0OwogIH5Mb3dMYXRXaW5kb3coKTsKICBMb3dMYXRXaW5kb3coY29uc3QgTG93TGF0V2luZG93ICYpID0gZGVsZXRlOwogIExvd0xhdFdpbmRvdyAmb3BlcmF0b3I9KGNvbnN0IExvd0xhdFdpbmRvdyAmKSA9IGRlbGV0ZTsKCiAgLy8gU2hvdyBzbG90IG4gKG9wZW5zIHRoZSB3aW5kb3cgaWYgaXQgaXMgY2xvc2VkKS4gbiA9IDA6IGNsb3NlIGl0LgogIHZvaWQgc2hvdyhpbnQgbiwgY29uc3Qgc3RkOjpzdHJpbmcgJnRpdGxlKTsKICB2b2lkIHNldF90aXRsZShjb25zdCBzdGQ6OnN0cmluZyAmdGl0bGUpOyAgLy8gIlBpbG90IDEgwrcgUjQiOiB0aGUgd2luZG93J3MgY2FwdGlvbgogIGludCBzbG90KCkgY29uc3QgeyByZXR1cm4gX3Nsb3QubG9hZChzdGQ6Om1lbW9yeV9vcmRlcl9yZWxheGVkKTsgfSAgLy8gMCA9IGNsb3NlZCAoYWxzbyBhZnRlciB0aGUgdXNlciBjbG9zZXMgaXQpCiAgdm9pZCBsaW5lKGludCBuLCBjb25zdCBrcDo6TGluZSAmbCk7ICAvLyBhIGRlY29kZXIgdGhyZWFkOiBhIGxpbmUgb2Ygc2xvdCBuJ3MgcGljdHVyZQogIHZvaWQgY2xlYXIoKTsgICAgICAgICAgICAgICAgICAgICAgICAgLy8gdGhlIHBpY3R1cmUgdG8gYmxhY2sgKGEgbmV3IGNoYW5uZWwsIG5vIHNpZ25hbCkKICB2b2lkIHNldF93aWRlKGJvb2wgdykgeyBfd2lkZSA9IHc7IH0gIC8vIGEgMTY6OSBjYW1lcmE6IGl0cyBwaWN0dXJlIHVuLXNxdWVlemVkLCAxNjo5IChhIDE2Ojkgc2NyZWVuIGlzIGZpbGxlZCkKCiAgc3RydWN0IFN0YXRzIHsKICAgIGJvb2wgdGVhcmluZyA9IGZhbHNlOyAgICAgLy8gdGhlIGRpc3BsYXkgdGFrZXMgcHJlc2VudHMgbWlkLXNjYW4gKERYR0kgdGVhcmluZyBzdXBwb3J0KQogICAgYm9vbCBkaXJlY3QgPSBmYWxzZTsgICAgICAvLyBmdWxsIHNjcmVlbjogbm8gY29tcG9zaXRvciBpbiB0aGUgd2F5CiAgICBmbG9hdCBwcmVzZW50c19zID0gMDsgICAgIC8vIHByZXNlbnRzIHBlciBzZWNvbmQKICAgIGZsb2F0IGxpbmVzX3MgPSAwOyAgICAgICAgLy8gcGljdHVyZSBsaW5lcyBwZXIgc2Vjb25kIGFycml2aW5nCiAgICAvLyBpbiB0aGUgYXBwOiBmcm9tIGEgbGluZSdzIHNhbXBsZXMgYXJyaXZpbmcgb3ZlciBVU0IgdG8gdGhlIHByZXNlbnQgdGhhdCBmaXJzdCBzaG93cyBpdCAodGhlIG9sZGVzdCBsaW5lCiAgICAvLyB3YWl0aW5nIGF0IGVhY2ggcHJlc2VudCksIG92ZXIgdGhlIGxhc3Qgc2Vjb25kOyAwID0gbm8gbGluZXMuIE5vdCBjb3VudGVkOiBVU0IgdHJhbnNmZXIsIHRoZSBkaXNwbGF5J3Mgc2Nhbi4KICAgIGZsb2F0IGFnZV9tcyA9IDAsIGFnZV9tYXhfbXMgPSAwOwogICAgc3RkOjpzdHJpbmcgZXJyb3I7ICAgICAgICAvLyB0aGUgd2luZG93IGNvdWxkIG5vdCBzdGFydCAoIiIgPSBmaW5lKQogIH07CiAgU3RhdHMgc3RhdHMoKTsKCnByaXZhdGU6CiAgdm9pZCBydW4oKTsgIC8vIHRoZSB3aW5kb3cncyB0aHJlYWQKCiAgc3RkOjphdG9taWM8aW50PiBfc2xvdHswfTsKICBzdGQ6OmF0b21pYzxib29sPiBfd2lkZXtmYWxzZX07CiAgc3RkOjp0aHJlYWQgX3RoOwogIHN0ZDo6YXRvbWljPGJvb2w+IF9xdWl0e2ZhbHNlfSwgX3J1bm5pbmd7ZmFsc2V9OwogIHZvaWQgKl9od25kID0gbnVsbHB0cjsgIC8vIEhXTkQgKHRoZSB3aW5kb3cgdGhyZWFkJ3MpCiAgdm9pZCAqX2V2ZW50ID0gbnVsbHB0cjsgLy8gSEFORExFOiBsaW5lcyBhcmUgd2FpdGluZwoKICAvLyBlYWNoIGZpZWxkJ3MgbmV3ZXN0IGxpbmVzIChSR0JBLCBXIHggYWN0aXZlKSwgd3JpdHRlbiBieSBsaW5lKCk7IHRoZSB3aW5kb3cgdGhyZWFkIGJ1aWxkcyB0aGUgcGljdHVyZSBmcm9tIHRoZW0KICAvLyAoZWFjaCBsaW5lIGluIGl0cyBvd24gcGxhY2UsIHRoZSBsaW5lIGJldHdlZW4gaXQgYW5kIHRoZSBvbmUgYWJvdmUgZmlsbGVkIGFsb25nIGVkZ2VzOiBzbW9vdGggbGluZXMpCiAgc3RkOjptdXRleCBfbTsKICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBfZmxkWzJdOwogIHN0ZDo6dmVjdG9yPHVpbnQzMl90PiBfc3RhbXBbMl07ICAvLyB0aGUgcGFzcyBvZiBpdHMgZmllbGQgZWFjaCByb3cgY2FtZSBpbiB3aXRoCiAgdWludDMyX3QgX3Bhc3NbMl0gPSB7MSwgMX07CiAgaW50IF9sYXN0ZiA9IC0xLCBfbGFzdGsgPSAwOwogIHN0cnVjdCBQZW5kIHsKICAgIGludCBmLCBrOwogIH07CiAgc3RkOjp2ZWN0b3I8UGVuZD4gX3BlbmQ7ICAvLyBsaW5lcyBpbiBzaW5jZSB0aGUgbGFzdCBmcmFtZQogIGludCBfdyA9IDAsIF9oID0gMDsKICBib29sIF9yZXNpemVkID0gZmFsc2UsIF9jbGVhcl9yZXEgPSBmYWxzZTsKICB1aW50MzJfdCBfc2luY2Vfc2lnbmFsID0gMDsKICBzdGQ6OnN0cmluZyBfdGl0bGUsIF9lcnI7CiAgYm9vbCBfdGl0bGVfZGlydHkgPSBmYWxzZTsKICB1aW50NjRfdCBfbGluZXMgPSAwOwogIGRvdWJsZSBfcGVuZF9vbGQgPSAwOyAgLy8gYXJyaXZhbCBvZiB0aGUgb2xkZXN0IGxpbmUgbm90IHlldCBwcmVzZW50ZWQgKDAgPSBub25lKQogIFN0YXRzIF9zdDsKfTsKCn0gIC8vIG5hbWVzcGFjZSBhcngK
+// AnalogRX low latency mode (Windows): one pilot's picture in its own Direct3D 11 window, drawn line by line.
+//
+// The usual path waits for a whole field, converts it, and sends it to the app window as a picture (a frame or
+// more of delay before anything shows). Here every line goes into the window's picture the moment the decoder has
+// drawn it (kp::LineSink), and the window presents many times per field with tearing allowed: the screen shows the
+// newest lines as soon as it scans them out. Full screen (F11 / double-click) lets Windows hand the window straight
+// to the display (no compositor frame in between): the lowest latency.
+//
+// One window, for one slot at a time. line() is called from the decoder threads; everything else from any thread.
+#pragma once
+#include <atomic>
+#include <cstdint>
+#include <mutex>
+#include <string>
+#include <thread>
+#include <vector>
+
+#include "video.h"
+
+namespace arx {
+
+class LowLatWindow {
+public:
+  LowLatWindow() = default;
+  ~LowLatWindow();
+  LowLatWindow(const LowLatWindow &) = delete;
+  LowLatWindow &operator=(const LowLatWindow &) = delete;
+
+  // Show slot n (opens the window if it is closed). n = 0: close it.
+  void show(int n, const std::string &title);
+  void set_title(const std::string &title);  // "Pilot 1 · R4": the window's caption
+  int slot() const { return _slot.load(std::memory_order_relaxed); }  // 0 = closed (also after the user closes it)
+  void line(int n, const kp::Line &l);  // a decoder thread: a line of slot n's picture
+  void clear();                         // the picture to black (a new channel, no signal)
+  void set_wide(bool w) { _wide = w; }  // a 16:9 camera: its picture un-squeezed, 16:9 (a 16:9 screen is filled)
+
+  struct Stats {
+    bool tearing = false;     // the display takes presents mid-scan (DXGI tearing support)
+    bool direct = false;      // full screen: no compositor in the way
+    float presents_s = 0;     // presents per second
+    float lines_s = 0;        // picture lines per second arriving
+    // in the app: from a line's samples arriving over USB to the present that first shows it (the oldest line
+    // waiting at each present), over the last second; 0 = no lines. Not counted: USB transfer, the display's scan.
+    float age_ms = 0, age_max_ms = 0;
+    std::string error;        // the window could not start ("" = fine)
+  };
+  Stats stats();
+
+private:
+  void run();  // the window's thread
+
+  std::atomic<int> _slot{0};
+  std::atomic<bool> _wide{false};
+  std::thread _th;
+  std::atomic<bool> _quit{false}, _running{false};
+  void *_hwnd = nullptr;  // HWND (the window thread's)
+  void *_event = nullptr; // HANDLE: lines are waiting
+
+  // each field's newest lines (RGBA, W x active), written by line(); the window thread builds the picture from them
+  // (each line in its own place, the line between it and the one above filled along edges: smooth lines)
+  std::mutex _m;
+  std::vector<uint8_t> _fld[2];
+  std::vector<uint32_t> _stamp[2];  // the pass of its field each row came in with
+  uint32_t _pass[2] = {1, 1};
+  int _lastf = -1, _lastk = 0;
+  struct Pend {
+    int f, k;
+  };
+  std::vector<Pend> _pend;  // lines in since the last frame
+  int _w = 0, _h = 0;
+  bool _resized = false, _clear_req = false;
+  uint32_t _since_signal = 0;
+  std::string _title, _err;
+  bool _title_dirty = false;
+  uint64_t _lines = 0;
+  double _pend_old = 0;  // arrival of the oldest line not yet presented (0 = none)
+  Stats _st;
+};
+
+}  // namespace arx

@@ -1,1 +1,122 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpZm5kZWYgX19IQUxCQl9QSFlTVFNfRVhfSF9fDQojZGVmaW5lIF9fSEFMQkJfUEhZU1RTX0VYX0hfXw0KDQplbnVtIGJiX3BoeXN0c19iaXRtYXBfdCB7DQoJVERfU0VBUkNIX0ZBSUwJPSAwLA0KCUJSS19CWV9UWF9QS1QJPSAxLCAvKlIyVCBpbiBFSFQgSUNzKi8NCglDQ0FfU1BPT0YJPSAyLA0KCU9GRE1fQlJLCT0gMywNCglDQ0tfQlJLCQk9IDQsDQoJRExfTVVfU1BPT0ZJTkcJPSA1LA0KCUhFX01VCQk9IDYsDQoJVkhUX01VCQk9IDcsDQoJVUxfVEJfU1BPT0ZJTkcJPSA4LA0KCVJTVkRfOQkJPSA5LA0KCVRSSUdfQkFTRV9QUERVCT0gMTAsDQoJQ0NLX1BLVAkJPSAxMSwNCglMRUdBQ1lfT0ZETV9QS1QgPSAxMiwNCglIVF9QS1QJCT0gMTMsDQoJVkhUX1BLVAkJPSAxNCwNCglIRV9QS1QJCT0gMTUsDQoJRUhUX1BLVAkJPSAxNiwgLypFSFQgSUNzIG9ubHkqLw0KCVBIWVNUU19CSVRNQVBfTlVNDQp9Ow0KDQpzdHJ1Y3QgcGh5c3RzX3J4ZF91c2VyIHsNCgl1MTYJCW1hY2lkOw0KCXU4CQlpc19kYXRhOiAxOw0KCXU4CQlpc19jdHJsOjE7DQoJdTgJCWlzX21nbnQ6MTsNCgl1OAkJaXNfYmNuOjE7DQoJdTgJCXJzdmRfMDo0Ow0KfTsNCg0Kc3RydWN0IHBoeXN0c19yeGQgew0KCXU4CQlpc19zdTsNCgl1OAkJdXNlcl9udW07DQoJdTgJCWlzX3RvX3NlbGY7DQoJdTgJCWdpX2x0ZjsgLyplbnVtIHJ0d19naV9sdGYqLw0KCXUxNgkJZGF0YV9yYXRlOw0KCXUxNgkJbWFjaWRfc3U7DQoJLy91OAkJcHBkdV9jbnQ7DQoJZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4Ow0KCXN0cnVjdCBwaHlzdHNfcnhkX3VzZXIgdXNlcl9pWzRdOw0KfTsNCg0Kc3RydWN0IHBoeXN0c19yZXN1bHQgew0KCWJvb2wJCQlwaHlzdHNfcnB0X3ZhbGlkOyAvKiBAaWYgcGh5c3RzX3JwdF92YWxpZCBpcyBmYWxzZSwgcGxlYXNlIGlnbm9yZSB0aGUgcGFyc2luZyByZXN1bHQgaW4gdGhpcyBzdHJ1Y3R1cmUqLw0KCXU4CQkJcnNzaV9hdmc7DQoJdTgJCQlyc3NpWzRdOwkvKiB1KDgsMSkgUlNTSSBpbiAwfjEwMCBpbmRleCAqLw0KCWVudW0gYmJfcGh5c3RzX2JpdG1hcF90IGllX21hcF90eXBlOw0KCXU4CQkJY2hfaWR4OwkJLyogY2hhbm5lbCBudW1iZXItLS0qLw0KCWVudW0gYmFuZF90eXBlCQliYW5kOw0KCWVudW0gY2hhbm5lbF93aWR0aAlyeF9idzsNCgl1OAkJCXJ4c2M7CQkvKiBzdWItY2hhbm5lbC0tLSovDQoJdTggCQkJbl9yeDsNCgl1OCAJCQluX3N0czsNCgl1OAkJCWlzX211X3BrdDsJLyogaXMgTVUgcGFja2V0IG9yIG5vdC0tLWJvb2wqLw0KCXU4CQkJaXNfYmY7CQkvKiBCRiBwYWNrZXQtLS1ib29sKi8NCglib29sCQkJaXNfcGt0X3dpdGhfZGF0YTsNCgl1OAkJCXNucl9mZF9hdmc7CS8qIGZkLCB1KDgsMCksIE9GRE0sICAgICAgICBmZF9zbnJfYXZnKHBoeS1zdHMpLCBsaW1pdGVkIGJ5IEZEIERGSVIgb3V0cHV0IHdvcmRsZW5ndGgqLw0KCXU4CQkJc25yX2ZkWzRdOwkvKiBmZCwgdSg4LDApLCBPRkRNLCAgICAgICAgZmRfc25yX2F2ZyhwaHktc3RzKSArIHRkX3Jzc2lfZGlmZltpXSovDQoJdTgJCQlzbnJfdGRfYXZnOwkvKiB0ZCwgdSg4LDApLCBPRkRNICsgQ0NLLCAgdGRfcnNzaV9hdmcocGh5LXN0cykgLSBNQShyeF9pZGxlX3B3ZXIpKi8NCgl1OAkJCXNucl90ZFs0XTsJLyogdGQsIHUoOCwwKSwgT0ZETSArIENDSywgIHRkX3Jzc2lbaV0ocGh5LXN0cykgIC0gTUEocnhfaWRsZV9wd2VyKSwgbGltaXRlZCBieSBESUcgaW4gNTJBIEItY3V0Ki8NCgl1OAkJCWlzX3N1IDsNCgl1OAkJCWlzX2xkcGM7DQoJdTgJCQlpc19zdGJjOw0KCXU4CQkJZXZtXzFfc3RzOw0KCXU4CQkJZXZtXzJfc3RzOw0KCXU4CQkJYXZnX2lkbGVfbm9pc2VfcHdyOw0KCWJvb2wJCQlpc19jaF9pbmZvX2xlbl92YWxpZDsNCglzMTYJCQljZm87DQoJdTE2CQkJY2hfaW5mb19sZW47DQoJczE2CQkJKmNoX2luZm9fYWRkcjsNCgl1OAkJCWllOF9tb2RpZnlfcnhzYzsNCglib29sCQkJc25pZl9ycHRfdmFsaWQ7DQoJc3RydWN0IGJiX3NuaWZfaW5mbwkqYmJfc25pZl9pOw0KCWJvb2wJCQlidF9yeF9kdXJpbmdfY2NhOw0KCWJvb2wJCQlidF90eF9kdXJpbmdfY2NhOw0KCXUxNiAJCQlsc2lnX2xlbmd0aDsNCn07DQoNCnN0cnVjdCBiYl9pbmZvOw0Kdm9pZCBoYWxiYl9iY25fbW9kZV9yc3NpX2luZm9fZnJvbV9mdyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiBtYWNpZCwgdTggKmFkZHIsIHU4IGJjbl9udW0pOw0Kdm9pZCBoYWxiYl9jaF9pZHhfZGVjb2RlKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggY2hfaWR4X2VuY29kZWQsDQoJCQkgdTggKmNoX2lkeCwgZW51bSBiYW5kX3R5cGUgKmJhbmQpOw0KdTggaGFsYmJfZHJ2X2luZm9fcnNzaV9wYXJzaW5nKHN0cnVjdCBiYl9pbmZvICpiYiwgdTE2IHJzc2lfaW4sDQoJCQkgICAgICAgZW51bSBjaGFubmVsX3dpZHRoIGJ3KTsNCg0KYm9vbCBoYWxiYl9waHlzdHNfcGFyc2luZyhzdHJ1Y3QgYmJfaW5mbyAqYmIsDQoJCQkgICAgICB1OCAqYWRkciwNCgkJCSAgICAgIHUxNiBwaHlzdHNfdG90YWxfbGVuZ3RoLA0KCQkJICAgICAgc3RydWN0IHBoeXN0c19yeGQgKmRlc2MsDQoJCQkgICAgICBzdHJ1Y3QgcGh5c3RzX3Jlc3VsdCAqYmJfcnB0KTsNCg0KYm9vbCBoYWxiYl9yeGRfcGFyc2luZyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4ICphZGRyLCB1MTYgcnhkX3RvdGFsX2xlbmd0aCk7DQoNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef __HALBB_PHYSTS_EX_H__
+#define __HALBB_PHYSTS_EX_H__
+
+enum bb_physts_bitmap_t {
+	TD_SEARCH_FAIL	= 0,
+	BRK_BY_TX_PKT	= 1, /*R2T in EHT ICs*/
+	CCA_SPOOF	= 2,
+	OFDM_BRK	= 3,
+	CCK_BRK		= 4,
+	DL_MU_SPOOFING	= 5,
+	HE_MU		= 6,
+	VHT_MU		= 7,
+	UL_TB_SPOOFING	= 8,
+	RSVD_9		= 9,
+	TRIG_BASE_PPDU	= 10,
+	CCK_PKT		= 11,
+	LEGACY_OFDM_PKT = 12,
+	HT_PKT		= 13,
+	VHT_PKT		= 14,
+	HE_PKT		= 15,
+	EHT_PKT		= 16, /*EHT ICs only*/
+	PHYSTS_BITMAP_NUM
+};
+
+struct physts_rxd_user {
+	u16		macid;
+	u8		is_data: 1;
+	u8		is_ctrl:1;
+	u8		is_mgnt:1;
+	u8		is_bcn:1;
+	u8		rsvd_0:4;
+};
+
+struct physts_rxd {
+	u8		is_su;
+	u8		user_num;
+	u8		is_to_self;
+	u8		gi_ltf; /*enum rtw_gi_ltf*/
+	u16		data_rate;
+	u16		macid_su;
+	//u8		ppdu_cnt;
+	enum phl_phy_idx phy_idx;
+	struct physts_rxd_user user_i[4];
+};
+
+struct physts_result {
+	bool			physts_rpt_valid; /* @if physts_rpt_valid is false, please ignore the parsing result in this structure*/
+	u8			rssi_avg;
+	u8			rssi[4];	/* u(8,1) RSSI in 0~100 index */
+	enum bb_physts_bitmap_t ie_map_type;
+	u8			ch_idx;		/* channel number---*/
+	enum band_type		band;
+	enum channel_width	rx_bw;
+	u8			rxsc;		/* sub-channel---*/
+	u8 			n_rx;
+	u8 			n_sts;
+	u8			is_mu_pkt;	/* is MU packet or not---bool*/
+	u8			is_bf;		/* BF packet---bool*/
+	bool			is_pkt_with_data;
+	u8			snr_fd_avg;	/* fd, u(8,0), OFDM,        fd_snr_avg(phy-sts), limited by FD DFIR output wordlength*/
+	u8			snr_fd[4];	/* fd, u(8,0), OFDM,        fd_snr_avg(phy-sts) + td_rssi_diff[i]*/
+	u8			snr_td_avg;	/* td, u(8,0), OFDM + CCK,  td_rssi_avg(phy-sts) - MA(rx_idle_pwer)*/
+	u8			snr_td[4];	/* td, u(8,0), OFDM + CCK,  td_rssi[i](phy-sts)  - MA(rx_idle_pwer), limited by DIG in 52A B-cut*/
+	u8			is_su ;
+	u8			is_ldpc;
+	u8			is_stbc;
+	u8			evm_1_sts;
+	u8			evm_2_sts;
+	u8			avg_idle_noise_pwr;
+	bool			is_ch_info_len_valid;
+	s16			cfo;
+	u16			ch_info_len;
+	s16			*ch_info_addr;
+	u8			ie8_modify_rxsc;
+	bool			snif_rpt_valid;
+	struct bb_snif_info	*bb_snif_i;
+	bool			bt_rx_during_cca;
+	bool			bt_tx_during_cca;
+	u16 			lsig_length;
+};
+
+struct bb_info;
+void halbb_bcn_mode_rssi_info_from_fw(struct bb_info *bb, u16 macid, u8 *addr, u8 bcn_num);
+void halbb_ch_idx_decode(struct bb_info *bb, u8 ch_idx_encoded,
+			 u8 *ch_idx, enum band_type *band);
+u8 halbb_drv_info_rssi_parsing(struct bb_info *bb, u16 rssi_in,
+			       enum channel_width bw);
+
+bool halbb_physts_parsing(struct bb_info *bb,
+			      u8 *addr,
+			      u16 physts_total_length,
+			      struct physts_rxd *desc,
+			      struct physts_result *bb_rpt);
+
+bool halbb_rxd_parsing(struct bb_info *bb, u8 *addr, u16 rxd_total_length);
+
+#endif

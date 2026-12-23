@@ -1,1 +1,111 @@
-IyBUaGUgc3dpZi1jb2RlYyBSZXBvc2l0b3J5DQoNCi0tLS0tLS0tDQoNCioqYW4gT3Blbi1zb3VyY2Ugc2xpZGluZyB3aW5kb3cgRkVDIGNvZGVjIChJRVRGIGhhY2thdGhvbikqKg0KDQpNYWluIGdvYWwgaXMgdG8gZGV2ZWxvcCBhbiBvcGVuLXNvdXJjZSBDLWxhbmd1YWdlIGNvZGVjIGZvciBhIHNsaWRpbmcgd2luZG93IEZFQyBjb2RlLiBUaGVzZSBjb2RlcyBjYW4gYm9vc3QgcGVyZm9ybWFuY2Ugb2YgY29udGVudCBkZWxpdmVyeSBwcm90b2NvbHMgaW4gaGFyc2ggZW52aXJvbm1lbnRzIHdoZXJlIHBhY2tldCBsb3NzZXMgY2FuIGJlIGZyZXF1ZW50LCB3aGlsZSBrZWVwaW5nIHRoZSBGRUMtcmVsYXRlZCBhZGRlZCBsYXRlbmN5IGxvdy4NCg0KVGhpcyBkZXZlbG9wbWVudCBpcyBkb25lIGluIHRoZSBjb250ZXh0IG9mIHRoZSAiQ29kaW5nIGZvciBFZmZpY2llbnQgTmV0d29yayBDb21tdW5pY2F0aW9ucyIgSVJURiBSZXNlYXJjaCBHcm91cCAoTldDUkcsIFtodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL3JnL253Y3JnXSkgYW5kIElFVEYgaGFja2F0aG9uIFtodHRwczovL3RyYWMuaWV0Zi5vcmcvdHJhYy9pZXRmL21lZXRpbmcvd2lraS8xMDNoYWNrYXRob25dLg0KDQpUaGlzIHdvcmsgaGFzIHN0cm9uZyByZWxhdGlvbnNoaXBzIHdpdGggdGhlIEdlbmVyaWMgQVBJIEktRCBbaHR0cHM6Ly9kYXRhdHJhY2tlci5pZXRmLm9yZy9kb2MvZHJhZnQtcm9jYS1ud2NyZy1nZW5lcmljLWZlYy1hcGkvXSBhbmQgUkxDIGNvZGVzIFtodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL2RvYy9kcmFmdC1pZXRmLXRzdndnLXJsYy1mZWMtc2NoZW1lL10gYXMgZXhhbXBsZXMgb2Ygc2xpZGluZyB3aW5kb3cgY29kZXMuIFBvc3NpYmxlIGFwcGxpY2F0aW9ucyB0byBRVUlDIFtodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL2RvYy9kcmFmdC1zd2V0dC1ud2NyZy1jb2RpbmctZm9yLXF1aWMvXSBhbmQgW2h0dHBzOi8vZGF0YXRyYWNrZXIuaWV0Zi5vcmcvZG9jL2RyYWZ0LXJvY2EtbndjcmctcmxjLWZlYy1zY2hlbWUtZm9yLXF1aWMvXSwgYW1vbmcgb3RoZXJzLCBhcmUgZXhwZWN0ZWQuIA0KDQotLS0tLS0tLQ0KDQojIyBBc3N1bXB0aW9ucyBhbmQgbGltaXRzIG9mIHRoZSBTV0lGLWNvZGVjDQoNClRoZSBjb2RlYyBpcyBub3QgdGhyZWFkLXNhZmU6IGEgc2luZ2xlIGNvZGVjIGluc3RhbmNlIGlzIGxpbWl0ZWQgdG8gYSBzaW5nbGUgZXhlY3V0aW9uIHRocmVhZC4NCkhvd2V2ZXIgYSBnaXZlbiBhcHBsaWNhdGlvbiBtYXkgdXNlIHNldmVyYWwgdGhyZWFkcywgZWFjaCBvZiB0aGVtIGNyZWF0aW5nIHRoZWlyIG93biBjb2RlYyBpbnN0YW5jZXMuDQoNCg0KIyMgUmVmZXJlbmNlIGRvY3VtZW50cw0KDQojIyMgQVBJIGZvciB0aGUgU1dpRiBDb2RlYw0KDQpbRGF0YXRyYWNrZXIgQVBJIEludGVybmV0LWRyYWZ0XShodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL2RvYy9kcmFmdC1yb2NhLW53Y3JnLWdlbmVyaWMtZmVjLWFwaS8pDQoNCltHaXRIdWIgY3VycmVudCBBUEkgSW50ZXJuZXQtZHJhZnRdKGh0dHBzOi8vZ2l0aHViLmNvbS92aW5jZW50LWdyZW5vYmxlL2dlbmVyaWNfZmVjX2FwaSkgLSB0byBiZSBwcmVmZXJlZCB0byBoYXZlIHRoZSBsYXRlc3QgdW5kZXItcHJvZ3Jlc3MgdmVyc2lvbg0KDQpbQVBJIFNsaWRlcyAoaWV0ZjEwMiBud2NyZyBtZWV0aW5nKV0oaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvcmctbWF0ZXJpYWxzL2Jsb2IvbWFzdGVyL2lldGYxMDItMjAxOC0wN19tb250cmVhbC8wM19yb2NhX2dlbmVyaWNfZmVjX2FwaS5wZGYpDQoNClRoaXMgZHJhZGZ0IGFuZCBhc3NvY2lhdGVkIHNsaWRlcyBkaXNjdXNzIHR3byB0aGluZ3M6DQotIHdoYXQgbWVjaGFuaXNtcyBzaG91bGQgYmUgaW4gdGhlIFNXaUYgQ29kZWMgdmVyc3VzIGluIHRoZSBjYWxsZXI/DQpUaGUgY29kZWMgaXMgbm90IHN1cHBvc2VkIHRvIGluY2x1ZGUgZXZlcnl0aGluZyBzaW5jZSBwYXJ0cyBvZiBhIEZFQyBTY2hlbWUgYXJlIGNsZWFybHkgcHJvdG9jb2wgc3BlY2lmaWMgKGUuZy4sIHNpZ25hbGxpbmcgYXNwZWN0cykuDQoNCi0gYSBkZXNjcmlwdGlvbiBvZiB0aGUgY29kZWMgQVBJLg0KDQojIyMgUkxDIFNsaWRpbmcgV2luZG93IEZFQyBTY2hlbWUgd2hvc2UgcGFydHMgY2FuIGJlIHJldXNlZA0KDQpUaGUgW1JMQyBGRUMgU2NoZW1lXShodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL2RvYy9kcmFmdC1pZXRmLXRzdndnLXJsYy1mZWMtc2NoZW1lLykgZGVzY3JpYmVzIGEgU2xpZGluZyBXaW5kb3cgRkVDIFNjaGVtZSAoaS5lLiwgdGhlIGNvZGVjIHBsdXMgc2lnbmFsbGluZyBhc3BlY3RzKS4NClBhcnRzIG9mIHRoaXMgZG9jdW1lbnQgY2FuIGJlIHJlLXVzZWQgKGUuZy4sIGl0cyBQUk5HIGFuZCBjb2RpbmcgY29lZmZpY2llbnRzIGdlbmVyYXRpb24gZnVuY3Rpb24sIHNvbWUgb2YgdGhlIGludGVybmFsIHBhcmFtZXRlcnMsIGV0Yy4pLg0KDQpIb3dldmVyIHRoZSBnb2FsICoqSVMgTk9UKiogdG8gaW1wbGVtZW50IFJMQy4gRm9yIGluc3RhbmNlIGluLW5ldHdvcmsgcmUtZW5jb2Rpbmcgc2hvdWxkIGJlIHN1cHBvcnRlZCBieSBTV2lGIENvZGVjIHRoYXQgaXMgdG90YWxseSBvdXQtb2Ytc2NvcGUgZm9yIFJMQy4NCg0KVGhlIFtpZXRmOTggVFNWV0cgc2xpZGVzIDktMTAtMTFdKGh0dHBzOi8vZGF0YXRyYWNrZXIuaWV0Zi5vcmcvbWVldGluZy85OC9tYXRlcmlhbHMvc2xpZGVzLTk4LXRzdndnLXNlc3NiLTYzLWZlY2ZyYW1lLWRyYWZ0cy0wMCkgZXhwbGFpbiBob3cgU2xpZGluZyBXaW5kb3cgRkVDIENvZGVzLCBsaWtlIFJMQywgd29yay4NCg0KDQojIyBFaWdodCBzaW1wbGUgaWRlYXMgZm9yIG5ld2NvbWVycyB0byBzdGFydCB1bmRlcnN0YW5kaW5nIEZFQyBhbmQgTmV0d29yayBDb2RpbmcNCg0KIyMjIElkZWEgMS0NCiMjIyMgIldlIGZvY3VzIG9uIG5ldHdvcmtzIHdoZXJlIGEgcGFja2V0IGVpdGhlciBhcnJpdmVzIG9yIGlzIGxvc3QiDQotIHdlJ3JlIG5vdCBhdCBQSFktbGF5ZXIsIHdlIGFyZSBhYm92ZSBpbiB0aGUgcHJvdG9jb2wgc3RhY2sgYW5kIHBvdGVudGlhbCBiaXQgZXJyb3JzIGhhdmUgZWl0aGVyIGJlZW4gZml4ZWQgb3IgdGhlIHBhY2tldCBkcm9wcGVkDQoNCiMjIyBJZGVhIDItDQojIyMjICJFbmNvZGluZyBjb25zaXN0cyBpbiBhZGRpbmcgcmVkdW5kYW5jeSAoaS5lLiwgInJlcGFpciBwYWNrZXRzIikgdG8gdGhlIGZsb3ciDQoNCiMjIyMgIkRlY29kaW5nIGNvbnNpc3RzIGluIHVzaW5nIHJlZHVuZGFuY3kgKGkuZS4sIHVzaW5nICJyZXBhaXIgcGFja2V0cyIpIHRvIHJlY292ZXIgZnJvbSBwYWNrZXQgbG9zc2VzIg0KDQojIyMgSWRlYSAzLQ0KIyMjIyAiTWF0aCBpcyBub3QgYW4gb2JzdGFjbGUgdG8gdW5kZXJzdGFuZCBGRUMgYW5kIE5DIg0KLSBpdCdzIGVzc2VudGlhbGx5IGEgbWF0dGVyIG9mICoqbGluZWFyIGNvbWJpbmF0aW9uIGFuZCBsaW5lYXIgc3lzdGVtIHJlc29sdXRpb24qKiAoZS5nLiwgdmlhIGJhc2ljIEdhdXNzaWFuIGVsaW1pbmF0aW9uKQ0KLSBkZXRhaWxzIChlLmcuLCBjb21wdXRhdGlvbnMgaW4gYSBjZXJ0YWluIEZpbml0ZSBGaWVsZCkgY2FuIGJlIGNvbXBsZXgsIGJ1dCBtYXN0ZXJpbmcgdGhlbSBpcyBub3QgcmVxdWlyZWQNCg0KIyMjIElkZWEgNC0NCiMjIyMgIlRoZXJlIGFyZSByb3VnaGx5IHR3byBjYXRlZ29yaWVzIG9mIEZFQyBjb2RlczogYmxvY2sgY29kZXMgYW5kIHNsaWRpbmcgd2luZG93IGNvZGVzIg0KLSBibG9jazogc2VnbWVudCB0aGUgcGFja2V0IGZsb3cgaW50byBibG9ja3MgYW5kIGFwcGx5IEZFQyBlbmNvZGluZyBwZXIgYmxvY2ssIGluZGVwZW5kZW50bHkNCi0gc2xpZGluZyB3aW5kb3c6IGFuIGVuY29kaW5nIHdpbmRvdyBzbGlkZXMgcHJvZ3Jlc3NpdmVseSBvdmVyIHRoZSBwYWNrZXQgZmxvdywgdGhlIGVuY29kZXIgY29tcHV0ZXMgYSBsaW5lYXIgY29tYmluYXRpb24gb2YgcGFja2V0cyBpbiB0aGlzIGVuY29kaW5nIHdpbmRvdw0KDQojIyMgSWRlYSA1LQ0KIyMjIyAiV2l0aCBsYXJnZSBpbmRlcGVuZGFudCBkYXRhIG9iamVjdHMsIGJsb2NrIGNvZGVzIGFyZSBncmVhdCwgd2l0aCBzdHJlYW1zIG9mIHJlYWwtdGltZSBkYXRhIHRoYXQgaGF2ZSB0aW1lIGNvcnJlbGF0aW9uLCBzbGlkaW5nIHdpbmRvdyBjb2RlcyBhcmUgcHJlZmVyYWJsZSINCi0gLi4uIGJlY2F1c2Ugc3BsaXR0aW5nIHRoZSBhcHBsaWNhdGlvbiBmbG93IGludG8gYmxvY2tzIGRlbGF5cyB0aGUgbW9tZW50IHdoZW4gInJlcGFpciBwYWNrZXRzIiBjYW4gYmUgZ2VuZXJhdGVkIQ0KLSBjb2RlIHBlcmZvcm1hbmNlIGFsc28gZGVwZW5kcyBvbiB0aGUgdHlwZSBvZiBsb3NzZXMgKGluZGVwZW5kYW50LCB1bmlmb3JtIGxvc3NlcyB2ZXJzdXMgY29ycmVsYXRlZCwgYnVyc3R5IGxvc3NlcykgDQoNCiMjIyBJZGVhIDYtDQojIyMjICJTb21lIGNvZGVzIGFyZSByZXN0cmljdGVkIHRvIGEgc2luZ2xlIGVuY29kZXIgKGUuZy4sIHNlbmRlcikgYW5kIHNpbmdsZSBkZWNvZGVyIChlLmcuLCByZWNlaXZlcikiDQotIHVzdWFsbHkgY2FsbGVkIEZFQw0KDQojIyMjICJPdGhlciBjb2RlcyBjYW4gYmUgdXNlZCB3aXRoaW4gaW50ZXJtZWRpYXRlIG5vZGVzIChpLmUuLCBtdWx0aXBsZSBlbmNvZGVycykiDQotIHVzdWFsbHkgY2FsbGVkIE5ldHdvcmsgQ29kaW5nIChOQykNCg0KIyMjIElkZWEgNy0NCiMjIyMgIldpdGggTkMsIG5ldHdvcmsgZXF1aXBtZW50cyBjYW4gcGVyZm9ybSBGRUMgZW5jb2RpbmcgdG8gaW1wcm92ZSBuZXR3b3JrIHVzYWdlIg0KLSB0cml2aWFsIGV4YW1wbGUgd2hlcmUgYSBuZXR3b3JrIGVxdWlwbWVudCBjb3VsZCByZWR1Y2UgdHJhZmZpYyAoaXQgc2VuZHMgYSBzaW5nbGUgIlAxIFhPUiBQMiIgcGFja2V0ICh1c2luZyBtdWx0aWNhc3Qgb3IgYnJvYWRjYXN0KSBpbnN0ZWFkIG9mIHNlbmRpbmcgYm90aCBQMSBhbmQgUDIpOg0KICAgICANCjxwcmU+PGNvZGU+QWxpY2UgICAgICAgIFdpcmVsZXNzIHJvdXRlciAgICAgICAgICBCb2IgICAgDQogIHwgICAgLS1QMS0tPiAgICAgIHwgICAgICAgICAgICAgICAgIHwgICAgDQogIHwgICAgICAgICAgICAgICAgIHwgICAgIDwtLVAyLS0gICAgIHwgICAgDQogIHwgPC0tUDEgWE9SIFAyLS0tIHwgLS0tUDEgWE9SIFAyLS0+IHwgKG11bHRpY2FzdCBvciBicm9hZGNhc3QpDQogIHwgICAgICAgICAgICAgICAgIHwgICAgICAgICAgICAgICAgIHwNCnJlY292ZXIgUDIgICAgICAgICAgICAgICAgICAgICBSZWNvdmVyIFAxDQo8L2NvZGU+PC9wcmU+DQoNCiMjIyBJZGVhIDgtDQojIyMjICJPbmUgY2FuIHVzZSBGRUMgYW5kIE5DIGluIGEgY29uZ2VzdGlvbiBmcmllbmRseSBtYW5uZXIiDQotIG9ubHkgc3R1cGlkIHBlcnNvbnMgd2lsbCBmdXJ0aGVyIG92ZXJsb2FkIGEgY29uZ2VzdGVkIG5ldHdvcmsgd2l0aCBldmVuIG1vcmUgcmVkdW5kYW50IHRyYWZmaWMgaW4gdGhlIGhvcGUgaXQgbWF5IGhlbHAhDQoNCg0KIyMgT3Blbi1zb3VyY2UgcHJvamVjdHMgdG8gZ2V0IGluc3BpcmF0aW9uIGZyb20NCg0KLSBHYXJkaW5ldCAoQ2VkcmljIEFkamloKTogW2h0dHBzOi8vZ2l0bGFiLmlucmlhLmZyL0dhcmRpTmV0L2xpYmxjL10NCglOb3RlIHRoYXQgdGhpcyBpbXBsZW1lbnRhdGlvbiAoMSkgZG9lcyBub3QgcHJvdmlkZSBjbGVhciBzZXBhcmF0aW9uIGJldHdlZW4gdGhlIGNvZGVjIGFuZCB0aGUgcHJvdG9jb2wgcGFydHMsIGFuZCAoMikgaGFzIG1hbnkgY29tcGlsYXRpb24gdGltZSBkZWZpbmVkIGNvbnN0YW50cy4NCg0KLSBPcGVuRkVDIChWaW5jZW50IFJvY2EpOiBbaHR0cDovL29wZW5mZWMub3JnXQ0KCU5vdGUgdGhhdCB0aGlzIGltcGxlbWVudGF0aW9uIGRvZXMgbm90IGluY2x1ZGUgaW4gaXRzIHB1YmxpYyB2ZXJzaW9uIHN1cHBvcnQgZm9yIFNsaWRpbmcgV2luZG93IENvZGVzLg0KCUhvd2V2ZXIgaXQgaW5jbHVkZXMgR0YoMjU2KSBzdXBwb3J0IGZyb20gTHVpZ2kgUml6em8gaW4gdGhlIFJlZWQtU29sb21vbiBjb2RlYyBhcyB3ZWxsIGFzIGFuIGFkdmFuY2VkIHBlcmZvcm1hbmNlIGV2YWx1YXRpb24gZnJhbWV3b3JrIChlcGVyZnRvb2wpLg0KDQotIE5COiBLb2RvIChNb3J0ZW4gVi4gUGVkZXJzZW4sIFN0ZWlud3VyZikgaXMgaGlnaGx5IHJlbGV2ZW50IGFzIGl0IHByb3ZpZGVzIHNldmVyYWwgU2xpZGluZyBXaW5kb3cgY29kZWNzIFtodHRwOi8vZG9jcy5zdGVpbnd1cmYuY29tL2tvZG8uaHRtbF0uDQoJSG93ZXZlciBpdCBpcyAqKk5PVCBSRUNPTU1FTkRFRCoqIHRvIGdldCBpbnNwaXJhdGlvbiBmcm9tIHRoaXMgcHJvamVjdCBiZWNhdXNlIG9mIGluY29tcGF0aWJsZSBsaWNlbmNlcyB3aXRoIHRoZSBTV2lGQ29kZWMgcHJvamVjdC4NCg0KDQojIyBDb250YWN0DQp2aW5jZW50LnJvY2FAaW5yaWEuZnINCg==
+# The swif-codec Repository
+
+--------
+
+**an Open-source sliding window FEC codec (IETF hackathon)**
+
+Main goal is to develop an open-source C-language codec for a sliding window FEC code. These codes can boost performance of content delivery protocols in harsh environments where packet losses can be frequent, while keeping the FEC-related added latency low.
+
+This development is done in the context of the "Coding for Efficient Network Communications" IRTF Research Group (NWCRG, [https://datatracker.ietf.org/rg/nwcrg]) and IETF hackathon [https://trac.ietf.org/trac/ietf/meeting/wiki/103hackathon].
+
+This work has strong relationships with the Generic API I-D [https://datatracker.ietf.org/doc/draft-roca-nwcrg-generic-fec-api/] and RLC codes [https://datatracker.ietf.org/doc/draft-ietf-tsvwg-rlc-fec-scheme/] as examples of sliding window codes. Possible applications to QUIC [https://datatracker.ietf.org/doc/draft-swett-nwcrg-coding-for-quic/] and [https://datatracker.ietf.org/doc/draft-roca-nwcrg-rlc-fec-scheme-for-quic/], among others, are expected. 
+
+--------
+
+## Assumptions and limits of the SWIF-codec
+
+The codec is not thread-safe: a single codec instance is limited to a single execution thread.
+However a given application may use several threads, each of them creating their own codec instances.
+
+
+## Reference documents
+
+### API for the SWiF Codec
+
+[Datatracker API Internet-draft](https://datatracker.ietf.org/doc/draft-roca-nwcrg-generic-fec-api/)
+
+[GitHub current API Internet-draft](https://github.com/vincent-grenoble/generic_fec_api) - to be prefered to have the latest under-progress version
+
+[API Slides (ietf102 nwcrg meeting)](https://github.com/irtf-nwcrg/rg-materials/blob/master/ietf102-2018-07_montreal/03_roca_generic_fec_api.pdf)
+
+This dradft and associated slides discuss two things:
+- what mechanisms should be in the SWiF Codec versus in the caller?
+The codec is not supposed to include everything since parts of a FEC Scheme are clearly protocol specific (e.g., signalling aspects).
+
+- a description of the codec API.
+
+### RLC Sliding Window FEC Scheme whose parts can be reused
+
+The [RLC FEC Scheme](https://datatracker.ietf.org/doc/draft-ietf-tsvwg-rlc-fec-scheme/) describes a Sliding Window FEC Scheme (i.e., the codec plus signalling aspects).
+Parts of this document can be re-used (e.g., its PRNG and coding coefficients generation function, some of the internal parameters, etc.).
+
+However the goal **IS NOT** to implement RLC. For instance in-network re-encoding should be supported by SWiF Codec that is totally out-of-scope for RLC.
+
+The [ietf98 TSVWG slides 9-10-11](https://datatracker.ietf.org/meeting/98/materials/slides-98-tsvwg-sessb-63-fecframe-drafts-00) explain how Sliding Window FEC Codes, like RLC, work.
+
+
+## Eight simple ideas for newcomers to start understanding FEC and Network Coding
+
+### Idea 1-
+#### "We focus on networks where a packet either arrives or is lost"
+- we're not at PHY-layer, we are above in the protocol stack and potential bit errors have either been fixed or the packet dropped
+
+### Idea 2-
+#### "Encoding consists in adding redundancy (i.e., "repair packets") to the flow"
+
+#### "Decoding consists in using redundancy (i.e., using "repair packets") to recover from packet losses"
+
+### Idea 3-
+#### "Math is not an obstacle to understand FEC and NC"
+- it's essentially a matter of **linear combination and linear system resolution** (e.g., via basic Gaussian elimination)
+- details (e.g., computations in a certain Finite Field) can be complex, but mastering them is not required
+
+### Idea 4-
+#### "There are roughly two categories of FEC codes: block codes and sliding window codes"
+- block: segment the packet flow into blocks and apply FEC encoding per block, independently
+- sliding window: an encoding window slides progressively over the packet flow, the encoder computes a linear combination of packets in this encoding window
+
+### Idea 5-
+#### "With large independant data objects, block codes are great, with streams of real-time data that have time correlation, sliding window codes are preferable"
+- ... because splitting the application flow into blocks delays the moment when "repair packets" can be generated!
+- code performance also depends on the type of losses (independant, uniform losses versus correlated, bursty losses) 
+
+### Idea 6-
+#### "Some codes are restricted to a single encoder (e.g., sender) and single decoder (e.g., receiver)"
+- usually called FEC
+
+#### "Other codes can be used within intermediate nodes (i.e., multiple encoders)"
+- usually called Network Coding (NC)
+
+### Idea 7-
+#### "With NC, network equipments can perform FEC encoding to improve network usage"
+- trivial example where a network equipment could reduce traffic (it sends a single "P1 XOR P2" packet (using multicast or broadcast) instead of sending both P1 and P2):
+     
+<pre><code>Alice        Wireless router          Bob    
+  |    --P1-->      |                 |    
+  |                 |     <--P2--     |    
+  | <--P1 XOR P2--- | ---P1 XOR P2--> | (multicast or broadcast)
+  |                 |                 |
+recover P2                     Recover P1
+</code></pre>
+
+### Idea 8-
+#### "One can use FEC and NC in a congestion friendly manner"
+- only stupid persons will further overload a congested network with even more redundant traffic in the hope it may help!
+
+
+## Open-source projects to get inspiration from
+
+- Gardinet (Cedric Adjih): [https://gitlab.inria.fr/GardiNet/liblc/]
+	Note that this implementation (1) does not provide clear separation between the codec and the protocol parts, and (2) has many compilation time defined constants.
+
+- OpenFEC (Vincent Roca): [http://openfec.org]
+	Note that this implementation does not include in its public version support for Sliding Window Codes.
+	However it includes GF(256) support from Luigi Rizzo in the Reed-Solomon codec as well as an advanced performance evaluation framework (eperftool).
+
+- NB: Kodo (Morten V. Pedersen, Steinwurf) is highly relevent as it provides several Sliding Window codecs [http://docs.steinwurf.com/kodo.html].
+	However it is **NOT RECOMMENDED** to get inspiration from this project because of incompatible licences with the SWiFCodec project.
+
+
+## Contact
+vincent.roca@inria.fr

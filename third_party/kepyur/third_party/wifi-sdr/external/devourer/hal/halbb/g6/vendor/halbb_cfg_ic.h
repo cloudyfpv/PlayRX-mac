@@ -1,1 +1,77 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfQ0ZHX0lDX0hfXw0KI2RlZmluZSBfX0hBTEJCX0NGR19JQ19IX18NCg0KI2luY2x1ZGUgImhhbGJiX2ljX3N3X2luZm8uaCINCg0KDQojaWZkZWYgQ09ORklHX1JUTDg4NTJBDQoJLy8jZGVmaW5lIEJCXzg4NTJBX0NBVl9TVVBQT1JUIC8qQ0FWKi8NCgkjZGVmaW5lIEJCXzg4NTJBXzJfU1VQUE9SVCAvKj4gQ0JWKi8NCiNlbmRpZg0KDQojaWYgZGVmaW5lZChDT05GSUdfUlRMODg1MkIpIHx8IGRlZmluZWQoQ09ORklHX1JUTDg4NTJCUCkgfHwgZGVmaW5lZChDT05GSUdfUlRMODg1MkJUKSB8fCBkZWZpbmVkKENPTkZJR19SVEw4ODUyQlBUKQ0KCSNkZWZpbmUgQkJfODg1MkJfU1VQUE9SVA0KI2VuZGlmDQoNCiNpZiBkZWZpbmVkKENPTkZJR19SVEw4ODUyQykgfHwgZGVmaW5lZChDT05GSUdfUlRMODg1MkQpIHx8IGRlZmluZWQoQ09ORklHX1JUTDg4NDJBKQ0KCSNkZWZpbmUgQkJfODg1MkNfU1VQUE9SVA0KCSNpZmRlZiBDT05GSUdfUlRMODg1MkQNCgkjZGVmaW5lIEJCXzg4NTJEX1NVUFBPUlQNCgkjZW5kaWYNCgkjaWZkZWYgQ09ORklHX1JUTDg4NDJBDQoJI2RlZmluZSBCQl84ODQyQV9TVVBQT1JUDQoJI2VuZGlmDQojZW5kaWYNCg0KI2lmIGRlZmluZWQoQ09ORklHX1JUTDgxOTJYQikgfHwgZGVmaW5lZChDT05GSUdfUlRMODgzMkJSKQ0KCSNkZWZpbmUgQkJfODE5MlhCX1NVUFBPUlQNCiNlbmRpZg0KDQojaWZkZWYgQ09ORklHX1JUTDg4NTFCDQoJI2RlZmluZSBCQl84ODUxQl9TVVBQT1JUDQoJI2RlZmluZSBIQUxCQl9EVUFMX1NBUl9MTVRfVEJfODg1MUINCiNlbmRpZg0KDQojaWYgKEhMQUJCX0NPREVfQkFTRV9OVU0gPT0gMzIpIC8vd2lsbCBiZSByZW1vdmVkIHdoZW4gKDAyMiswMzIpIGJyYW5jaCBwaGFzZSBvdXQNCgkjaWZkZWYgQ09ORklHX1JUTDg5MjJBDQoJI2RlZmluZSBCQl8xMTE1X1NVUFBPUlQNCgkjZGVmaW5lIEJCXzExMTVfRFZMUF9TUEYNCgkjZGVmaW5lIEJCXzExMTVfRFZMUF9TUEZfMg0KDQoJI2RlZmluZSBCQl84OTIyX0RWTFBfU1BGDQoJI2RlZmluZSBCQl84OTIyX0RWTFBfU1BGXzINCgkjZW5kaWYNCiNlbHNlDQojaWZkZWYgQ09ORklHX1JUTDg5MjJBDQoJLy8jZGVmaW5lIEJCXzg5MjJBX1NVUFBPUlQNCiNlbmRpZg0KCSNkZWZpbmUgQkJfODkyMkFfRFZMUF9TUEZfMg0KI2VuZGlmDQoNCg0KI2VuZGlmDQoNCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_CFG_IC_H__
+#define __HALBB_CFG_IC_H__
+
+#include "halbb_ic_sw_info.h"
+
+
+#ifdef CONFIG_RTL8852A
+	//#define BB_8852A_CAV_SUPPORT /*CAV*/
+	#define BB_8852A_2_SUPPORT /*> CBV*/
+#endif
+
+#if defined(CONFIG_RTL8852B) || defined(CONFIG_RTL8852BP) || defined(CONFIG_RTL8852BT) || defined(CONFIG_RTL8852BPT)
+	#define BB_8852B_SUPPORT
+#endif
+
+#if defined(CONFIG_RTL8852C) || defined(CONFIG_RTL8852D) || defined(CONFIG_RTL8842A)
+	#define BB_8852C_SUPPORT
+	#ifdef CONFIG_RTL8852D
+	#define BB_8852D_SUPPORT
+	#endif
+	#ifdef CONFIG_RTL8842A
+	#define BB_8842A_SUPPORT
+	#endif
+#endif
+
+#if defined(CONFIG_RTL8192XB) || defined(CONFIG_RTL8832BR)
+	#define BB_8192XB_SUPPORT
+#endif
+
+#ifdef CONFIG_RTL8851B
+	#define BB_8851B_SUPPORT
+	#define HALBB_DUAL_SAR_LMT_TB_8851B
+#endif
+
+#if (HLABB_CODE_BASE_NUM == 32) //will be removed when (022+032) branch phase out
+	#ifdef CONFIG_RTL8922A
+	#define BB_1115_SUPPORT
+	#define BB_1115_DVLP_SPF
+	#define BB_1115_DVLP_SPF_2
+
+	#define BB_8922_DVLP_SPF
+	#define BB_8922_DVLP_SPF_2
+	#endif
+#else
+#ifdef CONFIG_RTL8922A
+	//#define BB_8922A_SUPPORT
+#endif
+	#define BB_8922A_DVLP_SPF_2
+#endif
+
+
+#endif
+

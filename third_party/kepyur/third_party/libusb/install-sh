@@ -1,1 +1,541 @@
-IyEvYmluL3NoCiMgaW5zdGFsbCAtIGluc3RhbGwgYSBwcm9ncmFtLCBzY3JpcHQsIG9yIGRhdGFmaWxlCgpzY3JpcHR2ZXJzaW9uPTIwMjUtMDYtMTguMjE7ICMgVVRDCgojIFRoaXMgb3JpZ2luYXRlcyBmcm9tIFgxMVI1IChtaXQvdXRpbC9zY3JpcHRzL2luc3RhbGwuc2gpLCB3aGljaCB3YXMKIyBsYXRlciByZWxlYXNlZCBpbiBYMTFSNiAoeGMvY29uZmlnL3V0aWwvaW5zdGFsbC5zaCkgd2l0aCB0aGUKIyBmb2xsb3dpbmcgY29weXJpZ2h0IGFuZCBsaWNlbnNlLgojCiMgQ29weXJpZ2h0IChDKSAxOTk0IFggQ29uc29ydGl1bQojCiMgUGVybWlzc2lvbiBpcyBoZXJlYnkgZ3JhbnRlZCwgZnJlZSBvZiBjaGFyZ2UsIHRvIGFueSBwZXJzb24gb2J0YWluaW5nIGEgY29weQojIG9mIHRoaXMgc29mdHdhcmUgYW5kIGFzc29jaWF0ZWQgZG9jdW1lbnRhdGlvbiBmaWxlcyAodGhlICJTb2Z0d2FyZSIpLCB0bwojIGRlYWwgaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZyB3aXRob3V0IGxpbWl0YXRpb24gdGhlCiMgcmlnaHRzIHRvIHVzZSwgY29weSwgbW9kaWZ5LCBtZXJnZSwgcHVibGlzaCwgZGlzdHJpYnV0ZSwgc3VibGljZW5zZSwgYW5kL29yCiMgc2VsbCBjb3BpZXMgb2YgdGhlIFNvZnR3YXJlLCBhbmQgdG8gcGVybWl0IHBlcnNvbnMgdG8gd2hvbSB0aGUgU29mdHdhcmUgaXMKIyBmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8gdGhlIGZvbGxvd2luZyBjb25kaXRpb25zOgojCiMgVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUgaW5jbHVkZWQgaW4KIyBhbGwgY29waWVzIG9yIHN1YnN0YW50aWFsIHBvcnRpb25zIG9mIHRoZSBTb2Z0d2FyZS4KIwojIFRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELCBFWFBSRVNTIE9SCiMgSU1QTElFRCwgSU5DTFVESU5HIEJVVCBOT1QgTElNSVRFRCBUTyBUSEUgV0FSUkFOVElFUyBPRiBNRVJDSEFOVEFCSUxJVFksCiMgRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UgQU5EIE5PTklORlJJTkdFTUVOVC4gIElOIE5PIEVWRU5UIFNIQUxMIFRIRQojIFggQ09OU09SVElVTSBCRSBMSUFCTEUgRk9SIEFOWSBDTEFJTSwgREFNQUdFUyBPUiBPVEhFUiBMSUFCSUxJVFksIFdIRVRIRVIgSU4KIyBBTiBBQ1RJT04gT0YgQ09OVFJBQ1QsIFRPUlQgT1IgT1RIRVJXSVNFLCBBUklTSU5HIEZST00sIE9VVCBPRiBPUiBJTiBDT05ORUMtCiMgVElPTiBXSVRIIFRIRSBTT0ZUV0FSRSBPUiBUSEUgVVNFIE9SIE9USEVSIERFQUxJTkdTIElOIFRIRSBTT0ZUV0FSRS4KIwojIEV4Y2VwdCBhcyBjb250YWluZWQgaW4gdGhpcyBub3RpY2UsIHRoZSBuYW1lIG9mIHRoZSBYIENvbnNvcnRpdW0gc2hhbGwgbm90CiMgYmUgdXNlZCBpbiBhZHZlcnRpc2luZyBvciBvdGhlcndpc2UgdG8gcHJvbW90ZSB0aGUgc2FsZSwgdXNlIG9yIG90aGVyIGRlYWwtCiMgaW5ncyBpbiB0aGlzIFNvZnR3YXJlIHdpdGhvdXQgcHJpb3Igd3JpdHRlbiBhdXRob3JpemF0aW9uIGZyb20gdGhlIFggQ29uc29yLQojIHRpdW0uCiMKIwojIEZTRiBjaGFuZ2VzIHRvIHRoaXMgZmlsZSBhcmUgaW4gdGhlIHB1YmxpYyBkb21haW4uCiMKIyBDYWxsaW5nIHRoaXMgc2NyaXB0IGluc3RhbGwtc2ggaXMgcHJlZmVycmVkIG92ZXIgaW5zdGFsbC5zaCwgdG8gcHJldmVudAojICdtYWtlJyBpbXBsaWNpdCBydWxlcyBmcm9tIGNyZWF0aW5nIGEgZmlsZSBjYWxsZWQgaW5zdGFsbCBmcm9tIGl0CiMgd2hlbiB0aGVyZSBpcyBubyBNYWtlZmlsZS4KIwojIFRoaXMgc2NyaXB0IGlzIGNvbXBhdGlibGUgd2l0aCB0aGUgQlNEIGluc3RhbGwgc2NyaXB0LCBidXQgd2FzIHdyaXR0ZW4KIyBmcm9tIHNjcmF0Y2guCgp0YWI9JwknCm5sPScKJwpJRlM9IiAkdGFiJG5sIgoKIyBTZXQgRE9JVFBST0cgdG8gImVjaG8iIHRvIHRlc3QgdGhpcyBzY3JpcHQuCgpkb2l0PSR7RE9JVFBST0ctfQpkb2l0X2V4ZWM9JHtkb2l0Oi1leGVjfQoKIyBQdXQgaW4gYWJzb2x1dGUgZmlsZSBuYW1lcyBpZiB5b3UgZG9uJ3QgaGF2ZSB0aGVtIGluIHlvdXIgcGF0aDsKIyBvciB1c2UgZW52aXJvbm1lbnQgdmFycy4KCmNoZ3JwcHJvZz0ke0NIR1JQUFJPRy1jaGdycH0KY2htb2Rwcm9nPSR7Q0hNT0RQUk9HLWNobW9kfQpjaG93bnByb2c9JHtDSE9XTlBST0ctY2hvd259CmNtcHByb2c9JHtDTVBQUk9HLWNtcH0KY3Bwcm9nPSR7Q1BQUk9HLWNwfQpta2RpcnByb2c9JHtNS0RJUlBST0ctbWtkaXJ9Cm12cHJvZz0ke01WUFJPRy1tdn0Kcm1wcm9nPSR7Uk1QUk9HLXJtfQpzdHJpcHByb2c9JHtTVFJJUFBST0ctc3RyaXB9Cgpwb3NpeF9ta2Rpcj0KCiMgRGVzaXJlZCBtb2RlIG9mIGluc3RhbGxlZCBmaWxlLgptb2RlPTA3NTUKCiMgQ3JlYXRlIGRpcnMgKGluY2x1ZGluZyBpbnRlcm1lZGlhdGUgZGlycykgdXNpbmcgbW9kZSA3NTUuCiMgVGhpcyBpcyBsaWtlIEdOVSAnaW5zdGFsbCcgYXMgb2YgY29yZXV0aWxzIDguMzIgKDIwMjApLgpta2Rpcl91bWFzaz0yMgoKYmFja3Vwc3VmZml4PQpjaGdycGNtZD0KY2htb2RjbWQ9JGNobW9kcHJvZwpjaG93bmNtZD0KbXZjbWQ9JG12cHJvZwpybWNtZD0iJHJtcHJvZyAtZiIKc3RyaXBjbWQ9CgpzcmM9CmRzdD0KZGlyX2FyZz0KZHN0X2FyZz0KCmNvcHlfb25fY2hhbmdlPWZhbHNlCmlzX3RhcmdldF9hX2RpcmVjdG9yeT1wb3NzaWJseQoKdXNhZ2U9IlwKVXNhZ2U6ICQwIFtPUFRJT05dLi4uIFstVF0gU1JDRklMRSBEU1RGSUxFCiAgIG9yOiAkMCBbT1BUSU9OXS4uLiBTUkNGSUxFUy4uLiBESVJFQ1RPUlkKICAgb3I6ICQwIFtPUFRJT05dLi4uIC10IERJUkVDVE9SWSBTUkNGSUxFUy4uLgogICBvcjogJDAgW09QVElPTl0uLi4gLWQgRElSRUNUT1JJRVMuLi4KCkluIHRoZSAxc3QgZm9ybSwgY29weSBTUkNGSUxFIHRvIERTVEZJTEUuCkluIHRoZSAybmQgYW5kIDNyZCwgY29weSBhbGwgU1JDRklMRVMgdG8gRElSRUNUT1JZLgpJbiB0aGUgNHRoLCBjcmVhdGUgRElSRUNUT1JJRVMuCgpPcHRpb25zOgogICAgIC0taGVscCAgICAgZGlzcGxheSB0aGlzIGhlbHAgYW5kIGV4aXQuCiAgICAgLS12ZXJzaW9uICBkaXNwbGF5IHZlcnNpb24gaW5mbyBhbmQgZXhpdC4KCiAgLWMgICAgICAgICAgICAoaWdub3JlZCkKICAtQyAgICAgICAgICAgIGluc3RhbGwgb25seSBpZiBkaWZmZXJlbnQgKHByZXNlcnZlIGRhdGEgbW9kaWZpY2F0aW9uIHRpbWUpCiAgLWQgICAgICAgICAgICBjcmVhdGUgZGlyZWN0b3JpZXMgaW5zdGVhZCBvZiBpbnN0YWxsaW5nIGZpbGVzLgogIC1nIEdST1VQICAgICAgJGNoZ3JwcHJvZyBpbnN0YWxsZWQgZmlsZXMgdG8gR1JPVVAuCiAgLW0gTU9ERSAgICAgICAkY2htb2Rwcm9nIGluc3RhbGxlZCBmaWxlcyB0byBNT0RFLgogIC1vIFVTRVIgICAgICAgJGNob3ducHJvZyBpbnN0YWxsZWQgZmlsZXMgdG8gVVNFUi4KICAtcCAgICAgICAgICAgIHBhc3MgLXAgdG8gJGNwcHJvZy4KICAtcyAgICAgICAgICAgICRzdHJpcHByb2cgaW5zdGFsbGVkIGZpbGVzLgogIC1TIFNVRkZJWCAgICAgYXR0ZW1wdCB0byBiYWNrIHVwIGV4aXN0aW5nIGZpbGVzLCB3aXRoIHN1ZmZpeCBTVUZGSVguCiAgLXQgRElSRUNUT1JZICBpbnN0YWxsIGludG8gRElSRUNUT1JZLgogIC1UICAgICAgICAgICAgcmVwb3J0IGFuIGVycm9yIGlmIERTVEZJTEUgaXMgYSBkaXJlY3RvcnkuCgpFbnZpcm9ubWVudCB2YXJpYWJsZXMgb3ZlcnJpZGUgdGhlIGRlZmF1bHQgY29tbWFuZHM6CiAgQ0hHUlBQUk9HIENITU9EUFJPRyBDSE9XTlBST0cgQ01QUFJPRyBDUFBST0cgTUtESVJQUk9HIE1WUFJPRwogIFJNUFJPRyBTVFJJUFBST0cKCkJ5IGRlZmF1bHQsIHJtIGlzIGludm9rZWQgd2l0aCAtZjsgd2hlbiBvdmVycmlkZGVuIHdpdGggUk1QUk9HLAppdCdzIHVwIHRvIHlvdSB0byBzcGVjaWZ5IC1mIGlmIHlvdSB3YW50IGl0LgoKSWYgLVMgaXMgbm90IHNwZWNpZmllZCwgbm8gYmFja3VwcyBhcmUgYXR0ZW1wdGVkLgoKUmVwb3J0IGJ1Z3MgdG8gPGJ1Zy1hdXRvbWFrZUBnbnUub3JnPi4KR05VIEF1dG9tYWtlIGhvbWUgcGFnZTogPGh0dHBzOi8vd3d3LmdudS5vcmcvc29mdHdhcmUvYXV0b21ha2UvPi4KR2VuZXJhbCBoZWxwIHVzaW5nIEdOVSBzb2Z0d2FyZTogPGh0dHBzOi8vd3d3LmdudS5vcmcvZ2V0aGVscC8+LiIKCndoaWxlIHRlc3QgJCMgLW5lIDA7IGRvCiAgY2FzZSAkMSBpbgogICAgLWMpIDs7CgogICAgLUMpIGNvcHlfb25fY2hhbmdlPXRydWU7OwoKICAgIC1kKSBkaXJfYXJnPXRydWU7OwoKICAgIC1nKSBjaGdycGNtZD0iJGNoZ3JwcHJvZyAkMiIKICAgICAgICBzaGlmdDs7CgogICAgLS1oZWxwKSBlY2hvICIkdXNhZ2UiOyBleGl0ICQ/OzsKCiAgICAtbSkgbW9kZT0kMgogICAgICAgIGNhc2UgJG1vZGUgaW4KICAgICAgICAgIConICcqIHwgKiIkdGFiIiogfCAqIiRubCIqIHwgKicqJyogfCAqJz8nKiB8IConWycqKQogICAgICAgICAgICBlY2hvICIkMDogaW52YWxpZCBtb2RlOiAkbW9kZSIgPiYyCiAgICAgICAgICAgIGV4aXQgMTs7CiAgICAgICAgZXNhYwogICAgICAgIHNoaWZ0OzsKCiAgICAtbykgY2hvd25jbWQ9IiRjaG93bnByb2cgJDIiCiAgICAgICAgc2hpZnQ7OwoKICAgIC1wKSBjcHByb2c9IiRjcHByb2cgLXAiOzsKCiAgICAtcykgc3RyaXBjbWQ9JHN0cmlwcHJvZzs7CgogICAgLVMpIGJhY2t1cHN1ZmZpeD0iJDIiCiAgICAgICAgc2hpZnQ7OwoKICAgIC10KQogICAgICAgIGlzX3RhcmdldF9hX2RpcmVjdG9yeT1hbHdheXMKICAgICAgICBkc3RfYXJnPSQyCiAgICAgICAgIyBQcm90ZWN0IG5hbWVzIHByb2JsZW1hdGljIGZvciAndGVzdCcgYW5kIG90aGVyIHV0aWxpdGllcy4KICAgICAgICBjYXNlICRkc3RfYXJnIGluCiAgICAgICAgICAtKiB8IFs9XChcKSFdKSBkc3RfYXJnPS4vJGRzdF9hcmc7OwogICAgICAgIGVzYWMKICAgICAgICBzaGlmdDs7CgogICAgLVQpIGlzX3RhcmdldF9hX2RpcmVjdG9yeT1uZXZlcjs7CgogICAgLS12ZXJzaW9uKSBlY2hvICIkMCAoR05VIEF1dG9tYWtlKSAkc2NyaXB0dmVyc2lvbiI7IGV4aXQgJD87OwoKICAgIC0tKSBzaGlmdAogICAgICAgIGJyZWFrOzsKCiAgICAtKikgZWNobyAiJDA6IGludmFsaWQgb3B0aW9uOiAkMSIgPiYyCiAgICAgICAgZXhpdCAxOzsKCiAgICAqKSAgYnJlYWs7OwogIGVzYWMKICBzaGlmdApkb25lCgojIFdlIGFsbG93IHRoZSB1c2Ugb2Ygb3B0aW9ucyAtZCBhbmQgLVQgdG9nZXRoZXIsIGJ5IG1ha2luZyAtZAojIHRha2UgdGhlIHByZWNlZGVuY2U7IHRoaXMgaXMgZm9yIGNvbXBhdGliaWxpdHkgd2l0aCBHTlUgaW5zdGFsbC4KCmlmIHRlc3QgLW4gIiRkaXJfYXJnIjsgdGhlbgogIGlmIHRlc3QgLW4gIiRkc3RfYXJnIjsgdGhlbgogICAgZWNobyAiJDA6IHRhcmdldCBkaXJlY3Rvcnkgbm90IGFsbG93ZWQgd2hlbiBpbnN0YWxsaW5nIGEgZGlyZWN0b3J5LiIgPiYyCiAgICBleGl0IDEKICBmaQpmaQoKaWYgdGVzdCAkIyAtbmUgMCAmJiB0ZXN0IC16ICIkZGlyX2FyZyRkc3RfYXJnIjsgdGhlbgogICMgV2hlbiAtZCBpcyB1c2VkLCBhbGwgcmVtYWluaW5nIGFyZ3VtZW50cyBhcmUgZGlyZWN0b3JpZXMgdG8gY3JlYXRlLgogICMgV2hlbiAtdCBpcyB1c2VkLCB0aGUgZGVzdGluYXRpb24gaXMgYWxyZWFkeSBzcGVjaWZpZWQuCiAgIyBPdGhlcndpc2UsIHRoZSBsYXN0IGFyZ3VtZW50IGlzIHRoZSBkZXN0aW5hdGlvbi4gIFJlbW92ZSBpdCBmcm9tICRALgogIGZvciBhcmcKICBkbwogICAgaWYgdGVzdCAtbiAiJGRzdF9hcmciOyB0aGVuCiAgICAgICMgJEAgaXMgbm90IGVtcHR5OiBpdCBjb250YWlucyBhdCBsZWFzdCAkYXJnLgogICAgICBzZXQgZm5vcmQgIiRAIiAiJGRzdF9hcmciCiAgICAgIHNoaWZ0ICMgZm5vcmQKICAgIGZpCiAgICBzaGlmdCAjIGFyZwogICAgZHN0X2FyZz0kYXJnCiAgICAjIFByb3RlY3QgbmFtZXMgcHJvYmxlbWF0aWMgZm9yICd0ZXN0JyBhbmQgb3RoZXIgdXRpbGl0aWVzLgogICAgY2FzZSAkZHN0X2FyZyBpbgogICAgICAtKiB8IFs9XChcKSFdKSBkc3RfYXJnPS4vJGRzdF9hcmc7OwogICAgZXNhYwogIGRvbmUKZmkKCmlmIHRlc3QgJCMgLWVxIDA7IHRoZW4KICBpZiB0ZXN0IC16ICIkZGlyX2FyZyI7IHRoZW4KICAgIGVjaG8gIiQwOiBubyBpbnB1dCBmaWxlIHNwZWNpZmllZC4iID4mMgogICAgZXhpdCAxCiAgZmkKICAjIEl0J3MgT0sgdG8gY2FsbCAnaW5zdGFsbC1zaCAtZCcgd2l0aG91dCBhcmd1bWVudC4KICAjIFRoaXMgY2FuIGhhcHBlbiB3aGVuIGNyZWF0aW5nIGNvbmRpdGlvbmFsIGRpcmVjdG9yaWVzLgogIGV4aXQgMApmaQoKaWYgdGVzdCAteiAiJGRpcl9hcmciOyB0aGVuCiAgaWYgdGVzdCAkIyAtZ3QgMSB8fCB0ZXN0ICIkaXNfdGFyZ2V0X2FfZGlyZWN0b3J5IiA9IGFsd2F5czsgdGhlbgogICAgaWYgdGVzdCAhIC1kICIkZHN0X2FyZyI7IHRoZW4KICAgICAgZWNobyAiJDA6ICRkc3RfYXJnOiBJcyBub3QgYSBkaXJlY3RvcnkuIiA+JjIKICAgICAgZXhpdCAxCiAgICBmaQogIGZpCmZpCgppZiB0ZXN0IC16ICIkZGlyX2FyZyI7IHRoZW4KICBkb19leGl0PScoZXhpdCAkcmV0KTsgZXhpdCAkcmV0JwogIHRyYXAgInJldD0xMjk7ICRkb19leGl0IiAxCiAgdHJhcCAicmV0PTEzMDsgJGRvX2V4aXQiIDIKICB0cmFwICJyZXQ9MTQxOyAkZG9fZXhpdCIgMTMKICB0cmFwICJyZXQ9MTQzOyAkZG9fZXhpdCIgMTUKCiAgIyBTZXQgdW1hc2sgc28gYXMgbm90IHRvIGNyZWF0ZSB0ZW1wcyB3aXRoIHRvby1nZW5lcm91cyBtb2Rlcy4KICAjIEhvd2V2ZXIsICdzdHJpcCcgcmVxdWlyZXMgYm90aCByZWFkIGFuZCB3cml0ZSBhY2Nlc3MgdG8gdGVtcHMuCiAgY2FzZSAkbW9kZSBpbgogICAgIyBPcHRpbWl6ZSBjb21tb24gY2FzZXMuCiAgICAqNjQ0KSBjcF91bWFzaz0xMzM7OwogICAgKjc1NSkgY3BfdW1hc2s9MjI7OwoKICAgICpbMC03XSkKICAgICAgaWYgdGVzdCAteiAiJHN0cmlwY21kIjsgdGhlbgogICAgICAgIHVfcGx1c19ydz0KICAgICAgZWxzZQogICAgICAgIHVfcGx1c19ydz0nJSAyMDAnCiAgICAgIGZpCiAgICAgIGNwX3VtYXNrPWBleHByICcoJyA3NzcgLSAkbW9kZSAlIDEwMDAgJyknICR1X3BsdXNfcndgOzsKICAgICopCiAgICAgIGlmIHRlc3QgLXogIiRzdHJpcGNtZCI7IHRoZW4KICAgICAgICB1X3BsdXNfcnc9CiAgICAgIGVsc2UKICAgICAgICB1X3BsdXNfcnc9LHUrcncKICAgICAgZmkKICAgICAgY3BfdW1hc2s9JG1vZGUkdV9wbHVzX3J3OzsKICBlc2FjCmZpCgpmb3Igc3JjCmRvCiAgIyBQcm90ZWN0IG5hbWVzIHByb2JsZW1hdGljIGZvciAndGVzdCcgYW5kIG90aGVyIHV0aWxpdGllcy4KICBjYXNlICRzcmMgaW4KICAgIC0qIHwgWz1cKFwpIV0pIHNyYz0uLyRzcmM7OwogIGVzYWMKCiAgaWYgdGVzdCAtbiAiJGRpcl9hcmciOyB0aGVuCiAgICBkc3Q9JHNyYwogICAgZHN0ZGlyPSRkc3QKICAgIHRlc3QgLWQgIiRkc3RkaXIiCiAgICBkc3RkaXJfc3RhdHVzPSQ/CiAgICAjIERvbid0IGNob3duIGRpcmVjdG9yaWVzIHRoYXQgYWxyZWFkeSBleGlzdC4KICAgIGlmIHRlc3QgJGRzdGRpcl9zdGF0dXMgPSAwOyB0aGVuCiAgICAgIGNob3duY21kPSIiCiAgICBmaQogIGVsc2UKCiAgICAjIFdhaXRpbmcgZm9yIHRoaXMgdG8gYmUgZGV0ZWN0ZWQgYnkgdGhlICIkY3Bwcm9nICRzcmMgJGRzdHRtcCIgY29tbWFuZAogICAgIyBtaWdodCBjYXVzZSBkaXJlY3RvcmllcyB0byBiZSBjcmVhdGVkLCB3aGljaCB3b3VsZCBiZSBlc3BlY2lhbGx5IGJhZAogICAgIyBpZiAkc3JjIChhbmQgdGh1cyAkZHN0dG1wKSBjb250YWlucyAnKicuCiAgICBpZiB0ZXN0ICEgLWYgIiRzcmMiICYmIHRlc3QgISAtZCAiJHNyYyI7IHRoZW4KICAgICAgZWNobyAiJDA6ICRzcmMgZG9lcyBub3QgZXhpc3QuIiA+JjIKICAgICAgZXhpdCAxCiAgICBmaQoKICAgIGlmIHRlc3QgLXogIiRkc3RfYXJnIjsgdGhlbgogICAgICBlY2hvICIkMDogbm8gZGVzdGluYXRpb24gc3BlY2lmaWVkLiIgPiYyCiAgICAgIGV4aXQgMQogICAgZmkKICAgIGRzdD0kZHN0X2FyZwoKICAgICMgSWYgZGVzdGluYXRpb24gaXMgYSBkaXJlY3RvcnksIGFwcGVuZCB0aGUgaW5wdXQgZmlsZW5hbWUuCiAgICBpZiB0ZXN0IC1kICIkZHN0IjsgdGhlbgogICAgICBpZiB0ZXN0ICIkaXNfdGFyZ2V0X2FfZGlyZWN0b3J5IiA9IG5ldmVyOyB0aGVuCiAgICAgICAgZWNobyAiJDA6ICRkc3RfYXJnOiBJcyBhIGRpcmVjdG9yeSIgPiYyCiAgICAgICAgZXhpdCAxCiAgICAgIGZpCiAgICAgIGRzdGRpcj0kZHN0CiAgICAgIGRzdGJhc2U9YGJhc2VuYW1lICIkc3JjImAKICAgICAgY2FzZSAkZHN0IGluCgkqLykgZHN0PSRkc3QkZHN0YmFzZTs7CgkqKSAgZHN0PSRkc3QvJGRzdGJhc2U7OwogICAgICBlc2FjCiAgICAgIGRzdGRpcl9zdGF0dXM9MAogICAgZWxzZQogICAgICBkc3RkaXI9YGRpcm5hbWUgIiRkc3QiYAogICAgICB0ZXN0IC1kICIkZHN0ZGlyIgogICAgICBkc3RkaXJfc3RhdHVzPSQ/CiAgICBmaQogIGZpCgogIGNhc2UgJGRzdGRpciBpbgogICAgKi8pIGRzdGRpcnNsYXNoPSRkc3RkaXI7OwogICAgKikgIGRzdGRpcnNsYXNoPSRkc3RkaXIvOzsKICBlc2FjCgogIG9ic29sZXRlX21rZGlyX3VzZWQ9ZmFsc2UKCiAgaWYgdGVzdCAkZHN0ZGlyX3N0YXR1cyAhPSAwOyB0aGVuCiAgICBjYXNlICRwb3NpeF9ta2RpciBpbgogICAgICAnJykKICAgICAgICAjIFdpdGggLWQsIGNyZWF0ZSB0aGUgbmV3IGRpcmVjdG9yeSB3aXRoIHRoZSB1c2VyLXNwZWNpZmllZCBtb2RlLgogICAgICAgICMgT3RoZXJ3aXNlLCByZWx5IG9uICRta2Rpcl91bWFzay4KICAgICAgICBpZiB0ZXN0IC1uICIkZGlyX2FyZyI7IHRoZW4KICAgICAgICAgIG1rZGlyX21vZGU9LW0kbW9kZQogICAgICAgIGVsc2UKICAgICAgICAgIG1rZGlyX21vZGU9CiAgICAgICAgZmkKCiAgICAgICAgcG9zaXhfbWtkaXI9ZmFsc2UKCSMgVGhlICRSQU5ET00gdmFyaWFibGUgaXMgbm90IHBvcnRhYmxlIChlLmcuLCBkYXNoKS4gIFVzZSBpdAoJIyBoZXJlIGhvd2V2ZXIgd2hlbiBwb3NzaWJsZSBqdXN0IHRvIGxvd2VyIGNvbGxpc2lvbiBjaGFuY2UuCgl0bXBkaXI9JHtUTVBESVItL3RtcH0vaW5zJFJBTkRPTS0kJAoKCXRyYXAgJwoJICByZXQ9JD8KCSAgcm1kaXIgIiR0bXBkaXIvYS9iIiAiJHRtcGRpci9hIiAiJHRtcGRpciIgMj4vZGV2L251bGwKCSAgZXhpdCAkcmV0CgknIDAKCgkjIEJlY2F1c2UgIm1rZGlyIC1wIiBmb2xsb3dzIGV4aXN0aW5nIHN5bWxpbmtzIGFuZCB3ZSBsaWtlbHkgd29yawoJIyBkaXJlY3RseSBpbiB3b3JsZC13cml0YWJsZSAvdG1wLCBtYWtlIHN1cmUgdGhhdCB0aGUgJyR0bXBkaXInCgkjIGRpcmVjdG9yeSBpcyBzdWNjZXNzZnVsbHkgY3JlYXRlZCBmaXJzdCBiZWZvcmUgd2UgYWN0dWFsbHkgdGVzdAoJIyAnbWtkaXIgLXAnLgoJaWYgKHVtYXNrICRta2Rpcl91bWFzayAmJgoJICAgICRta2RpcnByb2cgJG1rZGlyX21vZGUgIiR0bXBkaXIiICYmCgkgICAgZXhlYyAkbWtkaXJwcm9nICRta2Rpcl9tb2RlIC1wIC0tICIkdG1wZGlyL2EvYiIpID4vZGV2L251bGwgMj4mMQoJdGhlbgoJICBpZiB0ZXN0IC16ICIkZGlyX2FyZyIgfHwgewoJICAgICAgICMgQ2hlY2sgZm9yIFBPU0lYIGluY29tcGF0aWJpbGl0eSB3aXRoIC1tLgoJICAgICAgICMgSFAtVVggMTEuMjMgYW5kIElSSVggNi41IG1rZGlyIC1tIC1wIHNldHMgZ3JvdXAtIG9yCgkgICAgICAgIyBvdGhlci13cml0YWJsZSBiaXQgb2YgcGFyZW50IGRpcmVjdG9yeSB3aGVuIGl0IHNob3VsZG4ndC4KCSAgICAgICAjIEZyZWVCU0QgNi4xIG1rZGlyIC1tIC1wIHNldHMgbW9kZSBvZiBleGlzdGluZyBkaXJlY3RvcnkuCgkgICAgICAgdGVzdF90bXBkaXI9IiR0bXBkaXIvYSIKCSAgICAgICBsc19sZF90bXBkaXI9YGxzIC1sZCAiJHRlc3RfdG1wZGlyImAKCSAgICAgICBjYXNlICRsc19sZF90bXBkaXIgaW4KCQkgZD8/Pz8tP3ItKikgZGlmZmVyZW50X21vZGU9NzAwOzsKCQkgZD8/Pz8tPy0tKikgZGlmZmVyZW50X21vZGU9NzU1OzsKCQkgKikgZmFsc2U7OwoJICAgICAgIGVzYWMgJiYKCSAgICAgICAkbWtkaXJwcm9nIC1tJGRpZmZlcmVudF9tb2RlIC1wIC0tICIkdGVzdF90bXBkaXIiICYmIHsKCQkgbHNfbGRfdG1wZGlyXzE9YGxzIC1sZCAiJHRlc3RfdG1wZGlyImAKCQkgdGVzdCAiJGxzX2xkX3RtcGRpciIgPSAiJGxzX2xkX3RtcGRpcl8xIgoJICAgICAgIH0KCSAgICAgfQoJICB0aGVuIHBvc2l4X21rZGlyPToKCSAgZmkKCSAgcm1kaXIgIiR0bXBkaXIvYS9iIiAiJHRtcGRpci9hIiAiJHRtcGRpciIKCWVsc2UKCSAgIyBSZW1vdmUgYW55IGRpcnMgbGVmdCBiZWhpbmQgYnkgYW5jaWVudCBta2RpciBpbXBsZW1lbnRhdGlvbnMuCgkgIHJtZGlyIC4vJG1rZGlyX21vZGUgLi8tcCAuLy0tICIkdG1wZGlyIiAyPi9kZXYvbnVsbAoJZmkKCXRyYXAgJycgMDs7CiAgICBlc2FjCgogICAgaWYKICAgICAgJHBvc2l4X21rZGlyICYmICgKICAgICAgICB1bWFzayAkbWtkaXJfdW1hc2sgJiYKICAgICAgICAkZG9pdF9leGVjICRta2RpcnByb2cgJG1rZGlyX21vZGUgLXAgLS0gIiRkc3RkaXIiCiAgICAgICkKICAgIHRoZW4gOgogICAgZWxzZQoKICAgICAgIyBta2RpciBkb2VzIG5vdCBjb25mb3JtIHRvIFBPU0lYLAogICAgICAjIG9yIGl0IGZhaWxlZCBwb3NzaWJseSBkdWUgdG8gYSByYWNlIGNvbmRpdGlvbi4gIENyZWF0ZSB0aGUKICAgICAgIyBkaXJlY3RvcnkgdGhlIHNsb3cgd2F5LCBzdGVwIGJ5IHN0ZXAsIGNoZWNraW5nIGZvciByYWNlcyBhcyB3ZSBnby4KCiAgICAgIGNhc2UgJGRzdGRpciBpbgogICAgICAgIC8qKSBwcmVmaXg9Jy8nOzsKICAgICAgICBbLT1cKFwpIV0qKSBwcmVmaXg9Jy4vJzs7CiAgICAgICAgKikgIHByZWZpeD0nJzs7CiAgICAgIGVzYWMKCiAgICAgIG9JRlM9JElGUwogICAgICBJRlM9LwogICAgICBzZXQgLWYKICAgICAgc2V0IGZub3JkICRkc3RkaXIKICAgICAgc2hpZnQKICAgICAgc2V0ICtmCiAgICAgIElGUz0kb0lGUwoKICAgICAgcHJlZml4ZXM9CgogICAgICBmb3IgZAogICAgICBkbwogICAgICAgIHRlc3QgWCIkZCIgPSBYICYmIGNvbnRpbnVlCgogICAgICAgIHByZWZpeD0kcHJlZml4JGQKICAgICAgICBpZiB0ZXN0IC1kICIkcHJlZml4IjsgdGhlbgogICAgICAgICAgcHJlZml4ZXM9CiAgICAgICAgZWxzZQogICAgICAgICAgaWYgJHBvc2l4X21rZGlyOyB0aGVuCiAgICAgICAgICAgICh1bWFzayAkbWtkaXJfdW1hc2sgJiYKICAgICAgICAgICAgICRkb2l0X2V4ZWMgJG1rZGlycHJvZyAkbWtkaXJfbW9kZSAtcCAtLSAiJGRzdGRpciIpICYmIGJyZWFrCiAgICAgICAgICAgICMgRG9uJ3QgZmFpbCBpZiB0d28gaW5zdGFuY2VzIGFyZSBydW5uaW5nIGNvbmN1cnJlbnRseS4KICAgICAgICAgICAgdGVzdCAtZCAiJHByZWZpeCIgfHwgZXhpdCAxCiAgICAgICAgICBlbHNlCiAgICAgICAgICAgIGNhc2UgJHByZWZpeCBpbgogICAgICAgICAgICAgICpcJyopIHFwcmVmaXg9YGVjaG8gIiRwcmVmaXgiIHwgc2VkICJzLycvJ1xcXFxcXFxcJycvZyJgOzsKICAgICAgICAgICAgICAqKSBxcHJlZml4PSRwcmVmaXg7OwogICAgICAgICAgICBlc2FjCiAgICAgICAgICAgIHByZWZpeGVzPSIkcHJlZml4ZXMgJyRxcHJlZml4JyIKICAgICAgICAgIGZpCiAgICAgICAgZmkKICAgICAgICBwcmVmaXg9JHByZWZpeC8KICAgICAgZG9uZQoKICAgICAgaWYgdGVzdCAtbiAiJHByZWZpeGVzIjsgdGhlbgogICAgICAgICMgRG9uJ3QgZmFpbCBpZiB0d28gaW5zdGFuY2VzIGFyZSBydW5uaW5nIGNvbmN1cnJlbnRseS4KICAgICAgICAodW1hc2sgJG1rZGlyX3VtYXNrICYmCiAgICAgICAgIGV2YWwgIlwkZG9pdF9leGVjIFwkbWtkaXJwcm9nICRwcmVmaXhlcyIpIHx8CiAgICAgICAgICB0ZXN0IC1kICIkZHN0ZGlyIiB8fCBleGl0IDEKICAgICAgICBvYnNvbGV0ZV9ta2Rpcl91c2VkPXRydWUKICAgICAgZmkKICAgIGZpCiAgZmkKCiAgaWYgdGVzdCAtbiAiJGRpcl9hcmciOyB0aGVuCiAgICB7IHRlc3QgLXogIiRjaG93bmNtZCIgfHwgJGRvaXQgJGNob3duY21kICIkZHN0IjsgfSAmJgogICAgeyB0ZXN0IC16ICIkY2hncnBjbWQiIHx8ICRkb2l0ICRjaGdycGNtZCAiJGRzdCI7IH0gJiYKICAgIHsgdGVzdCAiJG9ic29sZXRlX21rZGlyX3VzZWQkY2hvd25jbWQkY2hncnBjbWQiID0gZmFsc2UgfHwKICAgICAgdGVzdCAteiAiJGNobW9kY21kIiB8fCAkZG9pdCAkY2htb2RjbWQgJG1vZGUgIiRkc3QiOyB9IHx8IGV4aXQgMQogIGVsc2UKCiAgICAjIE1ha2UgYSBjb3VwbGUgb2YgdGVtcCBmaWxlIG5hbWVzIGluIHRoZSBwcm9wZXIgZGlyZWN0b3J5LgogICAgZHN0dG1wPSR7ZHN0ZGlyc2xhc2h9X2luc3QuJCRfCiAgICBybXRtcD0ke2RzdGRpcnNsYXNofV9ybS4kJF8KCiAgICAjIFRyYXAgdG8gY2xlYW4gdXAgdGhvc2UgdGVtcCBmaWxlcyBhdCBleGl0LgogICAgdHJhcCAncmV0PSQ/OyBybSAtZiAiJGRzdHRtcCIgIiRybXRtcCIgJiYgZXhpdCAkcmV0JyAwCgogICAgIyBDb3B5IHRoZSBmaWxlIG5hbWUgdG8gdGhlIHRlbXAgbmFtZS4KICAgICh1bWFzayAkY3BfdW1hc2sgJiYKICAgICB7IHRlc3QgLXogIiRzdHJpcGNtZCIgfHwgewoJICMgQ3JlYXRlICRkc3R0bXAgcmVhZC13cml0ZSBzbyB0aGF0IGNwIGRvZXNuJ3QgY3JlYXRlIGl0IHJlYWQtb25seSwKCSAjIHdoaWNoIHdvdWxkIGNhdXNlIHN0cmlwIHRvIGZhaWwuCgkgaWYgdGVzdCAteiAiJGRvaXQiOyB0aGVuCgkgICA6ID4iJGRzdHRtcCIgIyBObyBuZWVkIHRvIGZvcmstZXhlYyAndG91Y2gnLgoJIGVsc2UKCSAgICRkb2l0IHRvdWNoICIkZHN0dG1wIgoJIGZpCiAgICAgICB9CiAgICAgfSAmJgogICAgICRkb2l0X2V4ZWMgJGNwcHJvZyAiJHNyYyIgIiRkc3R0bXAiKSAmJgoKICAgICMgYW5kIHNldCBhbnkgb3B0aW9uczsgZG8gY2htb2QgbGFzdCB0byBwcmVzZXJ2ZSBzZXR1aWQgYml0cy4KICAgICMKICAgICMgSWYgYW55IG9mIHRoZXNlIGZhaWwsIHdlIGFib3J0IHRoZSB3aG9sZSB0aGluZy4gIElmIHdlIHdhbnQgdG8KICAgICMgaWdub3JlIGVycm9ycyBmcm9tIGFueSBvZiB0aGVzZSwganVzdCBtYWtlIHN1cmUgbm90IHRvIGlnbm9yZQogICAgIyBlcnJvcnMgZnJvbSB0aGUgYWJvdmUgIiRkb2l0ICRjcHByb2cgJHNyYyAkZHN0dG1wIiBjb21tYW5kLgogICAgIwogICAgeyB0ZXN0IC16ICIkY2hvd25jbWQiIHx8ICRkb2l0ICRjaG93bmNtZCAiJGRzdHRtcCI7IH0gJiYKICAgIHsgdGVzdCAteiAiJGNoZ3JwY21kIiB8fCAkZG9pdCAkY2hncnBjbWQgIiRkc3R0bXAiOyB9ICYmCiAgICB7IHRlc3QgLXogIiRzdHJpcGNtZCIgfHwgJGRvaXQgJHN0cmlwY21kICIkZHN0dG1wIjsgfSAmJgogICAgeyB0ZXN0IC16ICIkY2htb2RjbWQiIHx8ICRkb2l0ICRjaG1vZGNtZCAkbW9kZSAiJGRzdHRtcCI7IH0gJiYKCiAgICAjIElmIC1DLCBkb24ndCBib3RoZXIgdG8gY29weSBpZiBpdCB3b3VsZG4ndCBjaGFuZ2UgdGhlIGZpbGUuCiAgICBpZiAkY29weV9vbl9jaGFuZ2UgJiYKICAgICAgIG9sZD1gTENfQUxMPUMgbHMgLWRsTCAiJGRzdCIgICAgIDI+L2Rldi9udWxsYCAmJgogICAgICAgbmV3PWBMQ19BTEw9QyBscyAtZGxMICIkZHN0dG1wIiAgMj4vZGV2L251bGxgICYmCiAgICAgICBzZXQgLWYgJiYKICAgICAgIHNldCBYICRvbGQgJiYgb2xkPTokMjokNDokNTokNiAmJgogICAgICAgc2V0IFggJG5ldyAmJiBuZXc9OiQyOiQ0OiQ1OiQ2ICYmCiAgICAgICBzZXQgK2YgJiYKICAgICAgIHRlc3QgIiRvbGQiID0gIiRuZXciICYmCiAgICAgICAkY21wcHJvZyAiJGRzdCIgIiRkc3R0bXAiID4vZGV2L251bGwgMj4mMQogICAgdGhlbgogICAgICBybSAtZiAiJGRzdHRtcCIKICAgIGVsc2UKICAgICAgIyBJZiAkYmFja3Vwc3VmZml4IGlzIHNldCwgYW5kIHRoZSBmaWxlIGJlaW5nIGluc3RhbGxlZAogICAgICAjIGFscmVhZHkgZXhpc3RzLCBhdHRlbXB0IGEgYmFja3VwLiAgRG9uJ3Qgd29ycnkgaWYgaXQgZmFpbHMsCiAgICAgICMgZS5nLiwgaWYgbXYgZG9lc24ndCBzdXBwb3J0IC1mLgogICAgICBpZiB0ZXN0IC1uICIkYmFja3Vwc3VmZml4IiAmJiB0ZXN0IC1mICIkZHN0IjsgdGhlbgogICAgICAgICRkb2l0ICRtdmNtZCAtZiAiJGRzdCIgIiRkc3QkYmFja3Vwc3VmZml4IiAyPi9kZXYvbnVsbAogICAgICBmaQoKICAgICAgIyBSZW5hbWUgdGhlIGZpbGUgdG8gdGhlIHJlYWwgZGVzdGluYXRpb24uCiAgICAgICRkb2l0ICRtdmNtZCAtZiAiJGRzdHRtcCIgIiRkc3QiIDI+L2Rldi9udWxsIHx8CgogICAgICAjIFRoZSByZW5hbWUgZmFpbGVkLCBwZXJoYXBzIGJlY2F1c2UgbXYgY2FuJ3QgcmVuYW1lIHNvbWV0aGluZyBlbHNlCiAgICAgICMgdG8gaXRzZWxmLCBvciBwZXJoYXBzIGJlY2F1c2UgbXYgaXMgc28gYW5jaWVudCB0aGF0IGl0IGRvZXMgbm90CiAgICAgICMgc3VwcG9ydCAtZi4KICAgICAgewogICAgICAgICMgTm93IHJlbW92ZSBvciBtb3ZlIGFzaWRlIGFueSBvbGQgZmlsZSBhdCBkZXN0aW5hdGlvbiBsb2NhdGlvbi4KICAgICAgICAjIFdlIHRyeSB0aGlzIHR3byB3YXlzIHNpbmNlIHJtIGNhbid0IHVubGluayBpdHNlbGYgb24gc29tZQogICAgICAgICMgc3lzdGVtcyBhbmQgdGhlIGRlc3RpbmF0aW9uIGZpbGUgbWlnaHQgYmUgYnVzeSBmb3Igb3RoZXIKICAgICAgICAjIHJlYXNvbnMuICBJbiB0aGlzIGNhc2UsIHRoZSBmaW5hbCBjbGVhbnVwIG1pZ2h0IGZhaWwgYnV0IHRoZSBuZXcKICAgICAgICAjIGZpbGUgc2hvdWxkIHN0aWxsIGluc3RhbGwgc3VjY2Vzc2Z1bGx5LgogICAgICAgIHsKICAgICAgICAgIHRlc3QgISAtZiAiJGRzdCIgfHwKICAgICAgICAgICRkb2l0ICRybWNtZCAiJGRzdCIgMj4vZGV2L251bGwgfHwKICAgICAgICAgIHsgJGRvaXQgJG12Y21kIC1mICIkZHN0IiAiJHJtdG1wIiAyPi9kZXYvbnVsbCAmJgogICAgICAgICAgICB7ICRkb2l0ICRybWNtZCAiJHJtdG1wIiAyPi9kZXYvbnVsbDsgOjsgfQogICAgICAgICAgfSB8fAogICAgICAgICAgeyBlY2hvICIkMDogY2Fubm90IHVubGluayBvciByZW5hbWUgJGRzdCIgPiYyCiAgICAgICAgICAgIChleGl0IDEpOyBleGl0IDEKICAgICAgICAgIH0KICAgICAgICB9ICYmCgogICAgICAgICMgTm93IHJlbmFtZSB0aGUgZmlsZSB0byB0aGUgcmVhbCBkZXN0aW5hdGlvbi4KICAgICAgICAkZG9pdCAkbXZjbWQgIiRkc3R0bXAiICIkZHN0IgogICAgICB9CiAgICBmaSB8fCBleGl0IDEKCiAgICB0cmFwICcnIDAKICBmaQpkb25lCgojIExvY2FsIHZhcmlhYmxlczoKIyBldmFsOiAoYWRkLWhvb2sgJ2JlZm9yZS1zYXZlLWhvb2sgJ3RpbWUtc3RhbXAgbmlsIHQpCiMgdGltZS1zdGFtcC1zdGFydDogInNjcmlwdHZlcnNpb249IgojIHRpbWUtc3RhbXAtZm9ybWF0OiAiJVktJTAybS0lMDJkLiUwMkgiCiMgdGltZS1zdGFtcC10aW1lLXpvbmU6ICJVVEMwIgojIHRpbWUtc3RhbXAtZW5kOiAiOyAjIFVUQyIKIyBFbmQ6Cg==
+#!/bin/sh
+# install - install a program, script, or datafile
+
+scriptversion=2025-06-18.21; # UTC
+
+# This originates from X11R5 (mit/util/scripts/install.sh), which was
+# later released in X11R6 (xc/config/util/install.sh) with the
+# following copyright and license.
+#
+# Copyright (C) 1994 X Consortium
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to
+# deal in the Software without restriction, including without limitation the
+# rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+# sell copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in
+# all copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
+# X CONSORTIUM BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+# AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNEC-
+# TION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+#
+# Except as contained in this notice, the name of the X Consortium shall not
+# be used in advertising or otherwise to promote the sale, use or other deal-
+# ings in this Software without prior written authorization from the X Consor-
+# tium.
+#
+#
+# FSF changes to this file are in the public domain.
+#
+# Calling this script install-sh is preferred over install.sh, to prevent
+# 'make' implicit rules from creating a file called install from it
+# when there is no Makefile.
+#
+# This script is compatible with the BSD install script, but was written
+# from scratch.
+
+tab='	'
+nl='
+'
+IFS=" $tab$nl"
+
+# Set DOITPROG to "echo" to test this script.
+
+doit=${DOITPROG-}
+doit_exec=${doit:-exec}
+
+# Put in absolute file names if you don't have them in your path;
+# or use environment vars.
+
+chgrpprog=${CHGRPPROG-chgrp}
+chmodprog=${CHMODPROG-chmod}
+chownprog=${CHOWNPROG-chown}
+cmpprog=${CMPPROG-cmp}
+cpprog=${CPPROG-cp}
+mkdirprog=${MKDIRPROG-mkdir}
+mvprog=${MVPROG-mv}
+rmprog=${RMPROG-rm}
+stripprog=${STRIPPROG-strip}
+
+posix_mkdir=
+
+# Desired mode of installed file.
+mode=0755
+
+# Create dirs (including intermediate dirs) using mode 755.
+# This is like GNU 'install' as of coreutils 8.32 (2020).
+mkdir_umask=22
+
+backupsuffix=
+chgrpcmd=
+chmodcmd=$chmodprog
+chowncmd=
+mvcmd=$mvprog
+rmcmd="$rmprog -f"
+stripcmd=
+
+src=
+dst=
+dir_arg=
+dst_arg=
+
+copy_on_change=false
+is_target_a_directory=possibly
+
+usage="\
+Usage: $0 [OPTION]... [-T] SRCFILE DSTFILE
+   or: $0 [OPTION]... SRCFILES... DIRECTORY
+   or: $0 [OPTION]... -t DIRECTORY SRCFILES...
+   or: $0 [OPTION]... -d DIRECTORIES...
+
+In the 1st form, copy SRCFILE to DSTFILE.
+In the 2nd and 3rd, copy all SRCFILES to DIRECTORY.
+In the 4th, create DIRECTORIES.
+
+Options:
+     --help     display this help and exit.
+     --version  display version info and exit.
+
+  -c            (ignored)
+  -C            install only if different (preserve data modification time)
+  -d            create directories instead of installing files.
+  -g GROUP      $chgrpprog installed files to GROUP.
+  -m MODE       $chmodprog installed files to MODE.
+  -o USER       $chownprog installed files to USER.
+  -p            pass -p to $cpprog.
+  -s            $stripprog installed files.
+  -S SUFFIX     attempt to back up existing files, with suffix SUFFIX.
+  -t DIRECTORY  install into DIRECTORY.
+  -T            report an error if DSTFILE is a directory.
+
+Environment variables override the default commands:
+  CHGRPPROG CHMODPROG CHOWNPROG CMPPROG CPPROG MKDIRPROG MVPROG
+  RMPROG STRIPPROG
+
+By default, rm is invoked with -f; when overridden with RMPROG,
+it's up to you to specify -f if you want it.
+
+If -S is not specified, no backups are attempted.
+
+Report bugs to <bug-automake@gnu.org>.
+GNU Automake home page: <https://www.gnu.org/software/automake/>.
+General help using GNU software: <https://www.gnu.org/gethelp/>."
+
+while test $# -ne 0; do
+  case $1 in
+    -c) ;;
+
+    -C) copy_on_change=true;;
+
+    -d) dir_arg=true;;
+
+    -g) chgrpcmd="$chgrpprog $2"
+        shift;;
+
+    --help) echo "$usage"; exit $?;;
+
+    -m) mode=$2
+        case $mode in
+          *' '* | *"$tab"* | *"$nl"* | *'*'* | *'?'* | *'['*)
+            echo "$0: invalid mode: $mode" >&2
+            exit 1;;
+        esac
+        shift;;
+
+    -o) chowncmd="$chownprog $2"
+        shift;;
+
+    -p) cpprog="$cpprog -p";;
+
+    -s) stripcmd=$stripprog;;
+
+    -S) backupsuffix="$2"
+        shift;;
+
+    -t)
+        is_target_a_directory=always
+        dst_arg=$2
+        # Protect names problematic for 'test' and other utilities.
+        case $dst_arg in
+          -* | [=\(\)!]) dst_arg=./$dst_arg;;
+        esac
+        shift;;
+
+    -T) is_target_a_directory=never;;
+
+    --version) echo "$0 (GNU Automake) $scriptversion"; exit $?;;
+
+    --) shift
+        break;;
+
+    -*) echo "$0: invalid option: $1" >&2
+        exit 1;;
+
+    *)  break;;
+  esac
+  shift
+done
+
+# We allow the use of options -d and -T together, by making -d
+# take the precedence; this is for compatibility with GNU install.
+
+if test -n "$dir_arg"; then
+  if test -n "$dst_arg"; then
+    echo "$0: target directory not allowed when installing a directory." >&2
+    exit 1
+  fi
+fi
+
+if test $# -ne 0 && test -z "$dir_arg$dst_arg"; then
+  # When -d is used, all remaining arguments are directories to create.
+  # When -t is used, the destination is already specified.
+  # Otherwise, the last argument is the destination.  Remove it from $@.
+  for arg
+  do
+    if test -n "$dst_arg"; then
+      # $@ is not empty: it contains at least $arg.
+      set fnord "$@" "$dst_arg"
+      shift # fnord
+    fi
+    shift # arg
+    dst_arg=$arg
+    # Protect names problematic for 'test' and other utilities.
+    case $dst_arg in
+      -* | [=\(\)!]) dst_arg=./$dst_arg;;
+    esac
+  done
+fi
+
+if test $# -eq 0; then
+  if test -z "$dir_arg"; then
+    echo "$0: no input file specified." >&2
+    exit 1
+  fi
+  # It's OK to call 'install-sh -d' without argument.
+  # This can happen when creating conditional directories.
+  exit 0
+fi
+
+if test -z "$dir_arg"; then
+  if test $# -gt 1 || test "$is_target_a_directory" = always; then
+    if test ! -d "$dst_arg"; then
+      echo "$0: $dst_arg: Is not a directory." >&2
+      exit 1
+    fi
+  fi
+fi
+
+if test -z "$dir_arg"; then
+  do_exit='(exit $ret); exit $ret'
+  trap "ret=129; $do_exit" 1
+  trap "ret=130; $do_exit" 2
+  trap "ret=141; $do_exit" 13
+  trap "ret=143; $do_exit" 15
+
+  # Set umask so as not to create temps with too-generous modes.
+  # However, 'strip' requires both read and write access to temps.
+  case $mode in
+    # Optimize common cases.
+    *644) cp_umask=133;;
+    *755) cp_umask=22;;
+
+    *[0-7])
+      if test -z "$stripcmd"; then
+        u_plus_rw=
+      else
+        u_plus_rw='% 200'
+      fi
+      cp_umask=`expr '(' 777 - $mode % 1000 ')' $u_plus_rw`;;
+    *)
+      if test -z "$stripcmd"; then
+        u_plus_rw=
+      else
+        u_plus_rw=,u+rw
+      fi
+      cp_umask=$mode$u_plus_rw;;
+  esac
+fi
+
+for src
+do
+  # Protect names problematic for 'test' and other utilities.
+  case $src in
+    -* | [=\(\)!]) src=./$src;;
+  esac
+
+  if test -n "$dir_arg"; then
+    dst=$src
+    dstdir=$dst
+    test -d "$dstdir"
+    dstdir_status=$?
+    # Don't chown directories that already exist.
+    if test $dstdir_status = 0; then
+      chowncmd=""
+    fi
+  else
+
+    # Waiting for this to be detected by the "$cpprog $src $dsttmp" command
+    # might cause directories to be created, which would be especially bad
+    # if $src (and thus $dsttmp) contains '*'.
+    if test ! -f "$src" && test ! -d "$src"; then
+      echo "$0: $src does not exist." >&2
+      exit 1
+    fi
+
+    if test -z "$dst_arg"; then
+      echo "$0: no destination specified." >&2
+      exit 1
+    fi
+    dst=$dst_arg
+
+    # If destination is a directory, append the input filename.
+    if test -d "$dst"; then
+      if test "$is_target_a_directory" = never; then
+        echo "$0: $dst_arg: Is a directory" >&2
+        exit 1
+      fi
+      dstdir=$dst
+      dstbase=`basename "$src"`
+      case $dst in
+	*/) dst=$dst$dstbase;;
+	*)  dst=$dst/$dstbase;;
+      esac
+      dstdir_status=0
+    else
+      dstdir=`dirname "$dst"`
+      test -d "$dstdir"
+      dstdir_status=$?
+    fi
+  fi
+
+  case $dstdir in
+    */) dstdirslash=$dstdir;;
+    *)  dstdirslash=$dstdir/;;
+  esac
+
+  obsolete_mkdir_used=false
+
+  if test $dstdir_status != 0; then
+    case $posix_mkdir in
+      '')
+        # With -d, create the new directory with the user-specified mode.
+        # Otherwise, rely on $mkdir_umask.
+        if test -n "$dir_arg"; then
+          mkdir_mode=-m$mode
+        else
+          mkdir_mode=
+        fi
+
+        posix_mkdir=false
+	# The $RANDOM variable is not portable (e.g., dash).  Use it
+	# here however when possible just to lower collision chance.
+	tmpdir=${TMPDIR-/tmp}/ins$RANDOM-$$
+
+	trap '
+	  ret=$?
+	  rmdir "$tmpdir/a/b" "$tmpdir/a" "$tmpdir" 2>/dev/null
+	  exit $ret
+	' 0
+
+	# Because "mkdir -p" follows existing symlinks and we likely work
+	# directly in world-writable /tmp, make sure that the '$tmpdir'
+	# directory is successfully created first before we actually test
+	# 'mkdir -p'.
+	if (umask $mkdir_umask &&
+	    $mkdirprog $mkdir_mode "$tmpdir" &&
+	    exec $mkdirprog $mkdir_mode -p -- "$tmpdir/a/b") >/dev/null 2>&1
+	then
+	  if test -z "$dir_arg" || {
+	       # Check for POSIX incompatibility with -m.
+	       # HP-UX 11.23 and IRIX 6.5 mkdir -m -p sets group- or
+	       # other-writable bit of parent directory when it shouldn't.
+	       # FreeBSD 6.1 mkdir -m -p sets mode of existing directory.
+	       test_tmpdir="$tmpdir/a"
+	       ls_ld_tmpdir=`ls -ld "$test_tmpdir"`
+	       case $ls_ld_tmpdir in
+		 d????-?r-*) different_mode=700;;
+		 d????-?--*) different_mode=755;;
+		 *) false;;
+	       esac &&
+	       $mkdirprog -m$different_mode -p -- "$test_tmpdir" && {
+		 ls_ld_tmpdir_1=`ls -ld "$test_tmpdir"`
+		 test "$ls_ld_tmpdir" = "$ls_ld_tmpdir_1"
+	       }
+	     }
+	  then posix_mkdir=:
+	  fi
+	  rmdir "$tmpdir/a/b" "$tmpdir/a" "$tmpdir"
+	else
+	  # Remove any dirs left behind by ancient mkdir implementations.
+	  rmdir ./$mkdir_mode ./-p ./-- "$tmpdir" 2>/dev/null
+	fi
+	trap '' 0;;
+    esac
+
+    if
+      $posix_mkdir && (
+        umask $mkdir_umask &&
+        $doit_exec $mkdirprog $mkdir_mode -p -- "$dstdir"
+      )
+    then :
+    else
+
+      # mkdir does not conform to POSIX,
+      # or it failed possibly due to a race condition.  Create the
+      # directory the slow way, step by step, checking for races as we go.
+
+      case $dstdir in
+        /*) prefix='/';;
+        [-=\(\)!]*) prefix='./';;
+        *)  prefix='';;
+      esac
+
+      oIFS=$IFS
+      IFS=/
+      set -f
+      set fnord $dstdir
+      shift
+      set +f
+      IFS=$oIFS
+
+      prefixes=
+
+      for d
+      do
+        test X"$d" = X && continue
+
+        prefix=$prefix$d
+        if test -d "$prefix"; then
+          prefixes=
+        else
+          if $posix_mkdir; then
+            (umask $mkdir_umask &&
+             $doit_exec $mkdirprog $mkdir_mode -p -- "$dstdir") && break
+            # Don't fail if two instances are running concurrently.
+            test -d "$prefix" || exit 1
+          else
+            case $prefix in
+              *\'*) qprefix=`echo "$prefix" | sed "s/'/'\\\\\\\\''/g"`;;
+              *) qprefix=$prefix;;
+            esac
+            prefixes="$prefixes '$qprefix'"
+          fi
+        fi
+        prefix=$prefix/
+      done
+
+      if test -n "$prefixes"; then
+        # Don't fail if two instances are running concurrently.
+        (umask $mkdir_umask &&
+         eval "\$doit_exec \$mkdirprog $prefixes") ||
+          test -d "$dstdir" || exit 1
+        obsolete_mkdir_used=true
+      fi
+    fi
+  fi
+
+  if test -n "$dir_arg"; then
+    { test -z "$chowncmd" || $doit $chowncmd "$dst"; } &&
+    { test -z "$chgrpcmd" || $doit $chgrpcmd "$dst"; } &&
+    { test "$obsolete_mkdir_used$chowncmd$chgrpcmd" = false ||
+      test -z "$chmodcmd" || $doit $chmodcmd $mode "$dst"; } || exit 1
+  else
+
+    # Make a couple of temp file names in the proper directory.
+    dsttmp=${dstdirslash}_inst.$$_
+    rmtmp=${dstdirslash}_rm.$$_
+
+    # Trap to clean up those temp files at exit.
+    trap 'ret=$?; rm -f "$dsttmp" "$rmtmp" && exit $ret' 0
+
+    # Copy the file name to the temp name.
+    (umask $cp_umask &&
+     { test -z "$stripcmd" || {
+	 # Create $dsttmp read-write so that cp doesn't create it read-only,
+	 # which would cause strip to fail.
+	 if test -z "$doit"; then
+	   : >"$dsttmp" # No need to fork-exec 'touch'.
+	 else
+	   $doit touch "$dsttmp"
+	 fi
+       }
+     } &&
+     $doit_exec $cpprog "$src" "$dsttmp") &&
+
+    # and set any options; do chmod last to preserve setuid bits.
+    #
+    # If any of these fail, we abort the whole thing.  If we want to
+    # ignore errors from any of these, just make sure not to ignore
+    # errors from the above "$doit $cpprog $src $dsttmp" command.
+    #
+    { test -z "$chowncmd" || $doit $chowncmd "$dsttmp"; } &&
+    { test -z "$chgrpcmd" || $doit $chgrpcmd "$dsttmp"; } &&
+    { test -z "$stripcmd" || $doit $stripcmd "$dsttmp"; } &&
+    { test -z "$chmodcmd" || $doit $chmodcmd $mode "$dsttmp"; } &&
+
+    # If -C, don't bother to copy if it wouldn't change the file.
+    if $copy_on_change &&
+       old=`LC_ALL=C ls -dlL "$dst"     2>/dev/null` &&
+       new=`LC_ALL=C ls -dlL "$dsttmp"  2>/dev/null` &&
+       set -f &&
+       set X $old && old=:$2:$4:$5:$6 &&
+       set X $new && new=:$2:$4:$5:$6 &&
+       set +f &&
+       test "$old" = "$new" &&
+       $cmpprog "$dst" "$dsttmp" >/dev/null 2>&1
+    then
+      rm -f "$dsttmp"
+    else
+      # If $backupsuffix is set, and the file being installed
+      # already exists, attempt a backup.  Don't worry if it fails,
+      # e.g., if mv doesn't support -f.
+      if test -n "$backupsuffix" && test -f "$dst"; then
+        $doit $mvcmd -f "$dst" "$dst$backupsuffix" 2>/dev/null
+      fi
+
+      # Rename the file to the real destination.
+      $doit $mvcmd -f "$dsttmp" "$dst" 2>/dev/null ||
+
+      # The rename failed, perhaps because mv can't rename something else
+      # to itself, or perhaps because mv is so ancient that it does not
+      # support -f.
+      {
+        # Now remove or move aside any old file at destination location.
+        # We try this two ways since rm can't unlink itself on some
+        # systems and the destination file might be busy for other
+        # reasons.  In this case, the final cleanup might fail but the new
+        # file should still install successfully.
+        {
+          test ! -f "$dst" ||
+          $doit $rmcmd "$dst" 2>/dev/null ||
+          { $doit $mvcmd -f "$dst" "$rmtmp" 2>/dev/null &&
+            { $doit $rmcmd "$rmtmp" 2>/dev/null; :; }
+          } ||
+          { echo "$0: cannot unlink or rename $dst" >&2
+            (exit 1); exit 1
+          }
+        } &&
+
+        # Now rename the file to the real destination.
+        $doit $mvcmd "$dsttmp" "$dst"
+      }
+    fi || exit 1
+
+    trap '' 0
+  fi
+done
+
+# Local variables:
+# eval: (add-hook 'before-save-hook 'time-stamp nil t)
+# time-stamp-start: "scriptversion="
+# time-stamp-format: "%Y-%02m-%02d.%02H"
+# time-stamp-time-zone: "UTC0"
+# time-stamp-end: "; # UTC"
+# End:

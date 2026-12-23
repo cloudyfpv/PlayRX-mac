@@ -1,1 +1,45 @@
-IyBMb2NhbCBwYXRjaGVzIHRvIHVwc3RyZWFtIHN3aWYtY29kZWMNCg0KVXBzdHJlYW06IDxodHRwczovL2dpdGh1Yi5jb20vaXJ0Zi1ud2NyZy9zd2lmLWNvZGVjPg0KVmVuZG9yZWQgY29tbWl0OiBzZWUgYENPTU1JVGAgKGN1cnJlbnRseSBgZGU4Y2Q4ZWApLg0KDQpBIGhhbmRmdWwgb2Ygc21hbGwgZml4ZXMgYXJlIGFwcGxpZWQgaW4tcGxhY2Ugc28gdGhpcyBzb3VyY2UgdHJlZSBidWlsZHMNCndpdGggYSBzdHJpY3QgQzk5IGNvbXBpbGVyIChnY2MgMTMrLCBjbGFuZykgYW5kIHJ1bnMgd2l0aG91dCBmbG9vZGluZw0Kc3Rkb3V0LiBUaGV5IHdlcmUgbm90IHlldCBhZGRyZXNzZWQgdXBzdHJlYW0gYXQgdGhlIHRpbWUgb2YgdmVuZG9yaW5nLg0KDQojIyBQYXRjaCAxIOKAlCBgc3JjL3N3aWZfYXBpLmhgIGxpbmUgfjM5NA0KDQpEZWNsYXJhdGlvbiBvZiBgc3dpZl9kZWNvZGVyX3NldF9jYWxsYmFja19mdW5jdGlvbnNgJ3MNCmBkZWNvZGVkX3NvdXJjZV9zeW1ib2xfY2FsbGJhY2tgIHBhcmFtZXRlciBsaXN0ZWQgYHZvaWQgKCopKOKApilgIChubyByZXR1cm4NCnZhbHVlKSB3aGlsZSB0aGUgdW5kZXJseWluZyBgc3dpZl9kZWNvZGVyX3RgIGZ1bmN0aW9uLXBvaW50ZXIgdGFibGUNCihsaW5lIH4yOTApIGFuZCBldmVyeSBjb2RlYy1zcGVjaWZpYyBoZWFkZXIgKGBzd2lmX3JsY19hcGkuaDo4NGAsDQpgc3dpZl9ybGNfY2IuaDoxMDZgKSB1c2UgYHZvaWQqICgqKSjigKYpYC4gRml4ZWQgaW4gb3VyIGNvcHkgdG8gbWF0Y2ggdGhlDQpmdW5jdGlvbi1wb2ludGVyIHRhYmxlOyB0aGlzIGlzIHRoZSBjYW5vbmljYWwgc2lnbmF0dXJlIHVzZWQgYnkgY2FsbGVycw0KYW5kIHRoZSBkZWNvZGVyIGRpc3BhdGNoIHBhdGguDQoNCiMjIFBhdGNoIDIg4oCUIGBzcmMvc3dpZl9hcGkuY2AgbGluZSB+MTYwDQoNCkRlZmluaXRpb24gb2YgdGhlIHNhbWUgZGlzcGF0Y2hlciBmdW5jdGlvbiBoYWQgdGhlIHNhbWUgb3V0ZGF0ZWQgYHZvaWRgDQpyZXR1cm4tdHlwZSBzaWduYXR1cmUuIEZpeGVkIHRvIGB2b2lkKmAgdG8gbWF0Y2ggdGhlIHBhdGNoZWQgaGVhZGVyIGFuZA0KdGhlIHVuZGVybHlpbmcgcG9pbnRlciB0YWJsZS4NCg0KIyMgUGF0Y2ggMyDigJQgYHNyYy9zd2lmX2FwaS5jYCBsaW5lIDYNCg0KUmVtb3ZlZCBgI2RlZmluZSBERUJVRyAxYCBzbyB0aGUgY29uZGl0aW9uYWwgYERFQlVHX1BSSU5UKC4uLilgIG1hY3Jvcw0KaW4gYHN3aWZfZ2VuZXJhbC5oYCBzdGF5IG5vLW9wcyBhdCBydW50aW1lLiBUaGUgdXBzdHJlYW0gYCNkZWZpbmUgREVCVUdgDQpmb3JjZWQgZXZlcnkgY29kZWMgdG8gZHVtcCBldmVyeSBHYXVzc2lhbi1lbGltaW5hdGlvbiBzdGVwIGFuZCBldmVyeQ0KY29lZmZpY2llbnQgdmVjdG9yIHRvIHN0ZGVyciwgd2hpY2ggYnVyaWVzIHVzZWZ1bCBsb2dzLg0KDQojIyBQYXRjaCA0IOKAlCBgc3JjL3N3aWZfcmxjX2FwaS5jYA0KDQpUd28gdW5jb25kaXRpb25hbCBgcHJpbnRmKCJub3RpZnkgZGVjb2RlZDogLi4uIilgIGNhbGxzIGFuZCB0aHJlZQ0KdW5jb25kaXRpb25hbCBgZnVsbF9zeW1ib2xfZHVtcCguLi4sIHN0ZG91dClgIGNhbGxzIHdlcmUgcmVtb3ZlZCAocmVwbGFjZWQNCndpdGggYC8qIFBBVENIRUQ6IHNpbGVuY2VkICovYCkuIFVwc3RyZWFtJ3MgaW50ZW50IHdhcyBhIHZlcmJvc2UgbW9kZSBmb3INCnRoZSBpbnRlZ3JhdGVkIHRlc3QgaGFybmVzczsgaW4gYSBsaWJyYXJ5IGNvbnRleHQgdGhleSdyZSBub2lzZS4NCg0KIyMgUmF0aW9uYWxlDQoNClBhdGNoZXMgMeKAkzIgYXJlIGNvcnJlY3RuZXNzIGZpeGVzICh3aXRob3V0IHRoZW0gYGdjYyAtc3RkPWM5OSAtV2FsbGANCnJlZnVzZXMgdG8gY29tcGlsZSBgc3dpZl9hcGkuY2ApLiBQYXRjaGVzIDPigJM0IGFyZSBub2lzZS1zdXBwcmVzc2lvbiBmb3INCmxpYnJhcnkgdXNlLiBObyBzZW1hbnRpYyBjaGFuZ2VzIHRvIHRoZSBlbmNvZGVyIC8gZGVjb2RlciBhbGdvcml0aG1zIG9yDQp3aXJlIGZvcm1hdC4NCg==
+# Local patches to upstream swif-codec
+
+Upstream: <https://github.com/irtf-nwcrg/swif-codec>
+Vendored commit: see `COMMIT` (currently `de8cd8e`).
+
+A handful of small fixes are applied in-place so this source tree builds
+with a strict C99 compiler (gcc 13+, clang) and runs without flooding
+stdout. They were not yet addressed upstream at the time of vendoring.
+
+## Patch 1 — `src/swif_api.h` line ~394
+
+Declaration of `swif_decoder_set_callback_functions`'s
+`decoded_source_symbol_callback` parameter listed `void (*)(…)` (no return
+value) while the underlying `swif_decoder_t` function-pointer table
+(line ~290) and every codec-specific header (`swif_rlc_api.h:84`,
+`swif_rlc_cb.h:106`) use `void* (*)(…)`. Fixed in our copy to match the
+function-pointer table; this is the canonical signature used by callers
+and the decoder dispatch path.
+
+## Patch 2 — `src/swif_api.c` line ~160
+
+Definition of the same dispatcher function had the same outdated `void`
+return-type signature. Fixed to `void*` to match the patched header and
+the underlying pointer table.
+
+## Patch 3 — `src/swif_api.c` line 6
+
+Removed `#define DEBUG 1` so the conditional `DEBUG_PRINT(...)` macros
+in `swif_general.h` stay no-ops at runtime. The upstream `#define DEBUG`
+forced every codec to dump every Gaussian-elimination step and every
+coefficient vector to stderr, which buries useful logs.
+
+## Patch 4 — `src/swif_rlc_api.c`
+
+Two unconditional `printf("notify decoded: ...")` calls and three
+unconditional `full_symbol_dump(..., stdout)` calls were removed (replaced
+with `/* PATCHED: silenced */`). Upstream's intent was a verbose mode for
+the integrated test harness; in a library context they're noise.
+
+## Rationale
+
+Patches 1–2 are correctness fixes (without them `gcc -std=c99 -Wall`
+refuses to compile `swif_api.c`). Patches 3–4 are noise-suppression for
+library use. No semantic changes to the encoder / decoder algorithms or
+wire format.

@@ -1,1 +1,159 @@
-LyogY29uZmlnLmguaW4uICBHZW5lcmF0ZWQgZnJvbSBjb25maWd1cmUuYWMgYnkgYXV0b2hlYWRlci4gICovCgovKiBEZWZpbmUgdG8gdGhlIGF0dHJpYnV0ZSBmb3IgZGVmYXVsdCB2aXNpYmlsaXR5LiAqLwojdW5kZWYgREVGQVVMVF9WSVNJQklMSVRZCgovKiBEZWZpbmUgdG8gMSB0byBzdGFydCB3aXRoIGRlYnVnIG1lc3NhZ2UgbG9nZ2luZyBlbmFibGVkLiAqLwojdW5kZWYgRU5BQkxFX0RFQlVHX0xPR0dJTkcKCi8qIERlZmluZSB0byAxIHRvIGVuYWJsZSBtZXNzYWdlIGxvZ2dpbmcuICovCiN1bmRlZiBFTkFCTEVfTE9HR0lORwoKLyogRGVmaW5lIHRvIDEgaWYgeW91IGhhdmUgdGhlIDxhc20vdHlwZXMuaD4gaGVhZGVyIGZpbGUuICovCiN1bmRlZiBIQVZFX0FTTV9UWVBFU19ICgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgJ2Nsb2NrX2dldHRpbWUnIGZ1bmN0aW9uLiAqLwojdW5kZWYgSEFWRV9DTE9DS19HRVRUSU1FCgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgZGVjbGFyYXRpb24gb2YgJ0VGRF9DTE9FWEVDJywgYW5kIHRvIDAgaWYgeW91CiAgIGRvbid0LiAqLwojdW5kZWYgSEFWRV9ERUNMX0VGRF9DTE9FWEVDCgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgZGVjbGFyYXRpb24gb2YgJ0VGRF9OT05CTE9DSycsIGFuZCB0byAwIGlmIHlvdQogICBkb24ndC4gKi8KI3VuZGVmIEhBVkVfREVDTF9FRkRfTk9OQkxPQ0sKCi8qIERlZmluZSB0byAxIGlmIHlvdSBoYXZlIHRoZSBkZWNsYXJhdGlvbiBvZiAnVEZEX0NMT0VYRUMnLCBhbmQgdG8gMCBpZiB5b3UKICAgZG9uJ3QuICovCiN1bmRlZiBIQVZFX0RFQ0xfVEZEX0NMT0VYRUMKCi8qIERlZmluZSB0byAxIGlmIHlvdSBoYXZlIHRoZSBkZWNsYXJhdGlvbiBvZiAnVEZEX05PTkJMT0NLJywgYW5kIHRvIDAgaWYgeW91CiAgIGRvbid0LiAqLwojdW5kZWYgSEFWRV9ERUNMX1RGRF9OT05CTE9DSwoKLyogRGVmaW5lIHRvIDEgaWYgeW91IGhhdmUgdGhlIDxkbGZjbi5oPiBoZWFkZXIgZmlsZS4gKi8KI3VuZGVmIEhBVkVfRExGQ05fSAoKLyogRGVmaW5lIHRvIDEgaWYgdGhlIHN5c3RlbSBoYXMgZXZlbnRmZCBmdW5jdGlvbmFsaXR5LiAqLwojdW5kZWYgSEFWRV9FVkVOVEZECgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPGludHR5cGVzLmg+IGhlYWRlciBmaWxlLiAqLwojdW5kZWYgSEFWRV9JTlRUWVBFU19ICgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPElPS2l0L3VzYi9JT1VTQkhvc3RGYW1pbHlEZWZpbml0aW9ucy5oPiBoZWFkZXIKICAgZmlsZS4gKi8KI3VuZGVmIEhBVkVfSU9LSVRfVVNCX0lPVVNCSE9TVEZBTUlMWURFRklOSVRJT05TX0gKCi8qIERlZmluZSB0byAxIGlmIHlvdSBoYXZlIHRoZSAndWRldicgbGlicmFyeSAoLWx1ZGV2KS4gKi8KI3VuZGVmIEhBVkVfTElCVURFVgoKLyogRGVmaW5lIHRvIDEgaWYgdGhlIHN5c3RlbSBoYXMgdGhlIHR5cGUgJ25mZHNfdCcuICovCiN1bmRlZiBIQVZFX05GRFNfVAoKLyogRGVmaW5lIHRvIDEgaWYgeW91IGhhdmUgdGhlICdwaXBlMicgZnVuY3Rpb24uICovCiN1bmRlZiBIQVZFX1BJUEUyCgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgJ3B0aHJlYWRfY29uZGF0dHJfc2V0Y2xvY2snIGZ1bmN0aW9uLiAqLwojdW5kZWYgSEFWRV9QVEhSRUFEX0NPTkRBVFRSX1NFVENMT0NLCgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgJ3B0aHJlYWRfc2V0bmFtZV9ucCcgZnVuY3Rpb24uICovCiN1bmRlZiBIQVZFX1BUSFJFQURfU0VUTkFNRV9OUAoKLyogRGVmaW5lIHRvIDEgaWYgeW91IGhhdmUgdGhlICdwdGhyZWFkX3RocmVhZGlkX25wJyBmdW5jdGlvbi4gKi8KI3VuZGVmIEhBVkVfUFRIUkVBRF9USFJFQURJRF9OUAoKLyogRGVmaW5lIHRvIDEgaWYgeW91IGhhdmUgdGhlIDxzdGRpbnQuaD4gaGVhZGVyIGZpbGUuICovCiN1bmRlZiBIQVZFX1NURElOVF9ICgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPHN0ZGlvLmg+IGhlYWRlciBmaWxlLiAqLwojdW5kZWYgSEFWRV9TVERJT19ICgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPHN0ZGxpYi5oPiBoZWFkZXIgZmlsZS4gKi8KI3VuZGVmIEhBVkVfU1RETElCX0gKCi8qIERlZmluZSB0byAxIGlmIHlvdSBoYXZlIHRoZSA8c3RyaW5ncy5oPiBoZWFkZXIgZmlsZS4gKi8KI3VuZGVmIEhBVkVfU1RSSU5HU19ICgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPHN0cmluZy5oPiBoZWFkZXIgZmlsZS4gKi8KI3VuZGVmIEhBVkVfU1RSSU5HX0gKCi8qIERlZmluZSB0byAxIGlmIHRoZSBzeXN0ZW0gaGFzIHRoZSB0eXBlICdzdHJ1Y3QgdGltZXNwZWMnLiAqLwojdW5kZWYgSEFWRV9TVFJVQ1RfVElNRVNQRUMKCi8qIERlZmluZSB0byAxIGlmIHlvdSBoYXZlIHRoZSAnc3lzbG9nJyBmdW5jdGlvbi4gKi8KI3VuZGVmIEhBVkVfU1lTTE9HCgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPHN5cy9zdGF0Lmg+IGhlYWRlciBmaWxlLiAqLwojdW5kZWYgSEFWRV9TWVNfU1RBVF9ICgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPHN5cy90aW1lLmg+IGhlYWRlciBmaWxlLiAqLwojdW5kZWYgSEFWRV9TWVNfVElNRV9ICgovKiBEZWZpbmUgdG8gMSBpZiB5b3UgaGF2ZSB0aGUgPHN5cy90eXBlcy5oPiBoZWFkZXIgZmlsZS4gKi8KI3VuZGVmIEhBVkVfU1lTX1RZUEVTX0gKCi8qIERlZmluZSB0byAxIGlmIHRoZSBzeXN0ZW0gaGFzIHRpbWVyZmQgZnVuY3Rpb25hbGl0eS4gKi8KI3VuZGVmIEhBVkVfVElNRVJGRAoKLyogRGVmaW5lIHRvIDEgaWYgeW91IGhhdmUgdGhlIDx1bmlzdGQuaD4gaGVhZGVyIGZpbGUuICovCiN1bmRlZiBIQVZFX1VOSVNURF9ICgovKiBEZWZpbmUgdG8gdGhlIHN1Yi1kaXJlY3Rvcnkgd2hlcmUgbGlidG9vbCBzdG9yZXMgdW5pbnN0YWxsZWQgbGlicmFyaWVzLiAqLwojdW5kZWYgTFRfT0JKRElSCgovKiBOYW1lIG9mIHBhY2thZ2UgKi8KI3VuZGVmIFBBQ0tBR0UKCi8qIERlZmluZSB0byB0aGUgYWRkcmVzcyB3aGVyZSBidWcgcmVwb3J0cyBmb3IgdGhpcyBwYWNrYWdlIHNob3VsZCBiZSBzZW50LiAqLwojdW5kZWYgUEFDS0FHRV9CVUdSRVBPUlQKCi8qIERlZmluZSB0byB0aGUgZnVsbCBuYW1lIG9mIHRoaXMgcGFja2FnZS4gKi8KI3VuZGVmIFBBQ0tBR0VfTkFNRQoKLyogRGVmaW5lIHRvIHRoZSBmdWxsIG5hbWUgYW5kIHZlcnNpb24gb2YgdGhpcyBwYWNrYWdlLiAqLwojdW5kZWYgUEFDS0FHRV9TVFJJTkcKCi8qIERlZmluZSB0byB0aGUgb25lIHN5bWJvbCBzaG9ydCBuYW1lIG9mIHRoaXMgcGFja2FnZS4gKi8KI3VuZGVmIFBBQ0tBR0VfVEFSTkFNRQoKLyogRGVmaW5lIHRvIHRoZSBob21lIHBhZ2UgZm9yIHRoaXMgcGFja2FnZS4gKi8KI3VuZGVmIFBBQ0tBR0VfVVJMCgovKiBEZWZpbmUgdG8gdGhlIHZlcnNpb24gb2YgdGhpcyBwYWNrYWdlLiAqLwojdW5kZWYgUEFDS0FHRV9WRVJTSU9OCgovKiBEZWZpbmUgdG8gMSBpZiBjb21waWxpbmcgZm9yIGEgUE9TSVggcGxhdGZvcm0uICovCiN1bmRlZiBQTEFURk9STV9QT1NJWAoKLyogRGVmaW5lIHRvIDEgaWYgY29tcGlsaW5nIGZvciBhIFdpbmRvd3MgcGxhdGZvcm0uICovCiN1bmRlZiBQTEFURk9STV9XSU5ET1dTCgovKiBEZWZpbmUgdG8gdGhlIGF0dHJpYnV0ZSBmb3IgZW5hYmxpbmcgcGFyYW1ldGVyIGNoZWNrcyBvbiBwcmludGYtbGlrZQogICBmdW5jdGlvbnMuICovCiN1bmRlZiBQUklOVEZfRk9STUFUCgovKiBEZWZpbmUgdG8gMSBpZiBhbGwgb2YgdGhlIEM4OSBzdGFuZGFyZCBoZWFkZXJzIGV4aXN0IChub3QganVzdCB0aGUgb25lcwogICByZXF1aXJlZCBpbiBhIGZyZWVzdGFuZGluZyBlbnZpcm9ubWVudCkuIFRoaXMgbWFjcm8gaXMgcHJvdmlkZWQgZm9yCiAgIGJhY2t3YXJkIGNvbXBhdGliaWxpdHk7IG5ldyBjb2RlIG5lZWQgbm90IHVzZSBpdC4gKi8KI3VuZGVmIFNURENfSEVBREVSUwoKLyogVU1vY2tkZXYgaG90cGx1ZyBjb2RlIGlzIG5vdCByYWN5ICovCiN1bmRlZiBVTU9DS0RFVl9IT1RQTFVHCgovKiBEZWZpbmUgdG8gMSB0byBvdXRwdXQgbG9nZ2luZyBtZXNzYWdlcyB0byB0aGUgc3lzdGVtd2lkZSBsb2cuICovCiN1bmRlZiBVU0VfU1lTVEVNX0xPR0dJTkdfRkFDSUxJVFkKCi8qIFZlcnNpb24gbnVtYmVyIG9mIHBhY2thZ2UgKi8KI3VuZGVmIFZFUlNJT04KCi8qIEVuYWJsZSBHTlUgZXh0ZW5zaW9ucy4gKi8KI3VuZGVmIF9HTlVfU09VUkNFCgovKiBEZWZpbmUgdG8gdGhlIG9sZGVzdCBzdXBwb3J0ZWQgV2luZG93cyB2ZXJzaW9uLiAqLwojdW5kZWYgX1dJTjMyX1dJTk5UCgovKiBEZWZpbmUgdG8gJ19faW5saW5lX18nIG9yICdfX2lubGluZScgaWYgdGhhdCdzIHdoYXQgdGhlIEMgY29tcGlsZXIKICAgY2FsbHMgaXQsIG9yIHRvIG5vdGhpbmcgaWYgJ2lubGluZScgaXMgbm90IHN1cHBvcnRlZCB1bmRlciBhbnkgbmFtZS4gICovCiNpZm5kZWYgX19jcGx1c3BsdXMKI3VuZGVmIGlubGluZQojZW5kaWYK
+/* config.h.in.  Generated from configure.ac by autoheader.  */
+
+/* Define to the attribute for default visibility. */
+#undef DEFAULT_VISIBILITY
+
+/* Define to 1 to start with debug message logging enabled. */
+#undef ENABLE_DEBUG_LOGGING
+
+/* Define to 1 to enable message logging. */
+#undef ENABLE_LOGGING
+
+/* Define to 1 if you have the <asm/types.h> header file. */
+#undef HAVE_ASM_TYPES_H
+
+/* Define to 1 if you have the 'clock_gettime' function. */
+#undef HAVE_CLOCK_GETTIME
+
+/* Define to 1 if you have the declaration of 'EFD_CLOEXEC', and to 0 if you
+   don't. */
+#undef HAVE_DECL_EFD_CLOEXEC
+
+/* Define to 1 if you have the declaration of 'EFD_NONBLOCK', and to 0 if you
+   don't. */
+#undef HAVE_DECL_EFD_NONBLOCK
+
+/* Define to 1 if you have the declaration of 'TFD_CLOEXEC', and to 0 if you
+   don't. */
+#undef HAVE_DECL_TFD_CLOEXEC
+
+/* Define to 1 if you have the declaration of 'TFD_NONBLOCK', and to 0 if you
+   don't. */
+#undef HAVE_DECL_TFD_NONBLOCK
+
+/* Define to 1 if you have the <dlfcn.h> header file. */
+#undef HAVE_DLFCN_H
+
+/* Define to 1 if the system has eventfd functionality. */
+#undef HAVE_EVENTFD
+
+/* Define to 1 if you have the <inttypes.h> header file. */
+#undef HAVE_INTTYPES_H
+
+/* Define to 1 if you have the <IOKit/usb/IOUSBHostFamilyDefinitions.h> header
+   file. */
+#undef HAVE_IOKIT_USB_IOUSBHOSTFAMILYDEFINITIONS_H
+
+/* Define to 1 if you have the 'udev' library (-ludev). */
+#undef HAVE_LIBUDEV
+
+/* Define to 1 if the system has the type 'nfds_t'. */
+#undef HAVE_NFDS_T
+
+/* Define to 1 if you have the 'pipe2' function. */
+#undef HAVE_PIPE2
+
+/* Define to 1 if you have the 'pthread_condattr_setclock' function. */
+#undef HAVE_PTHREAD_CONDATTR_SETCLOCK
+
+/* Define to 1 if you have the 'pthread_setname_np' function. */
+#undef HAVE_PTHREAD_SETNAME_NP
+
+/* Define to 1 if you have the 'pthread_threadid_np' function. */
+#undef HAVE_PTHREAD_THREADID_NP
+
+/* Define to 1 if you have the <stdint.h> header file. */
+#undef HAVE_STDINT_H
+
+/* Define to 1 if you have the <stdio.h> header file. */
+#undef HAVE_STDIO_H
+
+/* Define to 1 if you have the <stdlib.h> header file. */
+#undef HAVE_STDLIB_H
+
+/* Define to 1 if you have the <strings.h> header file. */
+#undef HAVE_STRINGS_H
+
+/* Define to 1 if you have the <string.h> header file. */
+#undef HAVE_STRING_H
+
+/* Define to 1 if the system has the type 'struct timespec'. */
+#undef HAVE_STRUCT_TIMESPEC
+
+/* Define to 1 if you have the 'syslog' function. */
+#undef HAVE_SYSLOG
+
+/* Define to 1 if you have the <sys/stat.h> header file. */
+#undef HAVE_SYS_STAT_H
+
+/* Define to 1 if you have the <sys/time.h> header file. */
+#undef HAVE_SYS_TIME_H
+
+/* Define to 1 if you have the <sys/types.h> header file. */
+#undef HAVE_SYS_TYPES_H
+
+/* Define to 1 if the system has timerfd functionality. */
+#undef HAVE_TIMERFD
+
+/* Define to 1 if you have the <unistd.h> header file. */
+#undef HAVE_UNISTD_H
+
+/* Define to the sub-directory where libtool stores uninstalled libraries. */
+#undef LT_OBJDIR
+
+/* Name of package */
+#undef PACKAGE
+
+/* Define to the address where bug reports for this package should be sent. */
+#undef PACKAGE_BUGREPORT
+
+/* Define to the full name of this package. */
+#undef PACKAGE_NAME
+
+/* Define to the full name and version of this package. */
+#undef PACKAGE_STRING
+
+/* Define to the one symbol short name of this package. */
+#undef PACKAGE_TARNAME
+
+/* Define to the home page for this package. */
+#undef PACKAGE_URL
+
+/* Define to the version of this package. */
+#undef PACKAGE_VERSION
+
+/* Define to 1 if compiling for a POSIX platform. */
+#undef PLATFORM_POSIX
+
+/* Define to 1 if compiling for a Windows platform. */
+#undef PLATFORM_WINDOWS
+
+/* Define to the attribute for enabling parameter checks on printf-like
+   functions. */
+#undef PRINTF_FORMAT
+
+/* Define to 1 if all of the C89 standard headers exist (not just the ones
+   required in a freestanding environment). This macro is provided for
+   backward compatibility; new code need not use it. */
+#undef STDC_HEADERS
+
+/* UMockdev hotplug code is not racy */
+#undef UMOCKDEV_HOTPLUG
+
+/* Define to 1 to output logging messages to the systemwide log. */
+#undef USE_SYSTEM_LOGGING_FACILITY
+
+/* Version number of package */
+#undef VERSION
+
+/* Enable GNU extensions. */
+#undef _GNU_SOURCE
+
+/* Define to the oldest supported Windows version. */
+#undef _WIN32_WINNT
+
+/* Define to '__inline__' or '__inline' if that's what the C compiler
+   calls it, or to nothing if 'inline' is not supported under any name.  */
+#ifndef __cplusplus
+#undef inline
+#endif

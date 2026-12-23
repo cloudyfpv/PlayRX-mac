@@ -1,1 +1,185 @@
-ZGlmZiAtLWdpdCBhL25hdGl2ZS9kc3AvaGR6L2Zyb250ZW5kLmNwcCBiL25hdGl2ZS9kc3AvaGR6L2Zyb250ZW5kLmNwcAppbmRleCBmMmU4ZTU4Li42ZTlkMzJlIDEwMDY0NAotLS0gYS9uYXRpdmUvZHNwL2hkei9mcm9udGVuZC5jcHAKKysrIGIvbmF0aXZlL2RzcC9oZHovZnJvbnRlbmQuY3BwCkBAIC0xOTAsMTMgKzE5MCwxMyBAQCB2b2lkIGNoYW5uZWxfZ2Fpbihjb25zdCBmbG9hdCAqaDJyLCBjb25zdCBmbG9hdCAqaDJpLCBjb25zdCBmbG9hdCAqY250LCBmbG9hdCAqYQogCiB9ICAvLyBuYW1lc3BhY2UKIAotRnJvbnRFbmQ6OkZyb250RW5kKGRvdWJsZSBvZmZzZXRfaHosIGludCBhdmdfY3ljbGVzLCBpbnQgYW50ZW5uYXMpCitGcm9udEVuZDo6RnJvbnRFbmQoZG91YmxlIG9mZnNldF9oeiwgaW50IGF2Z19jeWNsZXMsIGludCBhbnRlbm5hcywgYm9vbCBuYXJyb3cpCiAgICAgOiBvZmZzZXRfaHpfKG9mZnNldF9oeiksCiAgICAgICBhdmdfKDQgKiBzdGQ6Om1heCgxLCBhdmdfY3ljbGVzKSksCiAgICAgICBhbnRzXyhhbnRlbm5hcyA9PSAyID8gMiA6IDEpLAogICAgICAgbG9va18oYXZnXyAvIDIgLSAxKSwKLSAgICAgIHJzXyhvZmZzZXRfaHopLAotICAgICAgcnNfYl8ob2Zmc2V0X2h6KSwKKyAgICAgIHJzXyhvZmZzZXRfaHosIG5hcnJvdyksCisgICAgICByc19iXyhvZmZzZXRfaHosIG5hcnJvdyksCiAgICAgICByc19vdXRfKDQwOTYgKiAyNyAvIDQwICsgMiksCiAgICAgICByc19vdXRfYl8oYW50c18gPT0gMiA/IHJzX291dF8uc2l6ZSgpIDogMCksCiAgICAgICAvLyAodGhlIHNlY29uZCBhbnRlbm5hJ3MgYnVmZmVycyBhcmUgZW1wdHkgd2l0aCBvbmUgYW50ZW5uYSwgYW5kIHRoZSBmaXJzdCdzIGFyZSBhbGxvY2F0ZWQgaW4gdGhlIG9yZGVyIHRoZXkKQEAgLTIxOSw3ICsyMTksNyBAQCBGcm9udEVuZDo6RnJvbnRFbmQoZG91YmxlIG9mZnNldF9oeiwgaW50IGF2Z19jeWNsZXMsIGludCBhbnRlbm5hcykKICAgICAgIHBvd19iaW5zXyhOKSwKICAgICAgIHNlZW5fKGxvb2tfICsgMSwgU2VlbntudWxscHRyLCAwfSksCiAgICAgICBjZWxsc18oU1RSRUFNKSB7Ci0gIGZtdF8gPSAmRjYwLCBjeWNsZV8gPSBhbnlfY3ljbGUoRjYwKTsKKyAgbmFycm93XyA9IG5hcnJvdywgZm10XyA9IG5hcnJvdyA/ICZGNTQgOiAmRjYwLCBjeWNsZV8gPSBhbnlfY3ljbGUoKmZtdF8pOwogICBpZiAoYW50c18gPT0gMikgcnNfLnJlbW92ZV9kYygpLCByc19iXy5yZW1vdmVfZGMoKTsgIC8vIChwdXNoIG9ubHk6IHB1c2hfcmVzYW1wbGVkJ3MgY2FsbGVyIGhhcyBpdHMgb3duIHJlc2FtcGxlcnMpCiB9CiAKQEAgLTc2OSw3ICs3NjksOCBAQCBpbnQgRnJvbnRFbmQ6OmVxdWFsaXplX3N5bWJvbCh1aW50NjRfdCBzLCBjb25zdCBjZiAqYmFuZCwgaW50IHBoLCBjb25zdCBmbG9hdCAqaAogICAvLyBhIHBpY3R1cmUgc3ltYm9sIHRoZXJlIGEgNjAgZnBzIG9uZTsgYW55dGhpbmcgZWxzZSAoYSBmcmFtZSBvbiBzY2hlZHVsZSwgYSBydW4gY3V0IHNob3J0KSBsZWF2ZXMgaXQgYXMgaXQgd2FzLgogICAvLyBBIGNoYW5nZSBzdGFydHMgdGhlIGN5Y2xlIG92ZXIgKHRoZSBvdGhlciBmb3JtYXQncyBmcmFtZXMgYXJlIGFub3RoZXIgbGVuZ3RoKS4KICAgaWYgKHMgPT0gZnJhbWVfc3RhcnRfICsgMTcgJiYgIWZyYW1lX3NjaGVkXykgewotICAgIGNvbnN0IEZvcm1hdCAqbm93ID0gc3BlY2lhbF9ydW5fID49IDE1ID8gJkY5MCA6IHNwZWNpYWxfcnVuXyA9PSAwID8gJkY2MCA6IGZtdF87CisgICAgLy8gKG5hcnJvdzogNTQwcDYwIGhhcyB0aGUgOTAgZnBzIGhlYWRlcikKKyAgICBjb25zdCBGb3JtYXQgKm5vdyA9IHNwZWNpYWxfcnVuXyA+PSAxNSA/IChuYXJyb3dfID8gJkY1NCA6ICZGOTApIDogc3BlY2lhbF9ydW5fID09IDAgPyAmRjYwIDogZm10XzsKICAgICBpZiAobm93ICE9IGZtdF8pIGZtdF8gPSBub3csIGN5Y2xlXyA9IGFueV9jeWNsZSgqbm93KTsKICAgfQogICBjb25zdCBGb3JtYXQgJmcgPSAqZm10XzsKZGlmZiAtLWdpdCBhL25hdGl2ZS9kc3AvaGR6L2Zyb250ZW5kLmggYi9uYXRpdmUvZHNwL2hkei9mcm9udGVuZC5oCmluZGV4IDY1ZGM5ODAuLjQ0OGQ5YjUgMTAwNjQ0Ci0tLSBhL25hdGl2ZS9kc3AvaGR6L2Zyb250ZW5kLmgKKysrIGIvbmF0aXZlL2RzcC9oZHovZnJvbnRlbmQuaApAQCAtNjAsNyArNjAsOSBAQCBjbGFzcyBGcm9udEVuZCB7CiAgIC8vIGNoYW5uZWwgZXN0aW1hdGUgYXZlcmFnZXMsIGNlbnRyZWQgb24gdGhlIHN5bWJvbCBpdCBlcXVhbGl6ZXMuIGFudGVubmFzOiAxLCBvciAyIGZvciB0aGUgYWRhcHRlcidzIHR3byBwYXRocwogICAvLyBjb21iaW5lZCBjYXJyaWVyIGJ5IGNhcnJpZXIgKGV2ZXJ5IHB1c2ggdGhlbiB0YWtlcyB0aGUgc2Vjb25kIGFudGVubmEncyBzYW1wbGVzIHRvbywgYXMgQW50ZW5uYVByZXAgbGVhdmVzCiAgIC8vIHRoZW06IHNhbWUgY291bnQsIGxpbmVkIHVwIHdpdGggdGhlIGZpcnN0J3MpLgotICBleHBsaWNpdCBGcm9udEVuZChkb3VibGUgb2Zmc2V0X2h6ID0gLTEuOThlNiwgaW50IGF2Z19jeWNsZXMgPSA4LCBpbnQgYW50ZW5uYXMgPSAxKTsKKyAgLy8gbmFycm93OiBIRFplcm8ncyBuYXJyb3cgYmFuZCAoNTQwcDYwKTogc2FtcGxlcyBhdCAxNyBNUy9zIChSZXNhbXBsZXIgbmFycm93KSwgZnJhbWVzIEY1NC4KKyAgZXhwbGljaXQgRnJvbnRFbmQoZG91YmxlIG9mZnNldF9oeiA9IC0xLjk4ZTYsIGludCBhdmdfY3ljbGVzID0gOCwgaW50IGFudGVubmFzID0gMSwgYm9vbCBuYXJyb3cgPSBmYWxzZSk7CisgIGJvb2wgbmFycm93KCkgY29uc3QgeyByZXR1cm4gbmFycm93XzsgfQogICAvLyBvbl9mcmFtZSBnZXRzIG9uZSBieXRlIHBlciBjZWxsICh0aHVtYi5zdHJlYW1fYml0cywgWE9SIHBhdHRlcm4gYXBwbGllZCksIG9ubHkgZm9yIGZyYW1lcyB3aG9zZSBwcmVhbWJsZSBhbmQKICAgLy8gd2hvbGUgcGljdHVyZSB3ZXJlIHJlY2VpdmVkIHdoaWxlIGxvY2tlZC4KICAgdm9pZCBwdXNoKGNvbnN0IGludDE2X3QgKmlxLCBzaXplX3QgcGFpcnMsIGNvbnN0IEZyYW1lRm4gJm9uX2ZyYW1lLCBjb25zdCBpbnQxNl90ICppcV9iID0gbnVsbHB0cik7CkBAIC0xNTUsNyArMTU3LDggQEAgY2xhc3MgRnJvbnRFbmQgewogICAvLyB0aGUgZXF1YWxpemVyJ3Mgc2lkZSBmcm9tIGhlcmUgb24gKHVuZGVyIHB1c2hfc3luYywgZXF1YWxpemUncyB0aHJlYWQpLCB3aXRoIGVxXyBhbmQgcG93X2F2Z18gYWJvdmUKICAgLy8gZnJhbWVzCiAgIGludCBzcGVjaWFsX3J1bl8gPSAwOwotICBjb25zdCBGb3JtYXQgKmZtdF87ICAgICAgICAvLyB0aGUgZnJhbWVzJyBmb3JtYXQ6IGhkei5oIEY2MCBvciBGOTAsIGZyb20gdGhlIGxhc3QgaGVhZGVyIHdob3NlIGxlbmd0aCB3YXMgc2VlbgorICBjb25zdCBGb3JtYXQgKmZtdF87ICAvLyB0aGUgZnJhbWVzJyBmb3JtYXQ6IGhkei5oIEY2MCBvciBGOTAgKG5hcnJvdzogRjU0KSwgYnkgdGhlIGxhc3QgaGVhZGVyJ3MgbGVuZ3RoCisgIGJvb2wgbmFycm93XyA9IGZhbHNlOwogICBzdGF0aWMgY29uc3RleHByIGludCBJTk5FUl9XSU4gPSA2NDsKICAgZmxvYXQgaW5uZXJfW0lOTkVSX1dJTl0gPSB7fSwgaW5uZXJfbWlkXyA9IDA7ICAvLyB0aGUgbGFzdCBzeW1ib2xzJyBzaGFyZSBvZiBpbm5lciBwb2ludHMsIGFuZCB0aGVpciBtZWRpYW4gKGVxdWFsaXplX3N5bWJvbCkKICAgc3RydWN0IFNlZW4gewpkaWZmIC0tZ2l0IGEvbmF0aXZlL2RzcC9oZHovaGR6LmNwcCBiL25hdGl2ZS9kc3AvaGR6L2hkei5jcHAKaW5kZXggYThjNDM5OS4uNGIyMzVkYyAxMDA2NDQKLS0tIGEvbmF0aXZlL2RzcC9oZHovaGR6LmNwcAorKysgYi9uYXRpdmUvZHNwL2hkei9oZHouY3BwCkBAIC01LDcgKzUsNyBAQAogbmFtZXNwYWNlIGhkeiB7CiAKIERlY29kZXI6OkRlY29kZXIoT3B0aW9ucyBvKQotICAgIDogZmVfKG8ub2Zmc2V0X2h6LCBvLmF2Z19jeWNsZXMsIG8uYW50ZW5uYXMpLAorICAgIDogZmVfKG8ub2Zmc2V0X2h6LCBvLmF2Z19jeWNsZXMsIG8uYW50ZW5uYXMsIG8ubmFycm93KSwKICAgICAgIHJnYnhfKHNpemVfdChXKSAqIEggKiA0KSwKICAgICAgIG9uX2NlbGxzXyhbdGhpc10oY29uc3QgdWludDhfdCAqY2VsbHMsIHNpemVfdCBuLCBpbnQsIGludCkgewogICAgICAgICBkZWNvZGVfZnJhbWUoZmVfLmZvcm1hdCgpLCBjZWxscywgbiwgcmdieF8uZGF0YSgpLCAmcHJvZl8pOwpkaWZmIC0tZ2l0IGEvbmF0aXZlL2RzcC9oZHovaGR6LmggYi9uYXRpdmUvZHNwL2hkei9oZHouaAppbmRleCBhMmM2YmE4Li41ZTU3YWIzIDEwMDY0NAotLS0gYS9uYXRpdmUvZHNwL2hkei9oZHouaAorKysgYi9uYXRpdmUvZHNwL2hkei9oZHouaApAQCAtMjksNiArMjksMTAgQEAgaW5saW5lIGNvbnN0ZXhwciBGb3JtYXQgRjYwezYwLCA5NjAsIDcyMCwgOTAsIDYwLCA2MiwgU1RSRUFNLCA0MjYsIDcsIDIyLCA5fTsKIC8vIDkwIGZwczogNjYgZnVsbCByb3dzIG9mIDQ1IHVuaXRzIGFuZCAzNiBvZiBhIDY3dGggKHRoZSBmcmFtZXMnIHBpY3R1cmUgc3ltYm9scyBjYXJyeSAyNDEgeCA4MjMgY2VsbHMpOyAyODQgc3ltYm9scyBhCiAvLyBmcmFtZSBhbmQgZXZlcnkgMTF0aCAyODUgKDkwLjA5IEh6KQogaW5saW5lIGNvbnN0ZXhwciBGb3JtYXQgRjkwezkwLCA3MjAsIDUzNiwgNjcsIDQ1LCA2Niwgc2l6ZV90KDY2ICogNDUgKyAzNikgKiA2NiwgMjg0LCAxMSwgMjMsIDEwfTsKKy8vIDU0MHA2MCAoSERaZXJvJ3MgbmFycm93IGJhbmQ6IHRoZSBPRkRNIG9uIGEgMTcgTUh6IGNsb2NrLCBSZXNhbXBsZXIgbmFycm93OyBQbGF5IExlYWd1ZSAyMDI2LTEyLTA2LCBNRUFTVVJFRCBvbiBvbmUKKy8vIHJlY29yZGluZyBvZiBhIE5hbm8gOTApOiB0aGUgOTAgZnBzIGhlYWRlciBhbmQgcGljdHVyZSBzaXplIHdpdGggdGhlIDYwIGZwcyB1bml0IG9mIDYyIGNlbGxzOyA2NiBmdWxsIHJvd3Mgb2YgNDUKKy8vIHVuaXRzIGFuZCAzMCBvZiBhIDY3dGg7IDI2OCBzeW1ib2xzIGEgZnJhbWUgYW5kIGV2ZXJ5IDNyZCAyNjkgKDYwLjA3IEh6IG9uIHRoZSAxNyBNSHogY2xvY2spCitpbmxpbmUgY29uc3RleHByIEZvcm1hdCBGNTR7NjAsIDcyMCwgNTM2LCA2NywgNDUsIDYyLCBzaXplX3QoNjYgKiA0NSArIDMwKSAqIDYyLCAyNjgsIDMsIDIyLCA5fTsKIAogfSAgLy8gbmFtZXNwYWNlIGhkegogCkBAIC00Miw2ICs0Niw3IEBAIHN0cnVjdCBEZWNvZGVyT3B0aW9ucyB7ICAvLyBvdXRzaWRlIERlY29kZXI6IEdDQyByZWplY3RzIGA9IHt9YCBvZiBhIG5lc3RlZCBzdHJ1CiAgIGRvdWJsZSBvZmZzZXRfaHogPSAtMS45OGU2OyAgLy8gd2hlcmUgdGhlIGNhcnJpZXIgc2l0cyBpbiB0aGUgaW5wdXQKICAgaW50IGF2Z19jeWNsZXMgPSA4OyAgICAgICAgICAvLyBzY2F0dGVyZWQtcGlsb3QgY3ljbGVzIHRoZSBjaGFubmVsIGVzdGltYXRlIGF2ZXJhZ2VzCiAgIGludCBhbnRlbm5hcyA9IDE7ICAgICAgICAgICAgLy8gMjogcHVzaCB0YWtlcyB0aGUgc2Vjb25kIGFudGVubmEncyBzYW1wbGVzIHRvbyAoRnJvbnRFbmQpCisgIGJvb2wgbmFycm93ID0gZmFsc2U7ICAgICAgICAgLy8gdGhlIG5hcnJvdyBiYW5kICg1NDBwNjApOiAxNyBNUy9zIChGcm9udEVuZCkKIH07CiAKIGNsYXNzIERlY29kZXIgewpkaWZmIC0tZ2l0IGEvbmF0aXZlL2RzcC9oZHovcmVzYW1wbGUuY3BwIGIvbmF0aXZlL2RzcC9oZHovcmVzYW1wbGUuY3BwCmluZGV4IDlmNDFhNWEuLjZiNTU0MTggMTAwNjQ0Ci0tLSBhL25hdGl2ZS9kc3AvaGR6L3Jlc2FtcGxlLmNwcAorKysgYi9uYXRpdmUvZHNwL2hkei9yZXNhbXBsZS5jcHAKQEAgLTUzLDEwICs1MywxMiBAQCB2b2lkIHJhbXAoZmxvYXQgKl9fcmVzdHJpY3QgY3IsIGZsb2F0ICpfX3Jlc3RyaWN0IGNpLCBpbnQgbiwgZG91YmxlIGEsIGRvdWJsZSBiKQogLy8gdGhlIGVxdWFsaXplciB0YWtlcyB0aGF0IG91dCB3aXRoIHRoZSBjaGFubmVsIChzaWduYWwgYW5kIG5vaXNlIGRyb29wIGFsaWtlKSwgYW5kIGl0IGJ1eXMgMjQgdGFwcyBmb3IgNDAuCiAvLyAoMzIgdGFwcyBhdCAxMy4xNSBNSHosIGJldGEgNS4xIGdhdmUgNTUgZEIgYW5kIC0wLjUgZEI6IGEgdGhpcmQgbW9yZSB3b3JrIGluIHRoZSB0d28gZnVsbGVzdCB0aHJlYWRzIG9mIGEgUXVlc3QKIC8vIHdpdGggdHdvIGFudGVubmFzLCBmb3IgOSBkQiBvbiB3aGF0IGlzIG5vaXNlIHVubGVzcyBhbm90aGVyIHRyYW5zbWl0dGVyIHNpdHMgMTUgdG8gMjAgTUh6IGF3YXkuKQotUmVzYW1wbGVyOjpSZXNhbXBsZXIoZG91YmxlIG9mZnNldF9oeikKLSAgICA6IGhfKHNpemVfdChVUCkgKiBUQVBTKSwgcmVfKFRBUFMgLSAxICsgQkxPQ0spLCBpbV8oVEFQUyAtIDEgKyBCTE9DSyksIG9zY19yXyhCTE9DSyksIG9zY19pXyhCTE9DSyksIGN5Y2xlc19wZXJfc2FtcGxlXygtb2Zmc2V0X2h6IC8gNDBlNikgewotICBjb25zdCBpbnQgbGVuID0gVVAgKiBUQVBTOwotICBjb25zdCBkb3VibGUgZnMgPSA0MGU2ICogVVAsIGZjID0gMTIuOWU2IC8gZnMsIGJldGEgPSA0LjAsIG1pZCA9IChsZW4gLSAxKSAvIDIuMDsKK1Jlc2FtcGxlcjo6UmVzYW1wbGVyKGRvdWJsZSBvZmZzZXRfaHosIGJvb2wgbmFycm93KQorICAgIDogdXBfKG5hcnJvdyA/IFVQX05BUlJPVyA6IFVQKSwgaF8oc2l6ZV90KHVwXykgKiBUQVBTKSwgcmVfKFRBUFMgLSAxICsgQkxPQ0spLCBpbV8oVEFQUyAtIDEgKyBCTE9DSyksIG9zY19yXyhCTE9DSyksIG9zY19pXyhCTE9DSyksIGN5Y2xlc19wZXJfc2FtcGxlXygtb2Zmc2V0X2h6IC8gNDBlNikgeworICB0XyA9IGludDY0X3QodXBfKSAqIChUQVBTIC0gMSk7CisgIGNvbnN0IGludCBVUCA9IHVwXywgbGVuID0gVVAgKiBUQVBTOworICAvLyBuYXJyb3c6IHRoZSBzYW1lIGZpbHRlciBzY2FsZWQgdG8gdGhlIDE3IE1IeiBjbG9jayAoY3V0b2ZmIDguMSBNSHo7IHRoZSBvdXRlcm1vc3QgY2FycmllciBhdCA3LjQgTUh6KQorICBjb25zdCBkb3VibGUgZnMgPSA0MGU2ICogVVAsIGZjID0gMTIuOWU2ICogVVAgLyBSZXNhbXBsZXI6OlVQIC8gZnMsIGJldGEgPSA0LjAsIG1pZCA9IChsZW4gLSAxKSAvIDIuMDsKICAgc3RkOjp2ZWN0b3I8ZG91YmxlPiBwKGxlbik7CiAgIGRvdWJsZSBzdW0gPSAwOwogICBmb3IgKGludCBqID0gMDsgaiA8IGxlbjsgaisrKSB7CkBAIC05Miw4ICs5NCw4IEBAIHNpemVfdCBSZXNhbXBsZXI6OnByb2Nlc3MoY29uc3QgaW50MTZfdCAqaXEsIHNpemVfdCBwYWlycywgc3RkOjpjb21wbGV4PGZsb2F0PiAqCiAgICAgfQogICAgIGZpbGxfICs9IGludChtKSwgbl8gKz0gbSwgaXEgKz0gMiAqIG0sIHBhaXJzIC09IG07CiAgICAgLy8gZXZlcnkgb3V0cHV0IHdob3NlIG5ld2VzdCBpbnB1dCBoYXMgYXJyaXZlZDogVEFQUyBpbnB1dHMgZW5kaW5nIHRoZXJlLCB0aHJvdWdoIGl0cyBwb2x5cGhhc2UgYnJhbmNoCi0gICAgZm9yICg7IHRfIC8gVVAgPCBmaWxsXzsgdF8gKz0gRE9XTikgewotICAgICAgY29uc3QgaW50IGIgPSBpbnQodF8gLyBVUCksIHBoID0gaW50KHRfICUgVVApOworICAgIGZvciAoOyB0XyAvIHVwXyA8IGZpbGxfOyB0XyArPSBET1dOKSB7CisgICAgICBjb25zdCBpbnQgYiA9IGludCh0XyAvIHVwXyksIHBoID0gaW50KHRfICUgdXBfKTsKICAgICAgIGNvbnN0IGZsb2F0ICpoID0gJmhfW3NpemVfdChwaCkgKiBUQVBTXSwgKnhyID0gJnJlX1tiIC0gKFRBUFMgLSAxKV0sICp4aSA9ICZpbV9bYiAtIChUQVBTIC0gMSldOwogICAgICAgLy8gZm91ciB0YXBzIGF0IGEgdGltZSAodmVjLmg6IGFzIGEgcGxhaW4gbG9vcCBvZiAzMiwgQ2xhbmcgbGVhdmVzIGl0IHNjYWxhciksIGludG8gdHdvIHN1bXMgZWFjaCBzbyB0aGUKICAgICAgIC8vIGFkZGl0aW9ucyBkbyBub3Qgd2FpdCBvbiBvbmUgYW5vdGhlcgpAQCAtMTA4LDcgKzExMCw3IEBAIHNpemVfdCBSZXNhbXBsZXI6OnByb2Nlc3MoY29uc3QgaW50MTZfdCAqaXEsIHNpemVfdCBwYWlycywgc3RkOjpjb21wbGV4PGZsb2F0PiAqCiAgICAgaWYgKGZpbGxfID09IFRBUFMgLSAxICsgQkxPQ0spIHsgIC8vIGtlZXAgdGhlIGxhc3QgVEFQUyAtIDEgYXMgaGlzdG9yeQogICAgICAgc3RkOjpjb3B5KHJlXy5lbmQoKSAtIChUQVBTIC0gMSksIHJlXy5lbmQoKSwgcmVfLmJlZ2luKCkpOwogICAgICAgc3RkOjpjb3B5KGltXy5lbmQoKSAtIChUQVBTIC0gMSksIGltXy5lbmQoKSwgaW1fLmJlZ2luKCkpOwotICAgICAgdF8gLT0gaW50NjRfdChVUCkgKiAoZmlsbF8gLSAoVEFQUyAtIDEpKTsKKyAgICAgIHRfIC09IGludDY0X3QodXBfKSAqIChmaWxsXyAtIChUQVBTIC0gMSkpOwogICAgICAgZmlsbF8gPSBUQVBTIC0gMTsKICAgICB9CiAgIH0KZGlmZiAtLWdpdCBhL25hdGl2ZS9kc3AvaGR6L3Jlc2FtcGxlLmggYi9uYXRpdmUvZHNwL2hkei9yZXNhbXBsZS5oCmluZGV4IDc2MmE2ZjAuLjU2OGQ2Y2UgMTAwNjQ0Ci0tLSBhL25hdGl2ZS9kc3AvaGR6L3Jlc2FtcGxlLmgKKysrIGIvbmF0aXZlL2RzcC9oZHovcmVzYW1wbGUuaApAQCAtMSw0ICsxLDQgQEAKLS8vIE1peGVyIGFuZCByZXNhbXBsZXI6IDQwIE1TL3MgaW50MTYgSSwgUSAtPiAyNyBNUy9zIGNvbXBsZXggd2l0aCB0aGUgSERaZXJvIGNhcnJpZXIgYXQgMCBIei4KKy8vIE1peGVyIGFuZCByZXNhbXBsZXI6IDQwIE1TL3MgaW50MTYgSSwgUSAtPiAyNyBNUy9zIGNvbXBsZXggd2l0aCB0aGUgSERaZXJvIGNhcnJpZXIgYXQgMCBIeiAoMTcgTVMvczogbmFycm93KS4KICNwcmFnbWEgb25jZQogI2luY2x1ZGUgPGNvbXBsZXg+CiAjaW5jbHVkZSA8Y3N0ZGRlZj4KQEAgLTE1LDIzICsxNSwyNyBAQCB2b2lkIHJhbXAoZmxvYXQgKmNyLCBmbG9hdCAqY2ksIGludCBuLCBkb3VibGUgYSwgZG91YmxlIGIpOwogY2xhc3MgUmVzYW1wbGVyIHsKICBwdWJsaWM6CiAgIC8vIG9mZnNldF9oejogd2hlcmUgdGhlIGNhcnJpZXIgc2l0cyBpbiB0aGUgaW5wdXQ7IHRoZSBvdXRwdXQgaGFzIGl0IGF0IDAgSHouCi0gIGV4cGxpY2l0IFJlc2FtcGxlcihkb3VibGUgb2Zmc2V0X2h6KTsKKyAgLy8gbmFycm93OiAxNyBNUy9zIG91dCwgZm9yIGEgVlRYIGluIEhEWmVybydzIG5hcnJvdyBiYW5kICg1NDBwNjA6IHRoZSBzYW1lIE9GRE0gb24gYSAxNyBNSHogY2xvY2ssIH4xNSBNSHogd2lkZSkuCisgIGV4cGxpY2l0IFJlc2FtcGxlcihkb3VibGUgb2Zmc2V0X2h6LCBib29sIG5hcnJvdyA9IGZhbHNlKTsKKyAgYm9vbCBuYXJyb3coKSBjb25zdCB7IHJldHVybiB1cF8gIT0gVVA7IH0KICAgLy8gVGFrZSB0aGUgaW5wdXQncyBvZmZzZXQgb3V0IGJlZm9yZSB0aGUgbWl4ZXI6IHRoZSBtZWFuIG9mIGVhY2ggd2hvbGUgQkxPQ0sgb2YgaW5wdXRzLCBhcyBhIHJ1bm5pbmcgbWVhbiBvZiB0aGUKICAgLy8gbGFzdCA2NCwgY29tZXMgb2ZmIHRoZSBibG9ja3MgYWZ0ZXIgaXQuIEZvciB0d28gYW50ZW5uYXMgKHRoZSA4ODEyQlUncyBwYXRoIEIgaGFzIH4yMSBMU0IsIDEyIGRCIG92ZXIgb25lCiAgIC8vIGNhcnJpZXI6IG9uIGEgY2hhbm5lbCB0dW5lZCB3aXRob3V0IGEgc2hpZnQgaXQgZmlsbHMgdGhlIHNpZ25hbCdzIGVtcHR5IGNlbnRyZSkuIENhbGwgYmVmb3JlIHRoZSBmaXJzdCBwcm9jZXNzLgogICB2b2lkIHJlbW92ZV9kYygpIHsgZGNfID0gdHJ1ZTsgfQotICAvLyBTaGlmdCBieSAtb2Zmc2V0X2h6LCBzY2FsZSBieSAxIC8gMzI3NjgsIHJlc2FtcGxlIGJ5IDI3IC8gNDAuIGBvdXRgIG11c3QgaG9sZCBwYWlycyAqIDI3IC8gNDAgKyAyIHZhbHVlcy4KKyAgLy8gU2hpZnQgYnkgLW9mZnNldF9oeiwgc2NhbGUgYnkgMSAvIDMyNzY4LCByZXNhbXBsZSBieSAyNyAvIDQwICgxNyAvIDQwKS4gYG91dGAgbXVzdCBob2xkIHBhaXJzICogMjcgLyA0MCArIDIgdmFsdWVzLgogICAvLyBTdGF0ZSBjYXJyaWVzIGFjcm9zcyBjYWxsczogYW55IGNodW5raW5nIGdpdmVzIHRoZSBzYW1lIG91dHB1dC4gUmV0dXJucyB0aGUgbnVtYmVyIG9mIHZhbHVlcyB3cml0dGVuLgogICBzaXplX3QgcHJvY2Vzcyhjb25zdCBpbnQxNl90ICppcSwgc2l6ZV90IHBhaXJzLCBzdGQ6OmNvbXBsZXg8ZmxvYXQ+ICpvdXQpOwogCi0gIHN0YXRpYyBjb25zdGV4cHIgaW50IFVQID0gMjcsIERPV04gPSA0MCwgVEFQUyA9IDI0OyAgLy8gdGFwcyBwZXIgcG9seXBoYXNlIGJyYW5jaAorICBzdGF0aWMgY29uc3RleHByIGludCBVUCA9IDI3LCBET1dOID0gNDAsIFRBUFMgPSAyNDsgIC8vIHRhcHMgcGVyIHBvbHlwaGFzZSBicmFuY2g7IFVQOiB0aGUgd2lkZSBjbG9jayAodGhlIG1vc3QpCisgIHN0YXRpYyBjb25zdGV4cHIgaW50IFVQX05BUlJPVyA9IDE3OwogCiAgcHJpdmF0ZToKICAgc3RhdGljIGNvbnN0ZXhwciBpbnQgQkxPQ0sgPSA0MDk2OyAgICAgICAgIC8vIGlucHV0cyBwZXIgb3NjaWxsYXRvciB0YWJsZTsgaXQgaXMgcmVidWlsdCBhdCBtdWx0aXBsZXMgb2YgaXQKLSAgc3RkOjp2ZWN0b3I8ZmxvYXQ+IGhfOyAgICAgICAgICAgICAgICAgICAgIC8vIFVQIHggVEFQUywgYnJhbmNoLW1ham9yLCBvbGRlc3QgaW5wdXQgZmlyc3QKKyAgaW50IHVwXzsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIFVQIG9yIFVQX05BUlJPVworICBzdGQ6OnZlY3RvcjxmbG9hdD4gaF87ICAgICAgICAgICAgICAgICAgICAgLy8gdXBfIHggVEFQUywgYnJhbmNoLW1ham9yLCBvbGRlc3QgaW5wdXQgZmlyc3QKICAgc3RkOjp2ZWN0b3I8ZmxvYXQ+IHJlXywgaW1fOyAgICAgICAgICAgICAgIC8vIG1peGVkIGlucHV0OiBUQVBTIC0gMSBvZiBoaXN0b3J5LCB0aGVuIHVwIHRvIEJMT0NLIG5ldwogICBpbnQgZmlsbF8gPSBUQVBTIC0gMTsgICAgICAgICAgICAgICAgICAgICAgLy8gdmFsaWQgc2FtcGxlcyBpbiByZV8gLyBpbV8KLSAgaW50NjRfdCB0XyA9IGludDY0X3QoVVApICogKFRBUFMgLSAxKTsgICAgIC8vIG5leHQgb3V0cHV0OiBVUCB4IChpbmRleCBvZiBpdHMgbmV3ZXN0IGlucHV0KSArIGl0cyBwaGFzZQorICBpbnQ2NF90IHRfOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gbmV4dCBvdXRwdXQ6IHVwXyB4IChpbmRleCBvZiBpdHMgbmV3ZXN0IGlucHV0KSArIGl0cyBwaGFzZQogICBzdGQ6OnZlY3RvcjxmbG9hdD4gb3NjX3JfLCBvc2NfaV87ICAgICAgICAgLy8gbWl4ZXI6IGV4cCgyIHBpIGkgY3ljbGVzX3Blcl9zYW1wbGUgbikgZm9yIHRoZSBpbnB1dHMgb2YgdGhpcyBCTE9DSwogICBkb3VibGUgY3ljbGVzX3Blcl9zYW1wbGVfOwogICB1aW50NjRfdCBuXyA9IDA7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gaW5wdXQgc2FtcGxlcyBzbyBmYXIK
+diff --git a/native/dsp/hdz/frontend.cpp b/native/dsp/hdz/frontend.cpp
+index f2e8e58..6e9d32e 100644
+--- a/native/dsp/hdz/frontend.cpp
++++ b/native/dsp/hdz/frontend.cpp
+@@ -190,13 +190,13 @@ void channel_gain(const float *h2r, const float *h2i, const float *cnt, float *a
+ 
+ }  // namespace
+ 
+-FrontEnd::FrontEnd(double offset_hz, int avg_cycles, int antennas)
++FrontEnd::FrontEnd(double offset_hz, int avg_cycles, int antennas, bool narrow)
+     : offset_hz_(offset_hz),
+       avg_(4 * std::max(1, avg_cycles)),
+       ants_(antennas == 2 ? 2 : 1),
+       look_(avg_ / 2 - 1),
+-      rs_(offset_hz),
+-      rs_b_(offset_hz),
++      rs_(offset_hz, narrow),
++      rs_b_(offset_hz, narrow),
+       rs_out_(4096 * 27 / 40 + 2),
+       rs_out_b_(ants_ == 2 ? rs_out_.size() : 0),
+       // (the second antenna's buffers are empty with one antenna, and the first's are allocated in the order they
+@@ -219,7 +219,7 @@ FrontEnd::FrontEnd(double offset_hz, int avg_cycles, int antennas)
+       pow_bins_(N),
+       seen_(look_ + 1, Seen{nullptr, 0}),
+       cells_(STREAM) {
+-  fmt_ = &F60, cycle_ = any_cycle(F60);
++  narrow_ = narrow, fmt_ = narrow ? &F54 : &F60, cycle_ = any_cycle(*fmt_);
+   if (ants_ == 2) rs_.remove_dc(), rs_b_.remove_dc();  // (push only: push_resampled's caller has its own resamplers)
+ }
+ 
+@@ -769,7 +769,8 @@ int FrontEnd::equalize_symbol(uint64_t s, const cf *band, int ph, const float *h
+   // a picture symbol there a 60 fps one; anything else (a frame on schedule, a run cut short) leaves it as it was.
+   // A change starts the cycle over (the other format's frames are another length).
+   if (s == frame_start_ + 17 && !frame_sched_) {
+-    const Format *now = special_run_ >= 15 ? &F90 : special_run_ == 0 ? &F60 : fmt_;
++    // (narrow: 540p60 has the 90 fps header)
++    const Format *now = special_run_ >= 15 ? (narrow_ ? &F54 : &F90) : special_run_ == 0 ? &F60 : fmt_;
+     if (now != fmt_) fmt_ = now, cycle_ = any_cycle(*now);
+   }
+   const Format &g = *fmt_;
+diff --git a/native/dsp/hdz/frontend.h b/native/dsp/hdz/frontend.h
+index 65dc980..448d9b5 100644
+--- a/native/dsp/hdz/frontend.h
++++ b/native/dsp/hdz/frontend.h
+@@ -60,7 +60,9 @@ class FrontEnd {
+   // channel estimate averages, centred on the symbol it equalizes. antennas: 1, or 2 for the adapter's two paths
+   // combined carrier by carrier (every push then takes the second antenna's samples too, as AntennaPrep leaves
+   // them: same count, lined up with the first's).
+-  explicit FrontEnd(double offset_hz = -1.98e6, int avg_cycles = 8, int antennas = 1);
++  // narrow: HDZero's narrow band (540p60): samples at 17 MS/s (Resampler narrow), frames F54.
++  explicit FrontEnd(double offset_hz = -1.98e6, int avg_cycles = 8, int antennas = 1, bool narrow = false);
++  bool narrow() const { return narrow_; }
+   // on_frame gets one byte per cell (thumb.stream_bits, XOR pattern applied), only for frames whose preamble and
+   // whole picture were received while locked.
+   void push(const int16_t *iq, size_t pairs, const FrameFn &on_frame, const int16_t *iq_b = nullptr);
+@@ -155,7 +157,8 @@ class FrontEnd {
+   // the equalizer's side from here on (under push_sync, equalize's thread), with eq_ and pow_avg_ above
+   // frames
+   int special_run_ = 0;
+-  const Format *fmt_;        // the frames' format: hdz.h F60 or F90, from the last header whose length was seen
++  const Format *fmt_;  // the frames' format: hdz.h F60 or F90 (narrow: F54), by the last header's length
++  bool narrow_ = false;
+   static constexpr int INNER_WIN = 64;
+   float inner_[INNER_WIN] = {}, inner_mid_ = 0;  // the last symbols' share of inner points, and their median (equalize_symbol)
+   struct Seen {
+diff --git a/native/dsp/hdz/hdz.cpp b/native/dsp/hdz/hdz.cpp
+index a8c4399..4b235dc 100644
+--- a/native/dsp/hdz/hdz.cpp
++++ b/native/dsp/hdz/hdz.cpp
+@@ -5,7 +5,7 @@
+ namespace hdz {
+ 
+ Decoder::Decoder(Options o)
+-    : fe_(o.offset_hz, o.avg_cycles, o.antennas),
++    : fe_(o.offset_hz, o.avg_cycles, o.antennas, o.narrow),
+       rgbx_(size_t(W) * H * 4),
+       on_cells_([this](const uint8_t *cells, size_t n, int, int) {
+         decode_frame(fe_.format(), cells, n, rgbx_.data(), &prof_);
+diff --git a/native/dsp/hdz/hdz.h b/native/dsp/hdz/hdz.h
+index a2c6ba8..5e57ab3 100644
+--- a/native/dsp/hdz/hdz.h
++++ b/native/dsp/hdz/hdz.h
+@@ -29,6 +29,10 @@ inline constexpr Format F60{60, 960, 720, 90, 60, 62, STREAM, 426, 7, 22, 9};
+ // 90 fps: 66 full rows of 45 units and 36 of a 67th (the frames' picture symbols carry 241 x 823 cells); 284 symbols a
+ // frame and every 11th 285 (90.09 Hz)
+ inline constexpr Format F90{90, 720, 536, 67, 45, 66, size_t(66 * 45 + 36) * 66, 284, 11, 23, 10};
++// 540p60 (HDZero's narrow band: the OFDM on a 17 MHz clock, Resampler narrow; Play League 2026-12-06, MEASURED on one
++// recording of a Nano 90): the 90 fps header and picture size with the 60 fps unit of 62 cells; 66 full rows of 45
++// units and 30 of a 67th; 268 symbols a frame and every 3rd 269 (60.07 Hz on the 17 MHz clock)
++inline constexpr Format F54{60, 720, 536, 67, 45, 62, size_t(66 * 45 + 30) * 62, 268, 3, 22, 9};
+ 
+ }  // namespace hdz
+ 
+@@ -42,6 +46,7 @@ struct DecoderOptions {  // outside Decoder: GCC rejects `= {}` of a nested stru
+   double offset_hz = -1.98e6;  // where the carrier sits in the input
+   int avg_cycles = 8;          // scattered-pilot cycles the channel estimate averages
+   int antennas = 1;            // 2: push takes the second antenna's samples too (FrontEnd)
++  bool narrow = false;         // the narrow band (540p60): 17 MS/s (FrontEnd)
+ };
+ 
+ class Decoder {
+diff --git a/native/dsp/hdz/resample.cpp b/native/dsp/hdz/resample.cpp
+index 9f41a5a..6b55418 100644
+--- a/native/dsp/hdz/resample.cpp
++++ b/native/dsp/hdz/resample.cpp
+@@ -53,10 +53,12 @@ void ramp(float *__restrict cr, float *__restrict ci, int n, double a, double b)
+ // the equalizer takes that out with the channel (signal and noise droop alike), and it buys 24 taps for 40.
+ // (32 taps at 13.15 MHz, beta 5.1 gave 55 dB and -0.5 dB: a third more work in the two fullest threads of a Quest
+ // with two antennas, for 9 dB on what is noise unless another transmitter sits 15 to 20 MHz away.)
+-Resampler::Resampler(double offset_hz)
+-    : h_(size_t(UP) * TAPS), re_(TAPS - 1 + BLOCK), im_(TAPS - 1 + BLOCK), osc_r_(BLOCK), osc_i_(BLOCK), cycles_per_sample_(-offset_hz / 40e6) {
+-  const int len = UP * TAPS;
+-  const double fs = 40e6 * UP, fc = 12.9e6 / fs, beta = 4.0, mid = (len - 1) / 2.0;
++Resampler::Resampler(double offset_hz, bool narrow)
++    : up_(narrow ? UP_NARROW : UP), h_(size_t(up_) * TAPS), re_(TAPS - 1 + BLOCK), im_(TAPS - 1 + BLOCK), osc_r_(BLOCK), osc_i_(BLOCK), cycles_per_sample_(-offset_hz / 40e6) {
++  t_ = int64_t(up_) * (TAPS - 1);
++  const int UP = up_, len = UP * TAPS;
++  // narrow: the same filter scaled to the 17 MHz clock (cutoff 8.1 MHz; the outermost carrier at 7.4 MHz)
++  const double fs = 40e6 * UP, fc = 12.9e6 * UP / Resampler::UP / fs, beta = 4.0, mid = (len - 1) / 2.0;
+   std::vector<double> p(len);
+   double sum = 0;
+   for (int j = 0; j < len; j++) {
+@@ -92,8 +94,8 @@ size_t Resampler::process(const int16_t *iq, size_t pairs, std::complex<float> *
+     }
+     fill_ += int(m), n_ += m, iq += 2 * m, pairs -= m;
+     // every output whose newest input has arrived: TAPS inputs ending there, through its polyphase branch
+-    for (; t_ / UP < fill_; t_ += DOWN) {
+-      const int b = int(t_ / UP), ph = int(t_ % UP);
++    for (; t_ / up_ < fill_; t_ += DOWN) {
++      const int b = int(t_ / up_), ph = int(t_ % up_);
+       const float *h = &h_[size_t(ph) * TAPS], *xr = &re_[b - (TAPS - 1)], *xi = &im_[b - (TAPS - 1)];
+       // four taps at a time (vec.h: as a plain loop of 32, Clang leaves it scalar), into two sums each so the
+       // additions do not wait on one another
+@@ -108,7 +110,7 @@ size_t Resampler::process(const int16_t *iq, size_t pairs, std::complex<float> *
+     if (fill_ == TAPS - 1 + BLOCK) {  // keep the last TAPS - 1 as history
+       std::copy(re_.end() - (TAPS - 1), re_.end(), re_.begin());
+       std::copy(im_.end() - (TAPS - 1), im_.end(), im_.begin());
+-      t_ -= int64_t(UP) * (fill_ - (TAPS - 1));
++      t_ -= int64_t(up_) * (fill_ - (TAPS - 1));
+       fill_ = TAPS - 1;
+     }
+   }
+diff --git a/native/dsp/hdz/resample.h b/native/dsp/hdz/resample.h
+index 762a6f0..568d6ce 100644
+--- a/native/dsp/hdz/resample.h
++++ b/native/dsp/hdz/resample.h
+@@ -1,4 +1,4 @@
+-// Mixer and resampler: 40 MS/s int16 I, Q -> 27 MS/s complex with the HDZero carrier at 0 Hz.
++// Mixer and resampler: 40 MS/s int16 I, Q -> 27 MS/s complex with the HDZero carrier at 0 Hz (17 MS/s: narrow).
+ #pragma once
+ #include <complex>
+ #include <cstddef>
+@@ -15,23 +15,27 @@ void ramp(float *cr, float *ci, int n, double a, double b);
+ class Resampler {
+  public:
+   // offset_hz: where the carrier sits in the input; the output has it at 0 Hz.
+-  explicit Resampler(double offset_hz);
++  // narrow: 17 MS/s out, for a VTX in HDZero's narrow band (540p60: the same OFDM on a 17 MHz clock, ~15 MHz wide).
++  explicit Resampler(double offset_hz, bool narrow = false);
++  bool narrow() const { return up_ != UP; }
+   // Take the input's offset out before the mixer: the mean of each whole BLOCK of inputs, as a running mean of the
+   // last 64, comes off the blocks after it. For two antennas (the 8812BU's path B has ~21 LSB, 12 dB over one
+   // carrier: on a channel tuned without a shift it fills the signal's empty centre). Call before the first process.
+   void remove_dc() { dc_ = true; }
+-  // Shift by -offset_hz, scale by 1 / 32768, resample by 27 / 40. `out` must hold pairs * 27 / 40 + 2 values.
++  // Shift by -offset_hz, scale by 1 / 32768, resample by 27 / 40 (17 / 40). `out` must hold pairs * 27 / 40 + 2 values.
+   // State carries across calls: any chunking gives the same output. Returns the number of values written.
+   size_t process(const int16_t *iq, size_t pairs, std::complex<float> *out);
+ 
+-  static constexpr int UP = 27, DOWN = 40, TAPS = 24;  // taps per polyphase branch
++  static constexpr int UP = 27, DOWN = 40, TAPS = 24;  // taps per polyphase branch; UP: the wide clock (the most)
++  static constexpr int UP_NARROW = 17;
+ 
+  private:
+   static constexpr int BLOCK = 4096;         // inputs per oscillator table; it is rebuilt at multiples of it
+-  std::vector<float> h_;                     // UP x TAPS, branch-major, oldest input first
++  int up_;                                   // UP or UP_NARROW
++  std::vector<float> h_;                     // up_ x TAPS, branch-major, oldest input first
+   std::vector<float> re_, im_;               // mixed input: TAPS - 1 of history, then up to BLOCK new
+   int fill_ = TAPS - 1;                      // valid samples in re_ / im_
+-  int64_t t_ = int64_t(UP) * (TAPS - 1);     // next output: UP x (index of its newest input) + its phase
++  int64_t t_;                                // next output: up_ x (index of its newest input) + its phase
+   std::vector<float> osc_r_, osc_i_;         // mixer: exp(2 pi i cycles_per_sample n) for the inputs of this BLOCK
+   double cycles_per_sample_;
+   uint64_t n_ = 0;                           // input samples so far

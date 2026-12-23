@@ -1,1 +1,62 @@
-Ly8gT25lIEguMjY0IE1QNCBmaWxlLiBtYWNPUzogQVZGb3VuZGF0aW9uIChoMjY0X2ZpbGVfbWFjLm1tLCBBcHBsZSdzIGhhcmR3YXJlIGVuY29kZXIpLiBXaW5kb3dzOiB3cml0dGVuIHdpdGggV2luZG93cyBNZWRpYSBGb3VuZGF0aW9uJ3Mgc2luayB3cml0ZXIgKHRoZSBILjI2NCBlbmNvZGVyIGJ1aWx0IGludG8gV2luZG93cywKLy8gb24gdGhlIGdyYXBoaWNzIGNhcmQgd2hlbiBpdCBoYXMgb25lOyBubyBmZm1wZWcpLiBGcmFnbWVudGVkIE1QNDogdGhlIGZpbGUgcGxheXMgd2hpbGUgaXQgaXMgc3RpbGwgYmVpbmcKLy8gd3JpdHRlbiwgYW5kIHdoYXQgd2FzIHdyaXR0ZW4gc3Vydml2ZXMgYSBjcmFzaC4gUGljdHVyZXMgZ28gaW4gYXMgQkdSWCAodGhlIGRlY29kZXIncyBmcmFtZXMpOyB0aGUgc2luayB3cml0ZXIKLy8gY29udmVydHMgdG8gdGhlIGVuY29kZXIncyBZVVYgaXRzZWxmLiBOb3QgdGhyZWFkLXNhZmU6IG9uZSB0aHJlYWQgcGVyIGZpbGUgKENPTSBpcyBpbml0aWFsaXNlZCBieSB0aGUgY2FsbGVyKS4KI3ByYWdtYSBvbmNlCiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8c3RyaW5nPgoKI2lmZGVmIF9XSU4zMgpzdHJ1Y3QgSU1GU2lua1dyaXRlcjsKI2VuZGlmCgpuYW1lc3BhY2UgYXJ4IHsKCmNsYXNzIEgyNjRGaWxlIHsKcHVibGljOgogIHN0cnVjdCBGb3JtYXQgewogICAgaW50IHdpZHRoID0gNzIwLCBoZWlnaHQgPSA0ODA7CiAgICBpbnQgcGFyX251bSA9IDgsIHBhcl9kZW4gPSA5OyAgICAgICAgICAvLyBwaXhlbCBhc3BlY3QgcmF0aW86IDcyMCB4IDQ4MCBzaG93biA0OjMgLT4gODo5IChQQUwgNzIwIHggNTc2OiAxNjoxNSkKICAgIGludCBmcHNfbnVtID0gNjAwMDAsIGZwc19kZW4gPSAxMDAxOyAgIC8vIHRoZSBkZWNvZGVyJ3MgZmllbGQgcmF0ZSAoTlRTQyk7IFBBTCA1MCAvIDEKICAgIGludCBiaXRyYXRlID0gMzAwMDAwMDsgICAgICAgICAgICAgICAgIC8vIGJpdHMgcGVyIHNlY29uZCAofjEuMzUgR0IgcGVyIGhvdXIpCiAgICBib29sIGhpZ2ggPSB0cnVlOyAgICAgICAgICAgICAgICAgICAgICAvLyBILjI2NCBIaWdoIHByb2ZpbGUgKFdpbmRvd3MnIGVuY29kZXIgaXMgQmFzZWxpbmUgdW5sZXNzIGFza2VkOiB3b3JzZSBhdCB0aGUgc2FtZSBzaXplKQogIH07CiAgSDI2NEZpbGUoKSA9IGRlZmF1bHQ7CiAgfkgyNjRGaWxlKCk7CiAgSDI2NEZpbGUoY29uc3QgSDI2NEZpbGUgJikgPSBkZWxldGU7CiAgSDI2NEZpbGUgJm9wZXJhdG9yPShjb25zdCBIMjY0RmlsZSAmKSA9IGRlbGV0ZTsKCiAgLy8gQ3JlYXRlcyB0aGUgZmlsZS4gRmFsc2UgKGFuZCBlcnJvcigpIHNheXMgd2h5KSBpZiBNZWRpYSBGb3VuZGF0aW9uIGNhbid0LgogIGJvb2wgb3Blbihjb25zdCBzdGQ6OndzdHJpbmcgJnBhdGgsIGNvbnN0IEZvcm1hdCAmZik7CiAgLy8gT25lIHBpY3R1cmUgKHRvcCByb3cgZmlyc3QsIHdpZHRoICogNCBieXRlcyBwZXIgcm93KSBhdCB0XzEwMG5zIHNpbmNlIHRoZSBmaWxlIGJlZ2FuIChpbmNyZWFzaW5nKS4KICBib29sIHdyaXRlKGNvbnN0IHVpbnQ4X3QgKmJncngsIGludDY0X3QgdF8xMDBucyk7CiAgLy8gRmluaXNoZXMgdGhlIGZpbGUgKHRoZSBsYXN0IGZyYWdtZW50IGFuZCB0aGUgaW5kZXgpLiBTYWZlIHRvIGNhbGwgdHdpY2UuCiAgdm9pZCBjbG9zZSgpOwojaWZkZWYgX1dJTjMyCiAgYm9vbCBpc19vcGVuKCkgY29uc3QgeyByZXR1cm4gX3cgIT0gbnVsbHB0cjsgfQojZWxzZQogIGJvb2wgaXNfb3BlbigpIGNvbnN0IHsgcmV0dXJuIF9tICE9IG51bGxwdHI7IH0KI2VuZGlmCiAgY29uc3Qgc3RkOjpzdHJpbmcgJmVycm9yKCkgY29uc3QgeyByZXR1cm4gX2VycjsgfQogIHVpbnQ2NF90IGZyYW1lcygpIGNvbnN0IHsgcmV0dXJuIF9mcmFtZXM7IH0KCiAgLy8gTUZTdGFydHVwIC8gTUZTaHV0ZG93biwgb25jZSBwZXIgcHJvY2VzcyAocmVmZXJlbmNlIGNvdW50ZWQpLgogIHN0YXRpYyBib29sIHN0YXJ0dXAoKTsKICBzdGF0aWMgdm9pZCBzaHV0ZG93bigpOwoKcHJpdmF0ZToKI2lmZGVmIF9XSU4zMgogIGJvb2wgb3Blbl9hcyhjb25zdCBzdGQ6OndzdHJpbmcgJnBhdGgsIGNvbnN0IEZvcm1hdCAmZik7CiAgSU1GU2lua1dyaXRlciAqX3cgPSBudWxscHRyOwogIHVuc2lnbmVkIGxvbmcgX3N0cmVhbSA9IDA7CiNlbHNlCiAgc3RydWN0IEltcGw7ICAvLyBtYWNPUzogaDI2NF9maWxlX21hYy5tbSAoQVZGb3VuZGF0aW9uKTsgTGludXg6IGgyNjRfZmlsZV9saW51eC5jcHAgKGZmbXBlZykKICBJbXBsICpfbSA9IG51bGxwdHI7CiNlbmRpZgogIEZvcm1hdCBfZjsKICBpbnQ2NF90IF9sYXN0X3QgPSAtMTsKICB1aW50NjRfdCBfZnJhbWVzID0gMDsKICBzdGQ6OnN0cmluZyBfZXJyOwp9OwoKfSAgLy8gbmFtZXNwYWNlIGFyeAo=
+// One H.264 MP4 file. macOS: AVFoundation (h264_file_mac.mm, Apple's hardware encoder). Windows: written with Windows Media Foundation's sink writer (the H.264 encoder built into Windows,
+// on the graphics card when it has one; no ffmpeg). Fragmented MP4: the file plays while it is still being
+// written, and what was written survives a crash. Pictures go in as BGRX (the decoder's frames); the sink writer
+// converts to the encoder's YUV itself. Not thread-safe: one thread per file (COM is initialised by the caller).
+#pragma once
+#include <cstdint>
+#include <string>
+
+#ifdef _WIN32
+struct IMFSinkWriter;
+#endif
+
+namespace arx {
+
+class H264File {
+public:
+  struct Format {
+    int width = 720, height = 480;
+    int par_num = 8, par_den = 9;          // pixel aspect ratio: 720 x 480 shown 4:3 -> 8:9 (PAL 720 x 576: 16:15)
+    int fps_num = 60000, fps_den = 1001;   // the decoder's field rate (NTSC); PAL 50 / 1
+    int bitrate = 3000000;                 // bits per second (~1.35 GB per hour)
+    bool high = true;                      // H.264 High profile (Windows' encoder is Baseline unless asked: worse at the same size)
+  };
+  H264File() = default;
+  ~H264File();
+  H264File(const H264File &) = delete;
+  H264File &operator=(const H264File &) = delete;
+
+  // Creates the file. False (and error() says why) if Media Foundation can't.
+  bool open(const std::wstring &path, const Format &f);
+  // One picture (top row first, width * 4 bytes per row) at t_100ns since the file began (increasing).
+  bool write(const uint8_t *bgrx, int64_t t_100ns);
+  // Finishes the file (the last fragment and the index). Safe to call twice.
+  void close();
+#ifdef _WIN32
+  bool is_open() const { return _w != nullptr; }
+#else
+  bool is_open() const { return _m != nullptr; }
+#endif
+  const std::string &error() const { return _err; }
+  uint64_t frames() const { return _frames; }
+
+  // MFStartup / MFShutdown, once per process (reference counted).
+  static bool startup();
+  static void shutdown();
+
+private:
+#ifdef _WIN32
+  bool open_as(const std::wstring &path, const Format &f);
+  IMFSinkWriter *_w = nullptr;
+  unsigned long _stream = 0;
+#else
+  struct Impl;  // macOS: h264_file_mac.mm (AVFoundation); Linux: h264_file_linux.cpp (ffmpeg)
+  Impl *_m = nullptr;
+#endif
+  Format _f;
+  int64_t _last_t = -1;
+  uint64_t _frames = 0;
+  std::string _err;
+};
+
+}  // namespace arx

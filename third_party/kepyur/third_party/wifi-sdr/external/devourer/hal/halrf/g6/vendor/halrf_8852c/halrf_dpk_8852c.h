@@ -1,1 +1,53 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMUkZfRFBLXzg4NTJDSF9fDQojZGVmaW5lIF9fSEFMUkZfRFBLXzg4NTJDSF9fDQojaWZkZWYgUkZfODg1MkNfU1VQUE9SVA0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLURlZmluZSBQYXJhbWV0ZXJzLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQojZGVmaW5lIERQS19WRVJfODg1MkMgMHgxZQ0KI2RlZmluZSBEUEtfUkZfUEFUSF9NQVhfODg1MkMgMg0KI2RlZmluZSBEUEtfS0lQX1JFR19OVU1fODg1MkMgNw0KI2RlZmluZSBEUEtfQkJfUkVHX05VTV84ODUyQyAyDQojZGVmaW5lIERQS19SRl9SRUdfTlVNXzg4NTJDIDcNCiNkZWZpbmUgRFBLX1BBVEhfQV84ODUyQyAxDQojZGVmaW5lIERQS19QQVRIX0JfODg1MkMgMQ0KI2RlZmluZSBQQVRIX09GU1RfODg1MkMgMHgxMDANCiNkZWZpbmUgQ0hfT0ZTVF84ODUyQyAweDQNCiNkZWZpbmUgUEhZX09GU1RfODg1MkMgMHg4MA0KI2RlZmluZSBEUEtfQllfTkNUTF84ODUyQyAxDQojZGVmaW5lIERQS19SRUxPQURfRU5fODg1MkMgMA0KI2RlZmluZSBEUEtfUkVHX0RCRyAwDQojZGVmaW5lIERQS19SWFNSQU1fREJHXzg4NTJDIDANCg0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1FbmQgRGVmaW5lIFBhcmFtZXRlcnMtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0Kdm9pZCBoYWxyZl9kcGtfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgsIGJvb2wgZm9yY2UpOw0KDQp2b2lkIGhhbHJmX2Rwa19vbm9mZl84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcmZfcGF0aCBwYXRoLCBib29sIG9mZik7DQoNCnZvaWQgaGFscmZfZHBrX3RyYWNrXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCiNlbmRpZg0KI2VuZGlmIC8qICBfX0hBTFJGX0RQS184ODUyQ0hfXyAqLw0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALRF_DPK_8852CH__
+#define __HALRF_DPK_8852CH__
+#ifdef RF_8852C_SUPPORT
+/*--------------------------Define Parameters-------------------------------*/
+#define DPK_VER_8852C 0x1e
+#define DPK_RF_PATH_MAX_8852C 2
+#define DPK_KIP_REG_NUM_8852C 7
+#define DPK_BB_REG_NUM_8852C 2
+#define DPK_RF_REG_NUM_8852C 7
+#define DPK_PATH_A_8852C 1
+#define DPK_PATH_B_8852C 1
+#define PATH_OFST_8852C 0x100
+#define CH_OFST_8852C 0x4
+#define PHY_OFST_8852C 0x80
+#define DPK_BY_NCTL_8852C 1
+#define DPK_RELOAD_EN_8852C 0
+#define DPK_REG_DBG 0
+#define DPK_RXSRAM_DBG_8852C 0
+
+/*---------------------------End Define Parameters----------------------------*/
+
+void halrf_dpk_8852c(struct rf_info *rf, enum phl_phy_idx phy_idx, bool force);
+
+void halrf_dpk_onoff_8852c(struct rf_info *rf, enum rf_path path, bool off);
+
+void halrf_dpk_track_8852c(struct rf_info *rf);
+
+#endif
+#endif /*  __HALRF_DPK_8852CH__ */

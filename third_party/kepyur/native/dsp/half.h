@@ -1,1 +1,82 @@
-Ly8gZnB2RFJPSUQ6IDE2LWJpdCBmbG9hdHMgKElFRUUgaGFsZiBwcmVjaXNpb24sIGVpZ2h0IHRvIGEgTkVPTiByZWdpc3Rlcikgb24gYW4gYXJtNjQgY29yZSB0aGF0IGhhcyBBUk12OC4yJ3MgRlAxNg0KLy8gYXJpdGhtZXRpYzogd2hhdCBIRFplcm8ncyByZXNhbXBsZXIgKGhkei9yZXNhbXBsZS5jcHApLCB0aGUgYW5hbG9nIGZyb250IGVuZCAoaGFsZl9kZW1vZC5jcHA6IGRlbW9kKCkgYXQgNDAgTVMvczsNCi8vIGNoYW5uZWxfZmlsdGVyLmNwcDogdGhlIGNoYW5uZWwgZmlsdGVyKSBhbmQgdGhlIGNvbWIncyBsaW5lcyAobGluZV9zZXBhcmF0b3IuY3BwLCBieSBsYW5lcy5oKSBzaGFyZS4gVGhlIHZhbHVlcyBhcmUNCi8vIGtlcHQgYXMgdGhlaXIgYml0cyAodWludDE2X3QpLCBzbyB0aGF0IGFycmF5cyBvZiB0aGVtIGNhbiBiZSBtZW1iZXJzIG9uIGFueSBtYWNoaW5lOyBvbmx5IGFybTY0IGJ1aWxkcyB0aGUgY29kZSB0aGF0DQovLyBjb3VudHMgaW4gdGhlbS4NCiNwcmFnbWEgb25jZQ0KDQojaW5jbHVkZSA8Y3N0ZGludD4NCiNpbmNsdWRlIDxjc3RyaW5nPg0KDQojaWYgZGVmaW5lZChfX2FhcmNoNjRfXykNCiNpbmNsdWRlIDxhcm1fbmVvbi5oPg0KI2lmIGRlZmluZWQoX19saW51eF9fKQ0KI2luY2x1ZGUgPHN5cy9hdXh2Lmg+DQojZW5kaWYNCiNlbmRpZg0KDQovLyBGdW5jdGlvbnMgdGhhdCB1c2UgdGhlIEZQMTYgaW5zdHJ1Y3Rpb25zIGFyZSBjb21waWxlZCBmb3IgY29yZXMgdGhhdCBoYXZlIHRoZW0sIGFuZCBvbmx5IHN1Y2ggYSBjb3JlIHJ1bnMgdGhlbQ0KLy8gKGhhbGY6OmNwdV9oYXNfZnAxNikuIEVsc2V3aGVyZSB0aGFuIGFybTY0IHRoZSBhdHRyaWJ1dGVzIGFyZSBub3RoaW5nICh0aGUgcmVzYW1wbGVyJ3MgcGxhaW4gQysrIEhhbGYgdXNlcyB0aGVtKS4NCiNpZiBkZWZpbmVkKF9fYWFyY2g2NF9fKQ0KI2RlZmluZSBLUF9IQUxGX0NPREUgX19hdHRyaWJ1dGVfXygodGFyZ2V0KCJhcmNoPWFybXY4LjItYStmcDE2IikpKQ0KI2RlZmluZSBLUF9IQUxGX0lOTElORSBLUF9IQUxGX0NPREUgaW5saW5lIF9fYXR0cmlidXRlX18oKGFsd2F5c19pbmxpbmUpKSAgLy8gKGludG8gc3VjaCBhIGZ1bmN0aW9uLCBvciBubyBidWlsZCkNCiNlbHNlDQojZGVmaW5lIEtQX0hBTEZfQ09ERQ0KI2RlZmluZSBLUF9IQUxGX0lOTElORSBpbmxpbmUNCiNlbmRpZg0KDQpuYW1lc3BhY2Uga3A6OmhhbGYgew0KDQovLyBXaGV0aGVyIHRoaXMgY29yZSBoYXMgdGhlIEZQMTYgYXJpdGhtZXRpYywgc2NhbGFyIGFuZCB2ZWN0b3IgKHRoZSBDb3J0ZXgtQTU1LCBBNzUgYW5kIEFybSdzIGNvcmVzIHNpbmNlOyBub3QgYW4NCi8vIEE1MywgQTU3LCBBNzIgb3IgQTczKTogYXNrZWQgb2YgdGhlIGtlcm5lbC4gZmFsc2Ugb2ZmIGFybTY0Lg0KaW5saW5lIGJvb2wgY3B1X2hhc19mcDE2KCkgew0KI2lmIGRlZmluZWQoX19hYXJjaDY0X18pICYmIGRlZmluZWQoX19saW51eF9fKQ0KICBjb25zdGV4cHIgdW5zaWduZWQgbG9uZyBmcGhwID0gMXVsIDw8IDksIGFzaW1kaHAgPSAxdWwgPDwgMTA7ICAvLyA8YXNtL2h3Y2FwLmg+OiBGUDE2LCBzY2FsYXIgYW5kIHZlY3Rvcg0KICByZXR1cm4gKGdldGF1eHZhbChBVF9IV0NBUCkgJiAoZnBocCB8IGFzaW1kaHApKSA9PSAoZnBocCB8IGFzaW1kaHApOw0KI2VsaWYgZGVmaW5lZChfX2FhcmNoNjRfXykgJiYgZGVmaW5lZChfX0FSTV9GRUFUVVJFX0ZQMTZfVkVDVE9SX0FSSVRITUVUSUMpDQogIHJldHVybiB0cnVlOyAgLy8gKGFybTY0IG9mZiBMaW51eDogYnVpbHQgZm9yIGNvcmVzIHRoYXQgaGF2ZSBpdCwgYXMgZm9yIGFuIEFwcGxlIG9uZSkNCiNlbHNlDQogIHJldHVybiBmYWxzZTsNCiNlbmRpZg0KfQ0KDQojaWYgZGVmaW5lZChfX2FhcmNoNjRfXykNCi8vIGEgMzItYml0IGZsb2F0IGFzIGEgMTYtYml0IGZsb2F0J3MgYml0cyAodG8gdGhlIG5lYXJlc3Q6IGZjdnQsIHdoaWNoIGV2ZXJ5IGFybTY0IGNvcmUgaGFzKSwgYW5kIGJhY2sNCmlubGluZSB1aW50MTZfdCB0bzE2KGZsb2F0IHYpIHsNCiAgY29uc3QgX19mcDE2IGggPSB2Ow0KICB1aW50MTZfdCB1Ow0KICBzdGQ6Om1lbWNweSgmdSwgJmgsIHNpemVvZiB1KTsNCiAgcmV0dXJuIHU7DQp9DQovLyAuLi4gYW5kIGEgZG91YmxlLCByb3VuZGVkIG9uY2UgKHRocm91Z2ggYSAzMi1iaXQgZmxvYXQgaXQgd291bGQgYmUgcm91bmRlZCB0d2ljZSwgYW5kIG5vdyBhbmQgdGhlbiBvbmUgc3RlcCBvZmYpDQppbmxpbmUgdWludDE2X3QgdG8xNihkb3VibGUgdikgew0KICBjb25zdCBfX2ZwMTYgaCA9IHY7DQogIHVpbnQxNl90IHU7DQogIHN0ZDo6bWVtY3B5KCZ1LCAmaCwgc2l6ZW9mIHUpOw0KICByZXR1cm4gdTsNCn0NCmlubGluZSBmbG9hdCB0bzMyKHVpbnQxNl90IGJpdHMpIHsNCiAgX19mcDE2IGg7DQogIHN0ZDo6bWVtY3B5KCZoLCAmYml0cywgc2l6ZW9mIGgpOw0KICByZXR1cm4gc3RhdGljX2Nhc3Q8ZmxvYXQ+KGgpOw0KfQ0KDQpLUF9IQUxGX0lOTElORSBmbG9hdDE2eDhfdCBsb2FkOGgoY29uc3QgdWludDE2X3QgKnApIHsgcmV0dXJuIHZyZWludGVycHJldHFfZjE2X3UxNih2bGQxcV91MTYocCkpOyB9DQpLUF9IQUxGX0lOTElORSB2b2lkIHN0b3JlOGgodWludDE2X3QgKnAsIGZsb2F0MTZ4OF90IHYpIHsgdnN0MXFfdTE2KHAsIHZyZWludGVycHJldHFfdTE2X2YxNih2KSk7IH0NCktQX0hBTEZfSU5MSU5FIGZsb2F0MTZ4OF90IGR1cDhoKGZsb2F0IHYpIHsgcmV0dXJuIHZkdXBxX25fZjE2KHN0YXRpY19jYXN0PGZsb2F0MTZfdD4odikpOyB9DQpLUF9IQUxGX0lOTElORSBmbG9hdDE2eDhfdCBkdXA4aF9iaXRzKHVpbnQxNl90IGIpIHsgcmV0dXJuIHZyZWludGVycHJldHFfZjE2X3UxNih2ZHVwcV9uX3UxNihiKSk7IH0NCi8vIGVpZ2h0IDMyLWJpdCBmbG9hdHMgYXQgcCBhcyAxNi1iaXQsIGFuZCBiYWNrICh0byB0aGUgbmVhcmVzdCkNCktQX0hBTEZfSU5MSU5FIGZsb2F0MTZ4OF90IGxvYWQ4Zihjb25zdCBmbG9hdCAqcCkgew0KICByZXR1cm4gdmN2dF9oaWdoX2YxNl9mMzIodmN2dF9mMTZfZjMyKHZsZDFxX2YzMihwKSksIHZsZDFxX2YzMihwICsgNCkpOw0KfQ0KS1BfSEFMRl9JTkxJTkUgdm9pZCBzdG9yZThmKGZsb2F0ICpwLCBmbG9hdDE2eDhfdCB2KSB7DQogIHZzdDFxX2YzMihwLCB2Y3Z0X2YzMl9mMTYodmdldF9sb3dfZjE2KHYpKSk7DQogIHZzdDFxX2YzMihwICsgNCwgdmN2dF9oaWdoX2YzMl9mMTYodikpOw0KfQ0KLy8gbiAxNi1iaXQgZmxvYXRzIGF0IGggYXMgMzItYml0IGF0IGYsIGFuZCBvbiB0byB0aGUgbmV4dCBtdWx0aXBsZSBvZiA4IChib3RoIGFycmF5cyBoYXZlIHRoZSByb29tKQ0KS1BfSEFMRl9DT0RFIGlubGluZSB2b2lkIHRvX2Zsb2F0cyhjb25zdCB1aW50MTZfdCAqX19yZXN0cmljdCBoLCBpbnQgbiwgZmxvYXQgKl9fcmVzdHJpY3QgZikgew0KICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkgKz0gOCkgc3RvcmU4ZihmICsgaSwgbG9hZDhoKGggKyBpKSk7DQp9DQojZW5kaWYNCg0KfSAgLy8gbmFtZXNwYWNlIGtwOjpoYWxmDQo=
+// fpvDROID: 16-bit floats (IEEE half precision, eight to a NEON register) on an arm64 core that has ARMv8.2's FP16
+// arithmetic: what HDZero's resampler (hdz/resample.cpp), the analog front end (half_demod.cpp: demod() at 40 MS/s;
+// channel_filter.cpp: the channel filter) and the comb's lines (line_separator.cpp, by lanes.h) share. The values are
+// kept as their bits (uint16_t), so that arrays of them can be members on any machine; only arm64 builds the code that
+// counts in them.
+#pragma once
+
+#include <cstdint>
+#include <cstring>
+
+#if defined(__aarch64__)
+#include <arm_neon.h>
+#if defined(__linux__)
+#include <sys/auxv.h>
+#endif
+#endif
+
+// Functions that use the FP16 instructions are compiled for cores that have them, and only such a core runs them
+// (half::cpu_has_fp16). Elsewhere than arm64 the attributes are nothing (the resampler's plain C++ Half uses them).
+#if defined(__aarch64__)
+#define KP_HALF_CODE __attribute__((target("arch=armv8.2-a+fp16")))
+#define KP_HALF_INLINE KP_HALF_CODE inline __attribute__((always_inline))  // (into such a function, or no build)
+#else
+#define KP_HALF_CODE
+#define KP_HALF_INLINE inline
+#endif
+
+namespace kp::half {
+
+// Whether this core has the FP16 arithmetic, scalar and vector (the Cortex-A55, A75 and Arm's cores since; not an
+// A53, A57, A72 or A73): asked of the kernel. false off arm64.
+inline bool cpu_has_fp16() {
+#if defined(__aarch64__) && defined(__linux__)
+  constexpr unsigned long fphp = 1ul << 9, asimdhp = 1ul << 10;  // <asm/hwcap.h>: FP16, scalar and vector
+  return (getauxval(AT_HWCAP) & (fphp | asimdhp)) == (fphp | asimdhp);
+#elif defined(__aarch64__) && defined(__ARM_FEATURE_FP16_VECTOR_ARITHMETIC)
+  return true;  // (arm64 off Linux: built for cores that have it, as for an Apple one)
+#else
+  return false;
+#endif
+}
+
+#if defined(__aarch64__)
+// a 32-bit float as a 16-bit float's bits (to the nearest: fcvt, which every arm64 core has), and back
+inline uint16_t to16(float v) {
+  const __fp16 h = v;
+  uint16_t u;
+  std::memcpy(&u, &h, sizeof u);
+  return u;
+}
+// ... and a double, rounded once (through a 32-bit float it would be rounded twice, and now and then one step off)
+inline uint16_t to16(double v) {
+  const __fp16 h = v;
+  uint16_t u;
+  std::memcpy(&u, &h, sizeof u);
+  return u;
+}
+inline float to32(uint16_t bits) {
+  __fp16 h;
+  std::memcpy(&h, &bits, sizeof h);
+  return static_cast<float>(h);
+}
+
+KP_HALF_INLINE float16x8_t load8h(const uint16_t *p) { return vreinterpretq_f16_u16(vld1q_u16(p)); }
+KP_HALF_INLINE void store8h(uint16_t *p, float16x8_t v) { vst1q_u16(p, vreinterpretq_u16_f16(v)); }
+KP_HALF_INLINE float16x8_t dup8h(float v) { return vdupq_n_f16(static_cast<float16_t>(v)); }
+KP_HALF_INLINE float16x8_t dup8h_bits(uint16_t b) { return vreinterpretq_f16_u16(vdupq_n_u16(b)); }
+// eight 32-bit floats at p as 16-bit, and back (to the nearest)
+KP_HALF_INLINE float16x8_t load8f(const float *p) {
+  return vcvt_high_f16_f32(vcvt_f16_f32(vld1q_f32(p)), vld1q_f32(p + 4));
+}
+KP_HALF_INLINE void store8f(float *p, float16x8_t v) {
+  vst1q_f32(p, vcvt_f32_f16(vget_low_f16(v)));
+  vst1q_f32(p + 4, vcvt_high_f32_f16(v));
+}
+// n 16-bit floats at h as 32-bit at f, and on to the next multiple of 8 (both arrays have the room)
+KP_HALF_CODE inline void to_floats(const uint16_t *__restrict h, int n, float *__restrict f) {
+  for (int i = 0; i < n; i += 8) store8f(f + i, load8h(h + i));
+}
+#endif
+
+}  // namespace kp::half

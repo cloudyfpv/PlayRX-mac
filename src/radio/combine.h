@@ -1,1 +1,94 @@
-Ly8gVHdvLWFudGVubmEgdmlkZW86IHBhdGggQSBhbmQgcGF0aCBCIG9mIHRoZSA4ODEyQlUgY29tYmluZWQgaW50byBvbmUgc3RyZWFtIGJlZm9yZSBGTSBkZW1vZHVsYXRpb24gKG1heGltYWwtcmF0aW8KLy8gY29tYmluaW5nKS4KLy8KLy8gT25lIGNoaXAgYW5kIG9uZSBjbG9jaywgYnV0IG5vdCBvbiBldmVyeSBhZGFwdGVyIGFyZSB0aGUgdHdvIHBhdGhzIGluIHN0ZXA6IG1vc3QgbWVhc3VyZSAwIHNhbXBsZXMgYXBhcnQsIHdpZmktc2RyCi8vIG1lYXN1cmVkIEIgfjE0NiBucyAoNiBzYW1wbGVzIGF0IDQwIE1TL3MpIGFoZWFkIG9mIEEgb24gb25lLiBBIHRpbWUgb2Zmc2V0IGlzIGEgcGhhc2UgdGhhdCBncm93cyB3aXRoIGZyZXF1ZW5jeSwKLy8gd2hpY2ggb25lIHBoYXNlIHBlciBibG9jayBjYW5ub3QgdW5kbzogYWRkZWQgYXMgdGhleSBjb21lLCBzdWNoIHBhdGhzIGNhbmNlbCBwYXJ0cyBvZiB0aGUgYmFuZCAoYXQgMyBzYW1wbGVzIG9mCi8vIDIwIE1TL3MgdGhlIHBpY3R1cmUgaXMgZ29uZSkuIFNvIHRoZSBvZmZzZXQgaXMgbWVhc3VyZWQgZnJvbSB0aGUgcGF0aHMnIG93biBjb3JyZWxhdGlvbiBhdCBlYWNoIGxhZywgb25jZSBhdCB0aGUKLy8gc3RhcnQgYW5kIHRoZW4gZXZlcnkgaGFsZiBzZWNvbmQsIGFuZCB0aGUgbGVhZGluZyBwYXRoIGlzIGRlbGF5ZWQgYnkgdGhhdCBtYW55IHdob2xlIHNhbXBsZXMuIEEgbWVhc3VyZW1lbnQKLy8gY291bnRzIG9ubHkgd2hlbiBvbmUgbGFnIHN0YW5kcyBvdXQgY2xlYXJseTsgdW50aWwgb25lIGRvZXMsIHRoZSBwYXRocyBhcmUgdGFrZW4gYXMgdGhleSBjb21lLiBUaGUgb2Zmc2V0IGJlbG9uZ3MKLy8gdG8gdGhlIGFkYXB0ZXIsIG5vdCB0aGUgc2lnbmFsOiByZXNldCgpIGtlZXBzIHdoYXQgd2FzIG1lYXN1cmVkIGF0IGVhY2ggc2FtcGxlIHJhdGUuIChUaGUgbWVhc3VyZW1lbnQgaXMKLy8gZnB2RFJPSUQncywgZ2l0aHViLmNvbS9BdWJ1cm4vZnB2RFJPSUQsIEdQTC0yLjAsIG5hdGl2ZS9yYWRpby9jb21iaW5lLiouKQovLwovLyBFdmVyeSBibG9jayBvZiBrQmxvY2sgc2FtcGxlczogZWFjaCBwYXRoJ3Mgc2lnbmFsIGFuZCBub2lzZSBwb3dlciAodGhlIE0yTTQgZXN0aW1hdG9yOiB0aGUgRk0gY2FycmllciBoYXMgYQovLyBjb25zdGFudCBlbnZlbG9wZSwgc28gIFMgPSBzcXJ0KDIgTTJeMiAtIE00KSwgIE4gPSBNMiAtIFMpLCBhbmQgdGhlIHBoYXNlIG9mIEIgcmVsYXRpdmUgdG8gQSAoZnJvbSB0aGVpcgovLyBjcm9zcy1jb3JyZWxhdGlvbikuIEIgaXMgdHVybmVkIGludG8gc3RlcCB3aXRoIEEsIGFuZCBlYWNoIHBhdGggaXMgd2VpZ2h0ZWQgYnkgaXRzIGFtcGxpdHVkZSAvIG5vaXNlCi8vIChzcXJ0KFMpIC8gTiksIHNvIGEgZmFkZWQgb3IgbWlzc2luZyBhbnRlbm5hIGRyb3BzIG91dCBieSBpdHNlbGYgYW5kIHR3byBnb29kIG9uZXMgYWRkIHVwICh+MyBkQiBtb3JlIFNOUiwKLy8gYW5kIGZhciBmZXdlciBvZiB0aGUgZGVlcCBmYWRlcyB0aGF0IG1ha2Ugc3BhcmtsZXMpLiBXZWlnaHRzIG1vdmUgc21vb3RobHkgZnJvbSBibG9jayB0byBibG9jay4KI3ByYWdtYSBvbmNlCiNpbmNsdWRlIDxjb21wbGV4PgojaW5jbHVkZSA8Y3N0ZGRlZj4KI2luY2x1ZGUgPGNzdGRpbnQ+CgojaW5jbHVkZSAiZnVzZS5oIgoKbmFtZXNwYWNlIGFyeCB7Cgp1c2luZyBjZiA9IHN0ZDo6Y29tcGxleDxmbG9hdD47CgpjbGFzcyBDb21iaW5lciB7CnB1YmxpYzoKICBzdGF0aWMgY29uc3RleHByIHNpemVfdCBrQmxvY2sgPSAxMDI0OwogIHN0YXRpYyBjb25zdGV4cHIgaW50IGtNYXhMYWcgPSAxMjsgIC8vIHRoZSBsYXJnZXN0IHRpbWUgb2Zmc2V0IGJldHdlZW4gdGhlIHBhdGhzIGxvb2tlZCBmb3IsIGluIHNhbXBsZXMKCiAgLy8gU3RhcnQgYWZyZXNoIGF0IHNhbXBsZSByYXRlIGZzIChhIG5ldyBjYXJyaWVyLCBjb21iaW5pbmcgc3dpdGNoZWQgb24pOiBvbmx5IHRoZSBvZmZzZXRzIG1lYXN1cmVkIGFyZSBrZXB0LgogIHZvaWQgcmVzZXQoZG91YmxlIGZzKTsKICAvLyBBbm90aGVyIGFkYXB0ZXI6IHRoZSBvZmZzZXRzIG1lYXN1cmVkIGFyZSBmb3Jnb3R0ZW4gdG9vLgogIHZvaWQgZm9yZ2V0KCk7CiAgLy8gRnVzaW9uIChmdXNlLmgpIGluIHBsYWNlIG9mIG9uZSB3ZWlnaHQgcGVyIHBhdGg6IHRha2VzIGVmZmVjdCB3aXRoIHRoZSBuZXh0IHByb2Nlc3MoKQogIHZvaWQgc2V0X2Z1c2lvbihib29sIG9uKSB7CiAgICBpZiAob24gJiYgIV9mdXNpb24pIF9mdXNlLnJlc2V0KCk7CiAgICBfZnVzaW9uID0gb247CiAgfQogIC8vIFRoZSBuZXh0IHByb2Nlc3MoKSBkb2VzIG5vdCBmb2xsb3cgb24gZnJvbSB0aGUgbGFzdCBvbmUgKHRoZSBzdHJlYW0gcmVzdGFydGVkLCBiYW5rcyBsb3N0KS4KICB2b2lkIGN1dCgpIHsgX2N1dCA9IHRydWU7IH0KICAvLyBhOiBwYXRoIEEsIHJlcGxhY2VkIGJ5IHRoZSBjb21iaW5lZCBzdHJlYW07IGI6IHBhdGggQiAoRFNQIHRocmVhZCBvbmx5LCBsaWtlIHRha2Vfc3RhdHMpLiBBIGJhbmsgYXQgYSB0aW1lLgogIHZvaWQgcHJvY2VzcyhjZiAqYSwgY29uc3QgY2YgKmIsIHNpemVfdCBuKTsgIC8vIGluIGJsb2NrcyBvZiBrQmxvY2sgKGEgc2hvcnRlciBsYXN0IGJsb2NrIGlzIGZpbmUpCgogIHN0cnVjdCBTdGF0cyB7CiAgICBmbG9hdCBzbnJfYV9kYiA9IC05OSwgc25yX2JfZGIgPSAtOTksIHNucl9jX2RiID0gLTk5OyAgLy8gcGVyIHBhdGggYW5kIGNvbWJpbmVkIChzdW0pLCB3aWRlYmFuZCwgZEIKICAgIGZsb2F0IGJfc2hhcmUgPSAwOyAgICAgIC8vIEIncyBwYXJ0IG9mIHRoZSBjb21iaW5lZCBzaWduYWwtdG8tbm9pc2UgKDAgPSBBIG9ubHksIDAuNSA9IGVxdWFsLCAxID0gQiBvbmx5KQogICAgZmxvYXQgYV9mYWRlID0gMDsgICAgICAgLy8gZnJhY3Rpb24gb2YgdGhlIHRpbWUgQSBhbG9uZSB3YXMgYmVsb3cga0ZhZGVEYiAuLi4KICAgIGZsb2F0IHJlc2N1ZWQgPSAwOyAgICAgIC8vIC4uLiBvZiB3aGljaCB0aGUgY29tYmluZWQgc3RyZWFtIHdhcyBiYWNrIGFib3ZlIGl0CiAgICBmbG9hdCBjb2hlcmVuY2UgPSAwOyAgICAvLyB8Y29ycmVsYXRpb258IG9mIEEgYW5kIEIgKDEgPSB0aGUgc2FtZSBzaWduYWwsIDAgPSBubyByZWxhdGlvbikKICAgIGludCBsYWcgPSAwOyAgICAgICAgICAgICAgIC8vIHNhbXBsZXMgcGF0aCBCIGxlYWRzIHBhdGggQSBieSwgYXMgY29tcGVuc2F0ZWQgKG5lZ2F0aXZlOiBBIGxlYWRzKQogICAgZmxvYXQgZnVzZWQgPSAwOyAgICAgICAgICAgLy8gaG93IG11Y2ggb2YgdGhlIHN0cmVhbSBGdXNpb24ncyBmaWx0ZXJzIG1hZGUgKDA6IERpdmVyc2l0eSdzIHdlaWdodHMgdGhyb3VnaG91dCkKICAgIGJvb2wgbGFnX21lYXN1cmVkID0gZmFsc2U7IC8vIGZhbHNlOiBub25lIGhhcyBzdG9vZCBvdXQgeWV0IGF0IHRoaXMgc2FtcGxlIHJhdGUKICB9OwogIC8vIGF2ZXJhZ2VzIHNpbmNlIHRoZSBsYXN0IGNhbGwgKGNhbGwgfjEvcykKICBTdGF0cyB0YWtlX3N0YXRzKCk7CiAgc3RhdGljIGNvbnN0ZXhwciBmbG9hdCBrRmFkZURiID0gNjsgIC8vIHdpZGViYW5kIFNOUiBiZWxvdyB3aGljaCB0aGUgcGljdHVyZSBzdGFydHMgdG8gc3BhcmtsZSAocm91Z2hseSkKCnByaXZhdGU6CiAgdm9pZCBibG9jayhjZiAqYSwgY29uc3QgY2YgKmIsIHNpemVfdCBuKTsKICB2b2lkIG1lYXN1cmVfbGFnKGNvbnN0IGNmICphLCBjb25zdCBjZiAqYik7CiAgdm9pZCBwaWNrX2xhZygpOwogIC8vIHRpbWUgb2Zmc2V0IGJldHdlZW4gdGhlIHBhdGhzCiAgc3RhdGljIGNvbnN0ZXhwciBpbnQga0xhZ3MgPSAyICoga01heExhZyArIDE7CiAgZG91YmxlIF9mcyA9IDQwZTY7CiAgaW50IF9sYWcgPSAwOwogIGJvb2wgX2xhZ19tZWFzdXJlZCA9IGZhbHNlOwogIGJvb2wgX2N1dCA9IHRydWU7CiAgY2YgX3RhaWxfYVtrTWF4TGFnXSA9IHt9LCBfdGFpbF9iW2tNYXhMYWddID0ge307ICAvLyBlYWNoIHBhdGgncyBsYXN0IHNhbXBsZXMgb2YgdGhlIHByZXZpb3VzIHByb2Nlc3MoKQogIGRvdWJsZSBfcVtrTGFnc10gPSB7fSwgX3FwID0gMDsgIC8vIHRoZSBtZWFzdXJlbWVudCB1bmRlciB3YXk6IHxjb3JyZWxhdGlvbnxeMiBwZXIgbGFnLCBhbmQgdGhlIHBvd2VycycgcHJvZHVjdAogIGludCBfc2xpY2VzID0gMDsKICBpbnQ2NF90IF9sYWdfd2FpdCA9IDA7ICAvLyBzYW1wbGVzIHVudGlsIHRoZSBuZXh0IG1lYXN1cmVtZW50CiAgc3RhdGljIGNvbnN0ZXhwciBzaXplX3Qga0tub3duQ291bnQgPSAzOwogIHN0cnVjdCBLbm93biB7CiAgICBkb3VibGUgZnMgPSAwOwogICAgaW50IGxhZyA9IDA7CiAgfSBfa25vd25ba0tub3duQ291bnRdOyAgLy8gbWVhc3VyZWQgc28gZmFyICg0MCwgMjAgTVMvcywgb25lIG1vcmUpCiAgYm9vbCBfZnVzaW9uID0gZmFsc2U7CiAgRnVzZXIgX2Z1c2U7CiAgYm9vbCBfaW5pdCA9IGZhbHNlOwogIGNmIF9kY2F7fSwgX2RjYnt9OwogIGRvdWJsZSBfbTJhID0gMCwgX200YSA9IDAsIF9tMmIgPSAwLCBfbTRiID0gMDsKICBzdGQ6OmNvbXBsZXg8ZG91YmxlPiBfY3t9OwogIGRvdWJsZSBfbm9pc2VfYSA9IDAsIF9ub2lzZV9iID0gMDsgIC8vIG5vaXNlIHBvd2VyIG9mIGVhY2ggcGF0aCwgYXZlcmFnZWQgc2xvd2x5CiAgY2YgX3dhezEsIDB9LCBfd2J7MCwgMH07ICAvLyB0aGUgd2VpZ2h0cyBpbiBlZmZlY3QgYXQgdGhlIGVuZCBvZiB0aGUgbGFzdCBibG9jawogIC8vIHN0YXRzCiAgZG91YmxlIF9zYSA9IDAsIF9zYiA9IDAsIF9zYyA9IDAsIF9zaGFyZSA9IDAsIF9jb2ggPSAwOwogIHNpemVfdCBfbmIgPSAwLCBfZmFkZSA9IDAsIF9yZXNjID0gMDsKfTsKCn0gIC8vIG5hbWVzcGFjZSBhcngK
+// Two-antenna video: path A and path B of the 8812BU combined into one stream before FM demodulation (maximal-ratio
+// combining).
+//
+// One chip and one clock, but not on every adapter are the two paths in step: most measure 0 samples apart, wifi-sdr
+// measured B ~146 ns (6 samples at 40 MS/s) ahead of A on one. A time offset is a phase that grows with frequency,
+// which one phase per block cannot undo: added as they come, such paths cancel parts of the band (at 3 samples of
+// 20 MS/s the picture is gone). So the offset is measured from the paths' own correlation at each lag, once at the
+// start and then every half second, and the leading path is delayed by that many whole samples. A measurement
+// counts only when one lag stands out clearly; until one does, the paths are taken as they come. The offset belongs
+// to the adapter, not the signal: reset() keeps what was measured at each sample rate. (The measurement is
+// fpvDROID's, github.com/Auburn/fpvDROID, GPL-2.0, native/radio/combine.*.)
+//
+// Every block of kBlock samples: each path's signal and noise power (the M2M4 estimator: the FM carrier has a
+// constant envelope, so  S = sqrt(2 M2^2 - M4),  N = M2 - S), and the phase of B relative to A (from their
+// cross-correlation). B is turned into step with A, and each path is weighted by its amplitude / noise
+// (sqrt(S) / N), so a faded or missing antenna drops out by itself and two good ones add up (~3 dB more SNR,
+// and far fewer of the deep fades that make sparkles). Weights move smoothly from block to block.
+#pragma once
+#include <complex>
+#include <cstddef>
+#include <cstdint>
+
+#include "fuse.h"
+
+namespace arx {
+
+using cf = std::complex<float>;
+
+class Combiner {
+public:
+  static constexpr size_t kBlock = 1024;
+  static constexpr int kMaxLag = 12;  // the largest time offset between the paths looked for, in samples
+
+  // Start afresh at sample rate fs (a new carrier, combining switched on): only the offsets measured are kept.
+  void reset(double fs);
+  // Another adapter: the offsets measured are forgotten too.
+  void forget();
+  // Fusion (fuse.h) in place of one weight per path: takes effect with the next process()
+  void set_fusion(bool on) {
+    if (on && !_fusion) _fuse.reset();
+    _fusion = on;
+  }
+  // The next process() does not follow on from the last one (the stream restarted, banks lost).
+  void cut() { _cut = true; }
+  // a: path A, replaced by the combined stream; b: path B (DSP thread only, like take_stats). A bank at a time.
+  void process(cf *a, const cf *b, size_t n);  // in blocks of kBlock (a shorter last block is fine)
+
+  struct Stats {
+    float snr_a_db = -99, snr_b_db = -99, snr_c_db = -99;  // per path and combined (sum), wideband, dB
+    float b_share = 0;      // B's part of the combined signal-to-noise (0 = A only, 0.5 = equal, 1 = B only)
+    float a_fade = 0;       // fraction of the time A alone was below kFadeDb ...
+    float rescued = 0;      // ... of which the combined stream was back above it
+    float coherence = 0;    // |correlation| of A and B (1 = the same signal, 0 = no relation)
+    int lag = 0;               // samples path B leads path A by, as compensated (negative: A leads)
+    float fused = 0;           // how much of the stream Fusion's filters made (0: Diversity's weights throughout)
+    bool lag_measured = false; // false: none has stood out yet at this sample rate
+  };
+  // averages since the last call (call ~1/s)
+  Stats take_stats();
+  static constexpr float kFadeDb = 6;  // wideband SNR below which the picture starts to sparkle (roughly)
+
+private:
+  void block(cf *a, const cf *b, size_t n);
+  void measure_lag(const cf *a, const cf *b);
+  void pick_lag();
+  // time offset between the paths
+  static constexpr int kLags = 2 * kMaxLag + 1;
+  double _fs = 40e6;
+  int _lag = 0;
+  bool _lag_measured = false;
+  bool _cut = true;
+  cf _tail_a[kMaxLag] = {}, _tail_b[kMaxLag] = {};  // each path's last samples of the previous process()
+  double _q[kLags] = {}, _qp = 0;  // the measurement under way: |correlation|^2 per lag, and the powers' product
+  int _slices = 0;
+  int64_t _lag_wait = 0;  // samples until the next measurement
+  static constexpr size_t kKnownCount = 3;
+  struct Known {
+    double fs = 0;
+    int lag = 0;
+  } _known[kKnownCount];  // measured so far (40, 20 MS/s, one more)
+  bool _fusion = false;
+  Fuser _fuse;
+  bool _init = false;
+  cf _dca{}, _dcb{};
+  double _m2a = 0, _m4a = 0, _m2b = 0, _m4b = 0;
+  std::complex<double> _c{};
+  double _noise_a = 0, _noise_b = 0;  // noise power of each path, averaged slowly
+  cf _wa{1, 0}, _wb{0, 0};  // the weights in effect at the end of the last block
+  // stats
+  double _sa = 0, _sb = 0, _sc = 0, _share = 0, _coh = 0;
+  size_t _nb = 0, _fade = 0, _resc = 0;
+};
+
+}  // namespace arx

@@ -1,1 +1,39 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDIwIFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMQkJfQVBJX0JFX0hXX0hfDQojZGVmaW5lIF9IQUxCQl9BUElfQkVfSFdfSF8NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0Kc3RydWN0IGJiX2luZm87DQp1OCBoYWxiYl9nZXRfcHJpbV9zYl9iZShzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGNlbnRyYWxfY2gsIHU4IHByaV9jaCwNCgkJCWVudW0gY2hhbm5lbF93aWR0aCBidyk7DQoNCnUxNiBoYWxiYl9wcmkyMF9iaXRtYXBfYmUoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLCB1OCBwcmlfY2gsDQoJCQkgIGVudW0gY2hhbm5lbF93aWR0aCBidyk7DQoNCnUxNiBoYWxiYl9jaDIwX3dpdGhfZGF0YV9sdXRfYmUoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIGNoYW5uZWxfd2lkdGggZGJ3LA0KCQkJCXU4IHB1bmNfY2hfaW5mbyk7DQoNCnUxNiBoYWxiYl9wcmVhbWJsZV9wdW5jdHVyZV9iZShzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGNlbnRyYWxfY2gsIHU4IHByaV9jaCwNCgkJCSAgICAgICBlbnVtIGNoYW5uZWxfd2lkdGggY2J3LCBlbnVtIGNoYW5uZWxfd2lkdGggZGJ3LA0KCQkJICAgICAgIHU4IHB1bmNfY2hfaW5mbyk7DQoNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2020 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALBB_API_BE_HW_H_
+#define _HALBB_API_BE_HW_H_
+
+/*@--------------------------[Define] ---------------------------------------*/
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+/*@--------------------------[Structure]-------------------------------------*/
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+struct bb_info;
+u8 halbb_get_prim_sb_be(struct bb_info *bb, u8 central_ch, u8 pri_ch,
+			enum channel_width bw);
+
+u16 halbb_pri20_bitmap_be(struct bb_info *bb, u8 central_ch, u8 pri_ch,
+			  enum channel_width bw);
+
+u16 halbb_ch20_with_data_lut_be(struct bb_info *bb, enum channel_width dbw,
+				u8 punc_ch_info);
+
+u16 halbb_preamble_puncture_be(struct bb_info *bb, u8 central_ch, u8 pri_ch,
+			       enum channel_width cbw, enum channel_width dbw,
+			       u8 punc_ch_info);
+
+#endif

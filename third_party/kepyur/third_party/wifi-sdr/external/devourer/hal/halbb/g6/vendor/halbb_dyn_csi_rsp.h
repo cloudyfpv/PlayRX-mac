@@ -1,1 +1,62 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAxNyAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfRFlOX0NTSV9SU1BfSF9fDQojZGVmaW5lIF9fSEFMQkJfRFlOX0NTSV9SU1BfSF9fDQojaWZkZWYgSEFMQkJfRFlOX0NTSV9SU1BfU1VQUE9SVA0KDQpzdHJ1Y3QgYmZfY2hfcmF3X2luZm8gew0KCS8qcmVzdWx0Ki8NCglib29sIAkJCQlpc19jc2lfcnNwX2VuOw0KCWJvb2wJCQkJY2JsX2xua19zdGF0ZTsNCglib29sCQkJCWNzaV9vbl9jaGs7DQoJLypzdGF0ZSBtYWNoaW5lKi8NCgl1OAkJCQlkeW5fY3NpX3JzcF9kYmdfZW47DQoJdTgJCQkJZHluX2NzaV9yc3BfZW47DQoJdTgJCQkJY2hfY2hrX2NudDsNCgl1OAkJCQljYmxfbG5rX2NudDsNCgl1OAkJCQlwZXJpb2RfY250Ow0KCS8qc2V0IHZhbCovDQoJdTMyCQkJCWNoX2VzdF9kbHk7DQoJdTMyCQkJCWdldF9waHlfc3RzX2RseTsNCgl1MzIJCQkJbWF4X2VzdF90b25lX251bTsNCglzMzIJCQkJY2FibGVsaW5rX2NudF90aDsNCgllbnVtIGNoYW5uZWxfd2lkdGgJCWRjcl9idzsNCn07DQoNCnN0cnVjdCBiYl9pbmZvOw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQplbnVtIGRjcl9jc2lfcnNwIHsNCglkY3JfY3NpX3JzcF9kaXMJPSAwLAkvKkRpc2FsZSovDQoJZGNyX2NzaV9yc3BfZW4JPSAxLAkvKkVuYWJsZSovDQp9Ow0Kdm9pZCBoYWxiYl9kY3JfaW5pdChzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0Kdm9pZCBoYWxiYl9kY3JfcmVzZXQoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfZHluX2NzaV9yc3BfZGJnKHN0cnVjdCBiYl9pbmZvICpiYiwgY2hhciBpbnB1dFtdWzE2XSwNCgkJCSAgIHUzMiAqX3VzZWQsIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQp2b2lkIGhhbGJiX2R5bl9jc2lfcnNwX21haW4oc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfZGNyX2Vudl9kZXQoc3RydWN0IGJiX2luZm8gKiBiYik7DQojZW5kaWYNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2017  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_DYN_CSI_RSP_H__
+#define __HALBB_DYN_CSI_RSP_H__
+#ifdef HALBB_DYN_CSI_RSP_SUPPORT
+
+struct bf_ch_raw_info {
+	/*result*/
+	bool 				is_csi_rsp_en;
+	bool				cbl_lnk_state;
+	bool				csi_on_chk;
+	/*state machine*/
+	u8				dyn_csi_rsp_dbg_en;
+	u8				dyn_csi_rsp_en;
+	u8				ch_chk_cnt;
+	u8				cbl_lnk_cnt;
+	u8				period_cnt;
+	/*set val*/
+	u32				ch_est_dly;
+	u32				get_phy_sts_dly;
+	u32				max_est_tone_num;
+	s32				cablelink_cnt_th;
+	enum channel_width		dcr_bw;
+};
+
+struct bb_info;
+
+/*@--------------------------[Enum]------------------------------------------*/
+enum dcr_csi_rsp {
+	dcr_csi_rsp_dis	= 0,	/*Disale*/
+	dcr_csi_rsp_en	= 1,	/*Enable*/
+};
+void halbb_dcr_init(struct bb_info *bb);
+void halbb_dcr_reset(struct bb_info *bb);
+void halbb_dyn_csi_rsp_dbg(struct bb_info *bb, char input[][16],
+			   u32 *_used, char *output, u32 *_out_len);
+void halbb_dyn_csi_rsp_main(struct bb_info *bb);
+void halbb_dcr_env_det(struct bb_info * bb);
+#endif
+#endif

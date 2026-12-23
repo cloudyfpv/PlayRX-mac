@@ -1,1 +1,242 @@
-IyBQbGF5IFJYIG9uIExpbnV4CgpPbiBhICoqTGludXggUEMgd2l0aCBhIGRlc2t0b3AqKiwgUGxheSBSWCBpcyBhbiBhcHAgbGlrZSBvbiBXaW5kb3dzOiBpdHMgb3duIHdpbmRvdywgKipQbGF5IFJYKiogaW4gdGhlIGFwcGxpY2F0aW9ucwptZW51LCBzdGFydGVkIHdoZW4geW91IHdhbnQgaXQuIE9uIGEgKipSYXNwYmVycnkgUGkqKiBpdCBydW5zICoqaGVhZGxlc3MqKjogbm8gd2luZG93LCBhIHN5c3RlbSBzZXJ2aWNlIHRoYXQgc3RhcnRzCmF0IGV2ZXJ5IGJvb3QsIGFuZCB5b3UgdXNlIGl0IGZyb20gYSB3ZWIgYnJvd3NlciBvbiBhbnkgY29tcHV0ZXIsIHRhYmxldCBvciBwaG9uZSBvbiB0aGUgbmV0d29yawooYGh0dHA6Ly88dGhlLXBpPjo4MDkwL2ApLiBPbmUgc2NyaXB0LCBgbGludXgvaW5zdGFsbC5zaGAsIGluc3RhbGxzIHRoZSBwYWNrYWdlcyBpdCBuZWVkcywgYnVpbGRzIFBsYXkgUlggYW5kCmluc3RhbGxzIGl0IHRvIGAvb3B0L3BsYXktcnhgLiAoQSBQQyBjYW4gcnVuIGl0IGFzIHRoZSBoZWFkbGVzcyBzZXJ2aWNlIHRvbzogYGJhc2ggbGludXgvaW5zdGFsbC5zaCAtLXNlcnZpY2VgLikKClJlY2tvbiBvbiAxMCBtaW51dGVzIG9uIGEgUEMgKDIw4oCTMzAgb24gYSBSYXNwYmVycnkgUGkpIHRoZSBmaXJzdCB0aW1lLgoKIyMgV2hhdCB5b3UgbmVlZAoKLSAqKjY0LWJpdCBMaW51eCoqIHdpdGggYGFwdGA6ICoqRGViaWFuIDEyKiogb3IgbmV3ZXIsICoqVWJ1bnR1IDIyLjA0Kiogb3IgbmV3ZXIgKGFuZCBMaW51eCBNaW50LCBQb3AhX09TIOKApiksCiAgb3IgKipSYXNwYmVycnkgUGkgT1MgNjQtYml0KiogKEJvb2t3b3JtIG9yIG5ld2VyKS4gRmVkb3JhIChgZG5mYCkgYW5kIEFyY2ggKGBwYWNtYW5gKSBhcmUgdHJpZWQgYnkgdGhlIHNjcmlwdAogIGJ1dCBsZXNzIHRlc3RlZC4gT2xkZXIgc3lzdGVtcyAoVWJ1bnR1IDIwLjA0LCBEZWJpYW4gMTEpIGhhdmUgYSBjb21waWxlciBhbmQgQ01ha2UgdGhhdCBhcmUgdG9vIG9sZC4KLSBgc3Vkb2AgcmlnaHRzICh0aGUgc2NyaXB0IGFza3MgZm9yIHlvdXIgcGFzc3dvcmQgZm9yIHRoZSBzeXN0ZW0gcGFydHMpLgotIEFib3V0IDIgR0Igb2YgZnJlZSBkaXNrIHNwYWNlLCBhbmQgYW4gaW50ZXJuZXQgY29ubmVjdGlvbiBmb3IgdGhlIHBhY2thZ2VzLgotICoqUlRMODgxMkJVIGFkYXB0ZXJzKiogKFRQLUxpbmsgQXJjaGVyIFQ0VSB2MywgQ3VkeSBBQzEzMDAsIOKApikgb24gKipVU0IgMyoqIHBvcnRzICh1c3VhbGx5IGJsdWUpLiBBdCBVU0IgMiB0aGUKICBwaWN0dXJlIHN0YXlzIGJsYWNrLgotICoqUmFzcGJlcnJ5IFBpOioqIGEgKipQaSA1KiogaXMgcmVjb21tZW5kZWQuIEEgUGkgNCBtYW5hZ2VzICoqb25lKiogYWRhcHRlciBhdCBiZXN0IChpdHMgQ1BVIGlzIHRoZSBsaW1pdCksCiAgYW5kIGl0IG5lZWRzIGdvb2QgY29vbGluZy4gVXNlIHRoZSBibHVlIFVTQiAzIHBvcnRzLgoKT24gTGludXgsIFBsYXkgUlggaGFzIHRoZSBMaXZlIHZpZXcsIEhEWmVybywgcmVjb3JkaW5nIChuZXcsIG5vdCB0ZXN0ZWQgeWV0KSwgT0JTIHNvdXJjZXMgKEJyb3dzZXIgU291cmNlIC8gTUpQRUcgVVJMcyksIHRoZQpiYW5kIHNjYW4gYW5kIGZlZWQgbm9kZXMuCkxvdyBsYXRlbmN5IG1vZGUsIEZQViBUcmFja3NpZGUgc3RyZWFtcywgd2ViY2FtcyBhbmQgVVNCIGNhcHR1cmUgY2FyZHMgYXJlIG5vdCBhdmFpbGFibGUgb24gTGludXggeWV0LiBBIExpbnV4CmJveCBtYWtlcyBhIGdvb2QgKipmZWVkIG5vZGUqKjogaXRzIGFkYXB0ZXJzJyBwaWN0dXJlcyBnbyBvdmVyIHRoZSBuZXR3b3JrIHRvIFBsYXkgUlggb24gYSBXaW5kb3dzIFBDIG9yIE1hYy4KCiMjIDEuIE9wZW4gYSB0ZXJtaW5hbAoKRGVza3RvcDogb3BlbiAqKlRlcm1pbmFsKiogZnJvbSB0aGUgYXBwbGljYXRpb25zIG1lbnUgKG9mdGVuICoqQ3RybCtBbHQrVCoqKS4gQSBSYXNwYmVycnkgUGkgd2l0aG91dCBhIHNjcmVlbjoKY29ubmVjdCB3aXRoIFNTSCBmcm9tIGFub3RoZXIgY29tcHV0ZXIsIGUuZy4gYHNzaCB5b3VAcmFzcGJlcnJ5cGkubG9jYWxgLgoKVHlwZSBvciBwYXN0ZSBlYWNoIGNvbW1hbmQgYW5kIHByZXNzICoqRW50ZXIqKi4gUnVuIHRoZW0gYXMgKip5b3VyIG5vcm1hbCB1c2VyKiosIG5vdCBhcyByb290IGFuZCBub3Qgd2l0aApgc3Vkb2AgaW4gZnJvbnQgKHRoZSBzY3JpcHQgdXNlcyBgc3Vkb2AgaXRzZWxmIHdoZW4gbmVlZGVkKS4KCiMjIDIuIEdldCB0aGUgc291cmNlCgoqKlJlY29tbWVuZGVkOiB0aGUgcmVsZWFzZSdzIHNvdXJjZSBhcmNoaXZlLioqIEl0IGFscmVhZHkgY29udGFpbnMgZXZlcnl0aGluZyAoa2VweXVyLCBpdHMgc3VibW9kdWxlcyBhbmQgdGhlCnBhdGNoZXMgYXBwbGllZCksIHNvIG5vIGdpdCBpcyBuZWVkZWQuIFRoZSBzZWNvbmQgbGluZSBsb29rcyB1cCB0aGUgbmV3ZXN0IHZlcnNpb24gb24gdGhlCltSZWxlYXNlc10oaHR0cHM6Ly9naXRodWIuY29tL3NjZXJzdHQvUGxheVJYL3JlbGVhc2VzKSBwYWdlOgoKYGBgYmFzaApjZCB+ClY9JCh3Z2V0IC1xTy0gaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy9zY2Vyc3R0L1BsYXlSWC9yZWxlYXNlcy9sYXRlc3QgfCBzZWQgLW4gJ3MvLioidGFnX25hbWUiOiAqInZcKFteIl0qXCkiLiovXDEvcCcpOyBlY2hvICJQbGF5IFJYICRWIgp3Z2V0IGh0dHBzOi8vZ2l0aHViLmNvbS9zY2Vyc3R0L1BsYXlSWC9yZWxlYXNlcy9kb3dubG9hZC92JFYvcGxheXJ4LXNvdXJjZS0kVi50YXIuZ3oKdGFyIHh6ZiBwbGF5cngtc291cmNlLSRWLnRhci5negpjZCBwbGF5cngtc291cmNlLSRWCmBgYAoKKE5vIGB3Z2V0YD8gYHN1ZG8gYXB0IGluc3RhbGwgd2dldGAuIElmIHRoZSBzZWNvbmQgbGluZSBwcmludHMgbm8gdmVyc2lvbiwgdHlwZSBpdCB5b3Vyc2VsZiwgZm9yIGV4YW1wbGUgYFY9MC45LjMuNjVgLiBPcgpkb3dubG9hZCB0aGUgZmlsZSBpbiBhIGJyb3dzZXIgYW5kIHVucGFjayBpdCBmcm9tIHlvdXIgRG93bmxvYWRzIGZvbGRlci4pCgoqKk9yIHdpdGggZ2l0KiogKGZvciBkZXZlbG9wZXJzKToKCmBgYGJhc2gKc3VkbyBhcHQgaW5zdGFsbCBnaXQKY2QgfgpnaXQgY2xvbmUgLS1yZWN1cnNpdmUgaHR0cHM6Ly9naXRodWIuY29tL3NjZXJzdHQvUGxheVJYLmdpdApjZCBQbGF5UlgKKGNkIHRoaXJkX3BhcnR5L2tlcHl1ciAmJiBnaXQgYXBwbHkgLi4vLi4vcGF0Y2hlcy9rZXB5dXItMDAqLnBhdGNoKQooY2QgdGhpcmRfcGFydHkva2VweXVyL3RoaXJkX3BhcnR5L3dpZmktc2RyICYmIGdpdCBmZXRjaCAtcSBvcmlnaW4gJiYgZ2l0IGNoZWNrb3V0IC1xIDk0MzNjMWYgJiYgZ2l0IGFwcGx5IC4uLy4uLy4uLy4uL3BhdGNoZXMvd2lmaS1zZHItMDAwKi5wYXRjaCkKKGNkIHRoaXJkX3BhcnR5L2tlcHl1ci90aGlyZF9wYXJ0eS93aWZpLXNkci9leHRlcm5hbC9kZXZvdXJlciAmJiBnaXQgYXBwbHkgLi4vLi4vLi4vLi4vLi4vLi4vcGF0Y2hlcy9kZXZvdXJlci0wMDAxLXdpbmRvd3MtdXNiLnBhdGNoKQooY2QgdGhpcmRfcGFydHkva2VweXVyL3RoaXJkX3BhcnR5L2xpYnVzYiAmJiBnaXQgYXBwbHkgLi4vLi4vLi4vLi4vcGF0Y2hlcy9saWJ1c2ItMDAwMS13aW51c2ItcmF3LWlvLnBhdGNoKQpgYGAKCiMjIDMuIEluc3RhbGwKCkluIHRoYXQgZm9sZGVyOgoKYGBgYmFzaApiYXNoIGxpbnV4L2luc3RhbGwuc2gKYGBgCgpJdCBzaG93cyA2IHN0ZXBzLCBhbmQgZXZlcnl0aGluZyBhbHNvIGdvZXMgaW50byBgaW5zdGFsbC5sb2dgIGluIHRoYXQgZm9sZGVyOgoKMS4gKipwYWNrYWdlczoqKiBjb21waWxlciwgQ01ha2UsIE5pbmphLCBwa2ctY29uZmlnLCBsaWJ1c2IsIGxpYmpwZWctdHVyYm8sIHh4ZCAoYW5kIG9uIGEgUEMgV2ViS2l0R1RLLCBmb3IgdGhlIHdpbmRvdyk7CjIuICoqdGhlIGFkYXB0ZXJzOioqIGEgdWRldiBydWxlIHNvIFBsYXkgUlggY2FuIHVzZSB0aGVtIHdpdGhvdXQgcm9vdCwgYW5kIExpbnV4J3Mgb3duIFJUTDg4MTJCVSBXaS1GaSBkcml2ZXJzCiAgIChgcnR3ODhfODgyMmJ1YCwgYDg4eDJidWApIGJsb2NrZWQgc28gdGhleSBkb24ndCB0YWtlIHRoZSBhZGFwdGVycyAob3RoZXIgV2ktRmkgY2FyZHMgYXJlIG5vdCBhZmZlY3RlZCk7CjMuICoqYnVpbGQ7KioKNC4gKippbnN0YWxsKiogdG8gYC9vcHQvcGxheS1yeGA7CjUuICoqYSBQQzoqKiAqKlBsYXkgUlgqKiBpbiB0aGUgYXBwbGljYXRpb25zIG1lbnUgKGEgc2VydmljZSBmcm9tIGFuIGVhcmxpZXIgaW5zdGFsbCBpcyBzd2l0Y2hlZCBvZmYpOyAqKmEgUmFzcGJlcnJ5CiAgIFBpOioqIHRoZSBgcGxheS1yeGAgc2VydmljZSwgc3RhcnRlZCBub3cgYW5kIGF0IGV2ZXJ5IGJvb3QsIHJ1bm5pbmcgYXMgeW91Owo2LiB0aGUgYWRkcmVzc2VzIHRvIG9wZW4uCgpPcHRpb25zOiBgLS1zZXJ2aWNlYCBydW5zIGl0IGFzIHRoZSBoZWFkbGVzcyBzZXJ2aWNlIG9uIGEgUEMgdG9vOyBgLS1uby1zZXJ2aWNlYCBpbnN0YWxscyBhIFBpIHdpdGhvdXQgdGhlIHNlcnZpY2UKKHN0YXJ0IGl0IHlvdXJzZWxmIHdpdGggYC9vcHQvcGxheS1yeC9wbGF5LXJ4YCwgc3RvcCBpdCB3aXRoIEN0cmwrQyk7IGAtLXNpbWAgYWxzbyBidWlsZHMgdGhlIHNpbXVsYXRvciAoc2VlIFtUcnlpbmcgaXQgd2l0aG91dCBhZGFwdGVyc10oI3RyeWluZy1pdC13aXRob3V0LWFkYXB0ZXJzKSkuCgojIyA0LiBPcGVuIGl0CgotIEEgUEM6ICoqUGxheSBSWCoqIGluIHRoZSBhcHBsaWNhdGlvbnMgbWVudSAob3IgYC9vcHQvcGxheS1yeC9wbGF5LXJ4YCBpbiBhIHRlcm1pbmFsKS4gQ2xvc2luZyB0aGUgd2luZG93IHF1aXRzIGl0LgotIEluIGEgYnJvd3NlciBvbiB0aGUgc2FtZSBjb21wdXRlcjogKipodHRwOi8vbG9jYWxob3N0OjgwOTAvKioKLSBGcm9tIGFub3RoZXIgY29tcHV0ZXIsIHRhYmxldCBvciBwaG9uZSBvbiB0aGUgc2FtZSBuZXR3b3JrOiAqKmh0dHA6Ly8mbHQ7YWRkcmVzcyZndDs6ODA5MC8qKiwgdXNpbmcgb25lIG9mIHRoZQogIGFkZHJlc3NlcyB0aGUgc2NyaXB0IHByaW50ZWQgKGUuZy4gYGh0dHA6Ly8xOTIuMTY4LjEuNTA6ODA5MC9gKSwgb3IgYGh0dHA6Ly88aG9zdG5hbWU+LmxvY2FsOjgwOTAvYCB3aGVyZQogIGAubG9jYWxgIG5hbWVzIHdvcmsuCgpUaGVuIHBsdWcgdGhlIGFkYXB0ZXJzIGludG8gVVNCIDMgcG9ydHMgKGlmIG9uZSB3YXMgYWxyZWFkeSBwbHVnZ2VkIGluIGR1cmluZyB0aGUgaW5zdGFsbCwgdW5wbHVnIGl0IGFuZCBwbHVnIGl0CmJhY2sgaW4gb25jZSkuIFRoZSBmaXJzdCB0aW1lLCBhIHNob3J0IGd1aWRlZCBzZXR1cCBoZWxwcyB5b3UgZ2V0IGEgcGljdHVyZSAoKipTZXR0aW5ncyDihpIgR3VpZGVkIHNldHVwKiogb3BlbnMgaXQgYWdhaW4pLgpUaGVuIG9wZW4gKipGZWVkcyoqIGFuZCBhZGQgYSBmZWVkIHBlciB0cmFuc21pdHRlcjogaXRzIHBpY3R1cmUgYXBwZWFycyBvbiAqKkxpdmUqKi4KCj4gSGVhZGxlc3MgKGEgUGksIG9yIHRoZSBzZXJ2aWNlKSB0aGUgd2ViIHBhZ2UgaXMgYWx3YXlzIG9wZW4gdG8gdGhlIG5ldHdvcms6IHRoZXJlIGlzIG5vIHdpbmRvdyB0byB1c2UgaW5zdGVhZC4KPiBBbnlvbmUgb24geW91ciBuZXR3b3JrIGNhbiBvcGVuIGl0LCBzbyB1c2UgaXQgb24gYSBuZXR3b3JrIHlvdSB0cnVzdC4gSW4gdGhlIGFwcCB3aW5kb3csIG90aGVyIGRldmljZXMgcmVhY2ggaXQKPiBvbmx5IHdpdGggU2V0dGluZ3MgPiBOZXR3b3JrIG9uLCBhcyBvbiBXaW5kb3dzLgoKU2V0dGluZ3MsIGZlZWRzIGFuZCBhZGFwdGVyIG5hbWVzIGFyZSBrZXB0IGluIGB+Ly5sb2NhbC9zaGFyZS9wbGF5LXJ4YCwgd2l0aCBpdHMgbG9nIGluIGBsb2cudHh0YCB0aGVyZS4KCiMjIERheSB0byBkYXkKClRoZSBhcHAgKGEgUEMpOiBzdGFydCBpdCBmcm9tIHRoZSBtZW51LCBjbG9zZSB0aGUgd2luZG93IHRvIHF1aXQuIFRoZSBzZXJ2aWNlIChhIFBpLCBvciBgLS1zZXJ2aWNlYCk6CgpgYGBiYXNoCnN5c3RlbWN0bCBzdGF0dXMgcGxheS1yeCAgICAgICAgICAgICMgcnVubmluZz8Kam91cm5hbGN0bCAtdSBwbGF5LXJ4IC1mICAgICAgICAgICAgIyBpdHMgbG9nLCBsaXZlIChDdHJsK0MgdG8gc3RvcCB3YXRjaGluZykKc3VkbyBzeXN0ZW1jdGwgcmVzdGFydCBwbGF5LXJ4ICAgICAgIyByZXN0YXJ0CnN1ZG8gc3lzdGVtY3RsIHN0b3AgcGxheS1yeCAgICAgICAgICMgc3RvcCB1bnRpbCB0aGUgbmV4dCBib290CnN1ZG8gc3lzdGVtY3RsIGRpc2FibGUgLS1ub3cgcGxheS1yeCAgICMgc3RvcCBhbmQgZG9uJ3Qgc3RhcnQgYXQgYm9vdCBhbnkgbW9yZSAoZW5hYmxlIC0tbm93OiBiYWNrIG9uKQpgYGAKClRoZSAqKkxvZyoqIHBhZ2UgaW4gdGhlIHdlYiBVSSBzaG93cyB0aGUgc2FtZSBsb2cuCgojIyBVcGRhdGluZwoKR2V0IHRoZSBuZXcgc291cmNlIGFyY2hpdmUgKHN0ZXAgMikgYW5kIHJ1biBgYmFzaCBsaW51eC9pbnN0YWxsLnNoYCBpbiB0aGUgbmV3IGZvbGRlci4gSXQgc3RvcHMgdGhlIHNlcnZpY2UsCmluc3RhbGxzIHRoZSBuZXcgdmVyc2lvbiBhbmQgc3RhcnRzIGl0IGFnYWluLiBZb3VyIHNldHRpbmdzIHN0YXkuIFRoZSBvbGQgc291cmNlIGZvbGRlciBjYW4gYmUgZGVsZXRlZC4KCiMjIFVuaW5zdGFsbGluZwoKYGBgYmFzaApiYXNoIC9vcHQvcGxheS1yeC91bmluc3RhbGwuc2gKYGBgCgpJdCByZW1vdmVzIHRoZSBzZXJ2aWNlLCBgL29wdC9wbGF5LXJ4YCwgdGhlIHVkZXYgcnVsZSBhbmQgdGhlIGRyaXZlciBibG9jayAodW5wbHVnIGFuZCByZXBsdWcgYW4gYWRhcHRlciwgb3IKcmVzdGFydCwgYW5kIGl0IHdvcmtzIGFzIGEgV2ktRmkgY2FyZCBhZ2FpbikuIFlvdXIgc2V0dGluZ3Mgc3RheSBpbiBgfi8ubG9jYWwvc2hhcmUvcGxheS1yeGA7IGRlbGV0ZSB0aGF0IGZvbGRlcgp0b28gZm9yIGEgY2xlYW4gc2xhdGUuIFRoZSBwYWNrYWdlcyBmcm9tIHN0ZXAgMSBzdGF5IGluc3RhbGxlZCAodGhleSBhcmUgY29tbW9uIGRldmVsb3BtZW50IHBhY2thZ2VzKS4KCiMjIFRyeWluZyBpdCB3aXRob3V0IGFkYXB0ZXJzCgpgYGBiYXNoCmJhc2ggbGludXgvaW5zdGFsbC5zaCAtLXNpbQpta2RpciAtcCByZWMKYnVpbGQvbGludXgvZ2VuX3Rlc3RzaWduYWwgcmVjL3NpbV9SMSAtLW1oeiA1NjU4IC0tbGFiZWwgUjEKYnVpbGQvbGludXgvZ2VuX3Rlc3RzaWduYWwgcmVjL3NpbV9SMyAtLW1oeiA1NzMyIC0tbGFiZWwgUjMKc3VkbyBzeXN0ZW1jdGwgc3RvcCBwbGF5LXJ4ICAgICAgICAgIyB0aGUgc2ltdWxhdG9yIHVzZXMgdGhlIHNhbWUgcG9ydCwgODA5MApidWlsZC9saW51eC9wbGF5LXJ4LXNpbQpgYGAKClJ1biBpdCBmcm9tIHRoZSBzb3VyY2UgZm9sZGVyIChpdCBmaW5kcyB0aGUgdGVzdCB0cmFuc21pdHRlcnMgaW4gYHJlYy9gKSwgb3BlbiBodHRwOi8vbG9jYWxob3N0OjgwOTAvIGFuZCBhZGQKZmVlZHMgb24gUjEgYW5kIFIzLiBDdHJsK0Mgc3RvcHMgaXQ7IGBzdWRvIHN5c3RlbWN0bCBzdGFydCBwbGF5LXJ4YCBicmluZ3MgdGhlIHJlYWwgb25lIGJhY2suCgojIyBUcm91Ymxlc2hvb3RpbmcKCkZpcnN0IGxvb2sgYXQgdGhlIGxvZzogYGpvdXJuYWxjdGwgLXUgcGxheS1yeCAtbiAxMDBgIChvciB0aGUgKipMb2cqKiBwYWdlKS4gRm9yIGluc3RhbGwgcHJvYmxlbXMsIHRoZSBlbmQgb2YKYGluc3RhbGwubG9nYCBuYW1lcyB0aGUgc3RlcCB0aGF0IGZhaWxlZC4gV2hlbiBhc2tpbmcgZm9yIGhlbHAsIGF0dGFjaCBgaW5zdGFsbC5sb2dgIGFuZCB0aGUgb3V0cHV0IG9mCmBqb3VybmFsY3RsIC11IHBsYXktcnggLW4gMjAwYCwgYW5kIHNheSB3aGljaCBjb21wdXRlciBhbmQgTGludXggdmVyc2lvbiB5b3UgaGF2ZSAoYGNhdCAvZXRjL29zLXJlbGVhc2VgKS4KCiMjIyBgSU5TVEFMTCBGQUlMRUQ6IGFwdC1nZXQgdXBkYXRlYCAvIGBhcHQtZ2V0IGluc3RhbGxgCkNoZWNrIHRoZSBpbnRlcm5ldCBjb25uZWN0aW9uIGFuZCB0aGF0IGBzdWRvIGFwdCB1cGRhdGVgIHdvcmtzIG9uIGl0cyBvd247IGZpeCB3aGF0IGl0IGNvbXBsYWlucyBhYm91dCAoYSBicm9rZW4KdGhpcmQtcGFydHkgcmVwb3NpdG9yeSBpbiBgL2V0Yy9hcHQvc291cmNlcy5saXN0LmQvYCBpcyB0aGUgdXN1YWwgY2F1c2UpLCB0aGVuIHJ1biB0aGUgc2NyaXB0IGFnYWluLgoiVW5hYmxlIHRvIGxvY2F0ZSBwYWNrYWdlIHh4ZCI6IG9uIG9sZGVyIFVidW50dS9EZWJpYW4gaXQgaXMgaW4gYHZpbS1jb21tb25gIChgc3VkbyBhcHQgaW5zdGFsbCB2aW0tY29tbW9uYCkuCgojIyMgYElOU1RBTEwgRkFJTEVEOiBjbWFrZWAgKGBDTWFrZSAzLjIyIG9yIGhpZ2hlciBpcyByZXF1aXJlZGApIG9yIGBjb21waWxlYCB3aXRoIEMrKzIwIGVycm9ycwpUaGUgc3lzdGVtIGlzIHRvbyBvbGQgKFVidW50dSAyMC4wNCwgRGViaWFuIDExKS4gVXNlIFVidW50dSAyMi4wNCssIERlYmlhbiAxMisgb3IgUmFzcGJlcnJ5IFBpIE9TIEJvb2t3b3JtLgoKIyMjIGBJTlNUQUxMIEZBSUxFRDogY29tcGlsZWAgb24gYSBSYXNwYmVycnkgUGksIG9yIGl0IGZyZWV6ZXMgd2hpbGUgYnVpbGRpbmcKVXN1YWxseSBvdXQgb2YgbWVtb3J5LiBUaGUgc2NyaXB0IGFscmVhZHkgYnVpbGRzIHdpdGggZmV3ZXIgam9icyBvbiBhIHNtYWxsIFBpLiBDbG9zZSBvdGhlciBwcm9ncmFtcywgbWFrZSBzdXJlCnRoZSBQaSBpc24ndCBvdmVyaGVhdGluZyAoYHZjZ2VuY21kIG1lYXN1cmVfdGVtcGApLCBhbmQgcnVuIHRoZSBzY3JpcHQgYWdhaW46IGl0IGNvbnRpbnVlcyB3aGVyZSBpdCBzdG9wcGVkLgpPbiBhIDHigJMyIEdCIFBpLCBtb3JlIHN3YXAgaGVscHM6IGBzdWRvIGRwaHlzLXN3YXBmaWxlIHN3YXBvZmZgLCBzZXQgYENPTkZfU1dBUFNJWkU9MjA0OGAgaW4KYC9ldGMvZHBoeXMtc3dhcGZpbGVgLCB0aGVuIGBzdWRvIGRwaHlzLXN3YXBmaWxlIHNldHVwICYmIHN1ZG8gZHBoeXMtc3dhcGZpbGUgc3dhcG9uYC4KCiMjIyBgQlVJTEQgRkFJTEVEYC9gSU5TVEFMTCBGQUlMRUQ6IHRoaXJkX3BhcnR5L2tlcHl1ciBpcyBtaXNzaW5nYApZb3UgZG93bmxvYWRlZCBHaXRIdWIncyBncmVlbiAqKkNvZGUg4oaSIERvd25sb2FkIFpJUCoqIChvciB0aGUgYXV0b21hdGljICJTb3VyY2UgY29kZSIgYXJjaGl2ZXMpLiBUaG9zZSBsZWF2ZSBvdXQKa2VweXVyLiBVc2UgKipgcGxheXJ4LXNvdXJjZS08dmVyc2lvbj4udGFyLmd6YCoqIGZyb20gdGhlIHJlbGVhc2UsIG9yIGBnaXQgY2xvbmUgLS1yZWN1cnNpdmVgIChzdGVwIDIpLgoKIyMjIGBJTlNUQUxMIEZBSUxFRDogdGhlIHNlcnZpY2Ugc3RvcHBlZGAKYGpvdXJuYWxjdGwgLXUgcGxheS1yeCAtbiA1MGAgc2F5cyB3aHkuIENvbW1vbiBvbmVzOgotICphZGRyZXNzIGFscmVhZHkgaW4gdXNlKiAvIHBvcnQgODA5MDogc29tZXRoaW5nIGVsc2UgdXNlcyBpdCAoYW5vdGhlciBQbGF5IFJYLCBvciB0aGUgc2ltdWxhdG9yKToKICBgc3VkbyBzcyAtbHRucCB8IGdyZXAgODA5MGAgc2hvd3Mgd2hhdC4KLSBTdGFydCBpdCBieSBoYW5kIHRvIHNlZSBldmVyeXRoaW5nOiBgc3VkbyBzeXN0ZW1jdGwgc3RvcCBwbGF5LXJ4OyAvb3B0L3BsYXktcngvcGxheS1yeGAgKEN0cmwrQyB0byBzdG9wKS4KCiMjIyBObyBhZGFwdGVyIGxpc3RlZAoxLiBJcyBpdCBvbiB0aGUgVVNCIGJ1cz8KICAgYGBgYmFzaAogICBsc3VzYiB8IGdyZXAgLWlFICIwYmRhOmI4MTJ8MjM1NzooMDExNXwwMTJkfDAxMzgpIgogICBgYGAKICAgTm90aGluZzogY2FibGUsIGh1YiBvciBwb3J0LCBvciBpdCBpcyBub3QgYW4gUlRMODgxMkJVIChhbiBSVEw4ODEyQVUgc2hvd3MgYDBiZGE6ODgxMmAgYW5kIGRvZXNuJ3Qgd29yaykuCjIuIEhhcyBhIFdpLUZpIGRyaXZlciB0YWtlbiBpdD8KICAgYGBgYmFzaAogICBsc21vZCB8IGdyZXAgLWlFICI4ODIyYnV8ODh4MmJ1IgogICBgYGAKICAgSWYgdGhhdCBsaXN0cyBhIGRyaXZlcjogYHN1ZG8gbW9kcHJvYmUgLXIgcnR3ODhfODgyMmJ1IDg4eDJidWAsIHVucGx1ZyBhbmQgcmVwbHVnIHRoZSBhZGFwdGVyLiBUaGUgYmxhY2tsaXN0CiAgIGZpbGUgZnJvbSB0aGUgaW5zdGFsbCAoYC9ldGMvbW9kcHJvYmUuZC9wbGF5LXJ4LWJsYWNrbGlzdC5jb25mYCkga2VlcHMgaXQgb2ZmIGFmdGVyIGEgcmVzdGFydC4gQSBkcml2ZXIKICAgaW5zdGFsbGVkIHdpdGggREtNUyB1bmRlciBhbm90aGVyIG5hbWU6IGBsc3VzYiAtdGAgc2hvd3MgYERyaXZlcj1gIGZvciB0aGUgYWRhcHRlcjsgYWRkIGEKICAgYGJsYWNrbGlzdCA8dGhhdCBuYW1lPmAgbGluZSB0byB0aGUgZmlsZS4KMy4gUGVybWlzc2lvbiAoIkxJQlVTQl9FUlJPUl9BQ0NFU1MiIGluIHRoZSBsb2cpOiB0aGUgdWRldiBydWxlIG9ubHkgYXBwbGllcyB0byBhZGFwdGVycyBwbHVnZ2VkIGluIGFmdGVyIGl0IHdhcwogICBpbnN0YWxsZWQ6IHVucGx1ZyBhbmQgcmVwbHVnLCBvciByZXN0YXJ0LiBDaGVjayBpdCBpcyB0aGVyZTogYGNhdCAvZXRjL3VkZXYvcnVsZXMuZC82MC1wbGF5LXJ4LXJ0bDg4MTJidS5ydWxlc2AuCgojIyMgQmxhY2sgcGljdHVyZSwgb3IgIm5vIHBhY2tldCB3aXRoaW4gdGltZW91dCIgaW4gdGhlIGxvZwpUaGUgYWRhcHRlciBpcyBhdCAqKlVTQiAyKiouIENoZWNrOgpgYGBiYXNoCmxzdXNiIC10CmBgYApUaGUgYWRhcHRlcidzIGxpbmUgbXVzdCBlbmQgaW4gKio1MDAwTSoqIChVU0IgMyksIG5vdCAqKjQ4ME0qKi4gVXNlIGEgYmx1ZSBVU0IgMyBwb3J0IChvbiBhIFJhc3BiZXJyeSBQaSB0aGUgdHdvCmJsdWUgb25lcyBpbiB0aGUgbWlkZGxlKSwgYXZvaWQgdW5wb3dlcmVkIGh1YnMgYW5kIGxvbmcgZXh0ZW5zaW9uIGNhYmxlcywgdW5wbHVnIGFuZCByZXBsdWcuIFR3byBhZGFwdGVycyBvbiBvbmUKVVNCIDMgY29udHJvbGxlciBpcyBhYm91dCB0aGUgbGltaXQuCgojIyMgVGhlIHBpY3R1cmUgYnJlYWtzIHVwLCBvciB0aGUgUGkgZ2V0cyBzbG93ClRoZSBDUFUgY2FuJ3Qga2VlcCB1cDogb24gYSBQaSA0IHVzZSBvbmUgYWRhcHRlciwgdHVybiBvZmYgRGl2ZXJzaXR5IGFuZCBTcGFya2xlIHJlcGFpciBpbiBTZXR0aW5ncywgYW5kIG1ha2Ugc3VyZQppdCBpc24ndCB0aHJvdHRsaW5nIChgdmNnZW5jbWQgZ2V0X3Rocm90dGxlZGAgc2hvdWxkIHNheSBgMHgwYDsgYWRkIGEgZmFuL2hlYXRzaW5rLCB1c2UgdGhlIG9mZmljaWFsIHBvd2VyCnN1cHBseSkuIEEgUGkgNSBvciBhIFBDIGRvZXMgbXVjaCBiZXR0ZXIuIEEgc2xvd2VyIFBDOiAqKlNldHRpbmdzIOKGkiBSZWNlaXZlcnMg4oaSIFNwcmVhZCBkZWNvZGluZyBvdmVyIG1vcmUgY29yZXMqKi4KCiMjIyBUaGUgcGljdHVyZSBicmVha3MgdXAgYWZ0ZXIgYWJvdXQgMzAgc2Vjb25kcyAoYSBzbWFsbCBJbnRlbCBQQykKTWFueSBzbWFsbCBQQ3MgYW5kIGxhcHRvcHMgbGV0IHRoZSBwcm9jZXNzb3IgYm9vc3QgZm9yIHRoZSBmaXJzdCBoYWxmIG1pbnV0ZSBvciBzbywgdGhlbiBob2xkIGl0IHRvIGEgbG93CmxvbmctdGVybSBwb3dlciBsaW1pdDogYW4gSW50ZWwgTjEwMCBtaW5pIFBDIGRyb3BzIGZyb20gMTUgVyB0byA5IFcsIGFuZCBpdHMgY29yZXMgZnJvbSB+MyBHSHogdG8gfjEuNCBHSHouIENoZWNrCndoaWxlIFBsYXkgUlggc2hvd3MgYSBwaWN0dXJlOgpgYGBiYXNoCmdyZXAgTUh6IC9wcm9jL2NwdWluZm8gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICMgdGhlIGNvcmVzJyBzcGVlZCBub3cKY2F0IC9zeXMvY2xhc3MvcG93ZXJjYXAvaW50ZWwtcmFwbDowL2NvbnN0cmFpbnRfMF9wb3dlcl9saW1pdF91dyAgICAgICAgICAgICMgbG9uZy10ZXJtIGxpbWl0ICjCtVcpOiA5MDAwMDAwID0gOSBXCmNhdCAvc3lzL2NsYXNzL3Bvd2VyY2FwL2ludGVsLXJhcGw6MC9jb25zdHJhaW50XzFfcG93ZXJfbGltaXRfdXcgICAgICAgICAgICAjIHNob3J0LXRlcm0gbGltaXQKYGBgCklmIHRoZSBsb25nLXRlcm0gbGltaXQgaXMgd2VsbCBiZWxvdyB0aGUgc2hvcnQtdGVybSBvbmUgYW5kIHRoZSBjb3JlcyBzaXQgZmFyIGJlbG93IHRoZWlyIHRvcCBzcGVlZCwgY29uc2lkZXIKcmFpc2luZyBpdCwgaWYgdGhlIFBDJ3MgY29vbGluZyBjYW4gdGFrZSBpdCAoaXQgcnVucyB3YXJtZXI7IHdhdGNoIGBzZW5zb3JzYCBvciB0aGUgdGVtcGVyYXR1cmVzIGluIHlvdXIgZGVza3RvcCdzCnN5c3RlbSBtb25pdG9yKS4gVW50aWwgdGhlIG5leHQgcmVzdGFydCwgdG8gdGhlIHNob3J0LXRlcm0gbGltaXQ6CmBgYGJhc2gKY2F0IC9zeXMvY2xhc3MvcG93ZXJjYXAvaW50ZWwtcmFwbDowL2NvbnN0cmFpbnRfMV9wb3dlcl9saW1pdF91dyB8IHN1ZG8gdGVlIC9zeXMvY2xhc3MvcG93ZXJjYXAvaW50ZWwtcmFwbDowL2NvbnN0cmFpbnRfMF9wb3dlcl9saW1pdF91dwpgYGAKRm9yIGdvb2Q6IGluIHRoZSBQQydzICoqQklPUyAvIFVFRkkgc2V0dXAqKiAoKlBMMSosICpQb3dlciBMaW1pdCAxKiBvciAqTG9uZyBEdXJhdGlvbiBQb3dlciBMaW1pdCopLiBTb21lIGZpcm13YXJlCmxvY2tzIHRoZSBsaW1pdDogdGhlbiB0aGUgY29yZXMgc3RheSBzbG93IGFmdGVyIHRoZSBjb21tYW5kLCBhbmQgb25seSB0aGUgQklPUyBjYW4gY2hhbmdlIGl0LiBQbGF5IFJYIGRvZXNuJ3QKY2hhbmdlIHRoaXMgaXRzZWxmLgoKIyMjIE90aGVyIGNvbXB1dGVycyBjYW4ndCBvcGVuIHRoZSBwYWdlCi0gVXNlIHRoZSBhZGRyZXNzIGZyb20gYGhvc3RuYW1lIC1JYCAoYGh0dHA6Ly88dGhhdCBhZGRyZXNzPjo4MDkwL2ApOyBgLmxvY2FsYCBuYW1lcyBkb24ndCB3b3JrIG9uIGV2ZXJ5IG5ldHdvcmsuCi0gQSBmaXJld2FsbDogVWJ1bnR1IGBzdWRvIHVmdyBhbGxvdyA4MDkwL3RjcGA7IEZlZG9yYSBgc3VkbyBmaXJld2FsbC1jbWQgLS1wZXJtYW5lbnQgLS1hZGQtcG9ydD04MDkwL3RjcCAmJiBzdWRvIGZpcmV3YWxsLWNtZCAtLXJlbG9hZGAuCgojIyMgSSB3YW50IHRoZSBhZGFwdGVyIGJhY2sgYXMgYSBXaS1GaSBjYXJkClVuaW5zdGFsbCAoYWJvdmUpLCBvciBkZWxldGUgYC9ldGMvbW9kcHJvYmUuZC9wbGF5LXJ4LWJsYWNrbGlzdC5jb25mYCwgdGhlbiByZXBsdWcgdGhlIGFkYXB0ZXIgb3IgcmVzdGFydC4KCiMjIyBTdGFydCBhZ2FpbiBmcm9tIHNjcmF0Y2gKYGBgYmFzaApiYXNoIC9vcHQvcGxheS1yeC91bmluc3RhbGwuc2gKcm0gLXJmIH4vLmxvY2FsL3NoYXJlL3BsYXktcngKcm0gLXJmIGJ1aWxkL2xpbnV4CmJhc2ggbGludXgvaW5zdGFsbC5zaApgYGAK
+# Play RX on Linux
+
+On a **Linux PC with a desktop**, Play RX is an app like on Windows: its own window, **Play RX** in the applications
+menu, started when you want it. On a **Raspberry Pi** it runs **headless**: no window, a system service that starts
+at every boot, and you use it from a web browser on any computer, tablet or phone on the network
+(`http://<the-pi>:8090/`). One script, `linux/install.sh`, installs the packages it needs, builds Play RX and
+installs it to `/opt/play-rx`. (A PC can run it as the headless service too: `bash linux/install.sh --service`.)
+
+Reckon on 10 minutes on a PC (20–30 on a Raspberry Pi) the first time.
+
+## What you need
+
+- **64-bit Linux** with `apt`: **Debian 12** or newer, **Ubuntu 22.04** or newer (and Linux Mint, Pop!_OS …),
+  or **Raspberry Pi OS 64-bit** (Bookworm or newer). Fedora (`dnf`) and Arch (`pacman`) are tried by the script
+  but less tested. Older systems (Ubuntu 20.04, Debian 11) have a compiler and CMake that are too old.
+- `sudo` rights (the script asks for your password for the system parts).
+- About 2 GB of free disk space, and an internet connection for the packages.
+- **RTL8812BU adapters** (TP-Link Archer T4U v3, Cudy AC1300, …) on **USB 3** ports (usually blue). At USB 2 the
+  picture stays black.
+- **Raspberry Pi:** a **Pi 5** is recommended. A Pi 4 manages **one** adapter at best (its CPU is the limit),
+  and it needs good cooling. Use the blue USB 3 ports.
+
+On Linux, Play RX has the Live view, HDZero, recording (new, not tested yet), OBS sources (Browser Source / MJPEG URLs), the
+band scan and feed nodes.
+Low latency mode, FPV Trackside streams, webcams and USB capture cards are not available on Linux yet. A Linux
+box makes a good **feed node**: its adapters' pictures go over the network to Play RX on a Windows PC or Mac.
+
+## 1. Open a terminal
+
+Desktop: open **Terminal** from the applications menu (often **Ctrl+Alt+T**). A Raspberry Pi without a screen:
+connect with SSH from another computer, e.g. `ssh you@raspberrypi.local`.
+
+Type or paste each command and press **Enter**. Run them as **your normal user**, not as root and not with
+`sudo` in front (the script uses `sudo` itself when needed).
+
+## 2. Get the source
+
+**Recommended: the release's source archive.** It already contains everything (kepyur, its submodules and the
+patches applied), so no git is needed. The second line looks up the newest version on the
+[Releases](https://github.com/scerstt/PlayRX/releases) page:
+
+```bash
+cd ~
+V=$(wget -qO- https://api.github.com/repos/scerstt/PlayRX/releases/latest | sed -n 's/.*"tag_name": *"v\([^"]*\)".*/\1/p'); echo "Play RX $V"
+wget https://github.com/scerstt/PlayRX/releases/download/v$V/playrx-source-$V.tar.gz
+tar xzf playrx-source-$V.tar.gz
+cd playrx-source-$V
+```
+
+(No `wget`? `sudo apt install wget`. If the second line prints no version, type it yourself, for example `V=0.9.3.65`. Or
+download the file in a browser and unpack it from your Downloads folder.)
+
+**Or with git** (for developers):
+
+```bash
+sudo apt install git
+cd ~
+git clone --recursive https://github.com/scerstt/PlayRX.git
+cd PlayRX
+(cd third_party/kepyur && git apply ../../patches/kepyur-00*.patch)
+(cd third_party/kepyur/third_party/wifi-sdr && git fetch -q origin && git checkout -q 9433c1f && git apply ../../../../patches/wifi-sdr-000*.patch)
+(cd third_party/kepyur/third_party/wifi-sdr/external/devourer && git apply ../../../../../../patches/devourer-0001-windows-usb.patch)
+(cd third_party/kepyur/third_party/libusb && git apply ../../../../patches/libusb-0001-winusb-raw-io.patch)
+```
+
+## 3. Install
+
+In that folder:
+
+```bash
+bash linux/install.sh
+```
+
+It shows 6 steps, and everything also goes into `install.log` in that folder:
+
+1. **packages:** compiler, CMake, Ninja, pkg-config, libusb, libjpeg-turbo, xxd (and on a PC WebKitGTK, for the window);
+2. **the adapters:** a udev rule so Play RX can use them without root, and Linux's own RTL8812BU Wi-Fi drivers
+   (`rtw88_8822bu`, `88x2bu`) blocked so they don't take the adapters (other Wi-Fi cards are not affected);
+3. **build;**
+4. **install** to `/opt/play-rx`;
+5. **a PC:** **Play RX** in the applications menu (a service from an earlier install is switched off); **a Raspberry
+   Pi:** the `play-rx` service, started now and at every boot, running as you;
+6. the addresses to open.
+
+Options: `--service` runs it as the headless service on a PC too; `--no-service` installs a Pi without the service
+(start it yourself with `/opt/play-rx/play-rx`, stop it with Ctrl+C); `--sim` also builds the simulator (see [Trying it without adapters](#trying-it-without-adapters)).
+
+## 4. Open it
+
+- A PC: **Play RX** in the applications menu (or `/opt/play-rx/play-rx` in a terminal). Closing the window quits it.
+- In a browser on the same computer: **http://localhost:8090/**
+- From another computer, tablet or phone on the same network: **http://&lt;address&gt;:8090/**, using one of the
+  addresses the script printed (e.g. `http://192.168.1.50:8090/`), or `http://<hostname>.local:8090/` where
+  `.local` names work.
+
+Then plug the adapters into USB 3 ports (if one was already plugged in during the install, unplug it and plug it
+back in once). The first time, a short guided setup helps you get a picture (**Settings → Guided setup** opens it again).
+Then open **Feeds** and add a feed per transmitter: its picture appears on **Live**.
+
+> Headless (a Pi, or the service) the web page is always open to the network: there is no window to use instead.
+> Anyone on your network can open it, so use it on a network you trust. In the app window, other devices reach it
+> only with Settings > Network on, as on Windows.
+
+Settings, feeds and adapter names are kept in `~/.local/share/play-rx`, with its log in `log.txt` there.
+
+## Day to day
+
+The app (a PC): start it from the menu, close the window to quit. The service (a Pi, or `--service`):
+
+```bash
+systemctl status play-rx            # running?
+journalctl -u play-rx -f            # its log, live (Ctrl+C to stop watching)
+sudo systemctl restart play-rx      # restart
+sudo systemctl stop play-rx         # stop until the next boot
+sudo systemctl disable --now play-rx   # stop and don't start at boot any more (enable --now: back on)
+```
+
+The **Log** page in the web UI shows the same log.
+
+## Updating
+
+Get the new source archive (step 2) and run `bash linux/install.sh` in the new folder. It stops the service,
+installs the new version and starts it again. Your settings stay. The old source folder can be deleted.
+
+## Uninstalling
+
+```bash
+bash /opt/play-rx/uninstall.sh
+```
+
+It removes the service, `/opt/play-rx`, the udev rule and the driver block (unplug and replug an adapter, or
+restart, and it works as a Wi-Fi card again). Your settings stay in `~/.local/share/play-rx`; delete that folder
+too for a clean slate. The packages from step 1 stay installed (they are common development packages).
+
+## Trying it without adapters
+
+```bash
+bash linux/install.sh --sim
+mkdir -p rec
+build/linux/gen_testsignal rec/sim_R1 --mhz 5658 --label R1
+build/linux/gen_testsignal rec/sim_R3 --mhz 5732 --label R3
+sudo systemctl stop play-rx         # the simulator uses the same port, 8090
+build/linux/play-rx-sim
+```
+
+Run it from the source folder (it finds the test transmitters in `rec/`), open http://localhost:8090/ and add
+feeds on R1 and R3. Ctrl+C stops it; `sudo systemctl start play-rx` brings the real one back.
+
+## Troubleshooting
+
+First look at the log: `journalctl -u play-rx -n 100` (or the **Log** page). For install problems, the end of
+`install.log` names the step that failed. When asking for help, attach `install.log` and the output of
+`journalctl -u play-rx -n 200`, and say which computer and Linux version you have (`cat /etc/os-release`).
+
+### `INSTALL FAILED: apt-get update` / `apt-get install`
+Check the internet connection and that `sudo apt update` works on its own; fix what it complains about (a broken
+third-party repository in `/etc/apt/sources.list.d/` is the usual cause), then run the script again.
+"Unable to locate package xxd": on older Ubuntu/Debian it is in `vim-common` (`sudo apt install vim-common`).
+
+### `INSTALL FAILED: cmake` (`CMake 3.22 or higher is required`) or `compile` with C++20 errors
+The system is too old (Ubuntu 20.04, Debian 11). Use Ubuntu 22.04+, Debian 12+ or Raspberry Pi OS Bookworm.
+
+### `INSTALL FAILED: compile` on a Raspberry Pi, or it freezes while building
+Usually out of memory. The script already builds with fewer jobs on a small Pi. Close other programs, make sure
+the Pi isn't overheating (`vcgencmd measure_temp`), and run the script again: it continues where it stopped.
+On a 1–2 GB Pi, more swap helps: `sudo dphys-swapfile swapoff`, set `CONF_SWAPSIZE=2048` in
+`/etc/dphys-swapfile`, then `sudo dphys-swapfile setup && sudo dphys-swapfile swapon`.
+
+### `BUILD FAILED`/`INSTALL FAILED: third_party/kepyur is missing`
+You downloaded GitHub's green **Code → Download ZIP** (or the automatic "Source code" archives). Those leave out
+kepyur. Use **`playrx-source-<version>.tar.gz`** from the release, or `git clone --recursive` (step 2).
+
+### `INSTALL FAILED: the service stopped`
+`journalctl -u play-rx -n 50` says why. Common ones:
+- *address already in use* / port 8090: something else uses it (another Play RX, or the simulator):
+  `sudo ss -ltnp | grep 8090` shows what.
+- Start it by hand to see everything: `sudo systemctl stop play-rx; /opt/play-rx/play-rx` (Ctrl+C to stop).
+
+### No adapter listed
+1. Is it on the USB bus?
+   ```bash
+   lsusb | grep -iE "0bda:b812|2357:(0115|012d|0138)"
+   ```
+   Nothing: cable, hub or port, or it is not an RTL8812BU (an RTL8812AU shows `0bda:8812` and doesn't work).
+2. Has a Wi-Fi driver taken it?
+   ```bash
+   lsmod | grep -iE "8822bu|88x2bu"
+   ```
+   If that lists a driver: `sudo modprobe -r rtw88_8822bu 88x2bu`, unplug and replug the adapter. The blacklist
+   file from the install (`/etc/modprobe.d/play-rx-blacklist.conf`) keeps it off after a restart. A driver
+   installed with DKMS under another name: `lsusb -t` shows `Driver=` for the adapter; add a
+   `blacklist <that name>` line to the file.
+3. Permission ("LIBUSB_ERROR_ACCESS" in the log): the udev rule only applies to adapters plugged in after it was
+   installed: unplug and replug, or restart. Check it is there: `cat /etc/udev/rules.d/60-play-rx-rtl8812bu.rules`.
+
+### Black picture, or "no packet within timeout" in the log
+The adapter is at **USB 2**. Check:
+```bash
+lsusb -t
+```
+The adapter's line must end in **5000M** (USB 3), not **480M**. Use a blue USB 3 port (on a Raspberry Pi the two
+blue ones in the middle), avoid unpowered hubs and long extension cables, unplug and replug. Two adapters on one
+USB 3 controller is about the limit.
+
+### The picture breaks up, or the Pi gets slow
+The CPU can't keep up: on a Pi 4 use one adapter, turn off Diversity and Sparkle repair in Settings, and make sure
+it isn't throttling (`vcgencmd get_throttled` should say `0x0`; add a fan/heatsink, use the official power
+supply). A Pi 5 or a PC does much better. A slower PC: **Settings → Receivers → Spread decoding over more cores**.
+
+### The picture breaks up after about 30 seconds (a small Intel PC)
+Many small PCs and laptops let the processor boost for the first half minute or so, then hold it to a low
+long-term power limit: an Intel N100 mini PC drops from 15 W to 9 W, and its cores from ~3 GHz to ~1.4 GHz. Check
+while Play RX shows a picture:
+```bash
+grep MHz /proc/cpuinfo                                                     # the cores' speed now
+cat /sys/class/powercap/intel-rapl:0/constraint_0_power_limit_uw            # long-term limit (µW): 9000000 = 9 W
+cat /sys/class/powercap/intel-rapl:0/constraint_1_power_limit_uw            # short-term limit
+```
+If the long-term limit is well below the short-term one and the cores sit far below their top speed, consider
+raising it, if the PC's cooling can take it (it runs warmer; watch `sensors` or the temperatures in your desktop's
+system monitor). Until the next restart, to the short-term limit:
+```bash
+cat /sys/class/powercap/intel-rapl:0/constraint_1_power_limit_uw | sudo tee /sys/class/powercap/intel-rapl:0/constraint_0_power_limit_uw
+```
+For good: in the PC's **BIOS / UEFI setup** (*PL1*, *Power Limit 1* or *Long Duration Power Limit*). Some firmware
+locks the limit: then the cores stay slow after the command, and only the BIOS can change it. Play RX doesn't
+change this itself.
+
+### Other computers can't open the page
+- Use the address from `hostname -I` (`http://<that address>:8090/`); `.local` names don't work on every network.
+- A firewall: Ubuntu `sudo ufw allow 8090/tcp`; Fedora `sudo firewall-cmd --permanent --add-port=8090/tcp && sudo firewall-cmd --reload`.
+
+### I want the adapter back as a Wi-Fi card
+Uninstall (above), or delete `/etc/modprobe.d/play-rx-blacklist.conf`, then replug the adapter or restart.
+
+### Start again from scratch
+```bash
+bash /opt/play-rx/uninstall.sh
+rm -rf ~/.local/share/play-rx
+rm -rf build/linux
+bash linux/install.sh
+```

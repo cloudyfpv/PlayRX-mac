@@ -1,1 +1,356 @@
-Ly8gQW5hbG9nUlg6IGtlcHl1cidzIHJhZGlvICh0aGlyZF9wYXJ0eS9rZXB5dXIvbmF0aXZlL3JhZGlvLCBHUEwtMi4wKSwgY29waWVkIHRvIHBpY2sgb25lIG9mIHNldmVyYWwgYWRhcHRlcnMKLy8gYnkgVVNCIGJ1cy9wb3J0IChvcGVuKGJ1cywgcG9ydCkpIGluc3RlYWQgb2YgYW4gQW5kcm9pZCB1c2JmcyBmZC4gT3RoZXJ3aXNlIHVuY2hhbmdlZC4KLy8KLy8ga2VweXVyIHJhZGlvOiBvbmUgUlRMODgxMkJVICh3aWZpLXNkciBSZWNlaXZlcikgKyBhIERTUCB0aHJlYWQuIE1vZGVzOgovLyAgIHNjYW4gICAtIHN3ZWVwIHRoZSBhbmFsb2cgRlBWIGJhbmRzIGF0IDQwIE1TL3MsIGxpc3QgcGlsb3RzIChodW1wcyB0aGF0IHBhc3MgYSBzeW5jIGNoZWNrKQovLyAgIHdhdGNoICAtIHR1bmUgdG8gb25lIHBpbG90IGFuZCBkZWNvZGUgaXRzIHZpZGVvIChmcmFtZXMgdG8gdGhlIEZyYW1lU2luaykKLy8gICB0aW1pbmcgLSBubyB2aWRlbzogdGhlIHNpZ25hbCBsZXZlbCBvZiB1cCB0byAzIG5laWdoYm91cmluZyBjaGFubmVscywgZm9yIGxhcCB0aW1pbmcgKEFuYWxvZ1JYKQovLyBQbGF5IExlYWd1ZTogYSB3YXRjaCBkZWNvZGVzIGFuYWxvZyBvciBIRFplcm8gKHJhZGlvX2hkei5jcHA6IHVwc3RyZWFtIGtlcHl1cidzIEhEWmVybyBkZWNvZGVyLCBkc3AvaGR6KS4KLy8gVGhlIFJlY2VpdmVyJ3Mgc2luayBvbmx5IGNvcGllcyBiYW5rcyBpbnRvIGEgcXVldWUgKHdpZmktc2RyIHJ1bGUpOyBldmVyeXRoaW5nIGVsc2UgcnVucyBvbiB0aGUgRFNQIHRocmVhZC4KI3ByYWdtYSBvbmNlCiNpbmNsdWRlIDxhdG9taWM+CiNpbmNsdWRlIDxjb25kaXRpb25fdmFyaWFibGU+CiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8ZGVxdWU+CiNpbmNsdWRlIDxtZW1vcnk+CiNpbmNsdWRlIDxtdXRleD4KI2luY2x1ZGUgPHN0cmluZz4KI2luY2x1ZGUgPHRocmVhZD4KI2luY2x1ZGUgPHZlY3Rvcj4KCiNpbmNsdWRlICJjb21iaW5lLmgiCiNpbmNsdWRlICJoZHouaCIKI2luY2x1ZGUgInNub3cuaCIKI2luY2x1ZGUgInNwZWN0cnVtLmgiCiNpbmNsdWRlICJ2aWRlby5oIgoKbmFtZXNwYWNlIHdzZHIgewpjbGFzcyBSZWNlaXZlcjsKfQoKbmFtZXNwYWNlIGtwIHsKCi8vIFBsYXkgTGVhZ3VlOiB0aGUgdmlkZW8gc3lzdGVtIGEgd2F0Y2ggZGVjb2Rlcy4gSERaZXJvOiBhbHdheXMgNDAgTVMvcywgOTYwIHggNzIwIGZyYW1lcywgb3IgNzIwIHggNTM2IGZyb20gYQovLyA5MCBmcHMgY2FtZXJhIChGcmFtZTo6c3RkIG51bGwpLgplbnVtIGNsYXNzIEtpbmQgeyBBbmFsb2csIEhkeiB9OwppbmxpbmUgY29uc3QgY2hhciAqa2luZF9uYW1lKEtpbmQgaykgeyByZXR1cm4gayA9PSBLaW5kOjpIZHogPyAiaGR6ZXJvIiA6ICJhbmFsb2ciOyB9CgpzdHJ1Y3QgUGlsb3QgewogIGRvdWJsZSBtaHogPSAwOyAgICAgICAgLy8gbWVhc3VyZWQgY2FycmllcgogIHN0ZDo6c3RyaW5nIG5hbWU7ICAgICAgLy8gbmVhcmVzdCBzdGFuZGFyZCBjaGFubmVsICgiUjQiKSwgIiIgaWYgbm9uZQogIHN0ZDo6c3RyaW5nIHN0ZF9uYW1lOyAgLy8gTlRTQyAvIFBBTAogIGZsb2F0IHNucl9kYiA9IDA7CiAgZmxvYXQgbG9jayA9IDA7CiAgaW50NjRfdCBzZWVuX21zID0gMDsgICAvLyBzdGVhZHktY2xvY2sgbXMgb2YgdGhlIGxhc3Qgc2NhbiB0aGF0IHNhdyBpdAp9OwoKY2xhc3MgUmFkaW8gewpwdWJsaWM6CiAgLy8gbGluZXMgKEFuYWxvZ1JYIGxvdyBsYXRlbmN5KTogZXZlcnkgcGljdHVyZSBsaW5lIGFzIGl0IGlzIGRyYXduLCBvbiB0aGUgZGVjb2RpbmcgdGhyZWFkIChlbXB0eSA9IG5vbmUpCiAgLy8gc3RhdGljcyAoc2V0X3N0YXRpYyk6IHdoYXQgaXMgb24gd2hpbGUgdGhlcmUgaXMgbm8gc3RlYWR5IHBpY3R1cmUuIFRoZSBzdGF0aWMgaXRzZWxmLCBvciAocGljdHVyZSA9IHRydWUpIG9uZSBvZiB0aGUKICAvLyBkZWNvZGVyJ3Mgb3duIHN0cmF5IHBpY3R1cmVzLCB3aGljaCBhcmUga2VwdCBmcm9tIGBmcmFtZXNgIG1lYW53aGlsZQogIHVzaW5nIFN0YXRpY1NpbmsgPSBzdGQ6OmZ1bmN0aW9uPHZvaWQoY29uc3QgRnJhbWUgJiwgYm9vbCBwaWN0dXJlKT47CiAgZXhwbGljaXQgUmFkaW8oRnJhbWVTaW5rIGZyYW1lcywgTGluZVNpbmsgbGluZXMgPSB7fSwgU3RhdGljU2luayBzdGF0aWNzID0ge30pOwogIH5SYWRpbygpOwogIFJhZGlvKGNvbnN0IFJhZGlvICYpID0gZGVsZXRlOwogIFJhZGlvICZvcGVyYXRvcj0oY29uc3QgUmFkaW8gJikgPSBkZWxldGU7CgogIC8vIFRoZSA4ODEyQlUgYXQgdGhpcyBVU0IgYnVzIC8gcG9ydCBwYXRoICgiMyIgb3IgIjMuMSIpOyBidXMgLTEgPSB0aGUgZmlyc3Qgb25lIGZvdW5kLgogIC8vIEJsb2NraW5nICh+NSBzIGNoaXAgYnJpbmctdXApLiBUaHJvd3Mgc3RkOjpleGNlcHRpb24gd2l0aCBhIHVzZXItcHJlc2VudGFibGUgbWVzc2FnZS4KICB2b2lkIG9wZW4oaW50IGJ1cyA9IC0xLCBjb25zdCBzdGQ6OnN0cmluZyAmcG9ydCA9IHt9KTsKICB2b2lkIGNsb3NlKCk7CiAgYm9vbCBpc19vcGVuKCkgY29uc3Q7CiAgYm9vbCBzdXBlcnNwZWVkKCkgY29uc3Q7CiAgLy8gV2hvc2UgcmFkaW8gdGhpcyBpcyAoInNsb3QgMiIsICJzY2FubmVyIik6IGl0cyB0aHJlYWRzIGFyZSBuYW1lZCAiPHRhZz4gdXNiIiwgIjx0YWc+IGRlbW9kIiwgIjx0YWc+IGRlY29kZSIsIC4uLgogIC8vIChhcng6OnBlcmY6IHRoZSBDUFUgcmVhZG91dCwgYW5kIHRoZSBuYW1lcyBXaW5kb3dzJyB0b29scyBzaG93KS4gQmVmb3JlIG9wZW4oKS4KICB2b2lkIHNldF90YWcoY29uc3Qgc3RkOjpzdHJpbmcgJnRhZykgeyBfdGFnID0gdGFnOyB9CgogIHZvaWQgc2NhbigpOyAgICAgICAgICAgICAgIC8vIHRoZW4gd2F0Y2ggdGhlIHByZXZpb3VzIHBpbG90IGFnYWluLCBvciB0aGUgc3Ryb25nZXN0IGZvdW5kCiAgdm9pZCB3YXRjaChkb3VibGUgaHosIEtpbmQga2luZCA9IEtpbmQ6OkFuYWxvZyk7CiAgS2luZCB3YXRjaF9raW5kKCkgY29uc3Q7CiAgdm9pZCBpZGxlKCk7CiAgLy8gQW5hbG9nUlggdGltaW5nIG9ubHk6IG5vIHZpZGVvOyB0aGUgc2lnbmFsIGxldmVsIG9mIGVhY2ggb2YgdGhlc2UgY2hhbm5lbHMgKHVwIHRvIGtNYXhUaW1lZCwgYWxsIHdpdGhpbgogIC8vIH42NCBNSHogb2YgZWFjaCBvdGhlcikgZm9yIGxhcCB0aW1pbmcuIE9uZSBjaGFubmVsOiAyMCBNUy9zLCB0aGUgd2hvbGUgYmFuZCdzIHBvd2VyIChsaWtlIHdhdGNoKS4gU2V2ZXJhbDoKICAvLyBvbmUgd2lkZSBjYXB0dXJlIGhvbGRpbmcgdGhlbSBhbGwgKDQwIE1TL3Mgd2hlbiB0aGV5IGFyZSB3aXRoaW4gfjIwIE1IeiwgZWxzZSA4MCBNUy9zIGdhcHBlZDogfjc3IE1IeiksCiAgLy8gZWFjaCBjaGFubmVsJ3MgcG93ZXIgZnJvbSBhbiBGRlQuIFRoZWlyIGxldmVsczogbGV2ZWxzX3NpbmNlKHQsIGNoYW5uZWwgaW5kZXgpLgogIHN0YXRpYyBjb25zdGV4cHIgaW50IGtNYXhUaW1lZCA9IDQ7CiAgc3RhdGljIGNvbnN0ZXhwciBkb3VibGUga01heFRpbWVkU3Bhbkh6ID0gNjRlNjsKICB2b2lkIHRpbWVfY2hhbm5lbHMoY29uc3Qgc3RkOjp2ZWN0b3I8ZG91YmxlPiAmaHopOwogIC8vIERlYnVnOiB0aGUgcmF0ZSB3YXRjaCB1c2VzICgxID0gNDAgTVMvcywgdGhlIGRlZmF1bHQ7IDIgPSAyMCBNUy9zKTsgdGFrZXMgZWZmZWN0IG9uIHRoZSBuZXh0IHdhdGNoKCkuCiAgdm9pZCBzZXRfd2F0Y2hfcmF0ZShpbnQgcmF0ZV9zZWwpOwogIC8vIERlYnVnOiBnYWluIGZvciB0aGUgbmV4dCB0dW5lOiA8IDAgPSB0aGUgY2hpcCdzIEFHQywgZWxzZSBmaXhlZCBnYWluIGluIGRCIChDQ0Egb2ZmLCBJR0kgcGlubmVkKS4KICB2b2lkIHNldF9nYWluKGRvdWJsZSBkYik7CiAgLy8gQW5hbG9nUlg6IHdhdGNoIHdpdGggdGhlIGhhcmR3YXJlIGNlbnRyZSB+NCBNSHogKDIwIE1TL3MpIC8gfjYgTUh6ICg0MCBNUy9zKSB0byBvbmUgc2lkZSBvZiB0aGUgcGlsb3QsIHNvIHRoZQogIC8vIHZpZGVvIG5ldmVyIHNpdHMgb24gdGhlIGNoaXAncyBEQyBwb2ludDogaXRzIERDIGZpbHRlciBlYXRzIHdoYXRldmVyIGJyaWdodG5lc3MgbGFuZHMgdGhlcmUgYW5kIHJpbmdzIHdoZW4KICAvLyB0aGUgcGljdHVyZSBtb3ZlcyBvZmYgaXQgKHN0cmlwZXMgYXQgdGhlIGxlZnQgZWRnZSwgZ2hvc3Qgb3V0bGluZXMpLiBSZXR1cm5zIHRydWUgd2hlbiBpdCBjaGFuZ2VkIChyZXR1bmUpLgogIGJvb2wgc2V0X29mZnNldF90dW5pbmcoYm9vbCBvbik7CiAgLy8gQW5hbG9nUlg6IHR3by1hbnRlbm5hIHZpZGVvOiB0cnVlID0gcGF0aHMgQSBhbmQgQiBjb21iaW5lZCBiZWZvcmUgZGVtb2R1bGF0aW9uIChjb21iaW5lLmgpLCBmYWxzZSA9IEEgb25seS4KICAvLyBmdXNpb246IHRocm91Z2ggYSBzaG9ydCBmaWx0ZXIgcGVyIHBhdGggKGZ1c2UuaCkgaW5zdGVhZCBvZiBvbmUgd2VpZ2h0LiBUYWtlcyBlZmZlY3QgYXQgb25jZSAobm8gcmV0dW5lKS4KICB2b2lkIHNldF9jb21iaW5lKGJvb2wgb24sIGJvb2wgZnVzaW9uID0gZmFsc2UpOwogIC8vIEhEIHBpY3R1cmUgKHN0ZWFkeSBwaWN0dXJlLCBjaGFubmVsIGZpbHRlcikgYW5kIFNoYXJwIE9TRCAoY2xlYW4gY29sb3VyIGF0IHNoYXJwIGVkZ2VzLCBzdGlsbCB3ZWF2ZSk7IGFueSB0aHJlYWQKICB2b2lkIHNldF9oZChib29sIG9uKSB7IF9oZCA9IG9uOyB9CiAgYm9vbCBoZCgpIGNvbnN0IHsgcmV0dXJuIF9oZDsgfQogIHZvaWQgc2V0X3NoYXJwX29zZChib29sIG9uKSB7IF9vc2QgPSBvbjsgfQogIC8vIEhEWmVybzogYmxvY2tzIHJlY2VpdmVkIGJhZGx5IGtlZXAgd2hhdCB3YXMgc2hvd24gdGhlcmUgYmVmb3JlIGZvciBhIGZyYW1lIG9yIHR3bywgYW5kIHN0cmF5IG9uZXMgYXJlIHJlcGFpcmVkCiAgdm9pZCBzZXRfaGR6X2NsZWFuKGJvb2wgb24pIHsgX2hjbGVhbiA9IG9uOyB9CiAgLy8gQW5hbG9nLCBubyBzaWduYWw6IHBpY3R1cmVzIG9mIHN0YXRpYyAoc25vdy5oKSB0byB0aGUgc3RhdGljcyBzaW5rOyBsaW5lczogYW5kIGxpbmUgYnkgbGluZSB0byB0aGUgbGluZSBzaW5rIHRvbwogIHZvaWQgc2V0X3N0YXRpYyhib29sIG9uLCBib29sIGxpbmVzKSB7IF9zdGF0aWMgPSBvbiwgX3N0YXRpY19saW5lcyA9IGxpbmVzOyB9CiAgLy8gQW5hbG9nUlggbG93IGxhdGVuY3kgKHRoaXMgcmFkaW8gZmVlZHMgdGhlIGxvdyBsYXRlbmN5IHdpbmRvdyk6IHdob2xlIHBpY3R1cmVzIGJ1aWx0IG9uIGEgdGhyZWFkIG9mIHRoZWlyIG93biwKICAvLyB0aGUgYmFuayBhbmQgZGVjb2RlIHF1ZXVlcyBrZXB0IHNob3J0IChhIGJhY2tsb2cgaXMgZHJvcHBlZCwgbm90IGRyYXduIGxhdGUpIGFuZCB0aGUgVVNCLCBEU1AgYW5kIGRlY29kZSB0aHJlYWRzCiAgLy8gaW4gdGhlICJQcm8gQXVkaW8iIGNsYXNzIChXaW5kb3dzKS4gVGFrZXMgZWZmZWN0IGF0IG9uY2UuCiAgdm9pZCBzZXRfbG93X2xhdGVuY3koYm9vbCBvbikgeyBfbG93bGF0ID0gb247IH0KICBib29sIGlzX2lkbGUoKTsgIC8vIGlkbGUoKSBhbmQgbm90aGluZyBzaW5jZQogIHN0cnVjdCBDb21ib1N0YXR1cyB7CiAgICBib29sIG9uID0gZmFsc2U7CiAgICBhcng6OkNvbWJpbmVyOjpTdGF0cyBzOyAgLy8gdGhlIGxhc3Qgc2Vjb25kCiAgfTsKICAvLyBEZWJ1Zzogc2F2ZSB0aGUgbmV4dCBgc2Vjb25kc2Agb2Ygd2F0Y2hlZCBJUSBhcyBQUkVGSVguY3MxNiArIFBSRUZJWC5qc29uIChrcF9yZXBsYXkgcmVhZHMgdGhlbSkuCiAgdm9pZCByZWNvcmQoZG91YmxlIHNlY29uZHMsIGNvbnN0IHN0ZDo6c3RyaW5nICZwcmVmaXgpOwoKICBzdGQ6OnN0cmluZyBzdGF0dXNfanNvbigpOyAgIC8vIGZvciB0aGUgVUkgKHBvbGxlZCkKICBzdGQ6OnZlY3RvcjxQaWxvdD4gcGlsb3RzKCk7CgogIC8vIC0tLS0gQW5hbG9nUlggYWRkaXRpb25zOiBzaWduYWwgbGV2ZWxzIGFuZCBzcGVjdHJ1bSB3aGlsZSB3YXRjaGluZyAtLS0tCiAgLy8gUG93ZXIgb2YgZWFjaCBhbnRlbm5hIHBhdGggKEE6IHRoZSB2aWRlbyBpbnB1dCwgQjogdGhlIHNlY29uZCBpbnB1dCwgZS5nLiBhIGdhdGUgYW50ZW5uYSksIGluIGRCRlMsCiAgLy8gb25lIHBvaW50IHBlciB+MSBtcyBvZiBJUS4gYHRfc2AgaXMgdGhlIHN0ZWFkeS1jbG9jayB0aW1lIChzKSB0aGUgc2FtcGxlcyBhcnJpdmVkIGZyb20gVVNCLgogIHN0cnVjdCBMZXZlbCB7CiAgICBkb3VibGUgdF9zOwogICAgZmxvYXQgYV9kYiwgYl9kYjsKICB9OwogIC8vIFBvaW50cyBuZXdlciB0aGFuIGBhZnRlcl9zYCAoYXQgbW9zdCB0aGUgbGFzdCB+MzAgcykuCiAgc3RkOjp2ZWN0b3I8TGV2ZWw+IGxldmVsc19zaW5jZShkb3VibGUgYWZ0ZXJfcyk7CiAgLy8gdGltaW5nIG9ubHk6IGNoYW5uZWwgY2ggb2YgdGhlIHRpbWVfY2hhbm5lbHMoKSBsaXN0CiAgc3RkOjp2ZWN0b3I8TGV2ZWw+IGxldmVsc19zaW5jZShkb3VibGUgYWZ0ZXJfcywgaW50IGNoKTsKICBzdHJ1Y3QgU3BlY3RydW0gewogICAgZG91YmxlIGNlbnRyZV9oeiA9IDAsIGZzID0gMDsKICAgIHN0ZDo6dmVjdG9yPGZsb2F0PiBkYjsgIC8vIGZmdHNoaWZ0ZWQ6IGJpbiAwID0gY2VudHJlIC0gZnMvMgogICAgdWludDY0X3Qgc2VxID0gMDsgICAgICAgLy8gYnVtcHMgb24gZXZlcnkgbmV3IHNwZWN0cnVtICh+MTAgcGVyIHNlY29uZCkKICB9OwogIFNwZWN0cnVtIHNwZWN0cnVtKCk7CiAgZG91YmxlIGdhaW5fZGIoKTsgIC8vIDwgMDogdGhlIGNoaXAncyBBR0MKCnByaXZhdGU6CiAgc3RkOjpzdHJpbmcgX3RhZyA9ICJyYWRpbyI7CiAgZW51bSBjbGFzcyBNb2RlIHsgSWRsZSwgU2NhbiwgV2F0Y2gsIFRpbWluZyB9OwogIEtpbmQgX3dhdGNoX2tpbmQgPSBLaW5kOjpBbmFsb2c7ICAvLyB1bmRlciBfbQogIEtpbmQgX2xpdmVfa2luZCA9IEtpbmQ6OkFuYWxvZzsgICAvLyBEU1AgdGhyZWFkOiB3aGF0IHRoZSB3YXRjaCBpbiBoYW5kIGRlY29kZXMKICBzdHJ1Y3QgQmFuayB7CiAgICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBkYXRhOwogICAgdWludDY0X3Qgc2VxOwogICAgdWludDMyX3QgZ2VuOwogICAgZG91YmxlIGZzLCBjZW50cmVfaHosIHNoaWZ0X2h6OwogICAgZG91YmxlIHRfczsgIC8vIGFycml2YWwgKHN0ZWFkeSBjbG9jaywgcykKICB9OwogIHZvaWQgbWVhc3VyZShjb25zdCBCYW5rICZiKTsgIC8vIGxldmVscyArIHNwZWN0cnVtIChEU1AgdGhyZWFkLCB3YXRjaCBtb2RlKQogIHZvaWQgZHNwX2xvb3AoKTsKICB2b2lkIGRlY29kZV9sb29wKCk7CiAgdm9pZCBvbl9iYW5rKGNvbnN0IHVpbnQ4X3QgKmIsIHNpemVfdCBuLCB1aW50NjRfdCBzZXEsIHVpbnQzMl90IGdlbiwgZG91YmxlIGZzLCBkb3VibGUgY2VudHJlLCBkb3VibGUgc2hpZnQpOwogIHZvaWQgdHVuZShkb3VibGUgaHosIGludCByYXRlX3NlbCwgYm9vbCB3YXRjaGluZyA9IGZhbHNlLCBib29sIGhkeiA9IGZhbHNlKTsKICB2b2lkIGhhbmRsZV93YXRjaChCYW5rICZiKTsKICB2b2lkIHJlY29yZF9iYW5rKGNvbnN0IEJhbmsgJmIpOwogIHZvaWQgaGFuZGxlX3NjYW4oQmFuayAmYik7CiAgdm9pZCBoYW5kbGVfdGltaW5nKEJhbmsgJmIpOwogIHZvaWQgc2Nhbl9zdGVwX2RvbmUoKTsKICB2b2lkIHVucGFjayhjb25zdCBCYW5rICZiLCBzdGQ6OnZlY3RvcjxjZj4gJm91dCk7CiAgdm9pZCB1bnBhY2tfYihjb25zdCBCYW5rICZiLCBzdGQ6OnZlY3RvcjxjZj4gJm91dCk7ICAvLyBwYXRoIEIKCiAgRnJhbWVTaW5rIF9mcmFtZXM7CiAgTGluZVNpbmsgX2xpbmVzOwogIFN0YXRpY1NpbmsgX3N0YXRpY3M7CiAgc3RkOjphdG9taWM8Ym9vbD4gX3N0YXRpY3tmYWxzZX0sIF9zdGF0aWNfbGluZXN7ZmFsc2V9OwogIGFyeDo6U25vdyBfc25vdzsgIC8vIGRlY29kZSB0aHJlYWQgKHBpY3R1cmUoKTogYWxzbyB0aGUgZGVjb2RlcidzIG93biBwaWN0dXJlIHRocmVhZCkKICBzdGQ6OmF0b21pYzxib29sPiBfbG93bGF0e2ZhbHNlfTsKICBkb3VibGUgX2RlY190ID0gMDsgIC8vIGRlY29kZSB0aHJlYWQ6IGFycml2YWwgb2YgdGhlIGJsb2NrIGJlaW5nIGRlY29kZWQgKHN0YW1wZWQgb24gaXRzIGxpbmVzKQogIHZvaWQgbG93bGF0X3RocmVhZCgpOyAgLy8gdGhlIGNhbGxpbmcgdGhyZWFkIGludG8gLyBvdXQgb2YgdGhlIFBybyBBdWRpbyBjbGFzcyBhcyBfbG93bGF0IGNoYW5nZXMKICBzdGQ6OnVuaXF1ZV9wdHI8d3Nkcjo6UmVjZWl2ZXI+IF9yeDsKICBtdXRhYmxlIHN0ZDo6bXV0ZXggX207ICAvLyBtb2RlLCBwaWxvdHMsIHN0YXR1cyBmaWVsZHMgYmVsb3cKICBNb2RlIF9tb2RlID0gTW9kZTo6SWRsZTsKICB1aW50NjRfdCBfbW9kZV9lcG9jaCA9IDA7ICAvLyBidW1wZWQgb24gZXZlcnkgbW9kZSBjaGFuZ2U7IHRoZSBEU1AgdGhyZWFkIHJlc3RhcnRzIGl0cyBzdGF0ZQogIGRvdWJsZSBfd2F0Y2hfaHogPSAwLCBfcmVxX2h6ID0gMDsKICBpbnQgX3JlcV9yYXRlID0gMTsKICBpbnQgX3dhdGNoX3JhdGUgPSAxOwogIGRvdWJsZSBfZ2Fpbl9kYiA9IC0xOwogIGJvb2wgX29mZnNldCA9IHRydWU7CiAgLy8gcmVjb3JkaW5nIChEU1AgdGhyZWFkIHdyaXRlczsgdGhlIHJlcXVlc3QgaXMgdW5kZXIgX20pCiAgZG91YmxlIF9yZWNfcmVxX3MgPSAwOwogIHN0ZDo6c3RyaW5nIF9yZWNfcmVxX3ByZWZpeDsKICBGSUxFICpfcmVjID0gbnVsbHB0ciwgKl9yZWNfYiA9IG51bGxwdHI7ICAvLyBwYXRoIEEgKFBSRUZJWC5jczE2KSBhbmQgQiAoUFJFRklYX2IuY3MxNikKICBzdGQ6OnN0cmluZyBfcmVjX3ByZWZpeDsKICB1aW50NjRfdCBfcmVjX2xlZnQgPSAwLCBfcmVjX3NhbXBsZXMgPSAwOwogIGRvdWJsZSBfcmVjX2ZzID0gMCwgX3JlY19jZW50cmUgPSAwLCBfcmVjX3NoaWZ0ID0gMDsKICBzdGQ6OnZlY3RvcjxQaWxvdD4gX3BpbG90czsKICBib29sIF9zdXBlcnNwZWVkID0gZmFsc2UsIF9vcGVuID0gZmFsc2U7CiAgc3RkOjpzdHJpbmcgX2NoaXA7CgogIC8vIGJhbmsgcXVldWUKICBzdGQ6Om11dGV4IF9xbTsKICBzdGQ6OmNvbmRpdGlvbl92YXJpYWJsZSBfcWN2OwogIHN0ZDo6ZGVxdWU8QmFuaz4gX3E7CiAgc3RkOjp2ZWN0b3I8c3RkOjp2ZWN0b3I8dWludDhfdD4+IF9wb29sOwogIHNpemVfdCBfcWNhcCA9IDUxMjsgIC8vIDEwMCBtcyBhdCA0MCBNUy9zCiAgc3RkOjphdG9taWM8dWludDY0X3Q+IF9iYW5rc3swfSwgX2Ryb3BwZWR7MH0sIF9ieXRlc3swfTsgIC8vIF9ieXRlczogSVEgYnl0ZXMgZnJvbSBVU0IgKHNwZWVkIHRlc3QpCgogIHN0ZDo6dGhyZWFkIF9kc3A7CiAgc3RkOjphdG9taWM8Ym9vbD4gX3N0b3B7ZmFsc2V9OwoKICAvLyBkZWNvZGUgdGhyZWFkOiB3YXRjaCBtb2RlIHJ1bnMgZGVtb2Qgb24gdGhlIERTUCB0aHJlYWQgYW5kIHRoZSB2aWRlbyBkZWNvZGVyIGhlcmUgKHR3byBjb3JlcykKICBzdHJ1Y3QgREJsb2NrIHsKICAgIHN0ZDo6c2hhcmVkX3B0cjxGcm9udEVuZD4gZmU7CiAgICBzdGQ6OnZlY3RvcjxmbG9hdD4gZDsKICAgIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGJhZDsgIC8vIHNwYXJrbGUgcmVwYWlyIG1hcmtzIChlbXB0eSB3aGVuIGl0IGlzIG9mZikKICAgIGRvdWJsZSB0X3MgPSAwOyAgICAgICAgICAgIC8vIHdoZW4gaXRzIGJhbmsgYXJyaXZlZCBmcm9tIFVTQiAoc3RlYWR5IGNsb2NrLCBzKQogICAgYm9vbCBnYXAgPSBmYWxzZTsgICAgICAgICAgLy8gc2FtcGxlcyB3ZXJlIGxvc3QganVzdCBiZWZvcmUgdGhpcyBibG9jayAoZGVjb2RlcjogRnJvbnRFbmQ6OmdhcCkgLi4uCiAgICB1aW50NjRfdCBsb3N0ID0gMDsgICAgICAgICAvLyAuLi4gaG93IG1hbnkgKDA6IG5vdCBrbm93bikKICB9OwogIHN0ZDo6dGhyZWFkIF9kZWNvZGVyOwogIHN0ZDo6bXV0ZXggX2RxbTsKICBzdGQ6OmNvbmRpdGlvbl92YXJpYWJsZSBfZHFjdjsKICBzdGQ6OmRlcXVlPERCbG9jaz4gX2RxOwogIHN0ZDo6dmVjdG9yPHN0ZDo6dmVjdG9yPGZsb2F0Pj4gX2Rwb29sOwogIHN0ZDo6YXRvbWljPHVpbnQ2NF90PiBfZGRyb3BwZWR7MH07CiAgZG91YmxlIF9kbG9hZCA9IDA7CgogIC8vIERTUC10aHJlYWQgc3RhdGUKICB1aW50NjRfdCBfZXBvY2hfc2VlbiA9IH4wdWxsOwogIHN0ZDo6c2hhcmVkX3B0cjxGcm9udEVuZD4gX2ZlOwogIHVpbnQzMl90IF9mZV9nZW4gPSB+MHU7CiAgZG91YmxlIF9mZV9mcyA9IDAsIF9mZV9zaGlmdCA9IDA7CiAgc3RkOjp2ZWN0b3I8Y2Y+IF9pcSwgX2lxYjsKICAvLyB0d28tYW50ZW5uYSB2aWRlbwogIHN0ZDo6YXRvbWljPGJvb2w+IF9jb21iaW5le2ZhbHNlfSwgX2Z1c2lvbntmYWxzZX07CiAgc3RkOjphdG9taWM8Ym9vbD4gX2hke2ZhbHNlfSwgX29zZHtmYWxzZX07CiAgYm9vbCBfY29tYmluZV93YXMgPSBmYWxzZTsgIC8vIERTUCB0aHJlYWQ6IHdoYXQgdGhlIGxhc3QgYmFuayBkaWQgKHJlc2V0IHRoZSBjb21iaW5lciBvbiBhIGNoYW5nZSkKICBhcng6OkNvbWJpbmVyIF9jb21iOwogIGRvdWJsZSBfY29tYl9mcyA9IDA7ICAgICAgICAgIC8vIERTUCB0aHJlYWQsIGFzIHRoZSBmb3VyIGJlbG93OiB0aGUgc3RyZWFtIHRoZSBjb21iaW5lciBpcyBmb2xsb3dpbmcKICB1aW50NjRfdCBfY29tYl9zZXEgPSAwOwogIHVpbnQzMl90IF9jb21iX2dlbiA9IDA7CiAgaW50IF9jb21iX2xhZyA9IDA7ICAgICAgICAgICAgLy8gdGhlIGFudGVubmFzJyB0aW1lIG9mZnNldCBsYXN0IGxvZ2dlZAogIGJvb2wgX2NvbWJfbGFnX3NhaWQgPSBmYWxzZTsKICBpbnQ2NF90IF9jb21iX3QwX21zID0gMDsKICBDb21ib1N0YXR1cyBfY29tYl9zdGF0dXM7ICAvLyB1bmRlciBfbQogIC8vIHNjYW4KICBzdGQ6OnZlY3Rvcjxkb3VibGU+IF9wbGFuOwogIHNpemVfdCBfc3RlcCA9IDA7CiAgaW50IF9zZXR0bGUgPSAwOwogIHVpbnQ2NF90IF9jYXBfbGFzdF9zZXEgPSAwOwogIHVpbnQ2NF90IF9kc3BfbGFzdF9zZXEgPSAwOyAgLy8gdGhlIGxhc3QgYmFuayBkZW1vZHVsYXRlZCwgdG8gc3BvdCBiYW5rcyBsb3N0IGJlZm9yZSB0aGUgbmV4dCBvbmUKICBzdGQ6OnZlY3RvcjxzdGQ6OmNvbXBsZXg8aW50MTZfdD4+IF9jYXA7CiAgc2l6ZV90IF9jYXBfbmVlZCA9IDA7CiAgZG91YmxlIF9jYXBfY2VudHJlID0gMDsKICBzdGQ6OnZlY3RvcjxIdW1wPiBfaHVtcHM7ICAvLyB0aGlzIHN0ZXAncyBjYW5kaWRhdGVzIChmcm9tIHRoZSBmaXJzdCBrUHNkU3BhbiBvZiB0aGUgY2FwdHVyZSkgIC8vIGhhcmR3YXJlIGNlbnRyZSBvZiB0aGUgY2FwdHVyZSAoaHVtcHMgYXJlIG1lYXN1cmVkIGZyb20gaXQpCiAgZG91YmxlIF9yZXN1bWVfaHogPSAwOwogIC8vIGxvYWQKICBkb3VibGUgX2J1c3lfcyA9IDAsIF9sb2FkID0gMDsKICBpbnQ2NF90IF9sb2FkX3QwX21zID0gMDsKICB1aW50NjRfdCBfc3RhdHVzX3RpY2tzID0gMDsKICAvLyB2aWRlbyBzdGF0cyBmb3Igc3RhdHVzCiAgRGVjb2RlclN0YXRzIF92c3RhdHM7CiAgdWludDY0X3QgX2ZyYW1lc19hdF9sYXN0ID0gMDsKICBpbnQ2NF90IF9mcHNfdDBfbXMgPSAwOwogIGZsb2F0IF9mcHMgPSAwOwogIC8vIGxldmVscyArIHNwZWN0cnVtIChEU1AgdGhyZWFkIHdyaXRlcywgcmVhZGVycyB0YWtlIF9sbSkKICBzdGQ6Om11dGV4IF9sbTsKICBzdGQ6OmRlcXVlPExldmVsPiBfbGV2ZWxzOwogIGRvdWJsZSBfbHZfYWNjX2EgPSAwLCBfbHZfYWNjX2IgPSAwLCBfbHZfdCA9IDA7CiAgc2l6ZV90IF9sdl9uID0gMDsKICBpbnQgX2x2X2JhbmtzID0gMDsKICBzdGQ6OnZlY3RvcjxmbG9hdD4gX3NwX3dpbjsKICBzdGQ6OnZlY3RvcjxjZj4gX3NwX3RtcDsKICBzdGQ6OnZlY3Rvcjxkb3VibGU+IF9zcF9hY2M7CiAgaW50IF9zcF9mcmFtZXMgPSAwOwogIGludDY0X3QgX3BzZF90MF9tcyA9IDA7CiAgdWludDY0X3QgX3BzZF9iYW5rcyA9IDA7CiAgU3BlY3RydW0gX3NwZWN0cnVtOwogIC8vIHRpbWluZyBvbmx5IChyZXF1ZXN0cyB1bmRlciBfbTsgdGhlIERTUCB0aHJlYWQncyB3b3JraW5nIGNvcHkgYmVsb3cpCiAgc3RkOjp2ZWN0b3I8ZG91YmxlPiBfdGltZV9yZXFfaHo7CiAgc3RkOjp2ZWN0b3I8ZG91YmxlPiBfdGltZV9oejsKICBkb3VibGUgX3RpbWVfY2VudHJlID0gMDsKICBpbnQgX3RpbWVfcmF0ZSA9IDIsIF90aW1lX3NldHRsZSA9IDA7CiAgc3RkOjpkZXF1ZTxMZXZlbD4gX3RsZXZlbHNba01heFRpbWVkXTsgIC8vIHVuZGVyIF9sbQogIGRvdWJsZSBfdGxfYWNjX2Fba01heFRpbWVkXSA9IHt9LCBfdGxfYWNjX2Jba01heFRpbWVkXSA9IHt9LCBfdGxfdCA9IDAsIF90bF9sYXN0ID0gMDsKICBpbnQgX3RsX24gPSAwOwogIHN0ZDo6dmVjdG9yPGZsb2F0PiBfdGxfd2luOwogIHN0ZDo6dmVjdG9yPGNmPiBfdGxfZmEsIF90bF9mYjsKCiAgLy8gLS0tLSBIRFplcm8gKHJhZGlvX2hkei5jcHApOiBEU1AgdGhyZWFkICh1bnBhY2ssIGdhaW4sIHJlc2FtcGxlcikgLT4gZnJvbnQtZW5kIHRocmVhZCAoc3luYywgRkZUKSAtPgogIC8vIGVxdWFsaXplciB0aHJlYWQgKGVxdWFsaXplciwgZGF0YSBsaW5rLCBibG9jayBkZWNvZGUsIGNvbG91cjsgd2hvbGUgZnJhbWVzIHRvIF9mcmFtZXMpLiBUaGUgdHdvIHRocmVhZHMgc3RhcnQKICAvLyB3aXRoIHRoZSBmaXJzdCBIRFplcm8gd2F0Y2ggYW5kIGVuZCB3aXRoIGNsb3NlKCkuCiAgdm9pZCBoYW5kbGVfd2F0Y2hfaGR6KEJhbmsgJmIpOwogIHZvaWQgYmVnaW5fd2F0Y2hfaGR6KCk7ICAvLyBEU1AgdGhyZWFkOiBhIG5ldyBIRFplcm8gd2F0Y2gKICB2b2lkIHJlc2V0X2hkeigpOyAgICAgICAgLy8gRFNQIHRocmVhZDogYSBtb2RlIGNoYW5nZSAod2hhdCBpcyBxdWV1ZWQgaXMgb2YgdGhlIHdhdGNoIGJlZm9yZSkKICB2b2lkIHN0YXJ0X2hkeigpOwogIHZvaWQgc3RvcF9oZHooKTsKICB2b2lkIGhkel9mcm9udGVuZF9sb29wKCk7CiAgdm9pZCBoZHpfZXF1YWxpemVfbG9vcCgpOwogIHZvaWQgaGR6X2dhaW4oY29uc3QgQmFuayAmYik7CiAgdm9pZCBzdGF0dXNfaGR6KHN0ZDo6b3N0cmVhbSAmbyk7CiAgYm9vbCBfaGR6X3N0YXJ0ZWQgPSBmYWxzZTsgIC8vIERTUCB0aHJlYWQgLyBjbG9zZSgpCiAgc3RkOjp1bmlxdWVfcHRyPGhkejo6UmVzYW1wbGVyPiBfaHJzOwogIGRvdWJsZSBfaHJzX3NoaWZ0ID0gMDsKICB1aW50NjRfdCBfaHdhdGNoID0gMDsgIC8vIGJ1bXBlZCBieSBldmVyeSBuZXcgSERaZXJvIHdhdGNoIChhIG5ldyBmcm9udCBlbmQpCiAgLy8gSERaZXJvJ3MgbmFycm93IGJhbmQgKDU0MHA2MDogdGhlIHNhbWUgT0ZETSBvbiBhIDE3IE1IeiBjbG9jaywgfjE1IE1IeiB3aWRlKSBpcyBmb3VuZCBieSB0cnlpbmc6IG5vIGZyYW1lIGZvcgogIC8vIGtIZHpIdW50TXMsIHRoZSBvdGhlciBiYW5kLiBLZXB0IGZyb20gd2F0Y2ggdG8gd2F0Y2ggKHRoZSBzYW1lIHF1YWQgaXMgbGlrZWx5IG5leHQpLgogIGJvb2wgX2huYXJyb3cgPSBmYWxzZTsgICAgICAgLy8gRFNQIHRocmVhZAogIGludDY0X3QgX2hodW50X21zID0gMDsgICAgICAgLy8gRFNQIHRocmVhZDogd2hlbiB0aGUgYmFuZCB3YXMgbGFzdCBjaG9zZW4gb3IgbGFzdCBnYXZlIGZyYW1lcwogIHN0ZDo6dmVjdG9yPGludDE2X3Q+IF9oaXEsIF9oaXFiOwogIHN0ZDo6YXRvbWljPGJvb2w+IF9oY2xlYW57dHJ1ZX07ICAgIC8vIHNldF9oZHpfY2xlYW4KICB1aW50NjRfdCBfaHNlcSA9IDA7ICAgICAgICAgICAgICAgICAvLyBEU1AgdGhyZWFkOiB0aGUgbGFzdCBiYW5rJ3Mgc2VxIChhIGdhcDogcGxhY2Vob2xkZXJzIHN0YW5kIGluIGZvciB0aGUgYmFua3MgbG9zdCkKICBzdGQ6OmF0b21pYzx1aW50NjRfdD4gX2hmaWxsZWR7MH07ICAvLyBiYW5rcyBzdG9vZCBpbiBmb3IKICBzdGQ6OmF0b21pYzx1aW50NjRfdD4gX2hibG9ja3N7MH0sIF9oYmFkezB9LCBfaHJlcGFpcmVkezB9OyAgLy8gYmxvY2tzIGp1ZGdlZCwgcmVjZWl2ZWQgYmFkbHksIGFuZCBzdHJheXMgcmVwYWlyZWQKICB2b2lkIGhkel9zZW5kKHNpemVfdCBwYWlycywgYm9vbCB0d28sIGJvb2wgbG9zdCwgZG91YmxlIHRfcyk7ICAvLyBfaGlxIChhbmQgX2hpcWIpIHRvIHRoZSBmcm9udCBlbmQKICBzdGQ6OnVuaXF1ZV9wdHI8aGR6OjpSZXNhbXBsZXI+IF9ocnNfYjsgIC8vIHRoZSBzZWNvbmQgYW50ZW5uYSdzIChEaXZlcnNpdHkgb24pLCBlbHNlIG51bGwKICBzdHJ1Y3QgSEJsb2NrIHsKICAgIHN0ZDo6dmVjdG9yPHN0ZDo6Y29tcGxleDxmbG9hdD4+IHk7ICAvLyAyNyBNUy9zIChuYXJyb3c6IDE3KSwgdGhlIGNhcnJpZXIgYXQgMCBIegogICAgc3RkOjp2ZWN0b3I8c3RkOjpjb21wbGV4PGZsb2F0Pj4geWI7ICAvLyB0aGUgc2Vjb25kIGFudGVubmEncywgYXMgbWFueSAoZW1wdHk6IG9uZSBhbnRlbm5hKQogICAgdWludDY0X3Qgd2F0Y2g7CiAgICBib29sIG5hcnJvdzsKICAgIGRvdWJsZSBzaGlmdDsKICAgIGRvdWJsZSB0X3M7ICAvLyB3aGVuIGl0cyBiYW5rIGFycml2ZWQKICAgIGJvb2wgbG9zdDsgICAvLyBwbGFjZWhvbGRlcnMgZm9yIHNhbXBsZXMgdGhlIHN0cmVhbSBsb3N0CiAgfTsKICBzdGF0aWMgY29uc3RleHByIHNpemVfdCBrSGR6RmVRdWV1ZSA9IDI1NjsgIC8vIH41MCBtcyBvZiBiYW5rcwogIHN0ZDo6dGhyZWFkIF9oZnJvbnQ7CiAgc3RkOjptdXRleCBfaGZxbTsKICBzdGQ6OmNvbmRpdGlvbl92YXJpYWJsZSBfaGZxY3Y7CiAgc3RkOjpkZXF1ZTxIQmxvY2s+IF9oZnE7CiAgc3RkOjp2ZWN0b3I8c3RkOjp2ZWN0b3I8c3RkOjpjb21wbGV4PGZsb2F0Pj4+IF9oZnBvb2w7CiAgc3RydWN0IEhCYXRjaCB7CiAgICBzdGQ6OnNoYXJlZF9wdHI8aGR6OjpGcm9udEVuZD4gZmU7CiAgICBzdGQ6OnZlY3RvcjxoZHo6OkVxSW4+IHN5bXM7CiAgICBib29sIGdhcDsgIC8vIGJhdGNoZXMgYmVmb3JlIHRoaXMgb25lIHdlcmUgZHJvcHBlZDogdGhlIGZyYW1lIGluIHByb2dyZXNzIGlzIGxvc3QKICAgIGRvdWJsZSB0X3M7CiAgfTsKICBzdGF0aWMgY29uc3RleHByIHNpemVfdCBrSGR6RXFRdWV1ZSA9IDI1NjsgIC8vIH41MCBtcywgYWJvdXQgNSBzeW1ib2xzIGVhY2gKICBzdGQ6OnRocmVhZCBfaGVxejsKICBzdGQ6Om11dGV4IF9oZXFtOwogIHN0ZDo6Y29uZGl0aW9uX3ZhcmlhYmxlIF9oZXFjdjsKICBzdGQ6OmRlcXVlPEhCYXRjaD4gX2hlcTsKICBzdGQ6OnZlY3RvcjxzdGQ6OnZlY3RvcjxoZHo6OkVxSW4+PiBfaGVwb29sOwogIHN0ZDo6YXRvbWljPGJvb2w+IF9ocXVpdHtmYWxzZX07CiAgc3RkOjphdG9taWM8dWludDY0X3Q+IF9oZmRyb3BwZWR7MH0sIF9oZWRyb3BwZWR7MH0sIF9oZnJhbWVzezB9OwogIC8vIHN0YXR1cyAodW5kZXIgX20pCiAgaGR6OjpTdGF0dXMgX2hzdGF0e307CiAgZmxvYXQgX2hmcHMgPSAwOwogIGRvdWJsZSBfaGZsb2FkID0gMCwgX2hlbG9hZCA9IDA7CiAgaW50NjRfdCBfaGxhc3RfZnJhbWVfbXMgPSAtMTsKICBjb25zdCBoZHo6Ok1vZGUgKl9obW9kZSA9IG51bGxwdHI7ICAvLyB0aGUgbGFzdCBmcmFtZSdzCiAgaGR6OjpPc2QgX2hvc2R7fTsKICAvLyBnYWluOiB0aGUgbGV2ZWwgb2YgdGhlIHNhbXBsZXMga2VwdCBpbiB0aGUgcmVjZWl2ZXIncyBjbGVhbiByYW5nZSAodXBzdHJlYW0gcnVsZXMuaCBHYWluQ29udHJvbDogZXZlcnkgMTAwIG1zLAogIC8vIG91dHNpZGUgcm1zIDg1Li4yNjAgdG93YXJkcyAxNTAsIGF0IG1vc3QgNiBkQiB1cCAvIDE4IGRvd24sIHRoZSBzdHJldGNoIGFmdGVyIGEgY2hhbmdlIHNraXBwZWQpLiBUaGUgbGV2ZWxzCiAgLy8gZm9yIGxhcCB0aW1pbmcgYXJlIG1vdmVkIGJ5IHRoZSBkaWZmZXJlbmNlIHRvIHRoZSBzbG90J3MgZ2F0ZSBnYWluLCBzbyB0aGUgZ2F0ZSBzZWVzIG9uZSBzdGVhZHkgc2NhbGUuCiAgZG91YmxlIF9oZ2FpbiA9IDEyOyAgICAgIC8vIGRCIG5vdyAoRFNQIHRocmVhZDsgY29weSB1bmRlciBfbSBmb3Igc3RhdHVzKQogIGRvdWJsZSBfaGdhaW5fcmVmID0gMzA7ICAvLyB0aGUgc2xvdCdzIGdhdGUgZ2FpbiAodGhlIHNjYWxlIG9mIHRoZSBsZXZlbHMpCiAgZG91YmxlIF9oZ2Fpbl9tYXggPSAwOwogIGRvdWJsZSBfaGdfcG93ID0gMDsKICBpbnQgX2hnX2JhbmtzID0gMDsKICBib29sIF9oZ19za2lwID0gZmFsc2U7CiAgZG91YmxlIF9obGV2ZWxfcm1zID0gMDsgICAgICAvLyBzdGF0dXMKICBmbG9hdCBfbHZfY29tcF9kYiA9IDA7ICAgICAgIC8vIGFkZGVkIHRvIHRoZSBsZXZlbHMgbWVhc3VyZSgpIHB1Ymxpc2hlcyAoRFNQIHRocmVhZCkKICBmbG9hdCBfbHZfY29tcF9uZXh0ID0gMDsKICBpbnQgX2x2X2NvbXBfZGVsYXkgPSAwOyAgICAgIC8vIGJhbmtzIHVudGlsIF9sdl9jb21wX25leHQgYXBwbGllcyAodGhlIHN0cmVhbSB0YWtlcyB+NiBiYW5rcyB0byBjaGFuZ2UgdGhlIGdhaW4pCiAgZG91YmxlIF9oZ2Fpbl9zdGF0dXMgPSAtMTsgICAvLyB1bmRlciBfbQp9OwoKaW50NjRfdCBub3dfbXMoKTsKCn0gIC8vIG5hbWVzcGFjZSBrcAo=
+// AnalogRX: kepyur's radio (third_party/kepyur/native/radio, GPL-2.0), copied to pick one of several adapters
+// by USB bus/port (open(bus, port)) instead of an Android usbfs fd. Otherwise unchanged.
+//
+// kepyur radio: one RTL8812BU (wifi-sdr Receiver) + a DSP thread. Modes:
+//   scan   - sweep the analog FPV bands at 40 MS/s, list pilots (humps that pass a sync check)
+//   watch  - tune to one pilot and decode its video (frames to the FrameSink)
+//   timing - no video: the signal level of up to 3 neighbouring channels, for lap timing (AnalogRX)
+// Play League: a watch decodes analog or HDZero (radio_hdz.cpp: upstream kepyur's HDZero decoder, dsp/hdz).
+// The Receiver's sink only copies banks into a queue (wifi-sdr rule); everything else runs on the DSP thread.
+#pragma once
+#include <atomic>
+#include <condition_variable>
+#include <cstdint>
+#include <deque>
+#include <memory>
+#include <mutex>
+#include <string>
+#include <thread>
+#include <vector>
+
+#include "combine.h"
+#include "hdz.h"
+#include "snow.h"
+#include "spectrum.h"
+#include "video.h"
+
+namespace wsdr {
+class Receiver;
+}
+
+namespace kp {
+
+// Play League: the video system a watch decodes. HDZero: always 40 MS/s, 960 x 720 frames, or 720 x 536 from a
+// 90 fps camera (Frame::std null).
+enum class Kind { Analog, Hdz };
+inline const char *kind_name(Kind k) { return k == Kind::Hdz ? "hdzero" : "analog"; }
+
+struct Pilot {
+  double mhz = 0;        // measured carrier
+  std::string name;      // nearest standard channel ("R4"), "" if none
+  std::string std_name;  // NTSC / PAL
+  float snr_db = 0;
+  float lock = 0;
+  int64_t seen_ms = 0;   // steady-clock ms of the last scan that saw it
+};
+
+class Radio {
+public:
+  // lines (AnalogRX low latency): every picture line as it is drawn, on the decoding thread (empty = none)
+  // statics (set_static): what is on while there is no steady picture. The static itself, or (picture = true) one of the
+  // decoder's own stray pictures, which are kept from `frames` meanwhile
+  using StaticSink = std::function<void(const Frame &, bool picture)>;
+  explicit Radio(FrameSink frames, LineSink lines = {}, StaticSink statics = {});
+  ~Radio();
+  Radio(const Radio &) = delete;
+  Radio &operator=(const Radio &) = delete;
+
+  // The 8812BU at this USB bus / port path ("3" or "3.1"); bus -1 = the first one found.
+  // Blocking (~5 s chip bring-up). Throws std::exception with a user-presentable message.
+  void open(int bus = -1, const std::string &port = {});
+  void close();
+  bool is_open() const;
+  bool superspeed() const;
+  // Whose radio this is ("slot 2", "scanner"): its threads are named "<tag> usb", "<tag> demod", "<tag> decode", ...
+  // (arx::perf: the CPU readout, and the names Windows' tools show). Before open().
+  void set_tag(const std::string &tag) { _tag = tag; }
+
+  void scan();               // then watch the previous pilot again, or the strongest found
+  void watch(double hz, Kind kind = Kind::Analog);
+  Kind watch_kind() const;
+  void idle();
+  // AnalogRX timing only: no video; the signal level of each of these channels (up to kMaxTimed, all within
+  // ~64 MHz of each other) for lap timing. One channel: 20 MS/s, the whole band's power (like watch). Several:
+  // one wide capture holding them all (40 MS/s when they are within ~20 MHz, else 80 MS/s gapped: ~77 MHz),
+  // each channel's power from an FFT. Their levels: levels_since(t, channel index).
+  static constexpr int kMaxTimed = 4;
+  static constexpr double kMaxTimedSpanHz = 64e6;
+  void time_channels(const std::vector<double> &hz);
+  // Debug: the rate watch uses (1 = 40 MS/s, the default; 2 = 20 MS/s); takes effect on the next watch().
+  void set_watch_rate(int rate_sel);
+  // Debug: gain for the next tune: < 0 = the chip's AGC, else fixed gain in dB (CCA off, IGI pinned).
+  void set_gain(double db);
+  // AnalogRX: watch with the hardware centre ~4 MHz (20 MS/s) / ~6 MHz (40 MS/s) to one side of the pilot, so the
+  // video never sits on the chip's DC point: its DC filter eats whatever brightness lands there and rings when
+  // the picture moves off it (stripes at the left edge, ghost outlines). Returns true when it changed (retune).
+  bool set_offset_tuning(bool on);
+  // AnalogRX: two-antenna video: true = paths A and B combined before demodulation (combine.h), false = A only.
+  // fusion: through a short filter per path (fuse.h) instead of one weight. Takes effect at once (no retune).
+  void set_combine(bool on, bool fusion = false);
+  // HD picture (steady picture, channel filter) and Sharp OSD (clean colour at sharp edges, still weave); any thread
+  void set_hd(bool on) { _hd = on; }
+  bool hd() const { return _hd; }
+  void set_sharp_osd(bool on) { _osd = on; }
+  // HDZero: blocks received badly keep what was shown there before for a frame or two, and stray ones are repaired
+  void set_hdz_clean(bool on) { _hclean = on; }
+  // Analog, no signal: pictures of static (snow.h) to the statics sink; lines: and line by line to the line sink too
+  void set_static(bool on, bool lines) { _static = on, _static_lines = lines; }
+  // AnalogRX low latency (this radio feeds the low latency window): whole pictures built on a thread of their own,
+  // the bank and decode queues kept short (a backlog is dropped, not drawn late) and the USB, DSP and decode threads
+  // in the "Pro Audio" class (Windows). Takes effect at once.
+  void set_low_latency(bool on) { _lowlat = on; }
+  bool is_idle();  // idle() and nothing since
+  struct ComboStatus {
+    bool on = false;
+    arx::Combiner::Stats s;  // the last second
+  };
+  // Debug: save the next `seconds` of watched IQ as PREFIX.cs16 + PREFIX.json (kp_replay reads them).
+  void record(double seconds, const std::string &prefix);
+
+  std::string status_json();   // for the UI (polled)
+  std::vector<Pilot> pilots();
+
+  // ---- AnalogRX additions: signal levels and spectrum while watching ----
+  // Power of each antenna path (A: the video input, B: the second input, e.g. a gate antenna), in dBFS,
+  // one point per ~1 ms of IQ. `t_s` is the steady-clock time (s) the samples arrived from USB.
+  struct Level {
+    double t_s;
+    float a_db, b_db;
+  };
+  // Points newer than `after_s` (at most the last ~30 s).
+  std::vector<Level> levels_since(double after_s);
+  // timing only: channel ch of the time_channels() list
+  std::vector<Level> levels_since(double after_s, int ch);
+  struct Spectrum {
+    double centre_hz = 0, fs = 0;
+    std::vector<float> db;  // fftshifted: bin 0 = centre - fs/2
+    uint64_t seq = 0;       // bumps on every new spectrum (~10 per second)
+  };
+  Spectrum spectrum();
+  double gain_db();  // < 0: the chip's AGC
+
+private:
+  std::string _tag = "radio";
+  enum class Mode { Idle, Scan, Watch, Timing };
+  Kind _watch_kind = Kind::Analog;  // under _m
+  Kind _live_kind = Kind::Analog;   // DSP thread: what the watch in hand decodes
+  struct Bank {
+    std::vector<uint8_t> data;
+    uint64_t seq;
+    uint32_t gen;
+    double fs, centre_hz, shift_hz;
+    double t_s;  // arrival (steady clock, s)
+  };
+  void measure(const Bank &b);  // levels + spectrum (DSP thread, watch mode)
+  void dsp_loop();
+  void decode_loop();
+  void on_bank(const uint8_t *b, size_t n, uint64_t seq, uint32_t gen, double fs, double centre, double shift);
+  void tune(double hz, int rate_sel, bool watching = false, bool hdz = false);
+  void handle_watch(Bank &b);
+  void record_bank(const Bank &b);
+  void handle_scan(Bank &b);
+  void handle_timing(Bank &b);
+  void scan_step_done();
+  void unpack(const Bank &b, std::vector<cf> &out);
+  void unpack_b(const Bank &b, std::vector<cf> &out);  // path B
+
+  FrameSink _frames;
+  LineSink _lines;
+  StaticSink _statics;
+  std::atomic<bool> _static{false}, _static_lines{false};
+  arx::Snow _snow;  // decode thread (picture(): also the decoder's own picture thread)
+  std::atomic<bool> _lowlat{false};
+  double _dec_t = 0;  // decode thread: arrival of the block being decoded (stamped on its lines)
+  void lowlat_thread();  // the calling thread into / out of the Pro Audio class as _lowlat changes
+  std::unique_ptr<wsdr::Receiver> _rx;
+  mutable std::mutex _m;  // mode, pilots, status fields below
+  Mode _mode = Mode::Idle;
+  uint64_t _mode_epoch = 0;  // bumped on every mode change; the DSP thread restarts its state
+  double _watch_hz = 0, _req_hz = 0;
+  int _req_rate = 1;
+  int _watch_rate = 1;
+  double _gain_db = -1;
+  bool _offset = true;
+  // recording (DSP thread writes; the request is under _m)
+  double _rec_req_s = 0;
+  std::string _rec_req_prefix;
+  FILE *_rec = nullptr, *_rec_b = nullptr;  // path A (PREFIX.cs16) and B (PREFIX_b.cs16)
+  std::string _rec_prefix;
+  uint64_t _rec_left = 0, _rec_samples = 0;
+  double _rec_fs = 0, _rec_centre = 0, _rec_shift = 0;
+  std::vector<Pilot> _pilots;
+  bool _superspeed = false, _open = false;
+  std::string _chip;
+
+  // bank queue
+  std::mutex _qm;
+  std::condition_variable _qcv;
+  std::deque<Bank> _q;
+  std::vector<std::vector<uint8_t>> _pool;
+  size_t _qcap = 512;  // 100 ms at 40 MS/s
+  std::atomic<uint64_t> _banks{0}, _dropped{0}, _bytes{0};  // _bytes: IQ bytes from USB (speed test)
+
+  std::thread _dsp;
+  std::atomic<bool> _stop{false};
+
+  // decode thread: watch mode runs demod on the DSP thread and the video decoder here (two cores)
+  struct DBlock {
+    std::shared_ptr<FrontEnd> fe;
+    std::vector<float> d;
+    std::vector<uint8_t> bad;  // sparkle repair marks (empty when it is off)
+    double t_s = 0;            // when its bank arrived from USB (steady clock, s)
+    bool gap = false;          // samples were lost just before this block (decoder: FrontEnd::gap) ...
+    uint64_t lost = 0;         // ... how many (0: not known)
+  };
+  std::thread _decoder;
+  std::mutex _dqm;
+  std::condition_variable _dqcv;
+  std::deque<DBlock> _dq;
+  std::vector<std::vector<float>> _dpool;
+  std::atomic<uint64_t> _ddropped{0};
+  double _dload = 0;
+
+  // DSP-thread state
+  uint64_t _epoch_seen = ~0ull;
+  std::shared_ptr<FrontEnd> _fe;
+  uint32_t _fe_gen = ~0u;
+  double _fe_fs = 0, _fe_shift = 0;
+  std::vector<cf> _iq, _iqb;
+  // two-antenna video
+  std::atomic<bool> _combine{false}, _fusion{false};
+  std::atomic<bool> _hd{false}, _osd{false};
+  bool _combine_was = false;  // DSP thread: what the last bank did (reset the combiner on a change)
+  arx::Combiner _comb;
+  double _comb_fs = 0;          // DSP thread, as the four below: the stream the combiner is following
+  uint64_t _comb_seq = 0;
+  uint32_t _comb_gen = 0;
+  int _comb_lag = 0;            // the antennas' time offset last logged
+  bool _comb_lag_said = false;
+  int64_t _comb_t0_ms = 0;
+  ComboStatus _comb_status;  // under _m
+  // scan
+  std::vector<double> _plan;
+  size_t _step = 0;
+  int _settle = 0;
+  uint64_t _cap_last_seq = 0;
+  uint64_t _dsp_last_seq = 0;  // the last bank demodulated, to spot banks lost before the next one
+  std::vector<std::complex<int16_t>> _cap;
+  size_t _cap_need = 0;
+  double _cap_centre = 0;
+  std::vector<Hump> _humps;  // this step's candidates (from the first kPsdSpan of the capture)  // hardware centre of the capture (humps are measured from it)
+  double _resume_hz = 0;
+  // load
+  double _busy_s = 0, _load = 0;
+  int64_t _load_t0_ms = 0;
+  uint64_t _status_ticks = 0;
+  // video stats for status
+  DecoderStats _vstats;
+  uint64_t _frames_at_last = 0;
+  int64_t _fps_t0_ms = 0;
+  float _fps = 0;
+  // levels + spectrum (DSP thread writes, readers take _lm)
+  std::mutex _lm;
+  std::deque<Level> _levels;
+  double _lv_acc_a = 0, _lv_acc_b = 0, _lv_t = 0;
+  size_t _lv_n = 0;
+  int _lv_banks = 0;
+  std::vector<float> _sp_win;
+  std::vector<cf> _sp_tmp;
+  std::vector<double> _sp_acc;
+  int _sp_frames = 0;
+  int64_t _psd_t0_ms = 0;
+  uint64_t _psd_banks = 0;
+  Spectrum _spectrum;
+  // timing only (requests under _m; the DSP thread's working copy below)
+  std::vector<double> _time_req_hz;
+  std::vector<double> _time_hz;
+  double _time_centre = 0;
+  int _time_rate = 2, _time_settle = 0;
+  std::deque<Level> _tlevels[kMaxTimed];  // under _lm
+  double _tl_acc_a[kMaxTimed] = {}, _tl_acc_b[kMaxTimed] = {}, _tl_t = 0, _tl_last = 0;
+  int _tl_n = 0;
+  std::vector<float> _tl_win;
+  std::vector<cf> _tl_fa, _tl_fb;
+
+  // ---- HDZero (radio_hdz.cpp): DSP thread (unpack, gain, resampler) -> front-end thread (sync, FFT) ->
+  // equalizer thread (equalizer, data link, block decode, colour; whole frames to _frames). The two threads start
+  // with the first HDZero watch and end with close().
+  void handle_watch_hdz(Bank &b);
+  void begin_watch_hdz();  // DSP thread: a new HDZero watch
+  void reset_hdz();        // DSP thread: a mode change (what is queued is of the watch before)
+  void start_hdz();
+  void stop_hdz();
+  void hdz_frontend_loop();
+  void hdz_equalize_loop();
+  void hdz_gain(const Bank &b);
+  void status_hdz(std::ostream &o);
+  bool _hdz_started = false;  // DSP thread / close()
+  std::unique_ptr<hdz::Resampler> _hrs;
+  double _hrs_shift = 0;
+  uint64_t _hwatch = 0;  // bumped by every new HDZero watch (a new front end)
+  // HDZero's narrow band (540p60: the same OFDM on a 17 MHz clock, ~15 MHz wide) is found by trying: no frame for
+  // kHdzHuntMs, the other band. Kept from watch to watch (the same quad is likely next).
+  bool _hnarrow = false;       // DSP thread
+  int64_t _hhunt_ms = 0;       // DSP thread: when the band was last chosen or last gave frames
+  std::vector<int16_t> _hiq, _hiqb;
+  std::atomic<bool> _hclean{true};    // set_hdz_clean
+  uint64_t _hseq = 0;                 // DSP thread: the last bank's seq (a gap: placeholders stand in for the banks lost)
+  std::atomic<uint64_t> _hfilled{0};  // banks stood in for
+  std::atomic<uint64_t> _hblocks{0}, _hbad{0}, _hrepaired{0};  // blocks judged, received badly, and strays repaired
+  void hdz_send(size_t pairs, bool two, bool lost, double t_s);  // _hiq (and _hiqb) to the front end
+  std::unique_ptr<hdz::Resampler> _hrs_b;  // the second antenna's (Diversity on), else null
+  struct HBlock {
+    std::vector<std::complex<float>> y;  // 27 MS/s (narrow: 17), the carrier at 0 Hz
+    std::vector<std::complex<float>> yb;  // the second antenna's, as many (empty: one antenna)
+    uint64_t watch;
+    bool narrow;
+    double shift;
+    double t_s;  // when its bank arrived
+    bool lost;   // placeholders for samples the stream lost
+  };
+  static constexpr size_t kHdzFeQueue = 256;  // ~50 ms of banks
+  std::thread _hfront;
+  std::mutex _hfqm;
+  std::condition_variable _hfqcv;
+  std::deque<HBlock> _hfq;
+  std::vector<std::vector<std::complex<float>>> _hfpool;
+  struct HBatch {
+    std::shared_ptr<hdz::FrontEnd> fe;
+    std::vector<hdz::EqIn> syms;
+    bool gap;  // batches before this one were dropped: the frame in progress is lost
+    double t_s;
+  };
+  static constexpr size_t kHdzEqQueue = 256;  // ~50 ms, about 5 symbols each
+  std::thread _heqz;
+  std::mutex _heqm;
+  std::condition_variable _heqcv;
+  std::deque<HBatch> _heq;
+  std::vector<std::vector<hdz::EqIn>> _hepool;
+  std::atomic<bool> _hquit{false};
+  std::atomic<uint64_t> _hfdropped{0}, _hedropped{0}, _hframes{0};
+  // status (under _m)
+  hdz::Status _hstat{};
+  float _hfps = 0;
+  double _hfload = 0, _heload = 0;
+  int64_t _hlast_frame_ms = -1;
+  const hdz::Mode *_hmode = nullptr;  // the last frame's
+  hdz::Osd _hosd{};
+  // gain: the level of the samples kept in the receiver's clean range (upstream rules.h GainControl: every 100 ms,
+  // outside rms 85..260 towards 150, at most 6 dB up / 18 down, the stretch after a change skipped). The levels
+  // for lap timing are moved by the difference to the slot's gate gain, so the gate sees one steady scale.
+  double _hgain = 12;      // dB now (DSP thread; copy under _m for status)
+  double _hgain_ref = 30;  // the slot's gate gain (the scale of the levels)
+  double _hgain_max = 0;
+  double _hg_pow = 0;
+  int _hg_banks = 0;
+  bool _hg_skip = false;
+  double _hlevel_rms = 0;      // status
+  float _lv_comp_db = 0;       // added to the levels measure() publishes (DSP thread)
+  float _lv_comp_next = 0;
+  int _lv_comp_delay = 0;      // banks until _lv_comp_next applies (the stream takes ~6 banks to change the gain)
+  double _hgain_status = -1;   // under _m
+};
+
+int64_t now_ms();
+
+}  // namespace kp

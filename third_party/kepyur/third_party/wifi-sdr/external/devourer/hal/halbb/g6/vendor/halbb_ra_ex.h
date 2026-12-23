@@ -1,1 +1,40 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMQkJfUkFfRVhfSF8NCiNkZWZpbmUgX0hBTEJCX1JBX0VYX0hfDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtEZWZpbmVdIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCg0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCg0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtTdHJ1Y3R1cmVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQoNCmV4dGVybiBib29sIHJ0d19oYWxiYl9yYXJlZ2lzdGVyZWQoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQpleHRlcm4gYm9vbCBydHdfaGFsYmJfcmF1cGRhdGUoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQpleHRlcm4gYm9vbCBydHdfaGFsYmJfZGZ0X21hc2soc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQpleHRlcm4gYm9vbCBydHdfaGFsYmJfcmFfZGVyZWdpc3RlcmVkKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IHJ0d19waGxfc3RhaW5mb190ICpwaGxfc3RhX2kpOw0KZXh0ZXJuIGJvb2wgcnR3X2hhbGJiX3F1ZXJ5X3R4c3RzKHN0cnVjdCBiYl9pbmZvICpiYiwgdTE2IG1hY2lkMCwgdTE2IG1hY2lkMSk7DQp2b2lkIGhhbGJiX2Rydl9jbWFjX3JwdF9wYXJzaW5nKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggKnJwdCk7DQp2b2lkIGhhbGJiX3JhX3NoaWZ0X2RhcmZfdGMoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuYWJsZSwgdTggKmluaXRfZmJfY250KTsNCmV4dGVybiB2b2lkIGhhbGJiX3VwZGF0ZV9sb3dfbGF0ZW5jeV9tYWNpZChzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiBtYWNpZCwNCgkJCQkgICAgYm9vbCBpc19sb3dfbGF0ZW5jeSk7DQojZW5kaWYNCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALBB_RA_EX_H_
+#define _HALBB_RA_EX_H_
+/*@--------------------------[Define] ---------------------------------------*/
+
+
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+
+
+/*@--------------------------[Structure]-------------------------------------*/
+
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+
+
+extern bool rtw_halbb_raregistered(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+extern bool rtw_halbb_raupdate(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+extern bool rtw_halbb_dft_mask(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+extern bool rtw_halbb_ra_deregistered(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+extern bool rtw_halbb_query_txsts(struct bb_info *bb, u16 macid0, u16 macid1);
+void halbb_drv_cmac_rpt_parsing(struct bb_info *bb, u8 *rpt);
+void halbb_ra_shift_darf_tc(struct bb_info *bb, bool enable, u8 *init_fb_cnt);
+extern void halbb_update_low_latency_macid(struct bb_info *bb, u16 macid,
+				    bool is_low_latency);
+#endif

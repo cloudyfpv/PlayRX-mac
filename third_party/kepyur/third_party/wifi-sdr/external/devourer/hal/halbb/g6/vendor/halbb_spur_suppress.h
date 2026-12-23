@@ -1,1 +1,84 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMSBSZWFsdGVrIENvcnBvcmF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0DQogKiB1bmRlciB0aGUgdGVybXMgb2YgdmVyc2lvbiAyIG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSBhcw0KICogcHVibGlzaGVkIGJ5IHRoZSBGcmVlIFNvZnR3YXJlIEZvdW5kYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGRpc3RyaWJ1dGVkIGluIHRoZSBob3BlIHRoYXQgaXQgd2lsbCBiZSB1c2VmdWwsIGJ1dCBXSVRIT1VUDQogKiBBTlkgV0FSUkFOVFk7IHdpdGhvdXQgZXZlbiB0aGUgaW1wbGllZCB3YXJyYW50eSBvZiBNRVJDSEFOVEFCSUxJVFkgb3INCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiBTZWUgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGZvcg0KICogbW9yZSBkZXRhaWxzLg0KICoNCiAqIFRoZSBmdWxsIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGlzIGluY2x1ZGVkIGluIHRoaXMgZGlzdHJpYnV0aW9uIGluIHRoZQ0KICogZmlsZSBjYWxsZWQgTElDRU5TRS4NCiAqDQogKiBDb250YWN0IEluZm9ybWF0aW9uOg0KICogd2xhbmZhZSA8d2xhbmZhZUByZWFsdGVrLmNvbT4NCiAqIFJlYWx0ZWsgQ29ycG9yYXRpb24sIE5vLiAyLCBJbm5vdmF0aW9uIFJvYWQgSUksIEhzaW5jaHUgU2NpZW5jZSBQYXJrLA0KICogSHNpbmNodSAzMDAsIFRhaXdhbi4NCiAqDQogKiBMYXJyeSBGaW5nZXIgPExhcnJ5LkZpbmdlckBsd2Zpbmdlci5uZXQ+DQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KDQojaWZuZGVmIF9IQUxCQl9TUFVSX1NVUFBSRVNTX0hfDQojZGVmaW5lIF9IQUxCQl9TUFVSX1NVUFBSRVNTX0hfDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0RlZmluZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNkZWZpbmUgQ0FSUklFUl9TUEFDSU5HXzMxMl81IDMxMjUwMCAvLyAzMTIuNSBrSHoNCiNkZWZpbmUgQ0FSUklFUl9TUEFDSU5HXzc4XzEyNSA3ODEyNSAvLyA3OC4xMjUga0h6DQojZGVmaW5lIE1BWF9UT05FX05VTSAyMDQ4DQoNCnN0cnVjdCBiYl9zcHVyX2NyX2luZm8gew0KCXUzMiBzZWcwX3NldDFfY3NpX3RvbmVfaWR4Ow0KCXUzMiBzZWcwX3NldDFfY3NpX3RvbmVfaWR4X207DQoJdTMyIHNlZzBfc2V0MV9jc2lfZW47DQoJdTMyIHNlZzBfc2V0MV9jc2lfZW5fbTsNCgl1MzIgcGF0aDBfbm90Y2hfbmJpX2lkeDsNCgl1MzIgcGF0aDBfbm90Y2hfbmJpX2lkeF9tOw0KCXUzMiBwYXRoMF9ub3RjaF9uYmlfZnJhY19pZHg7DQoJdTMyIHBhdGgwX25vdGNoX25iaV9mcmFjX2lkeF9tOw0KCXUzMiBwYXRoMF9ub3RjaF9uYmlfZW47DQoJdTMyIHBhdGgwX25vdGNoX25iaV9lbl9tOw0KCXUzMiBwYXRoMV9ub3RjaF9uYmlfaWR4Ow0KCXUzMiBwYXRoMV9ub3RjaF9uYmlfaWR4X207DQoJdTMyIHBhdGgxX25vdGNoX25iaV9mcmFjX2lkeDsNCgl1MzIgcGF0aDFfbm90Y2hfbmJpX2ZyYWNfaWR4X207DQoJdTMyIHBhdGgxX25vdGNoX25iaV9lbjsNCgl1MzIgcGF0aDFfbm90Y2hfbmJpX2VuX207DQoJdTMyIHBhdGgwX25vdGNoMl9uYmlfaWR4Ow0KCXUzMiBwYXRoMF9ub3RjaDJfbmJpX2lkeF9tOw0KCXUzMiBwYXRoMF9ub3RjaDJfbmJpX2ZyYWNfaWR4Ow0KCXUzMiBwYXRoMF9ub3RjaDJfbmJpX2ZyYWNfaWR4X207DQoJdTMyIHBhdGgwX25vdGNoMl9uYmlfZW47DQoJdTMyIHBhdGgwX25vdGNoMl9uYmlfZW5fbTsNCgl1MzIgcGF0aDFfbm90Y2gyX25iaV9pZHg7DQoJdTMyIHBhdGgxX25vdGNoMl9uYmlfaWR4X207DQoJdTMyIHBhdGgxX25vdGNoMl9uYmlfZnJhY19pZHg7DQoJdTMyIHBhdGgxX25vdGNoMl9uYmlfZnJhY19pZHhfbTsNCgl1MzIgcGF0aDFfbm90Y2gyX25iaV9lbjsNCgl1MzIgcGF0aDFfbm90Y2gyX25iaV9lbl9tOw0KfTsNCnN0cnVjdCBiYl9zcHVyX2luZm8gew0KCXN0cnVjdCBiYl9zcHVyX2NyX2luZm8JYmJfc3B1cl9jcl9pOw0KfTsNCg0Kdm9pZCBoYWxiYl9jc2lfdG9uZV9pZHgoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLA0KCQkJZW51bSBjaGFubmVsX3dpZHRoIGJ3LCBlbnVtIGJhbmRfdHlwZSBiYW5kLA0KCQkJZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfbmJpX3RvbmVfaWR4KHN0cnVjdCBiYl9pbmZvICpiYiwgdTggY2VudHJhbF9jaCwgdTggcHJpX2NoLA0KCQkJZW51bSBjaGFubmVsX3dpZHRoIGJ3LCBlbnVtIGJhbmRfdHlwZSBiYW5kLA0KCQkJZW51bSByZl9wYXRoIHBhdGgpOw0Kdm9pZCBoYWxiYl9jcl9jZmdfc3B1cl9pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX3NwdXJfZGJnKHN0cnVjdCBiYl9pbmZvICpiYiwgY2hhciBpbnB1dFtdWzE2XSwgdTMyICpfdXNlZCwNCgkJICAgIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQp2b2lkIGhhbGJiX2Z3b2ZsZF9jc2lfdG9uZV9pZHgoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLA0KCQkJICAgICAgIGVudW0gY2hhbm5lbF93aWR0aCBidywgZW51bSBiYW5kX3R5cGUgYmFuZCwNCgkJCSAgICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9md29mbGRfbmJpX3RvbmVfaWR4KHN0cnVjdCBiYl9pbmZvICpiYiwgdTggY2VudHJhbF9jaCwgdTggcHJpX2NoLA0KCQkJICAgICAgIGVudW0gY2hhbm5lbF93aWR0aCBidywgZW51bSBiYW5kX3R5cGUgYmFuZCwNCgkJCSAgICAgICBlbnVtIHJmX3BhdGggcGF0aCk7DQojZW5kaWYNCg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2021 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef _HALBB_SPUR_SUPPRESS_H_
+#define _HALBB_SPUR_SUPPRESS_H_
+
+/*@--------------------------[Define]-------------------------------------*/
+#define CARRIER_SPACING_312_5 312500 // 312.5 kHz
+#define CARRIER_SPACING_78_125 78125 // 78.125 kHz
+#define MAX_TONE_NUM 2048
+
+struct bb_spur_cr_info {
+	u32 seg0_set1_csi_tone_idx;
+	u32 seg0_set1_csi_tone_idx_m;
+	u32 seg0_set1_csi_en;
+	u32 seg0_set1_csi_en_m;
+	u32 path0_notch_nbi_idx;
+	u32 path0_notch_nbi_idx_m;
+	u32 path0_notch_nbi_frac_idx;
+	u32 path0_notch_nbi_frac_idx_m;
+	u32 path0_notch_nbi_en;
+	u32 path0_notch_nbi_en_m;
+	u32 path1_notch_nbi_idx;
+	u32 path1_notch_nbi_idx_m;
+	u32 path1_notch_nbi_frac_idx;
+	u32 path1_notch_nbi_frac_idx_m;
+	u32 path1_notch_nbi_en;
+	u32 path1_notch_nbi_en_m;
+	u32 path0_notch2_nbi_idx;
+	u32 path0_notch2_nbi_idx_m;
+	u32 path0_notch2_nbi_frac_idx;
+	u32 path0_notch2_nbi_frac_idx_m;
+	u32 path0_notch2_nbi_en;
+	u32 path0_notch2_nbi_en_m;
+	u32 path1_notch2_nbi_idx;
+	u32 path1_notch2_nbi_idx_m;
+	u32 path1_notch2_nbi_frac_idx;
+	u32 path1_notch2_nbi_frac_idx_m;
+	u32 path1_notch2_nbi_en;
+	u32 path1_notch2_nbi_en_m;
+};
+struct bb_spur_info {
+	struct bb_spur_cr_info	bb_spur_cr_i;
+};
+
+void halbb_csi_tone_idx(struct bb_info *bb, u8 central_ch,
+			enum channel_width bw, enum band_type band,
+			enum phl_phy_idx phy_idx);
+void halbb_nbi_tone_idx(struct bb_info *bb, u8 central_ch, u8 pri_ch,
+			enum channel_width bw, enum band_type band,
+			enum rf_path path);
+void halbb_cr_cfg_spur_init(struct bb_info *bb);
+void halbb_spur_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+		    char *output, u32 *_out_len);
+void halbb_fwofld_csi_tone_idx(struct bb_info *bb, u8 central_ch,
+			       enum channel_width bw, enum band_type band,
+			       enum phl_phy_idx phy_idx);
+void halbb_fwofld_nbi_tone_idx(struct bb_info *bb, u8 central_ch, u8 pri_ch,
+			       enum channel_width bw, enum band_type band,
+			       enum rf_path path);
+#endif
+

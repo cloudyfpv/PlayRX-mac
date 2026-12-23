@@ -1,1 +1,55 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfUE1BQ19IXw0KI2RlZmluZSBfSEFMUkZfUE1BQ19IXw0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCnN0cnVjdCByZl9wbWFjX3R4X2luZm8gew0KCWVudW0gcGFja2V0X2Zvcm1hdF90IHBwZHU7DQoJdTggbWNzOw0KCXU4IGJ3Ow0KCXU4IG5zczsNCgl1OCBsb25nX3ByZWFtYmxlX2VuOw0KCXU4IGdpOw0KCXUxNiBjYXNlX2lkOw0KCXMxNiBkYm07DQoJdTE2IHR4YWdjX2N3Ow0KCXU4IGlzX2NjazsNCgl1MTYgY250Ow0KCXUxNiB0aW1lOw0KCXUxNiBwZXJpb2Q7DQoJdTE2IGxlbmd0aDsNCn07DQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1BycHRvdHlwZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCnZvaWQgaGFscmZfc2V0X3BtYWNfY3coc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHJmX3BhdGggcGF0aCwgdTE2IHR4YWdjX2N3LCBib29sIGVuKTsNCg0Kdm9pZCBoYWxyZl9zZXRfcG1hY190eChzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCwNCgkJCWVudW0gcmZfcGF0aCBwYXRoLCBzdHJ1Y3QgcmZfcG1hY190eF9pbmZvICp0eCwNCgkJCXU4IGVuYWJsZSwgYm9vbCBieV9jdyk7DQoNCnZvaWQgaGFscmZfc2V0X3BzZXVkb19jdyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcmZfcGF0aCBwYXRoLA0KCQkJdTE2IHR4YWdjX2N3LCBib29sIGVuKTsNCg0KI2lmIDANCnZvaWQgaGFscmZfc2V0X3BtYWNfdHgoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgsDQoJCQkJCQllbnVtIHJmX3BhdGggcGF0aCwgdTggcHBkdV90eXBlLCB1OCBjYXNlX2lkLCBzMTYgZGJtLA0KCQkJCQkJdTggZW5hYmxlLCB1OCBpc19jY2ssIHUxNiBjbnQgLHUxNiB0aW1lLCB1MTYgcGVyaW9kKTsNCiNlbmRpZg0KDQojZW5kaWYNCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_PMAC_H_
+#define _HALRF_PMAC_H_
+/*@--------------------------[Define] ---------------------------------------*/
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+/*@--------------------------[Structure]-------------------------------------*/
+struct rf_pmac_tx_info {
+	enum packet_format_t ppdu;
+	u8 mcs;
+	u8 bw;
+	u8 nss;
+	u8 long_preamble_en;
+	u8 gi;
+	u16 case_id;
+	s16 dbm;
+	u16 txagc_cw;
+	u8 is_cck;
+	u16 cnt;
+	u16 time;
+	u16 period;
+	u16 length;
+};
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+void halrf_set_pmac_cw(struct rf_info *rf, enum rf_path path, u16 txagc_cw, bool en);
+
+void halrf_set_pmac_tx(struct rf_info *rf, enum phl_phy_idx phy_idx,
+			enum rf_path path, struct rf_pmac_tx_info *tx,
+			u8 enable, bool by_cw);
+
+void halrf_set_pseudo_cw(struct rf_info *rf, enum rf_path path,
+			u16 txagc_cw, bool en);
+
+#if 0
+void halrf_set_pmac_tx(struct rf_info *rf, enum phl_phy_idx phy_idx,
+						enum rf_path path, u8 ppdu_type, u8 case_id, s16 dbm,
+						u8 enable, u8 is_cck, u16 cnt ,u16 time, u16 period);
+#endif
+
+#endif

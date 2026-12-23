@@ -1,1 +1,209 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfQ0ZPX1RSS19IX18NCiNkZWZpbmUgX19IQUxCQl9DRk9fVFJLX0hfXw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtEZWZpbmVdIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNkZWZpbmUJCUNGT19UUktfVEhfU0laRQkJNA0KI2RlZmluZQkJQ0ZPX1RSS19USF80CQkzMCAvKiBAa0h6IGRpc2FibGUgQ0ZPX1RyYWNrIHRocmVzaG9sZCovDQojZGVmaW5lCQlDRk9fVFJLX1RIXzMJCTIwIC8qIEBrSHogZGlzYWJsZSBDRk9fVHJhY2sgdGhyZXNob2xkKi8NCiNkZWZpbmUJCUNGT19UUktfVEhfMgkJMTAgLyogQGtIeiBkaXNhYmxlIENGT19UcmFjayB0aHJlc2hvbGQqLw0KI2RlZmluZQkJQ0ZPX1RSS19USF8xCQkzIC8qIEBrSHogZGlzYWJsZSBDRk9fVHJhY2sgdGhyZXNob2xkKi8NCiNkZWZpbmUJCUNGT19TVEVQXzEJCTEgLyogQGtIeiBkaXNhYmxlIENGT19UcmFjayB0aHJlc2hvbGQqLw0KI2RlZmluZQkJQ0ZPX1NURVBfMgkJMSAvKiBAa0h6IGRpc2FibGUgQ0ZPX1RyYWNrIHRocmVzaG9sZCovDQojZGVmaW5lCQlDRk9fU1RFUF8zCQkzIC8qIEBrSHogZGlzYWJsZSBDRk9fVHJhY2sgdGhyZXNob2xkKi8NCiNkZWZpbmUJCUNGT19TVEVQXzQJCTMgLyogQGtIeiBkaXNhYmxlIENGT19UcmFjayB0aHJlc2hvbGQqLw0KI2RlZmluZQkJQ0ZPX1RSS19FTkFCTEVfVEgJMyAvKiBAa0h6IGVuYWJsZSBDRk9fVHJhY2sgdGhyZXNob2xkKi8NCiNkZWZpbmUJCUNGT19UUktfU1RPUF9USAkJMyAvKiBAa0h6IGRpc2FibGUgQ0ZPX1RyYWNrIHRocmVzaG9sZCovDQojZGVmaW5lCQlOT19QS1RfUkVUVVJOX1RICTEwDQojZGVmaW5lCQlDRk9fVkFMSURfQk9VTkRBUlkJNjQNCg0KI2RlZmluZQkJQ0ZPX1NXX0NPTVBfRklORV9UVU5FCTUgLyogQGtIeiBleHBlY3RlZCBDRk8gQ29tcC4gcGVyIFhjYXAgb2ZzdCovIC8qMC44cHBtfjFwcG0gcGVyIFhjYXAgb2ZzdCovDQojZGVmaW5lCQlESUdJX0NGT19DT01QX0xJTUlUIDUgLyogQGtIeiBlbmFibGUgZGlnaXRhbCBDRk8gY29tcCB0aHJlc2hvbGQqLw0KDQojZGVmaW5lCQlESUdJX0NGT19DT01QX0xJTUlUCTUgLyogQGtIeiBlbmFibGUgZGlnaXRhbCBDRk8gY29tcCB0aHJlc2hvbGQqLw0KDQojZGVmaW5lCQlDRk9fUkVDT1JEX05VTQkJNg0KI2RlZmluZQkJQ0ZPX0xJTUlUX1BFUklPRAk2MCAvKjYwIHNlYyovDQoNCiNkZWZpbmUJCVNDX1hPCQkJMSAvKiB4Y2FwIHNldHRpbmcgb3V0cHV0IHZhbHVlICovDQojZGVmaW5lCQlTQ19YSQkJCTAgLyogeGNhcCBzZXR0aW5nIGlucHV0IHZhbHVlICovDQoNCiNkZWZpbmUJCVNUQV9DRk9fVE9MRVJBTkNFXzJHCTMwIC8qIGtIeiAqLw0KI2RlZmluZQkJU1RBX0NGT19UT0xFUkFOQ0VfNUcJODAgLyoga0h6ICovDQoNCiNkZWZpbmUJCUNGT19IV19SUFRfMl9LSFoodmFsKSAoKCh2YWwpIDw8IDEpICsgKCh2YWwpID4+IDEpKQ0KI2RlZmluZQkJQ0ZPX1BFUklPRF9DTlQJMTUNCiNkZWZpbmUJCUNGT19UUF9VUFBFUgkxMDAgLypNSHoqLw0KI2RlZmluZQkJQ0ZPX1RQX0xPV0VSCTUwIC8qTUh6Ki8NCiNkZWZpbmUJCUNGT19DT01QX1BFUklPRAkyNTAgLyptcyovDQojZGVmaW5lCQlDRk9fVEZfQ05UX1RIIDMwMA0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRW51bV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQplbnVtIGJiX2Nmb190cmtfc3JjX3Qgew0KCUNGT19TUkNfRkQgPSAwLA0KCUNGT19TUkNfUFJFQU1CTEUgPSAxDQp9Ow0KDQplbnVtIGJiX2Nmb190cmtfc3RfdCB7DQoJQ0ZPX1NUQVRFXzAgPSAwLA0KCUNGT19TVEFURV8xID0gMSwNCglDRk9fU1RBVEVfMiA9Mg0KfTsNCg0KZW51bSBiYl9jZm9fdHJrX2FjY19tb2RlX3Qgew0KCUNGT19BQ0NfTU9ERV8wID0gMCwgICAvKmRpc2FibGUgdWxfb2ZkbWEgY2ZvIGFjYyBhZnRlciAzMHMgYWNjKi8NCglDRk9fQUNDX01PREVfMSA9IDEsICAgLyplbmFibGUgdWxfb2ZkbWEgY2ZvIGFjYyBhZnRlciAzMHMgYWNjKi8NCn07DQplbnVtIG11bHRpX3N0YV9jZm9fbW9kZV90IHsNCglQS1RfQkFTRURfQVZHX01PREUJPSAwLA0KCUVOVFJZX0JBU0VEX0FWR19NT0RFCT0gMSwNCglUUF9CQVNFRF9BVkdfTU9ERQk9IDIsDQp9Ow0KDQojaWZkZWYgQkJfRFlOX0NGT19UUktfTE9QDQplbnVtIGJiX2RjdGxfc3RhdGVfdCB7DQoJRENUTF9TTlIgPSAwLA0KCURDVExfTElOSyA9IDEsDQoJRENUTF9OVU0NCn07DQojZW5kaWYNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bU3RydWN0dXJlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQojaWZkZWYgQkJfRFlOX0NGT19UUktfTE9QDQpzdHJ1Y3QgYmJfY2ZvX3Rya19sb3BfY3JfaW5mbyB7DQoJdTggZGN0bF9kYXRhOyAvKmRhdGEgdHJhY2tpbmcgbG9vcCBmaWx0ZXIgYmFuZHdpZHRoIHNlbGVjdGlvbiBmb3IgM3JkIHN0ZXAqLw0KCXU4IGRjdGxfcGlsb3Q7IC8qcGlsb3QgdHJhY2tpbmcgbG9vcCBmaWx0ZXIgYmFuZHdpZHRoIHNlbGVjdGlvbiBmb3IgM3JkIHN0ZXAqLw0KfTsNCg0Kc3RydWN0IGJiX2R5bl9jZm9fdHJrX2xvcF9pbmZvIHsNCglib29sCQkJZHluX2Nmb190cmtfbG9vcF9lbjsNCgllbnVtIGJiX2RjdGxfc3RhdGVfdAlkeW5fY2ZvX3Rya19sb29wX3N0YXRlOw0KCXUxNgkJCWRjdGxfc25yX3RoX2w7DQoJdTE2CQkJZGN0bF9zbnJfdGhfaDsNCgl1OAkJCWRjdGxfaG9sZF9jbnQ7DQoJc3RydWN0IGJiX2Nmb190cmtfbG9wX2NyX2luZm8gIGJiX2Nmb190cmtfbG9wX2NyX2lbRENUTF9OVU1dOw0KfTsNCiNlbmRpZg0KDQpzdHJ1Y3QgYmJfY2ZvX3Rya19jcl9pbmZvIHsNCgl1MzIgcl9jZm9fY29tcF9zZWcwXzMxMnA1a2h6Ow0KCXUzMiByX2Nmb19jb21wX3NlZzBfMzEycDVraHpfbTsNCgl1MzIgcl9jZm9fY29tcF9zZWcwXzMxMnA1a2h6XzE7DQoJdTMyIHJfY2ZvX2NvbXBfc2VnMF8zMTJwNWtoel8xX207DQoJdTMyIHJfY2ZvX2NvbXBfc2VnMF8zMTJwNWtoel8yOw0KCXUzMiByX2Nmb19jb21wX3NlZzBfMzEycDVraHpfMl9tOw0KCXUzMiByX2Nmb19jb21wX3NlZzBfMzEycDVraHpfMzsNCgl1MzIgcl9jZm9fY29tcF9zZWcwXzMxMnA1a2h6XzNfbTsNCgl1MzIgcl9jZm9fY29tcF9zZWcwX3ZsZDsNCgl1MzIgcl9jZm9fY29tcF9zZWcwX3ZsZF9tOw0KCXUzMiByX2Nmb193Z3Rpbmc7DQoJdTMyIHJfY2ZvX3dndGluZ19tOw0KfTsNCg0Kc3RydWN0IGJiX2Nmb19yY19pbmZvIHsNCgl1OAkJc3RlcF9oaXN0b3J5W0NGT19SRUNPUkRfTlVNXTsNCgl1OAkJc3RlcF9iaXRtYXA7DQoJYm9vbAkJZGFtcGluZ19sb2NrX2VuOw0KCWJvb2wJCWZvcmNlX2RhbXBpbmdfc3RlcDsNCgl1MzIJCWxpbWl0X3RpbWU7DQp9Ow0KDQpzdHJ1Y3QgYmJfY2ZvX2RpdmVyX2luZm8gew0KCWJvb2wJCWRpdmVyZ2VuY2VfbG9ja19lbjsNCgl1MzIJCWxpbWl0X3RpbWU7DQp9Ow0KDQpzdHJ1Y3QgYmJfY2ZvX3Rya19pbmZvIHsNCiNpZmRlZiBIQUxCQl9DRk9fREFNUElOR19DSEsNCglzdHJ1Y3QJYmJfY2ZvX3JjX2luZm8JCWJiX2Nmb19yY19pOw0KI2VuZGlmDQoJc3RydWN0CWJiX2Nmb19kaXZlcl9pbmZvCWJiX2Nmb19kaXZfaTsNCglib29sCQljZm9fdHJpZ19ieV90aW1lcl9lbjsNCglib29sCQlpc19hZGp1c3Q7CS8qQGFscmVhZHkgbW9kaWZ5IGNyeXN0YWwgY2FwKi8NCgl1OAkJY2ZvX3RoW0NGT19UUktfVEhfU0laRV07IC8qdSg4LDIpKi8NCgl1OAkJc3RlcFtDRk9fVFJLX1RIX1NJWkVdOw0KCXU4CQljZm9fdGhfZW47DQoJdTgJCWNmb190aF9zdG9wOyAvKnUoOCwyKSovDQoJczgJCXhfY2FwX29mc3Q7DQoJdTgJCWNyeXN0YWxfY2FwOw0KCXU4CQlkZWZfeF9jYXA7DQoJdTgJCXhfY2FwX3ViOw0KCXU4CQl4X2NhcF9sYjsNCglzMzIJCWNmb19hdmdfcHJlOyAvKlMoMTIsMiksIC01MTJ+KzUxMS43NSBrSHoqLw0KCXUzMgkJY2ZvX3BrdF9jbnQ7DQoJdTgJCW5vX3BrdF9jbnQ7DQoJdTMyCQlydnJ0X3ZhbDsgLyphbGwgcnZydF92YWwgZm9yIHBhdXNlIEFQSSBtdXN0IHNldCB0byB1MzIqLw0KCXU4CQl0Yl90eF9jb21wX2Nmb190aDsgLyp1KDgsMikqLw0KCXU4CQlzd19jb21wX2ZpbmVfdHVuZTsgLyp1KDgsMikqLw0KCXU4CQliYl9jZm9fdHJrX2NudDsNCgl1OAkJc3RhX2Nmb190b2xlcmFuY2U7DQoJdTgJCXNoaWZ0NGRjZm87DQoJczMyCQljZm9fYXZnXzRkY2ZvOw0KCXMzMgkJY2ZvX2F2Z180ZGNmb19wcmU7DQoJYm9vbAkJbWFuX2Nmb190b2w7DQoJYm9vbAkJY2ZvX2R5bl9hY2NfZW47DQoJYm9vbAkJY2ZvX3Rya19ieV9kYXRhX2VuOw0KCXU4CQljZm9fcGVyaW9kX2NudDsNCgl1MzIJCWNmb190Zl9jbnRfdGg7DQoJdTMyCQljZm9fdGZfY250X3ByZTsNCglzMzIJCWRjZm9fY29tcF9vZmZzZXQ7IC8qIEZvciBtYW51YWxseSBmaW5lIHR1bmUgZGlnaXRhbCBjZm8qLw0KCWVudW0gYmJfY2ZvX3Rya19zcmNfdAkJY2ZvX3NyYzsNCgllbnVtIGJiX2Nmb190cmtfc3RfdAkJYmJfY2ZvX3Rya19zdGF0ZTsNCgllbnVtIGJiX2Nmb190cmtfYWNjX21vZGVfdCBiYl9jZm9fdHJrX2FjY19tb2RlOw0KCWVudW0gbXVsdGlfc3RhX2Nmb19tb2RlX3QJbXVsdGlfc3RhX2Nmb19tb2RlOw0KCSNpZmRlZiBCQl9EWU5fQ0ZPX1RSS19MT1ANCglzdHJ1Y3QgYmJfZHluX2Nmb190cmtfbG9wX2luZm8gYmJfZHluX2Nmb190cmtfbG9wX2k7DQoJI2VuZGlmDQoJc3RydWN0IGhhbGJiX3RpbWVyX2luZm8gY2ZvX3RpbWVyX2k7DQp9Ow0KDQoNCnN0cnVjdCBiYl9pbmZvOw0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KI2lmZGVmIEJCX0RZTl9DRk9fVFJLX0xPUA0Kdm9pZCBoYWxiYl9keW5fY2ZvX3Rya19sb29wX2VuKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBlbik7DQp2b2lkIGhhbGJiX2Nmb190cmtfbG9vcF9jcl9jZmcoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIGJiX2RjdGxfc3RhdGVfdCBzdGF0ZSk7DQp2b2lkIGhhbGJiX2R5bl9jZm9fdHJrX2xvb3Aoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfZHluX2Nmb190cmtfbG9vcF9pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQojZW5kaWYNCnZvaWQgaGFsYmJfY2ZvX3Rya19pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX3NldF9jcnlzdGFsX2NhcChzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGNyeXN0YWxfY2FwKTsNCnZvaWQgaGFsYmJfc2V0X2Nmb19wYXVzZV92YWwoc3RydWN0IGJiX2luZm8gKmJiLCB1MzIgKnZhbF9idWYsIHU4IHZhbF9sZW4pOw0Kdm9pZCBoYWxiYl9jZm9fYWNjX2lvX2VuKHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX2Nmb19hY2NfdGltZXJfaW5pdChzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0Kdm9pZCBoYWxiYl9jZm9fZG0oc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfY2ZvX3dhdGNoZG9nKHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX3BhcnNpbmdfY2ZvKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIHBoeXN0c19iaXRtYXAsDQoJCSAgICAgICBzdHJ1Y3QgcGh5c3RzX3J4ZCAqZGVzYyk7DQp2b2lkIGhhbGJiX2Nmb190cmtfZGJnKHN0cnVjdCBiYl9pbmZvICpiYiwgY2hhciBpbnB1dFtdWzE2XSwgdTMyICpfdXNlZCwNCgkJICAgICAgIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQp2b2lkIGhhbGJiX2NyX2NmZ19jZm9fdHJrX2luaXQoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfY2ZvX3VsX29mZG1hX2FjY19lbmFibGUoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfY2ZvX3VsX29mZG1hX2FjY19kaXNhYmxlKHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX2Nmb19kaXZlcl9pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQojZW5kaWYNCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_CFO_TRK_H__
+#define __HALBB_CFO_TRK_H__
+
+/*@--------------------------[Define] ---------------------------------------*/
+
+#define		CFO_TRK_TH_SIZE		4
+#define		CFO_TRK_TH_4		30 /* @kHz disable CFO_Track threshold*/
+#define		CFO_TRK_TH_3		20 /* @kHz disable CFO_Track threshold*/
+#define		CFO_TRK_TH_2		10 /* @kHz disable CFO_Track threshold*/
+#define		CFO_TRK_TH_1		3 /* @kHz disable CFO_Track threshold*/
+#define		CFO_STEP_1		1 /* @kHz disable CFO_Track threshold*/
+#define		CFO_STEP_2		1 /* @kHz disable CFO_Track threshold*/
+#define		CFO_STEP_3		3 /* @kHz disable CFO_Track threshold*/
+#define		CFO_STEP_4		3 /* @kHz disable CFO_Track threshold*/
+#define		CFO_TRK_ENABLE_TH	3 /* @kHz enable CFO_Track threshold*/
+#define		CFO_TRK_STOP_TH		3 /* @kHz disable CFO_Track threshold*/
+#define		NO_PKT_RETURN_TH	10
+#define		CFO_VALID_BOUNDARY	64
+
+#define		CFO_SW_COMP_FINE_TUNE	5 /* @kHz expected CFO Comp. per Xcap ofst*/ /*0.8ppm~1ppm per Xcap ofst*/
+#define		DIGI_CFO_COMP_LIMIT 5 /* @kHz enable digital CFO comp threshold*/
+
+#define		DIGI_CFO_COMP_LIMIT	5 /* @kHz enable digital CFO comp threshold*/
+
+#define		CFO_RECORD_NUM		6
+#define		CFO_LIMIT_PERIOD	60 /*60 sec*/
+
+#define		SC_XO			1 /* xcap setting output value */
+#define		SC_XI			0 /* xcap setting input value */
+
+#define		STA_CFO_TOLERANCE_2G	30 /* kHz */
+#define		STA_CFO_TOLERANCE_5G	80 /* kHz */
+
+#define		CFO_HW_RPT_2_KHZ(val) (((val) << 1) + ((val) >> 1))
+#define		CFO_PERIOD_CNT	15
+#define		CFO_TP_UPPER	100 /*MHz*/
+#define		CFO_TP_LOWER	50 /*MHz*/
+#define		CFO_COMP_PERIOD	250 /*ms*/
+#define		CFO_TF_CNT_TH 300
+/*@--------------------------[Enum]------------------------------------------*/
+
+enum bb_cfo_trk_src_t {
+	CFO_SRC_FD = 0,
+	CFO_SRC_PREAMBLE = 1
+};
+
+enum bb_cfo_trk_st_t {
+	CFO_STATE_0 = 0,
+	CFO_STATE_1 = 1,
+	CFO_STATE_2 =2
+};
+
+enum bb_cfo_trk_acc_mode_t {
+	CFO_ACC_MODE_0 = 0,   /*disable ul_ofdma cfo acc after 30s acc*/
+	CFO_ACC_MODE_1 = 1,   /*enable ul_ofdma cfo acc after 30s acc*/
+};
+enum multi_sta_cfo_mode_t {
+	PKT_BASED_AVG_MODE	= 0,
+	ENTRY_BASED_AVG_MODE	= 1,
+	TP_BASED_AVG_MODE	= 2,
+};
+
+#ifdef BB_DYN_CFO_TRK_LOP
+enum bb_dctl_state_t {
+	DCTL_SNR = 0,
+	DCTL_LINK = 1,
+	DCTL_NUM
+};
+#endif
+
+/*@--------------------------[Structure]-------------------------------------*/
+
+#ifdef BB_DYN_CFO_TRK_LOP
+struct bb_cfo_trk_lop_cr_info {
+	u8 dctl_data; /*data tracking loop filter bandwidth selection for 3rd step*/
+	u8 dctl_pilot; /*pilot tracking loop filter bandwidth selection for 3rd step*/
+};
+
+struct bb_dyn_cfo_trk_lop_info {
+	bool			dyn_cfo_trk_loop_en;
+	enum bb_dctl_state_t	dyn_cfo_trk_loop_state;
+	u16			dctl_snr_th_l;
+	u16			dctl_snr_th_h;
+	u8			dctl_hold_cnt;
+	struct bb_cfo_trk_lop_cr_info  bb_cfo_trk_lop_cr_i[DCTL_NUM];
+};
+#endif
+
+struct bb_cfo_trk_cr_info {
+	u32 r_cfo_comp_seg0_312p5khz;
+	u32 r_cfo_comp_seg0_312p5khz_m;
+	u32 r_cfo_comp_seg0_312p5khz_1;
+	u32 r_cfo_comp_seg0_312p5khz_1_m;
+	u32 r_cfo_comp_seg0_312p5khz_2;
+	u32 r_cfo_comp_seg0_312p5khz_2_m;
+	u32 r_cfo_comp_seg0_312p5khz_3;
+	u32 r_cfo_comp_seg0_312p5khz_3_m;
+	u32 r_cfo_comp_seg0_vld;
+	u32 r_cfo_comp_seg0_vld_m;
+	u32 r_cfo_wgting;
+	u32 r_cfo_wgting_m;
+};
+
+struct bb_cfo_rc_info {
+	u8		step_history[CFO_RECORD_NUM];
+	u8		step_bitmap;
+	bool		damping_lock_en;
+	bool		force_damping_step;
+	u32		limit_time;
+};
+
+struct bb_cfo_diver_info {
+	bool		divergence_lock_en;
+	u32		limit_time;
+};
+
+struct bb_cfo_trk_info {
+#ifdef HALBB_CFO_DAMPING_CHK
+	struct	bb_cfo_rc_info		bb_cfo_rc_i;
+#endif
+	struct	bb_cfo_diver_info	bb_cfo_div_i;
+	bool		cfo_trig_by_timer_en;
+	bool		is_adjust;	/*@already modify crystal cap*/
+	u8		cfo_th[CFO_TRK_TH_SIZE]; /*u(8,2)*/
+	u8		step[CFO_TRK_TH_SIZE];
+	u8		cfo_th_en;
+	u8		cfo_th_stop; /*u(8,2)*/
+	s8		x_cap_ofst;
+	u8		crystal_cap;
+	u8		def_x_cap;
+	u8		x_cap_ub;
+	u8		x_cap_lb;
+	s32		cfo_avg_pre; /*S(12,2), -512~+511.75 kHz*/
+	u32		cfo_pkt_cnt;
+	u8		no_pkt_cnt;
+	u32		rvrt_val; /*all rvrt_val for pause API must set to u32*/
+	u8		tb_tx_comp_cfo_th; /*u(8,2)*/
+	u8		sw_comp_fine_tune; /*u(8,2)*/
+	u8		bb_cfo_trk_cnt;
+	u8		sta_cfo_tolerance;
+	u8		shift4dcfo;
+	s32		cfo_avg_4dcfo;
+	s32		cfo_avg_4dcfo_pre;
+	bool		man_cfo_tol;
+	bool		cfo_dyn_acc_en;
+	bool		cfo_trk_by_data_en;
+	u8		cfo_period_cnt;
+	u32		cfo_tf_cnt_th;
+	u32		cfo_tf_cnt_pre;
+	s32		dcfo_comp_offset; /* For manually fine tune digital cfo*/
+	enum bb_cfo_trk_src_t		cfo_src;
+	enum bb_cfo_trk_st_t		bb_cfo_trk_state;
+	enum bb_cfo_trk_acc_mode_t bb_cfo_trk_acc_mode;
+	enum multi_sta_cfo_mode_t	multi_sta_cfo_mode;
+	#ifdef BB_DYN_CFO_TRK_LOP
+	struct bb_dyn_cfo_trk_lop_info bb_dyn_cfo_trk_lop_i;
+	#endif
+	struct halbb_timer_info cfo_timer_i;
+};
+
+
+struct bb_info;
+/*@--------------------------[Prptotype]-------------------------------------*/
+#ifdef BB_DYN_CFO_TRK_LOP
+void halbb_dyn_cfo_trk_loop_en(struct bb_info *bb, bool en);
+void halbb_cfo_trk_loop_cr_cfg(struct bb_info *bb, enum bb_dctl_state_t state);
+void halbb_dyn_cfo_trk_loop(struct bb_info *bb);
+void halbb_dyn_cfo_trk_loop_init(struct bb_info *bb);
+#endif
+void halbb_cfo_trk_init(struct bb_info *bb);
+void halbb_set_crystal_cap(struct bb_info *bb, u8 crystal_cap);
+void halbb_set_cfo_pause_val(struct bb_info *bb, u32 *val_buf, u8 val_len);
+void halbb_cfo_acc_io_en(struct bb_info *bb);
+void halbb_cfo_acc_timer_init(struct bb_info *bb);
+void halbb_cfo_dm(struct bb_info *bb);
+void halbb_cfo_watchdog(struct bb_info *bb);
+void halbb_parsing_cfo(struct bb_info *bb, u32 physts_bitmap,
+		       struct physts_rxd *desc);
+void halbb_cfo_trk_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+		       char *output, u32 *_out_len);
+void halbb_cr_cfg_cfo_trk_init(struct bb_info *bb);
+void halbb_cfo_ul_ofdma_acc_enable(struct bb_info *bb);
+void halbb_cfo_ul_ofdma_acc_disable(struct bb_info *bb);
+void halbb_cfo_diver_init(struct bb_info *bb);
+#endif

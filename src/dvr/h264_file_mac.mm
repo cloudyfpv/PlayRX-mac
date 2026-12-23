@@ -1,1 +1,138 @@
-Ly8gSDI2NEZpbGUgb24gbWFjT1M6IEFWRm91bmRhdGlvbidzIGFzc2V0IHdyaXRlciB3aXRoIEFwcGxlJ3MgSC4yNjQgZW5jb2RlciAodGhlIG1lZGlhIGVuZ2luZSBpbiBBcHBsZSBzaWxpY29uLAovLyBzbyByZWNvcmRpbmcgY29zdHMgdGhlIENQVSBhbG1vc3Qgbm90aGluZykuIEZyYWdtZW50ZWQgTVA0IGxpa2UgdGhlIFdpbmRvd3MgdmVyc2lvbjogd2hhdCB3YXMgd3JpdHRlbiBzdXJ2aXZlcyBhCi8vIGNyYXNoIGFuZCB0aGUgZmlsZSBjYW4gYmUgcmVhZCB3aGlsZSBpdCBncm93cy4gUGljdHVyZXMgZ28gaW4gYXMgQkdSWCAodGhlIGRlY29kZXIncyBmcmFtZXMpLiBCdWlsdCB3aXRoIEFSQy4KI2luY2x1ZGUgImgyNjRfZmlsZS5oIgoKI2ltcG9ydCA8QVZGb3VuZGF0aW9uL0FWRm91bmRhdGlvbi5oPgojaW1wb3J0IDxDb3JlVmlkZW8vQ29yZVZpZGVvLmg+CiNpbXBvcnQgPEZvdW5kYXRpb24vRm91bmRhdGlvbi5oPgoKI2luY2x1ZGUgPGNzdHJpbmc+CiNpbmNsdWRlIDxmaWxlc3lzdGVtPgoKbmFtZXNwYWNlIGFyeCB7CgpzdHJ1Y3QgSDI2NEZpbGU6OkltcGwgewogIEFWQXNzZXRXcml0ZXIgKndyaXRlciA9IG5pbDsKICBBVkFzc2V0V3JpdGVySW5wdXQgKmlucHV0ID0gbmlsOwogIEFWQXNzZXRXcml0ZXJJbnB1dFBpeGVsQnVmZmVyQWRhcHRvciAqYWRhcHRvciA9IG5pbDsKfTsKCmJvb2wgSDI2NEZpbGU6OnN0YXJ0dXAoKSB7IHJldHVybiB0cnVlOyB9ICAvLyBub3RoaW5nIHRvIHN0YXJ0IG9uIG1hY09TCnZvaWQgSDI2NEZpbGU6OnNodXRkb3duKCkge30KCkgyNjRGaWxlOjp+SDI2NEZpbGUoKSB7IGNsb3NlKCk7IH0KCmJvb2wgSDI2NEZpbGU6Om9wZW4oY29uc3Qgc3RkOjp3c3RyaW5nICZwYXRoLCBjb25zdCBGb3JtYXQgJmYpIHsKICBjbG9zZSgpOwogIF9mID0gZjsKICBfbGFzdF90ID0gLTE7CiAgX2ZyYW1lcyA9IDA7CiAgX2Vyci5jbGVhcigpOwogIEBhdXRvcmVsZWFzZXBvb2wgewogICAgY29uc3QgYXV0byB1OCA9IHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aChwYXRoKS51OHN0cmluZygpOwogICAgTlNTdHJpbmcgKnAgPSBbW05TU3RyaW5nIGFsbG9jXSBpbml0V2l0aEJ5dGVzOnU4LmRhdGEoKSBsZW5ndGg6dTguc2l6ZSgpIGVuY29kaW5nOk5TVVRGOFN0cmluZ0VuY29kaW5nXTsKICAgIE5TVVJMICp1cmwgPSBbTlNVUkwgZmlsZVVSTFdpdGhQYXRoOnBdOwogICAgW1tOU0ZpbGVNYW5hZ2VyIGRlZmF1bHRNYW5hZ2VyXSByZW1vdmVJdGVtQXRVUkw6dXJsIGVycm9yOm5pbF07ICAvLyB0aGUgd3JpdGVyIHJlZnVzZXMgYW4gZXhpc3RpbmcgZmlsZQogICAgTlNFcnJvciAqZSA9IG5pbDsKICAgIEFWQXNzZXRXcml0ZXIgKncgPSBbW0FWQXNzZXRXcml0ZXIgYWxsb2NdIGluaXRXaXRoVVJMOnVybCBmaWxlVHlwZTpBVkZpbGVUeXBlTVBFRzQgZXJyb3I6JmVdOwogICAgaWYgKCF3KSB7CiAgICAgIF9lcnIgPSBzdGQ6OnN0cmluZygiY3JlYXRpbmcgdGhlIGZpbGU6ICIpICsgKGUgPyBlLmxvY2FsaXplZERlc2NyaXB0aW9uLlVURjhTdHJpbmcgOiAidW5rbm93biBlcnJvciIpOwogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICB3Lm1vdmllRnJhZ21lbnRJbnRlcnZhbCA9IENNVGltZU1ha2UoMiwgMSk7ICAvLyBhIGZyYWdtZW50IGV2ZXJ5IDIgczogcmVhZGFibGUgd2hpbGUgcmVjb3JkaW5nLCBzYWZlIG9uIGEgY3Jhc2gKICAgIGNvbnN0IGRvdWJsZSBmcHMgPSBzdGF0aWNfY2FzdDxkb3VibGU+KGYuZnBzX251bSkgLyBmLmZwc19kZW47CiAgICBOU0RpY3Rpb25hcnkgKmNvbXByZXNzaW9uID0gQHsKICAgICAgQVZWaWRlb0F2ZXJhZ2VCaXRSYXRlS2V5IDogQChmLmJpdHJhdGUpLAogICAgICBBVlZpZGVvRXhwZWN0ZWRTb3VyY2VGcmFtZVJhdGVLZXkgOiBAKGZwcyksCiAgICAgIEFWVmlkZW9NYXhLZXlGcmFtZUludGVydmFsS2V5IDogQChzdGF0aWNfY2FzdDxpbnQ+KGZwcyAqIDIgKyAwLjUpKSwgIC8vIGEga2V5IGZyYW1lIGV2ZXJ5IDIgcyAoc2NydWJiaW5nKQogICAgICBBVlZpZGVvUHJvZmlsZUxldmVsS2V5IDogQVZWaWRlb1Byb2ZpbGVMZXZlbEgyNjRIaWdoQXV0b0xldmVsLAogICAgICBBVlZpZGVvQWxsb3dGcmFtZVJlb3JkZXJpbmdLZXkgOiBATk8sICAvLyBubyBCLWZyYW1lczogbG93ZXIgbGF0ZW5jeSwgc2ltcGxlciBzZWVraW5nCiAgICB9OwogICAgTlNEaWN0aW9uYXJ5ICpzZXR0aW5ncyA9IEB7CiAgICAgIEFWVmlkZW9Db2RlY0tleSA6IEFWVmlkZW9Db2RlY1R5cGVIMjY0LAogICAgICBBVlZpZGVvV2lkdGhLZXkgOiBAKGYud2lkdGgpLAogICAgICBBVlZpZGVvSGVpZ2h0S2V5IDogQChmLmhlaWdodCksCiAgICAgIEFWVmlkZW9Db21wcmVzc2lvblByb3BlcnRpZXNLZXkgOiBjb21wcmVzc2lvbiwKICAgICAgQVZWaWRlb1BpeGVsQXNwZWN0UmF0aW9LZXkgOiBAewogICAgICAgIEFWVmlkZW9QaXhlbEFzcGVjdFJhdGlvSG9yaXpvbnRhbFNwYWNpbmdLZXkgOiBAKGYucGFyX251bSksCiAgICAgICAgQVZWaWRlb1BpeGVsQXNwZWN0UmF0aW9WZXJ0aWNhbFNwYWNpbmdLZXkgOiBAKGYucGFyX2RlbiksCiAgICAgIH0sCiAgICB9OwogICAgQVZBc3NldFdyaXRlcklucHV0ICppbiA9IFtBVkFzc2V0V3JpdGVySW5wdXQgYXNzZXRXcml0ZXJJbnB1dFdpdGhNZWRpYVR5cGU6QVZNZWRpYVR5cGVWaWRlbyBvdXRwdXRTZXR0aW5nczpzZXR0aW5nc107CiAgICBpbi5leHBlY3RzTWVkaWFEYXRhSW5SZWFsVGltZSA9IFlFUzsKICAgIE5TRGljdGlvbmFyeSAqcGIgPSBAewogICAgICAoX19icmlkZ2UgTlNTdHJpbmcgKilrQ1ZQaXhlbEJ1ZmZlclBpeGVsRm9ybWF0VHlwZUtleSA6IEAoa0NWUGl4ZWxGb3JtYXRUeXBlXzMyQkdSQSksCiAgICAgIChfX2JyaWRnZSBOU1N0cmluZyAqKWtDVlBpeGVsQnVmZmVyV2lkdGhLZXkgOiBAKGYud2lkdGgpLAogICAgICAoX19icmlkZ2UgTlNTdHJpbmcgKilrQ1ZQaXhlbEJ1ZmZlckhlaWdodEtleSA6IEAoZi5oZWlnaHQpLAogICAgfTsKICAgIEFWQXNzZXRXcml0ZXJJbnB1dFBpeGVsQnVmZmVyQWRhcHRvciAqYWQgPSBbQVZBc3NldFdyaXRlcklucHV0UGl4ZWxCdWZmZXJBZGFwdG9yCiAgICAgICAgYXNzZXRXcml0ZXJJbnB1dFBpeGVsQnVmZmVyQWRhcHRvcldpdGhBc3NldFdyaXRlcklucHV0OmluIHNvdXJjZVBpeGVsQnVmZmVyQXR0cmlidXRlczpwYl07CiAgICBpZiAoIVt3IGNhbkFkZElucHV0OmluXSkgewogICAgICBfZXJyID0gInRoZSBILjI2NCBlbmNvZGVyIHJlZnVzZWQgdGhlIGZvcm1hdCI7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICAgIFt3IGFkZElucHV0OmluXTsKICAgIGlmICghW3cgc3RhcnRXcml0aW5nXSkgewogICAgICBfZXJyID0gc3RkOjpzdHJpbmcoInN0YXJ0aW5nIHRoZSBmaWxlOiAiKSArICh3LmVycm9yID8gdy5lcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbi5VVEY4U3RyaW5nIDogInVua25vd24gZXJyb3IiKTsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgW3cgc3RhcnRTZXNzaW9uQXRTb3VyY2VUaW1lOmtDTVRpbWVaZXJvXTsKICAgIF9tID0gbmV3IEltcGw7CiAgICBfbS0+d3JpdGVyID0gdzsKICAgIF9tLT5pbnB1dCA9IGluOwogICAgX20tPmFkYXB0b3IgPSBhZDsKICB9CiAgcmV0dXJuIHRydWU7Cn0KCmJvb2wgSDI2NEZpbGU6OndyaXRlKGNvbnN0IHVpbnQ4X3QgKmJncngsIGludDY0X3QgdF8xMDBucykgewogIGlmICghX20pIHJldHVybiBmYWxzZTsKICBpZiAodF8xMDBucyA8PSBfbGFzdF90KSByZXR1cm4gdHJ1ZTsgIC8vIHRpbWVzIG11c3QgaW5jcmVhc2U6IGEgcmVwZWF0IGlzIGRyb3BwZWQKICBAYXV0b3JlbGVhc2Vwb29sIHsKICAgIGlmIChfbS0+d3JpdGVyLnN0YXR1cyA9PSBBVkFzc2V0V3JpdGVyU3RhdHVzRmFpbGVkKSB7CiAgICAgIF9lcnIgPSBzdGQ6OnN0cmluZygid3JpdGluZzogIikgKyAoX20tPndyaXRlci5lcnJvciA/IF9tLT53cml0ZXIuZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24uVVRGOFN0cmluZyA6ICJmYWlsZWQiKTsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgaWYgKCFfbS0+aW5wdXQucmVhZHlGb3JNb3JlTWVkaWFEYXRhKSByZXR1cm4gdHJ1ZTsgIC8vIHRoZSBlbmNvZGVyIGlzIGJlaGluZDogc2tpcCB0aGlzIHBpY3R1cmUsIG5ldmVyIGJsb2NrIHRoZSBmZWVkCiAgICBDVlBpeGVsQnVmZmVyUmVmIHB4ID0gbnVsbHB0cjsKICAgIGlmICghX20tPmFkYXB0b3IucGl4ZWxCdWZmZXJQb29sIHx8CiAgICAgICAgQ1ZQaXhlbEJ1ZmZlclBvb2xDcmVhdGVQaXhlbEJ1ZmZlcihudWxscHRyLCBfbS0+YWRhcHRvci5waXhlbEJ1ZmZlclBvb2wsICZweCkgIT0ga0NWUmV0dXJuU3VjY2VzcyB8fCAhcHgpCiAgICAgIHJldHVybiB0cnVlOwogICAgQ1ZQaXhlbEJ1ZmZlckxvY2tCYXNlQWRkcmVzcyhweCwgMCk7CiAgICB1aW50OF90ICpkc3QgPSBzdGF0aWNfY2FzdDx1aW50OF90ICo+KENWUGl4ZWxCdWZmZXJHZXRCYXNlQWRkcmVzcyhweCkpOwogICAgY29uc3Qgc2l6ZV90IHN0cmlkZSA9IENWUGl4ZWxCdWZmZXJHZXRCeXRlc1BlclJvdyhweCksIHJvdyA9IHN0YXRpY19jYXN0PHNpemVfdD4oX2Yud2lkdGgpICogNDsKICAgIGZvciAoaW50IHkgPSAwOyB5IDwgX2YuaGVpZ2h0OyB5KyspIHN0ZDo6bWVtY3B5KGRzdCArIHkgKiBzdHJpZGUsIGJncnggKyB5ICogcm93LCByb3cpOwogICAgQ1ZQaXhlbEJ1ZmZlclVubG9ja0Jhc2VBZGRyZXNzKHB4LCAwKTsKICAgIGNvbnN0IEJPT0wgb2sgPSBbX20tPmFkYXB0b3IgYXBwZW5kUGl4ZWxCdWZmZXI6cHggd2l0aFByZXNlbnRhdGlvblRpbWU6Q01UaW1lTWFrZSh0XzEwMG5zLCAxMDAwMDAwMCldOwogICAgQ1ZQaXhlbEJ1ZmZlclJlbGVhc2UocHgpOwogICAgaWYgKCFvaykgewogICAgICBfZXJyID0gc3RkOjpzdHJpbmcoIndyaXRpbmc6ICIpICsgKF9tLT53cml0ZXIuZXJyb3IgPyBfbS0+d3JpdGVyLmVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uLlVURjhTdHJpbmcgOiAiZmFpbGVkIik7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICAgIF9sYXN0X3QgPSB0XzEwMG5zOwogICAgX2ZyYW1lcysrOwogIH0KICByZXR1cm4gdHJ1ZTsKfQoKdm9pZCBIMjY0RmlsZTo6Y2xvc2UoKSB7CiAgaWYgKCFfbSkgcmV0dXJuOwogIEBhdXRvcmVsZWFzZXBvb2wgewogICAgaWYgKF9tLT53cml0ZXIuc3RhdHVzID09IEFWQXNzZXRXcml0ZXJTdGF0dXNXcml0aW5nKSB7CiAgICAgIFtfbS0+aW5wdXQgbWFya0FzRmluaXNoZWRdOwogICAgICBpZiAoX2xhc3RfdCA+PSAwKSBbX20tPndyaXRlciBlbmRTZXNzaW9uQXRTb3VyY2VUaW1lOkNNVGltZU1ha2UoX2xhc3RfdCwgMTAwMDAwMDApXTsKICAgICAgZGlzcGF0Y2hfc2VtYXBob3JlX3QgZG9uZSA9IGRpc3BhdGNoX3NlbWFwaG9yZV9jcmVhdGUoMCk7CiAgICAgIFtfbS0+d3JpdGVyIGZpbmlzaFdyaXRpbmdXaXRoQ29tcGxldGlvbkhhbmRsZXI6XnsKICAgICAgICBkaXNwYXRjaF9zZW1hcGhvcmVfc2lnbmFsKGRvbmUpOwogICAgICB9XTsKICAgICAgZGlzcGF0Y2hfc2VtYXBob3JlX3dhaXQoZG9uZSwgZGlzcGF0Y2hfdGltZShESVNQQVRDSF9USU1FX05PVywgMTAgKiBOU0VDX1BFUl9TRUMpKTsKICAgIH0gZWxzZSB7CiAgICAgIFtfbS0+d3JpdGVyIGNhbmNlbFdyaXRpbmddOwogICAgfQogIH0KICBkZWxldGUgX207CiAgX20gPSBudWxscHRyOwp9Cgp9ICAvLyBuYW1lc3BhY2UgYXJ4Cg==
+// H264File on macOS: AVFoundation's asset writer with Apple's H.264 encoder (the media engine in Apple silicon,
+// so recording costs the CPU almost nothing). Fragmented MP4 like the Windows version: what was written survives a
+// crash and the file can be read while it grows. Pictures go in as BGRX (the decoder's frames). Built with ARC.
+#include "h264_file.h"
+
+#import <AVFoundation/AVFoundation.h>
+#import <CoreVideo/CoreVideo.h>
+#import <Foundation/Foundation.h>
+
+#include <cstring>
+#include <filesystem>
+
+namespace arx {
+
+struct H264File::Impl {
+  AVAssetWriter *writer = nil;
+  AVAssetWriterInput *input = nil;
+  AVAssetWriterInputPixelBufferAdaptor *adaptor = nil;
+};
+
+bool H264File::startup() { return true; }  // nothing to start on macOS
+void H264File::shutdown() {}
+
+H264File::~H264File() { close(); }
+
+bool H264File::open(const std::wstring &path, const Format &f) {
+  close();
+  _f = f;
+  _last_t = -1;
+  _frames = 0;
+  _err.clear();
+  @autoreleasepool {
+    const auto u8 = std::filesystem::path(path).u8string();
+    NSString *p = [[NSString alloc] initWithBytes:u8.data() length:u8.size() encoding:NSUTF8StringEncoding];
+    NSURL *url = [NSURL fileURLWithPath:p];
+    [[NSFileManager defaultManager] removeItemAtURL:url error:nil];  // the writer refuses an existing file
+    NSError *e = nil;
+    AVAssetWriter *w = [[AVAssetWriter alloc] initWithURL:url fileType:AVFileTypeMPEG4 error:&e];
+    if (!w) {
+      _err = std::string("creating the file: ") + (e ? e.localizedDescription.UTF8String : "unknown error");
+      return false;
+    }
+    w.movieFragmentInterval = CMTimeMake(2, 1);  // a fragment every 2 s: readable while recording, safe on a crash
+    const double fps = static_cast<double>(f.fps_num) / f.fps_den;
+    NSDictionary *compression = @{
+      AVVideoAverageBitRateKey : @(f.bitrate),
+      AVVideoExpectedSourceFrameRateKey : @(fps),
+      AVVideoMaxKeyFrameIntervalKey : @(static_cast<int>(fps * 2 + 0.5)),  // a key frame every 2 s (scrubbing)
+      AVVideoProfileLevelKey : AVVideoProfileLevelH264HighAutoLevel,
+      AVVideoAllowFrameReorderingKey : @NO,  // no B-frames: lower latency, simpler seeking
+    };
+    NSDictionary *settings = @{
+      AVVideoCodecKey : AVVideoCodecTypeH264,
+      AVVideoWidthKey : @(f.width),
+      AVVideoHeightKey : @(f.height),
+      AVVideoCompressionPropertiesKey : compression,
+      AVVideoPixelAspectRatioKey : @{
+        AVVideoPixelAspectRatioHorizontalSpacingKey : @(f.par_num),
+        AVVideoPixelAspectRatioVerticalSpacingKey : @(f.par_den),
+      },
+    };
+    AVAssetWriterInput *in = [AVAssetWriterInput assetWriterInputWithMediaType:AVMediaTypeVideo outputSettings:settings];
+    in.expectsMediaDataInRealTime = YES;
+    NSDictionary *pb = @{
+      (__bridge NSString *)kCVPixelBufferPixelFormatTypeKey : @(kCVPixelFormatType_32BGRA),
+      (__bridge NSString *)kCVPixelBufferWidthKey : @(f.width),
+      (__bridge NSString *)kCVPixelBufferHeightKey : @(f.height),
+    };
+    AVAssetWriterInputPixelBufferAdaptor *ad = [AVAssetWriterInputPixelBufferAdaptor
+        assetWriterInputPixelBufferAdaptorWithAssetWriterInput:in sourcePixelBufferAttributes:pb];
+    if (![w canAddInput:in]) {
+      _err = "the H.264 encoder refused the format";
+      return false;
+    }
+    [w addInput:in];
+    if (![w startWriting]) {
+      _err = std::string("starting the file: ") + (w.error ? w.error.localizedDescription.UTF8String : "unknown error");
+      return false;
+    }
+    [w startSessionAtSourceTime:kCMTimeZero];
+    _m = new Impl;
+    _m->writer = w;
+    _m->input = in;
+    _m->adaptor = ad;
+  }
+  return true;
+}
+
+bool H264File::write(const uint8_t *bgrx, int64_t t_100ns) {
+  if (!_m) return false;
+  if (t_100ns <= _last_t) return true;  // times must increase: a repeat is dropped
+  @autoreleasepool {
+    if (_m->writer.status == AVAssetWriterStatusFailed) {
+      _err = std::string("writing: ") + (_m->writer.error ? _m->writer.error.localizedDescription.UTF8String : "failed");
+      return false;
+    }
+    if (!_m->input.readyForMoreMediaData) return true;  // the encoder is behind: skip this picture, never block the feed
+    CVPixelBufferRef px = nullptr;
+    if (!_m->adaptor.pixelBufferPool ||
+        CVPixelBufferPoolCreatePixelBuffer(nullptr, _m->adaptor.pixelBufferPool, &px) != kCVReturnSuccess || !px)
+      return true;
+    CVPixelBufferLockBaseAddress(px, 0);
+    uint8_t *dst = static_cast<uint8_t *>(CVPixelBufferGetBaseAddress(px));
+    const size_t stride = CVPixelBufferGetBytesPerRow(px), row = static_cast<size_t>(_f.width) * 4;
+    for (int y = 0; y < _f.height; y++) std::memcpy(dst + y * stride, bgrx + y * row, row);
+    CVPixelBufferUnlockBaseAddress(px, 0);
+    const BOOL ok = [_m->adaptor appendPixelBuffer:px withPresentationTime:CMTimeMake(t_100ns, 10000000)];
+    CVPixelBufferRelease(px);
+    if (!ok) {
+      _err = std::string("writing: ") + (_m->writer.error ? _m->writer.error.localizedDescription.UTF8String : "failed");
+      return false;
+    }
+    _last_t = t_100ns;
+    _frames++;
+  }
+  return true;
+}
+
+void H264File::close() {
+  if (!_m) return;
+  @autoreleasepool {
+    if (_m->writer.status == AVAssetWriterStatusWriting) {
+      [_m->input markAsFinished];
+      if (_last_t >= 0) [_m->writer endSessionAtSourceTime:CMTimeMake(_last_t, 10000000)];
+      dispatch_semaphore_t done = dispatch_semaphore_create(0);
+      [_m->writer finishWritingWithCompletionHandler:^{
+        dispatch_semaphore_signal(done);
+      }];
+      dispatch_semaphore_wait(done, dispatch_time(DISPATCH_TIME_NOW, 10 * NSEC_PER_SEC));
+    } else {
+      [_m->writer cancelWriting];
+    }
+  }
+  delete _m;
+  _m = nullptr;
+}
+
+}  // namespace arx

@@ -1,1 +1,177 @@
-Ly8gVGhlIGZyYW1lcyBpbiB0aGUgZnJvbnQgZW5kJ3Mgc3ltYm9scyAoRnJvbnRFbmQpOiB3aGVyZSBlYWNoIGJlZ2lucywgYXQgaXRzIGhlYWRlciBvciBvbiBzY2hlZHVsZSAoc3RhcnRfZnJhbWUpLCB3aGljaA0KLy8gaGVhZGVycyBhcmUgYSBmcmFtZSdzIG93biAob3duX3NwYW4pLCBhbmQgdGhlIG1vZGUgdGhlIGZyYW1lcyBnbyBieSwgYXMgdGhlIFZUWCdzIHN0YXR1cyBwYWNrZXRzIG5hbWUgaXQNCi8vICh0b2xkX2J5X3N0YXR1cykgb3IgaXRzIGZyYW1lcyB2b3RlIGl0IGluIChtb2RlX2NoYW5nZWQpLiBXaGF0IGEgc3ltYm9sIGJyaW5ncyB0byB0aGUgZnJhbWUgdW5kZXIgd2F5IGlzDQovLyBmcm9udGVuZC5jcHAncyAoZnJhbWVfc3ltYm9sKS4NCiNpbmNsdWRlICJmcm9udGVuZC5oIg0KDQojaW5jbHVkZSA8YWxnb3JpdGhtPg0KI2luY2x1ZGUgPGl0ZXJhdG9yPg0KDQpuYW1lc3BhY2UgaGR6IHsNCg0KbmFtZXNwYWNlIHsNCg0KDQovLyBgZ2FwYCBzeW1ib2xzIGFzIGZyYW1lcyBvZiBtb2RlIG06IGhvdyBtYW55IHRoZXkgYXJlICh0byB0aGUgbmVhcmVzdCksIGFuZCB0aGUgc3ltYm9scyBvdmVyLCBvbmUgZm9yIGVhY2ggbG9uZw0KLy8gZnJhbWUgYW1vbmcgdGhlbQ0Kc3RydWN0IEZyYW1lcyB7DQogIGludDY0X3QgbiwgbG9uZ3M7DQp9Ow0KY29uc3RleHByIEZyYW1lcyBmcmFtZXNfaW4oY29uc3QgTW9kZSAmbSwgdWludDY0X3QgZ2FwKSB7DQogIGNvbnN0IHVpbnQ2NF90IGN5YyA9IHVpbnQ2NF90KG0uY3ljbGUoKSk7DQogIGNvbnN0IGludDY0X3QgbiA9IGludDY0X3QoKGdhcCAqIHVpbnQ2NF90KG0ubG9uZ19ldmVyeSkgKyBjeWMgLyAyKSAvIGN5Yyk7DQogIHJldHVybiB7biwgaW50NjRfdChnYXApIC0gbiAqIG0uZnJhbWV9Ow0KfQ0KLy8gV2hldGhlciBgZ2FwYCBzeW1ib2xzIGFyZSB3aG9sZSBmcmFtZXMgb2YgbW9kZSBtIGFwYXJ0OiBtLmZyYW1lIGVhY2ggYW5kIGEgc3ltYm9sIG1vcmUgZm9yIGFib3V0IGV2ZXJ5DQovLyBtLmxvbmdfZXZlcnktdGggKG5vdyBhbmQgdGhlbiBmZXdlcjogdGhlIFZUWCdzIGZyYW1lcyBrZWVwIGl0cyBjYW1lcmEncyB0aW1lLCB3aGljaCBubyBmaXhlZCBjeWNsZSBtYXRjaGVzLCBzbyB0aGlzDQovLyBkb2VzIG5vdCBnbyBieSBGcm9udEVuZDo6Y3ljbGVfKSAuLi4NCmNvbnN0ZXhwciBib29sIHdob2xlX2ZyYW1lcyhjb25zdCBNb2RlICZtLCB1aW50NjRfdCBnYXApIHsNCiAgY29uc3QgYXV0byBbbiwgbG9uZ3NdID0gZnJhbWVzX2luKG0sIGdhcCk7DQogIHJldHVybiBuID49IDEgJiYgbG9uZ3MgPj0gMCAmJiBsb25ncyA8PSBuIC8gbS5sb25nX2V2ZXJ5ICsgMTsNCn0NCi8vIC4uLiBvZiBhbnkgbW9kZSBhIGZyb250IGVuZCBvZiB0aGUgYmFuZCB0YWtlcw0KYm9vbCB3aG9sZV9mcmFtZXModWludDY0X3QgZ2FwLCBCYW5kIGJhbmQpIHsNCiAgcmV0dXJuIHN0ZDo6YW55X29mKHN0ZDo6YmVnaW4oa01vZGVzKSwgc3RkOjplbmQoa01vZGVzKSwNCiAgICAgICAgICAgICAgICAgICAgIFtnYXAsIGJhbmRdKGNvbnN0IE1vZGUgKm0pIHsgcmV0dXJuIG0tPmJhbmQgPT0gYmFuZCAmJiB3aG9sZV9mcmFtZXMoKm0sIGdhcCk7IH0pOw0KfQ0KLy8gV2hldGhlciBhIGhlYWRlciBgZ2FwYCBzeW1ib2xzIGFmdGVyIGEgZnJhbWUncyBzdGFydCBpcyBsYXRlIGFnYWluc3Qgd2hvbGUgZnJhbWVzIG9mIG1vZGUgbSwgYnkgbm8gbW9yZSB0aGFuIGENCi8vIGhlYWRlciBjYW4gYmUgc2VlbiBsYXRlOiBwYXN0IHRoZSBtb3N0IGxvbmcgZnJhbWVzJyBzeW1ib2xzIHRoZXkgY2FuIGhhdmUsIGl0cyAxMyBzeW1ib2xzIGVuZGluZyBiZWZvcmUgdGhlIG1vZGUncw0KLy8gZmlyc3QgcGljdHVyZSBzeW1ib2wgKGl0cyBydW4gb2YgdGhlIGhlYWRlcidzIGtpbmQgZ29lcyBvbiB0byB0aGVyZTsgYSBmYWRlIHRvb2sgaXRzIGZpcnN0IHN5bWJvbHMpDQpjb25zdGV4cHIgYm9vbCBsYXRlX2hlYWRlcihjb25zdCBNb2RlICZtLCB1aW50NjRfdCBnYXApIHsNCiAgY29uc3QgYXV0byBbbiwgbG9uZ3NdID0gZnJhbWVzX2luKG0sIGdhcCk7DQogIGNvbnN0IGludDY0X3QgbGF0ZSA9IGxvbmdzIC0gKG4gLyBtLmxvbmdfZXZlcnkgKyAxKTsNCiAgcmV0dXJuIG4gPj0gMSAmJiBsYXRlID4gMCAmJiBsYXRlIDw9IG0ucGljdHVyZV9mcm9tIC0gMTY7DQp9DQpzdGF0aWNfYXNzZXJ0KGxhdGVfaGVhZGVyKGs1NDBwOTBjcm9wLCAyODUgKyAzOSkgJiYgIWxhdGVfaGVhZGVyKGs1NDBwOTBjcm9wLCAyODUgKyA0MCkgJiYNCiAgICAgICAgICAgICAgICAgIGxhdGVfaGVhZGVyKGsxMDgwcDMwLCA4NTMgKyAxOCkgJiYgIWxhdGVfaGVhZGVyKGsxMDgwcDMwLCA4NTMgKyAxOSkgJiYNCiAgICAgICAgICAgICAgICAgIGxhdGVfaGVhZGVyKGs3MjBwNjAsIDQyNyArIDEpICYmICFsYXRlX2hlYWRlcihrNzIwcDYwLCA0MjcgKyAyKSwNCiAgICAgICAgICAgICAgImxhdGUgcGFzdCBhIGxvbmcgZnJhbWUgYnkgdXAgdG8gMzkgc3ltYm9scyBpbiA1NDBwOTAgY3JvcCwgMTggaW4gMTA4MHAzMCwgMSBpbiA3MjBwNjAiKTsNCmNvbnN0ZXhwciBpbnQgRkxZX01BWCA9IDMwOyAgICAgICAgICAgICAgIC8vIGZyYW1lcyAoMC41IHMpIHN0YXJ0ZWQgb24gc2NoZWR1bGUgd2l0aG91dCB0aGVpciBoZWFkZXIgYmVpbmcgc2Vlbg0KDQp9ICAvLyBuYW1lc3BhY2UNCg0KLy8gQmVnaW5zIHRoZSBmcmFtZSB0aGF0IHN0YXJ0cyAxNSBzeW1ib2xzIGJlZm9yZSBzLCBpZiBvbmUgZG9lczogcyBlbmRzIGl0cyBoZWFkZXIgKG9mZG0uZnJhbWVfc3RhcnRzOiBhIHJ1biBvZiAxMw0KLy8gUVBTSy1saWtlIHN5bWJvbHMsIHRoZSBmcmFtZSBzdGFydHMgMyBiZWZvcmUgaXQpLCBvciBubyBoZWFkZXIgc2hvd3MgYW5kIGEgZnJhbWUgaXMgZHVlIHRoZXJlIG9uIHNjaGVkdWxlLg0KLy8gQSBmYWRlLCBvciBhbiBpbnB1dCB0b28gc3Ryb25nLCBjYW4gdGFrZSBhIGhlYWRlciBhbmQgbGVhdmUgdGhlIHBpY3R1cmUgc3ltYm9scyBhZnRlciBpdC4gVGhlIGZyYW1lcyBjb21lIG0uZnJhbWUNCi8vIHN5bWJvbHMgYXBhcnQgYW5kIGV2ZXJ5IG0ubG9uZ19ldmVyeS10aCBvbmUgbW9yZSAobTogdGhlIG1vZGUpLiBjeWNsZV8gaG9sZHMgdGhlIHBsYWNlcyBpbiB0aGF0IGN5Y2xlIHRoZSBjdXJyZW50DQovLyBmcmFtZSBjYW4gc3RpbGwgaGF2ZSAoYSBiaXQgZWFjaDsgdGhlIGxvbmcgZ2FwIGZvbGxvd3MgdGhlIGxhc3QgcGxhY2UpOiBldmVyeSBoZWFkZXIgc2VlbiBzdHJpa2VzIHRob3NlIHRoYXQgZG8NCi8vIG5vdCBmaXQgdGhlIHN5bWJvbHMgc2luY2UgdGhlIGxhc3Qgc3RhcnQuIFdpdGggb25lIHBsYWNlIGxlZnQgdGhlIG5leHQgZnJhbWUgaXMgc3RhcnRlZCBvbiBzY2hlZHVsZSB3aGVuIGl0cw0KLy8gaGVhZGVyIGRvZXMgbm90IHNob3c6IGZvciBGTFlfTUFYIGZyYW1lcyBpbiBhIHJvdyBhdCBtb3N0LCBhbmQgb25seSB3aGlsZSB0aGUgbGFzdCBmcmFtZSByZWFkIHNhaWQgdGhlIG1vZGUNCi8vIChWdHhNb2RlOjphZ3JlZWQpLg0KLy8NCi8vIEEgaGVhZGVyIHRoYXQgZW5kcyBhIHN5bWJvbCBhZnRlciBhIGZyYW1lIHdhcyBiZWd1biBvbiBzY2hlZHVsZSBpcyB0aGF0IGZyYW1lJ3M6IHRoZSBmcmFtZSBzdGF5cyB3aGVyZSBpdCBiZWdhbiBhbmQNCi8vIGdvZXMgb24gYXMgb25lIHdob3NlIGhlYWRlciB3YXMgc2VlbiAocmVhZCBmb3IgaXRzIG1vZGUsIGdpdmVuIGluIHN0cmlwcywganVkZ2VkIGFzIHRob3NlIGFyZSBhdCBpdHMgZW5kKS4gTUVBU1VSRUQNCi8vIG9uIHJlYy0yMjE3MzUgKDEwODBwMzAsIDI0MCBmcmFtZXMpOiB0aGUgVlRYJ3MgaGVhZGVyIGNvbWVzIGEgc3ltYm9sIGxhdGUgYWdhaW5zdCBpdHMgcGljdHVyZSBpbiB0aGUgbG9uZyBmcmFtZSBvZiBhDQovLyBjeWNsZSB0aHJvdWdoIHN0cmV0Y2hlcyBvZiBmcmFtZXMgKG1vZGUuaCksIGFuZCBhIGxvbmcgZnJhbWUgY29tZXMgYWZ0ZXIgdGhyZWUgZnJhbWVzIG5vdyBhbmQgdGhlbiwgbm90IGZvdXIgKDMNCi8vIHRpbWVzKSwgc28gd2l0aCB0aGUgY3ljbGUga25vd24gc3VjaCBhIGZyYW1lIGlzIGR1ZSB3aGlsZSBpdHMgaGVhZGVyJ3MgcnVuIHN0YW5kcyBhdCAxMjogMzggZnJhbWVzIGFzIHJlY29yZGVkLiBCZWd1bg0KLy8gdGhlcmUgaXRzIHBpY3R1cmUgaXMgd2hlcmUgdGhlIG1vZGUgaGFzIGl0ICh0aGUgc2NoZWR1bGUga2VlcHMgdGhlIHBpY3R1cmVzJyB0aW1lIHRocm91Z2ggc3VjaCBhIHN0cmV0Y2gpLCBidXQgYXMgYQ0KLy8gZnJhbWUgYmVndW4gb24gc2NoZWR1bGUgaXQgY2FtZSB3aG9sZSBhbmQgbmV2ZXIgaW4gc3RyaXBzLCBhbmQgd2FzIGdpdmVuIHVwIGFzIG5vaXNlIHdoZXJldmVyIGl0cyBzeW1ib2xzJyBlcnJvciBpcw0KLy8gb3ZlciAtMTggZEI6IHdpdGggbm9pc2UgYWRkZWQgYXQgMjAgZEIgb3IgbGVzcyBldmVyeSBvbmUgb2YgdGhlbSwgYSBzaXh0aCBvZiB0aGUgcmVjb3JkaW5nJ3MgZnJhbWVzLiBUaGUgZnJhbWUgaXMgbm90DQovLyBtb3ZlZCB0byB0aGUgaGVhZGVyOiBvbmUgd2hvc2UgaGVhZGVyJ3MgZmlyc3Qgc3ltYm9sIG5vaXNlIHRvb2sgZm9yIGEgcGljdHVyZSBzeW1ib2wgZW5kcyBhIHN5bWJvbCBsYXRlIHRvbywgYW5kIGlzDQovLyB3aGVyZSB0aGUgc2NoZWR1bGUgaGFzIGl0LiAoTW92ZWQsIHRoZSBuZXh0IGZyYW1lcycgcGxhY2VzIHRha2VuIGZyb20gdGhlIGxvbmdlciBnYXAsIHRoZSByZWNvcmRpbmdzIGdhdmUgdGhlIHNhbWUNCi8vIGZyYW1lcyB0byB3aXRoaW4gb25lIGluIDYwMDAuKQ0KLy8NCi8vIEEgaGVhZGVyIGxhdGUgYWdhaW5zdCB0aGUgZnJhbWVzJyByaHl0aG0sIG9uY2UgdGhhdCBpcyBrbm93biAocmh5dGhtXyksIGlzIHRoZSBoZWFkZXIgb2YgdGhlIGZyYW1lIGF0IHRoZSByaHl0aG0ncw0KLy8gcGxhY2UsIHdoaWNoIGJlZ2FuIG5laXRoZXIgYXQgYSBoZWFkZXIgbm9yIG9uIHNjaGVkdWxlIChsYXRlX2hlYWRlcjogaXRzIDEzIHN5bWJvbHMgZW5kIGJlZm9yZSB0aGUgbW9kZSdzIGZpcnN0DQovLyBwaWN0dXJlIHN5bWJvbDsgaXQgY29tZXMgaGFsZiBhIGZyYW1lIG9yIG1vcmUgYWZ0ZXIgdGhlIGxhc3Qgc3RhcnQsIHBhc3QgdGhlIGZyYW1lJ3Mgb3duIHNwYW46IG93bl9zcGFuKTogaXQgYmVnaW5zDQovLyBub3RoaW5nLCBhbmQgaXMgbm8gc2lnbiB0aGF0IHRoZSBmcmFtZXMgbW92ZWQuIE1pc3Npbmcgc2FtcGxlcyBicmluZyB0aGVtIHNvb25lciAoYSBsb3N0IGJhbmsgYnkgNSBzeW1ib2xzLCBhbmQgdGhlDQovLyB3aW5kb3cgaXMgbW92ZWQpLCBhbmQgbm8gbG9zcyBvZiB3aG9sZSBiYW5rcyB0aGF0IGxlYXZlcyB0aGUgd2luZG93IG9uIHRoZSBzeW1ib2xzIChpbiB0aGUgd2lkZSBiYW5kIDU1LCAxMTAsIC4uLg0KLy8gYmFua3M6IDI4OCwgNTc2LCAuLi4gc3ltYm9scykgcHV0cyB0aGVtIGxhdGUgYWdhaW5zdCB0aGUgcmh5dGhtIGluIGFueSBtb2RlLiBNRUFTVVJFRCBvbiByZWMtMTM0ODMxIGFzIHJlY29yZGVkLCBvbg0KLy8gbWFpbiA5ZmVkOWZjOiB0d28gc3VjaCBoZWFkZXJzIDI4NSBzeW1ib2xzIGFwYXJ0LCAxMSBhbmQgMTAgbGF0ZSwgd2VyZSB0YWtlbiBmb3IgbW92ZWQgZnJhbWVzIChiZWxvdyksIGFuZCB0aGUgdHJ1ZQ0KLy8gaGVhZGVycyBvZiB0aGUgbmV4dCB0d28gZnJhbWVzLCBvZmYgdGhhdCwgYmVnYW4gbm9uZTogdHdvIHdob2xlIGZyYW1lcy4gKE9uIG1haW4gMjlhODRjZCB0aGUgc2V2ZW50ZWVuIHJlY29yZGluZ3MNCi8vIG5ldmVyIHRha2UgdHdvIGxhdGUgaGVhZGVycyBmb3IgbW92ZWQgZnJhbWVzOiB0aGUgcnVsZSBwYXNzZXMgb3ZlciAxMCB0byAyMSBoZWFkZXJzIGluIGVhY2ggY29uZGl0aW9uIGFuZCBjaGFuZ2VzDQovLyBubyBmcmFtZS4pDQp2b2lkIEZyb250RW5kOjpzdGFydF9mcmFtZSh1aW50NjRfdCBzLCBib29sIHBpY3R1cmUpIHsNCiAgc3BlY2lhbF9ydW5fID0gcGljdHVyZSA/IDAgOiBzcGVjaWFsX3J1bl8gKyAxOw0KICBjb25zdCBNb2RlICZtID0gdnR4X21vZGVfLm1vZGUoKTsNCiAgY29uc3QgaW50IGxlID0gbS5sb25nX2V2ZXJ5LCBjeWMgPSBtLmN5Y2xlKCk7DQogIC8vIHdoZXJlIHRoZSBmcmFtZSB3b3VsZCBzdGFydCwgYW5kIGhvdyBsb25nIGFmdGVyIHRoZSBsYXN0IG9uZSdzIHN0YXJ0ICgwOiB0aGVyZSB3YXMgbm9uZSBzaW5jZSB0aGUgbG9jaykNCiAgY29uc3QgdWludDY0X3Qgc3RhcnQgPSBzIC0gMTUsIGdhcCA9IGhhdmVfc3RhcnRfID8gc3RhcnQgLSBmcmFtZV9zdGFydF8gOiAwOw0KICBib29sIHNlZW4gPSBzcGVjaWFsX3J1bl8gPT0gMTMgJiYgcyA+PSAxNTsNCiAgaWYgKHNlZW4gJiYgaGF2ZV9zdGFydF8gJiYgZ2FwIDwgb3duX3NwYW4oKSkgeyAgLy8gdGhhdCBmcmFtZSdzIG93bg0KICAgIGlmIChnYXAgPT0gMSAmJiBpbl9mcmFtZV8gJiYgZnJhbWVfc2NoZWRfKSBmcmFtZV9zY2hlZF8gPSBmYWxzZSwgZmx5XyA9IDA7ICAvLyBpdHMgb3duLCBhIHN5bWJvbCBsYXRlIChhYm92ZSkNCiAgICByZXR1cm47DQogIH0NCiAgLy8gQSBoZWFkZXIgd2hlcmUgbm8gZnJhbWUgY2FuIGJlZ2luIGlzIG5vaXNlJ3MgKGEgZmFkZSdzIGVuZCwgc2FtcGxlcyB0aGF0IHdlcmUgemVyb3M6IGtlcHl1ciBNRUFTVVJFRCAxMjUgc3VjaCBpbiA0IHMNCiAgLy8gb2YgYSBwaG9uZSdzIHJlY29yZGluZywgZWFjaCBhIGZyYW1lIGN1dCBzaG9ydCBhbmQgYSBmcmFtZSBvZiBub2lzZSBiZWd1bikuIE9uY2UgdGhlIGZyYW1lcycgcmh5dGhtIGlzIGtub3duDQogIC8vIChyaHl0aG1fKSwgc3VjaCBhIGhlYWRlciBiZWdpbnMgbm90aGluZywgdW5sZXNzIHRoZSBoZWFkZXIgYmVmb3JlIGl0IHdhcyBzdWNoIGEgb25lIHRvbyBhbmQgdGhpcyBvbmUgaXMgd2hvbGUNCiAgLy8gZnJhbWVzIGFmdGVyIHRoYXQgb25lOiB0aGUgZnJhbWVzIGhhdmUgbW92ZWQuIFdob2xlIGZyYW1lcyBvZiBhbnkgbW9kZTogYSBWVFggc2V0IHRvIGFub3RoZXIgbW9kZSBoYXMgaXRzIGhlYWRlcnMNCiAgLy8gb2ZmIHRoZSBvbGQgbW9kZSdzIHJoeXRobS4gKE9uZSBsYXRlIGFnYWluc3QgdGhlIHJoeXRobSBpcyBpdHMgZnJhbWUncyBvd24sIHNlZW4gbGF0ZTogYWJvdmUuKQ0KICBjb25zdCBib29sIGZpdHMgPSB3aG9sZV9mcmFtZXMoZ2FwLCBiYW5kXyk7DQogIGJvb2wgbW92ZWQgPSBmYWxzZTsNCiAgaWYgKHNlZW4gJiYgcmh5dGhtXyAmJiAhZml0cyAmJiBnYXAgPCA2NCAqIHVpbnQ2NF90KGN5YykpIHsNCiAgICBpZiAobGF0ZV9oZWFkZXIobSwgZ2FwKSkgew0KICAgICAgc2VlbiA9IGZhbHNlOw0KICAgIH0gZWxzZSB7DQogICAgICBzZWVuID0gbW92ZWQgPSBoYXZlX29kZF8gJiYgd2hvbGVfZnJhbWVzKHN0YXJ0IC0gb2RkX3N0YXJ0XywgYmFuZF8pOw0KICAgICAgaGF2ZV9vZGRfID0gdHJ1ZSwgb2RkX3N0YXJ0XyA9IHN0YXJ0Ow0KICAgIH0NCiAgfQ0KICBjb25zdCBib29sIGtub3duID0gKGN5Y2xlXyAmIChjeWNsZV8gLSAxKSkgPT0gMDsNCiAgY29uc3QgYm9vbCBkdWUgPSAhc2VlbiAmJiBrbm93biAmJiB2dHhfbW9kZV8uYWdyZWVkKCkgJiYgZmx5XyA8IEZMWV9NQVggJiYNCiAgICAgICAgICAgICAgICAgICBzID09IGZyYW1lX3N0YXJ0XyArIG0uZnJhbWUgKyAoY3ljbGVfID09IDF1IDw8IChsZSAtIDEpKSArIDE1Ow0KICBpZiAoIXNlZW4gJiYgIWR1ZSkgcmV0dXJuOw0KICBpZiAodnR4X21vZGVfLmZyYW1lX2JlZ2lucyhzZWVuLCBnYXApKSB7ICAvLyB0aGUgVlRYJ3MgbW9kZSBpcyBhbm90aGVyIG5vdywgYW5kIHRoaXMgZnJhbWUgdGhlIGZpcnN0IGxhaWQgb3V0IGJ5IGl0DQogICAgbW9kZV9jaGFuZ2VkKCk7DQogIH0gZWxzZSB7DQogICAgY29uc3QgYXV0byBbbiwgbG9uZ3NdID0gZnJhbWVzX2luKG0sIGdhcCk7ICAvLyBmcmFtZXMsIGxvbmcgZ2FwcyBwYXNzZWQNCiAgICB1bnNpZ25lZCBuZXh0ID0gMDsNCiAgICBmb3IgKGludCBjID0gMDsgYyA8IGxlOyBjKyspDQogICAgICBpZiAoKGN5Y2xlXyA+PiBjICYgMSkgJiYgKGMgKyBuKSAvIGxlID09IGxvbmdzKSBuZXh0IHw9IDF1IDw8IChjICsgbikgJSBsZTsNCiAgICBjeWNsZV8gPSBoYXZlX3N0YXJ0XyAmJiBnYXAgPCA2NCAqIHVpbnQ2NF90KGN5YykgJiYgbmV4dCA/IG5leHQgOiBhbnlfY3ljbGUobSk7DQogIH0NCiAgaGF2ZV9vZGRfID0gZmFsc2U7DQogIGlmICghZHVlKSByaHl0aG1fID0gZml0cyB8fCBtb3ZlZDsNCiAgZmx5XyA9IGR1ZSA/IGZseV8gKyAxIDogMDsNCiAgZnJhbWVfc2NoZWRfID0gZHVlLCBmcmFtZV9zeW1zXyA9IGZyYW1lX2JhZF8gPSBmcmFtZV9ub2lzZV8gPSAwOw0KICBwaWN0dXJlXy5mcmFtZV9iZWdpbnMoc2Vlbik7DQogIGlmIChpbl9mcmFtZV8pIGRyb3BwZWRfKys7DQogIGluX2ZyYW1lXyA9IHRydWUsIGhhdmVfc3RhcnRfID0gdHJ1ZTsNCiAgZnJhbWVfc3RhcnRfID0gc3RhcnQ7DQogIG5fY2VsbHNfID0gMDsNCiAgY291bnRfLmZyYW1lX2JlZ2lucygpOw0KICByb3dfb3V0XyA9IHN0cmlwX3N5bXNfID0gc3RyaXBfbm9pc2VfID0gMDsNCn0NCg0KLy8gVGhlIHN5bWJvbHMgYWZ0ZXIgdGhlIGxhc3QgZnJhbWUncyBzdGFydCB3aXRoaW4gd2hpY2ggYSBoZWFkZXIgc2VlbiBpcyB0aGF0IGZyYW1lJ3Mgb3duLCBhbmQgYmVnaW5zIG5vdGhpbmc6IHVwIHRvDQovLyBIRUFERVJfU1BBTiAoYSBmYWRlIGNhbiBjdXQgdGhlIHJ1biBvZiB0aGUgaGVhZGVyJ3Mga2luZCBhZnRlciB0aGUgaGVhZGVyIHNob3J0LCBhbmQgMTMgbW9yZSBvZiBpdCBsb29rIGxpa2UgYSBoZWFkZXINCi8vIG9mIHRoZWlyIG93bikuIEFuZCBhbGwgaXRzIHBpY3R1cmUsIHdoZW4gdGhlIGZyYW1lIGhhcyBzYWlkIHRoZSBWVFgncyBtb2RlIGJ5IHRoZSBydW4gb2YgdGhlIGhlYWRlcidzIGtpbmQgYWZ0ZXIgaXRzDQovLyBoZWFkZXIgKDU0MHA5MCBjcm9wLCAxMDgwcDMwOiBWdHhNb2RlOjpmcmFtZV9zYXlzX2xvbmdfaGVhZGVyOyBhIGZyYW1lIGJlZ3VuIGF0IGEgaGVhZGVyLWxpa2UgcnVuIGluc2lkZSBhIHBpY3R1cmUNCi8vIHJlYWRzIGFzIDcyMHA2MCk6IGl0IGlzIHRoZSBWVFgncyBmcmFtZSwgYW5kIGEgaGVhZGVyIGluIGl0cyBwaWN0dXJlIGlzIGEgaGVhZGVyLWxpa2UgcnVuIChhIGZhZGUncyB0dXJuZWQgc3ltYm9scykuDQovLyBBZnRlciBhIGxvY2sgb3IgYSBtb3ZlLCB1bnRpbCB0d28gaGVhZGVycyB3aG9sZSBmcmFtZXMgYXBhcnQgc2hvd2VkIHRoZSBmcmFtZXMnIHJoeXRobSAocmh5dGhtXyksIHN1Y2ggYSBydW4gYmVnYW4gYQ0KLy8gZnJhbWUgb2YgaXRzIG93biwgNjAgdG8gMjAwIHN5bWJvbHMgaW50byB0aGUgdHJ1ZSBvbmUsIHdoaWNoIHdlbnQuIFRoZSBzcGFuIGVuZHMgd2hlcmUgdGhlIG5leHQgZnJhbWUncyBoZWFkZXIgY2FuDQovLyBjb21lIGF0IHRoZSBzb29uZXN0LCBzaG91bGQgdGhpcyBvbmUncyBoYXZlIGJlZW4gc2VlbiBsYXRlIChsYXRlX2hlYWRlcik6IHRoZSBmcmFtZSdzIHdvcmQgcHJvdmVzIGl0cyBoZWFkZXIsIG5vdA0KLy8gaXRzIHBsYWNlIHRvIHRoZSBzeW1ib2wgKGEgNTQwcDkwIGNyb3AgZnJhbWUgcmVhZHMgYXMgc3VjaCBiZWd1biB1cCB0byA3IHN5bWJvbHMgbGF0ZSwgYSAxMDgwcDMwIG9uZSB1cCB0byAxMSksIHNvDQovLyB0aGUgZnJhbWVzJyByaHl0aG0gc3RpbGwgd2FpdHMgZm9yIHRoZSBuZXh0IGhlYWRlci4gKFRha2VuIGFzIHRoZSByaHl0aG0sIGEgZnJhbWUgYmVndW4gdHdvIHN5bWJvbHMgZWFybHkgYWZ0ZXIgYQ0KLy8gbW92ZSBoYWQgdGhlIG5leHQgbmluZSBoZWFkZXJzIHBhc3NlZCBvdmVyIGFzIGxhdGUuKSBNRUFTVVJFRCBvbiB0aGUgcGhvbmUncyBzZXZlbnRlZW4gcmVjb3JkaW5ncyB0aGF0IGRlY29kZQ0KLy8gKGFudGVubmEgQSwgd2hvbGUpIG9uIG1haW4gMjlhODRjZCwgYXMgcmVjb3JkZWQsIHdpdGggYSBsb3N0IGJhbmsgZXZlcnkgMC43IHMgYW5kIHdpdGggbm9pc2UgdG8gMTQsIDExIGFuZCA4IGRCOg0KLy8gdHJ1ZSBmcmFtZXMgZ2l2ZW4gdXAgZm9yIGEgbGF0ZXIgaGVhZGVyIDQgLT4gMCwgNCAtPiAwLCA0IC0+IDEsIDMgLT4gMSwgMTAgLT4gNDsgZnJhbWVzIGdpdmVuIDEsIDEsIDIsIDAgYW5kIDEgbW9yZSwNCi8vIHdob2xlIGZyYW1lcyB0aGUgc2FtZTsgMiB0byA3IGZld2VyIGRyb3BwZWQuDQp1aW50NjRfdCBGcm9udEVuZDo6b3duX3NwYW4oKSBjb25zdCB7DQogIGNvbnN0IE1vZGUgJm0gPSB2dHhfbW9kZV8ubW9kZSgpOw0KICByZXR1cm4gdnR4X21vZGVfLmZyYW1lX3NheXNfbG9uZ19oZWFkZXIoKSA/IHVpbnQ2NF90KG0uZnJhbWUgLSAobS5waWN0dXJlX2Zyb20gLSAxNikpIDogdWludDY0X3QoSEVBREVSX1NQQU4pOw0KfQ0KDQovLyBUaGUgVlRYJ3Mgc3RhdHVzIHBhY2tldHMgbmFtZSBpdHMgbW9kZSAodG9sZF9tb2RlKTogdGhlIGZyYW1lcyBnbyBieSBpdCBmcm9tIHRoZSBmaXJzdCB0d28gaW4gYSByb3cgb24sIGFuZCBhIGZyYW1lDQovLyB1bmRlciB3YXkgbGFpZCBvdXQgYnkgYW5vdGhlciBtb2RlIGdvZXMuIFRydWUgd2hlbiB0aGV5IGNoYW5nZWQgdGhlIG1vZGUuIChMb29rZWQgYXQgb25jZSBhIHBhY2tldC4pDQpib29sIEZyb250RW5kOjp0b2xkX2J5X3N0YXR1cygpIHsNCiAgY29uc3QgT3NkICZvID0gZGxfLm9zZCgpOw0KICBpZiAoby5wYWNrZXRzID09IHRvbGRfcGFja2V0c18pIHJldHVybiBmYWxzZTsNCiAgdG9sZF9wYWNrZXRzXyA9IG8ucGFja2V0czsNCiAgY29uc3QgTW9kZSAqdCA9IHRvbGRfbW9kZShvLCBiYW5kXyk7DQogIGlmICghdCB8fCAhdnR4X21vZGVfLnRvbGQoKnQpKSByZXR1cm4gZmFsc2U7DQogIGlmIChpbl9mcmFtZV8pIGluX2ZyYW1lXyA9IGZhbHNlLCBkcm9wcGVkXysrOw0KICBtb2RlX2NoYW5nZWQoKTsNCiAgcmV0dXJuIHRydWU7DQp9DQoNCi8vIFRoZSBmcmFtZXMgZ28gYnkgdnR4X21vZGVfJ3MgbW9kZSBmcm9tIG5vdyBvbiAoaXRzIGZyYW1lcyB2b3RlZCBpdCBpbiwgb3IgdGhlIFZUWCdzIHN0YXR1cyBzYWlkIGl0KTogd2hlcmUgaW4gaXRzDQovLyBjeWNsZSBvZiBsb25nIGZyYW1lcyB0aGUgbmV4dCBvbmUgaXMsIGlzIG5vdCBrbm93biwgYW5kIHdoZXJlIGl0cyBwaWN0dXJlcyBiZWdpbiBpcyBpdHMgb3duLg0Kdm9pZCBGcm9udEVuZDo6bW9kZV9jaGFuZ2VkKCkgew0KICBjb3VudF8ubW9kZSgpOw0KICBjb25zdCBNb2RlICZtID0gdnR4X21vZGVfLm1vZGUoKTsNCiAgY3ljbGVfID0gYW55X2N5Y2xlKG0pLCBzaG93bl9tb2RlXyA9ICZtOw0KICBwaWN0dXJlXy5tb2RlKG0pOw0KfQ0KDQp9ICAvLyBuYW1lc3BhY2UgaGR6DQo=
+// The frames in the front end's symbols (FrontEnd): where each begins, at its header or on schedule (start_frame), which
+// headers are a frame's own (own_span), and the mode the frames go by, as the VTX's status packets name it
+// (told_by_status) or its frames vote it in (mode_changed). What a symbol brings to the frame under way is
+// frontend.cpp's (frame_symbol).
+#include "frontend.h"
+
+#include <algorithm>
+#include <iterator>
+
+namespace hdz {
+
+namespace {
+
+
+// `gap` symbols as frames of mode m: how many they are (to the nearest), and the symbols over, one for each long
+// frame among them
+struct Frames {
+  int64_t n, longs;
+};
+constexpr Frames frames_in(const Mode &m, uint64_t gap) {
+  const uint64_t cyc = uint64_t(m.cycle());
+  const int64_t n = int64_t((gap * uint64_t(m.long_every) + cyc / 2) / cyc);
+  return {n, int64_t(gap) - n * m.frame};
+}
+// Whether `gap` symbols are whole frames of mode m apart: m.frame each and a symbol more for about every
+// m.long_every-th (now and then fewer: the VTX's frames keep its camera's time, which no fixed cycle matches, so this
+// does not go by FrontEnd::cycle_) ...
+constexpr bool whole_frames(const Mode &m, uint64_t gap) {
+  const auto [n, longs] = frames_in(m, gap);
+  return n >= 1 && longs >= 0 && longs <= n / m.long_every + 1;
+}
+// ... of any mode a front end of the band takes
+bool whole_frames(uint64_t gap, Band band) {
+  return std::any_of(std::begin(kModes), std::end(kModes),
+                     [gap, band](const Mode *m) { return m->band == band && whole_frames(*m, gap); });
+}
+// Whether a header `gap` symbols after a frame's start is late against whole frames of mode m, by no more than a
+// header can be seen late: past the most long frames' symbols they can have, its 13 symbols ending before the mode's
+// first picture symbol (its run of the header's kind goes on to there; a fade took its first symbols)
+constexpr bool late_header(const Mode &m, uint64_t gap) {
+  const auto [n, longs] = frames_in(m, gap);
+  const int64_t late = longs - (n / m.long_every + 1);
+  return n >= 1 && late > 0 && late <= m.picture_from - 16;
+}
+static_assert(late_header(k540p90crop, 285 + 39) && !late_header(k540p90crop, 285 + 40) &&
+                  late_header(k1080p30, 853 + 18) && !late_header(k1080p30, 853 + 19) &&
+                  late_header(k720p60, 427 + 1) && !late_header(k720p60, 427 + 2),
+              "late past a long frame by up to 39 symbols in 540p90 crop, 18 in 1080p30, 1 in 720p60");
+constexpr int FLY_MAX = 30;               // frames (0.5 s) started on schedule without their header being seen
+
+}  // namespace
+
+// Begins the frame that starts 15 symbols before s, if one does: s ends its header (ofdm.frame_starts: a run of 13
+// QPSK-like symbols, the frame starts 3 before it), or no header shows and a frame is due there on schedule.
+// A fade, or an input too strong, can take a header and leave the picture symbols after it. The frames come m.frame
+// symbols apart and every m.long_every-th one more (m: the mode). cycle_ holds the places in that cycle the current
+// frame can still have (a bit each; the long gap follows the last place): every header seen strikes those that do
+// not fit the symbols since the last start. With one place left the next frame is started on schedule when its
+// header does not show: for FLY_MAX frames in a row at most, and only while the last frame read said the mode
+// (VtxMode::agreed).
+//
+// A header that ends a symbol after a frame was begun on schedule is that frame's: the frame stays where it began and
+// goes on as one whose header was seen (read for its mode, given in strips, judged as those are at its end). MEASURED
+// on rec-221735 (1080p30, 240 frames): the VTX's header comes a symbol late against its picture in the long frame of a
+// cycle through stretches of frames (mode.h), and a long frame comes after three frames now and then, not four (3
+// times), so with the cycle known such a frame is due while its header's run stands at 12: 38 frames as recorded. Begun
+// there its picture is where the mode has it (the schedule keeps the pictures' time through such a stretch), but as a
+// frame begun on schedule it came whole and never in strips, and was given up as noise wherever its symbols' error is
+// over -18 dB: with noise added at 20 dB or less every one of them, a sixth of the recording's frames. The frame is not
+// moved to the header: one whose header's first symbol noise took for a picture symbol ends a symbol late too, and is
+// where the schedule has it. (Moved, the next frames' places taken from the longer gap, the recordings gave the same
+// frames to within one in 6000.)
+//
+// A header late against the frames' rhythm, once that is known (rhythm_), is the header of the frame at the rhythm's
+// place, which began neither at a header nor on schedule (late_header: its 13 symbols end before the mode's first
+// picture symbol; it comes half a frame or more after the last start, past the frame's own span: own_span): it begins
+// nothing, and is no sign that the frames moved. Missing samples bring them sooner (a lost bank by 5 symbols, and the
+// window is moved), and no loss of whole banks that leaves the window on the symbols (in the wide band 55, 110, ...
+// banks: 288, 576, ... symbols) puts them late against the rhythm in any mode. MEASURED on rec-134831 as recorded, on
+// main 9fed9fc: two such headers 285 symbols apart, 11 and 10 late, were taken for moved frames (below), and the true
+// headers of the next two frames, off that, began none: two whole frames. (On main 29a84cd the seventeen recordings
+// never take two late headers for moved frames: the rule passes over 10 to 21 headers in each condition and changes
+// no frame.)
+void FrontEnd::start_frame(uint64_t s, bool picture) {
+  special_run_ = picture ? 0 : special_run_ + 1;
+  const Mode &m = vtx_mode_.mode();
+  const int le = m.long_every, cyc = m.cycle();
+  // where the frame would start, and how long after the last one's start (0: there was none since the lock)
+  const uint64_t start = s - 15, gap = have_start_ ? start - frame_start_ : 0;
+  bool seen = special_run_ == 13 && s >= 15;
+  if (seen && have_start_ && gap < own_span()) {  // that frame's own
+    if (gap == 1 && in_frame_ && frame_sched_) frame_sched_ = false, fly_ = 0;  // its own, a symbol late (above)
+    return;
+  }
+  // A header where no frame can begin is noise's (a fade's end, samples that were zeros: kepyur MEASURED 125 such in 4 s
+  // of a phone's recording, each a frame cut short and a frame of noise begun). Once the frames' rhythm is known
+  // (rhythm_), such a header begins nothing, unless the header before it was such a one too and this one is whole
+  // frames after that one: the frames have moved. Whole frames of any mode: a VTX set to another mode has its headers
+  // off the old mode's rhythm. (One late against the rhythm is its frame's own, seen late: above.)
+  const bool fits = whole_frames(gap, band_);
+  bool moved = false;
+  if (seen && rhythm_ && !fits && gap < 64 * uint64_t(cyc)) {
+    if (late_header(m, gap)) {
+      seen = false;
+    } else {
+      seen = moved = have_odd_ && whole_frames(start - odd_start_, band_);
+      have_odd_ = true, odd_start_ = start;
+    }
+  }
+  const bool known = (cycle_ & (cycle_ - 1)) == 0;
+  const bool due = !seen && known && vtx_mode_.agreed() && fly_ < FLY_MAX &&
+                   s == frame_start_ + m.frame + (cycle_ == 1u << (le - 1)) + 15;
+  if (!seen && !due) return;
+  if (vtx_mode_.frame_begins(seen, gap)) {  // the VTX's mode is another now, and this frame the first laid out by it
+    mode_changed();
+  } else {
+    const auto [n, longs] = frames_in(m, gap);  // frames, long gaps passed
+    unsigned next = 0;
+    for (int c = 0; c < le; c++)
+      if ((cycle_ >> c & 1) && (c + n) / le == longs) next |= 1u << (c + n) % le;
+    cycle_ = have_start_ && gap < 64 * uint64_t(cyc) && next ? next : any_cycle(m);
+  }
+  have_odd_ = false;
+  if (!due) rhythm_ = fits || moved;
+  fly_ = due ? fly_ + 1 : 0;
+  frame_sched_ = due, frame_syms_ = frame_bad_ = frame_noise_ = 0;
+  picture_.frame_begins(seen);
+  if (in_frame_) dropped_++;
+  in_frame_ = true, have_start_ = true;
+  frame_start_ = start;
+  n_cells_ = 0;
+  count_.frame_begins();
+  row_out_ = strip_syms_ = strip_noise_ = 0;
+}
+
+// The symbols after the last frame's start within which a header seen is that frame's own, and begins nothing: up to
+// HEADER_SPAN (a fade can cut the run of the header's kind after the header short, and 13 more of it look like a header
+// of their own). And all its picture, when the frame has said the VTX's mode by the run of the header's kind after its
+// header (540p90 crop, 1080p30: VtxMode::frame_says_long_header; a frame begun at a header-like run inside a picture
+// reads as 720p60): it is the VTX's frame, and a header in its picture is a header-like run (a fade's turned symbols).
+// After a lock or a move, until two headers whole frames apart showed the frames' rhythm (rhythm_), such a run began a
+// frame of its own, 60 to 200 symbols into the true one, which went. The span ends where the next frame's header can
+// come at the soonest, should this one's have been seen late (late_header): the frame's word proves its header, not
+// its place to the symbol (a 540p90 crop frame reads as such begun up to 7 symbols late, a 1080p30 one up to 11), so
+// the frames' rhythm still waits for the next header. (Taken as the rhythm, a frame begun two symbols early after a
+// move had the next nine headers passed over as late.) MEASURED on the phone's seventeen recordings that decode
+// (antenna A, whole) on main 29a84cd, as recorded, with a lost bank every 0.7 s and with noise to 14, 11 and 8 dB:
+// true frames given up for a later header 4 -> 0, 4 -> 0, 4 -> 1, 3 -> 1, 10 -> 4; frames given 1, 1, 2, 0 and 1 more,
+// whole frames the same; 2 to 7 fewer dropped.
+uint64_t FrontEnd::own_span() const {
+  const Mode &m = vtx_mode_.mode();
+  return vtx_mode_.frame_says_long_header() ? uint64_t(m.frame - (m.picture_from - 16)) : uint64_t(HEADER_SPAN);
+}
+
+// The VTX's status packets name its mode (told_mode): the frames go by it from the first two in a row on, and a frame
+// under way laid out by another mode goes. True when they changed the mode. (Looked at once a packet.)
+bool FrontEnd::told_by_status() {
+  const Osd &o = dl_.osd();
+  if (o.packets == told_packets_) return false;
+  told_packets_ = o.packets;
+  const Mode *t = told_mode(o, band_);
+  if (!t || !vtx_mode_.told(*t)) return false;
+  if (in_frame_) in_frame_ = false, dropped_++;
+  mode_changed();
+  return true;
+}
+
+// The frames go by vtx_mode_'s mode from now on (its frames voted it in, or the VTX's status said it): where in its
+// cycle of long frames the next one is, is not known, and where its pictures begin is its own.
+void FrontEnd::mode_changed() {
+  count_.mode();
+  const Mode &m = vtx_mode_.mode();
+  cycle_ = any_cycle(m), shown_mode_ = &m;
+  picture_.mode(m);
+}
+
+}  // namespace hdz

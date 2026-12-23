@@ -1,1 +1,39 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfREJHX0NNRF9IXw0KI2RlZmluZSBfSEFMUkZfREJHX0NNRF9IXw0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KI2RlZmluZQlSRl9NQVhfQVJHQwkJMjANCiNkZWZpbmUJUkZfTUFYX0FSR1YJCTE2DQoNCiNkZWZpbmUgSEFMUkZfU0NBTiBoYWxyZl9zY2FuZg0KI2RlZmluZSBIQUxSRl9EQ01EX1NDQU5fTElNSVQgMTANCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0VudW1dLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiBlbnVtIHJmX3NjYW5mX3R5cGUNCnsNCglEQ01EX0RFQ0lNQUwJPSAxLA0KCURDTURfSEVYCT0gMiwNCglEQ01EX0NIQVIJPSAzLA0KfTsNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0Kc3RydWN0IHJmX2RiZ19jbWRfaW5mbyB7DQoJdTggY21kX3NpemU7DQp9Ow0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtQcnB0b3R5cGVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQp2b2lkIGhhbHJmX2NtZF9wYXJzZXJfaW5pdChzdHJ1Y3QgcmZfaW5mbyAqcmYpOw0KDQojZW5kaWYNCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_DBG_CMD_H_
+#define _HALRF_DBG_CMD_H_
+/*@--------------------------[Define] ---------------------------------------*/
+#define	RF_MAX_ARGC		20
+#define	RF_MAX_ARGV		16
+
+#define HALRF_SCAN halrf_scanf
+#define HALRF_DCMD_SCAN_LIMIT 10
+/*@--------------------------[Enum]------------------------------------------*/
+ enum rf_scanf_type
+{
+	DCMD_DECIMAL	= 1,
+	DCMD_HEX	= 2,
+	DCMD_CHAR	= 3,
+};
+/*@--------------------------[Structure]-------------------------------------*/
+
+struct rf_dbg_cmd_info {
+	u8 cmd_size;
+};
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+void halrf_cmd_parser_init(struct rf_info *rf);
+
+#endif

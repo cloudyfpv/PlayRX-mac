@@ -1,1 +1,63 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfSUNfU1dfSU5GT19IX18NCiNkZWZpbmUgX19IQUxCQl9JQ19TV19JTkZPX0hfXw0KDQojZGVmaW5lIEhMQUJCX0NPREVfQkFTRQkJCSJIQUxCQl8wMjlDIg0KI2RlZmluZSBITEFCQl9DT0RFX0JBU0VfTlVNCQkyOQ0KDQovKkhBTEJCIEFQSSBzdGF0dXMqLw0KI2RlZmluZQlIQUxCQl9TRVRfRkFJTAkJCTANCiNkZWZpbmUJSEFMQkJfU0VUX1NVQ0NFU1MJCTENCiNkZWZpbmUJSEFMQkJfU0VUX05PX05FRUQJCTMNCg0KLypIQUxCQiBTZXQvUmV2ZXJ0Ki8NCiNkZWZpbmUJSEFMQkJfU0VUCQkJMQ0KI2RlZmluZQlIQUxCQl9SRVZFUlQJCQkyDQoNCi8qKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqDQogKiAxID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICogMSAgZW51bWVyYXRpb24NCiAqIDEgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KDQplbnVtIGhhbGJiX2Rydl90eXBlIHsNCglCQl9OSUNfRFJWCQk9IDAsDQoJQkJfQVBfRFJWCQk9IDENCn07DQoNCiNpZiAwDQplbnVtIGhhbGJiX2FwaV9ob3N0IHsNCglSVU5fSU5fRlcJCT0gMCwNCglSVU5fSU5fRFJJVkVSCQk9IDENCn07DQojZW5kaWYNCg0KZW51bSBoYWxiYl9iYWNrdXBfdHlwZSB7DQoJSEFMQkJfQkFDS1VQCT0gMSwNCglIQUxCQl9SRVNUT1JFCT0gMg0KfTsNCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_IC_SW_INFO_H__
+#define __HALBB_IC_SW_INFO_H__
+
+#define HLABB_CODE_BASE			"HALBB_029C"
+#define HLABB_CODE_BASE_NUM		29
+
+/*HALBB API status*/
+#define	HALBB_SET_FAIL			0
+#define	HALBB_SET_SUCCESS		1
+#define	HALBB_SET_NO_NEED		3
+
+/*HALBB Set/Revert*/
+#define	HALBB_SET			1
+#define	HALBB_REVERT			2
+
+/****************************************************************
+ * 1 ============================================================
+ * 1  enumeration
+ * 1 ============================================================
+ ***************************************************************/
+
+enum halbb_drv_type {
+	BB_NIC_DRV		= 0,
+	BB_AP_DRV		= 1
+};
+
+#if 0
+enum halbb_api_host {
+	RUN_IN_FW		= 0,
+	RUN_IN_DRIVER		= 1
+};
+#endif
+
+enum halbb_backup_type {
+	HALBB_BACKUP	= 1,
+	HALBB_RESTORE	= 2
+};
+
+#endif

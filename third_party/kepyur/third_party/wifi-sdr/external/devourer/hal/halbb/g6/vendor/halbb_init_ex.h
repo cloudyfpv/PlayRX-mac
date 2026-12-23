@@ -1,1 +1,41 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMQkJfSU5JVF9FWF9IXw0KI2RlZmluZSBfSEFMQkJfSU5JVF9FWF9IXw0KDQogLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQogLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRW51bV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KIA0KIC8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiANCiAvKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtQcnB0b3R5cGVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQp2b2lkIGhhbGJiX2JiX3ByZV9pbml0KHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfYmJfcG9zdF9pbml0KHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfZG1fZGVpbml0KHN0cnVjdCBydHdfcGhsX2NvbV90ICpwaGxfY29tLCB2b2lkICpiYl9waHlfMCk7DQp2b2lkIGhhbGJiX2RiY2NfZG1faW5pdF9waHkxKHN0cnVjdCBiYl9pbmZvICpiYl8wKTsNCnZvaWQgaGFsYmJfZGJjY19kbV9pbml0X3BoeTAoc3RydWN0IGJiX2luZm8gKmJiXzApOw0KZW51bSBydHdfaGFsX3N0YXR1cyBoYWxiYl9kbV9pbml0KHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCmVudW0gcnR3X2hhbF9zdGF0dXMgaGFsYmJfZWFybHlfaW5pdChzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0Kdm9pZCBoYWxiYl9idWZmZXJfZGVpbml0KHN0cnVjdCBydHdfcGhsX2NvbV90ICpwaGxfY29tLA0KCQkJIHN0cnVjdCBydHdfaGFsX2NvbV90ICpoYWxfY29tLCB2b2lkICpiYl9waHlfMCk7DQp1MzIgaGFsYmJfYnVmZmVyX2luaXQoc3RydWN0IHJ0d19waGxfY29tX3QgKnBobF9jb20sDQoJCSAgICAgIHN0cnVjdCBydHdfaGFsX2NvbV90ICpoYWxfY29tLCB2b2lkICoqYmJfb3V0X2FkZHIpOw0KDQp2b2lkIGhhbGJiX2dldF9lZnVzZV9pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQoNCnZvaWQgaGFsYmJfaWNfaHdfc2V0dGluZ19pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQoNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALBB_INIT_EX_H_
+#define _HALBB_INIT_EX_H_
+
+ /*@--------------------------[Define] ---------------------------------------*/
+
+ /*@--------------------------[Enum]------------------------------------------*/
+ 
+ /*@--------------------------[Structure]-------------------------------------*/
+ 
+ /*@--------------------------[Prptotype]-------------------------------------*/
+void halbb_bb_pre_init(struct bb_info *bb, enum phl_phy_idx phy_idx);
+void halbb_bb_post_init(struct bb_info *bb, enum phl_phy_idx phy_idx);
+void halbb_dm_deinit(struct rtw_phl_com_t *phl_com, void *bb_phy_0);
+void halbb_dbcc_dm_init_phy1(struct bb_info *bb_0);
+void halbb_dbcc_dm_init_phy0(struct bb_info *bb_0);
+enum rtw_hal_status halbb_dm_init(struct bb_info *bb, enum phl_phy_idx phy_idx);
+enum rtw_hal_status halbb_early_init(struct bb_info *bb);
+void halbb_buffer_deinit(struct rtw_phl_com_t *phl_com,
+			 struct rtw_hal_com_t *hal_com, void *bb_phy_0);
+u32 halbb_buffer_init(struct rtw_phl_com_t *phl_com,
+		      struct rtw_hal_com_t *hal_com, void **bb_out_addr);
+
+void halbb_get_efuse_init(struct bb_info *bb);
+
+void halbb_ic_hw_setting_init(struct bb_info *bb);
+
+#endif

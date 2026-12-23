@@ -1,1 +1,130 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfUFdSX0NUUkxfSF9fDQojZGVmaW5lIF9fSEFMQkJfUFdSX0NUUkxfSF9fDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0RlZmluZV0gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNkZWZpbmUgUkVHX1BXUk1BQ0lEX09GU1QJMHgwMDE2Yw0KI2RlZmluZSBNQUNSRUdfUFdSTUFDSURfQ1IJMHgwRDM2Yw0KI2RlZmluZSBIQUxCQl9QV1JfU1RBVEVfTlVNCTMNCiNkZWZpbmUgRFRQX0ZMT09SX1VQX0dBUCAzDQojZGVmaW5lIFRYX0hQX0xWX0lOSVQgMHhmDQojZGVmaW5lIFRYX0hQX0xWXzAgMA0KI2RlZmluZSBUWF9IUF9MVl8xIDENCiNkZWZpbmUgVFhfSFBfTFZfMiAyDQojZGVmaW5lIFRYX0hQX0xWXzMgMw0KI2RlZmluZSBUWF9IUF9MVl9VTkNIQU5HRQk0DQovKiNpZiAoRE1fT0RNX1NVUFBPUlRfVFlQRSA9PSBPRE1fQVApKi8NCiNkZWZpbmUgVFhfUFdSX1RIX0xWTDMgODcNCiNkZWZpbmUgVFhfUFdSX1RIX0xWTDIgNzgNCiNkZWZpbmUgVFhfUFdSX1RIX0xWTDEgNzANCi8qI2VsaWYgKERNX09ETV9TVVBQT1JUX1RZUEUgPT0gT0RNX1dJTikNCiNkZWZpbmUgVFhfUFdSX1RIX0xWTDMgOTANCiNkZWZpbmUgVFhfUFdSX1RIX0xWTDIgODUNCiNkZWZpbmUgVFhfUFdSX1RIX0xWTDEgODANCiNlbmRpZiovDQojZGVmaW5lIFRYX1BXUl9USF9JTl9OT0lTRV9MVkwzIDI1NQ0KI2RlZmluZSBUWF9QV1JfVEhfSU5fTk9JU0VfTFZMMiAyNTUNCiNkZWZpbmUgVFhfUFdSX1RIX0lOX05PSVNFX0xWTDEgOTANCg0KI2RlZmluZSBUWF9QV1JfTFZMMyA2CS8qM2RCbSovDQojZGVmaW5lIFRYX1BXUl9MVkwyIDEyCS8qNmRCbSovDQojZGVmaW5lIFRYX1BXUl9MVkwxIDIwCS8qMTBkQm0qLw0KDQojZGVmaW5lIE5ITV9SQVRJT19USEQgMgkvKm5obV9yYXRpbyB0aGQgdG8gZGV0ZXJtaW5lIHdoZXRoZXIgaXMgbm9pc3kqLw0KI2RlZmluZSBOSE1fUkFUSU9fVEhEX0dBUCAxDQoNCiNkZWZpbmUgVFNTSV9DRkdfTlVNIDQNCiNkZWZpbmUgVFNTSV9TQldfTlVNIDE1DQoNCi8qdHhkaWZmIFRhYmxlIHNpemUqLw0KI2RlZmluZSBNQ1NfU0laRV9UQUIgMTIgLypNQ1Mwfk1DUzExKDEyKSovDQojZGVmaW5lIFRBQkxFX1NJWkVfVEFCIDQgLyp0YmwwfnRibDMgZm9yIGVhY2ggbWNzIGlkeCovDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtTdHJ1Y3R1cmVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQovKiBAIER5bmFtaWMgQ0NBIFRIIHBhcnQgKi8NCnN0cnVjdCBiYl9tYWNpZGNjYV9pbmZvIHsNCglib29sIGNjYV90aF9lbjsNCglzOCBjY2FfdGg7DQp9Ow0KDQpzdHJ1Y3QgYmJfZHluY2NhX2luZm8gew0KCS8qIFtdICovDQoJYm9vbCBkeW5jY2FfZW47DQoJdTggZHluY2NhX29mZnNldDsNCgl1OCBkeW5jY2Ffb2Zmc2V0X247DQoJLyoqLw0KCXN0cnVjdCBiYl9tYWNpZGNjYV9pbmZvIG1hY2lkY2NhX2lbUEhMX01BWF9TVEFfTlVNXTsNCn07DQoNCi8qIEAgUG93ZXIgQ3RybCBwYXJ0ICovDQpzdHJ1Y3QgYmJfZHRwX2luZm8gew0KCS8qdTgJZHluX3R4X3Bvd2VyOw0KCXU4CWxhc3RfdHhfcG93ZXI7Ki8NCgl1OAlkeW5fdHhfcHdyX2x2bDo0Ow0KCXU4CWxhc3RfcHdyX2x2bDo0Ow0KDQoJczgJcHdyX3ZhbFsyXTsgLyogUyg4LDEpICovDQoJYm9vbAllbl9wd3JbMl07DQp9Ow0KDQpzdHJ1Y3QgYmJfdHNzaV9pbmZvIHsNCgl1MzIgdHNzaV9kYndfdGFibGVbVFNTSV9DRkdfTlVNXVtUU1NJX1NCV19OVU1dOw0KfTsNCg0Kc3RydWN0IGJiX3B3cl9jdHJsX2luZm8gew0KCXU4IHB3cjsNCgl1OCBlbmhhbmNlX3B3cl90aFtIQUxCQl9QV1JfU1RBVEVfTlVNXTsNCgl1OCBzZXRfcHdyX3RoW0hBTEJCX1BXUl9TVEFURV9OVU1dOw0KCXU4IHNldF9wd3JfdGhfaW5fbm9pc2VbSEFMQkJfUFdSX1NUQVRFX05VTV07DQoJczggcHdyX2x2X2RibVtIQUxCQl9QV1JfU1RBVEVfTlVNXTsNCgl1OCBuaG1fcmF0aW9fdGhkOw0KCWJvb2wgZHluX3NldF9wd3JfdGhfZW47DQoJYm9vbCBpc19ub2lzeV9wcmU7DQoJc3RydWN0IGJiX2R0cF9pbmZvIGR0cF9pW1BITF9NQVhfU1RBX05VTV07DQoJc3RydWN0IGJiX3Rzc2lfaW5mbyB0c3NpX2k7DQp9Ow0KDQpzdHJ1Y3QgYmJfaW5mbzsNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1BycHRvdHlwZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNpZmRlZiBIQUxCQl9QV1JfQ1RSTF9TVVBQT1JUDQp2b2lkIGhhbGJiX3B3cl9jdHJsKHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX3B3cl9jdHJsX2luaXQoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfdHhkaWZmX3RibF9pbml0KHN0cnVjdCBiYl9pbmZvKiBiYik7DQp2b2lkIGhhbGJiX3Rzc2lfY3RybF9zZXRfZGJ3X3RhYmxlKHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX3NldF9wd3JfbWFjaWRfaWR4KHN0cnVjdCBiYl9pbmZvICpiYiwgdTE2IG1hY2lkLCBzOCBwd3IsIGJvb2wgcHdyX2VuLCB1OCBpZHgpOw0Kdm9pZCBoYWxiYl9wd3JfY3RybF9kYmcoc3RydWN0IGJiX2luZm8gKmJiLCBjaGFyIGlucHV0W11bMTZdLCB1MzIgKl91c2VkLA0KCQkgICBjaGFyICpvdXRwdXQsIHUzMiAqX291dF9sZW4pOw0KI2VuZGlmDQp2b2lkIGhhbGJiX21hY2lkX2N0cmxfaW5pdChzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0Kdm9pZCBoYWxiYl9wZXJfbWFjaWRfY3RybF9pbml0KHN0cnVjdCBiYl9pbmZvICpiYiwgdTE2IG1hY2lkKTsNCnZvaWQgaGFsYmJfdHB1X21hY19jcl9pbml0KHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfdHNzaV9jdHJsX21hY19jcl9pbml0KHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfdHNzaV9jdHJsX3NldF9mYXN0X21vZGVfY2ZnKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfYmFuZF9pZHggYmFuZCwNCgkJCQkJCWVudW0gdHNzaV9iYW5kZWRnZV9jZmcgYmFuZGVkZ2VfY2ZnKTsNCnZvaWQgaGFsYmJfcHdyX2RiZyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIGNoYXIgaW5wdXRbXVsxNl0sIHUzMiAqX3VzZWQsDQoJCSAgIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQoNCiNlbmRpZg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_PWR_CTRL_H__
+#define __HALBB_PWR_CTRL_H__
+
+/*@--------------------------[Define] ---------------------------------------*/
+#define REG_PWRMACID_OFST	0x0016c
+#define MACREG_PWRMACID_CR	0x0D36c
+#define HALBB_PWR_STATE_NUM	3
+#define DTP_FLOOR_UP_GAP 3
+#define TX_HP_LV_INIT 0xf
+#define TX_HP_LV_0 0
+#define TX_HP_LV_1 1
+#define TX_HP_LV_2 2
+#define TX_HP_LV_3 3
+#define TX_HP_LV_UNCHANGE	4
+/*#if (DM_ODM_SUPPORT_TYPE == ODM_AP)*/
+#define TX_PWR_TH_LVL3 87
+#define TX_PWR_TH_LVL2 78
+#define TX_PWR_TH_LVL1 70
+/*#elif (DM_ODM_SUPPORT_TYPE == ODM_WIN)
+#define TX_PWR_TH_LVL3 90
+#define TX_PWR_TH_LVL2 85
+#define TX_PWR_TH_LVL1 80
+#endif*/
+#define TX_PWR_TH_IN_NOISE_LVL3 255
+#define TX_PWR_TH_IN_NOISE_LVL2 255
+#define TX_PWR_TH_IN_NOISE_LVL1 90
+
+#define TX_PWR_LVL3 6	/*3dBm*/
+#define TX_PWR_LVL2 12	/*6dBm*/
+#define TX_PWR_LVL1 20	/*10dBm*/
+
+#define NHM_RATIO_THD 2	/*nhm_ratio thd to determine whether is noisy*/
+#define NHM_RATIO_THD_GAP 1
+
+#define TSSI_CFG_NUM 4
+#define TSSI_SBW_NUM 15
+
+/*txdiff Table size*/
+#define MCS_SIZE_TAB 12 /*MCS0~MCS11(12)*/
+#define TABLE_SIZE_TAB 4 /*tbl0~tbl3 for each mcs idx*/
+/*@--------------------------[Enum]------------------------------------------*/
+/*@--------------------------[Structure]-------------------------------------*/
+/* @ Dynamic CCA TH part */
+struct bb_macidcca_info {
+	bool cca_th_en;
+	s8 cca_th;
+};
+
+struct bb_dyncca_info {
+	/* [] */
+	bool dyncca_en;
+	u8 dyncca_offset;
+	u8 dyncca_offset_n;
+	/**/
+	struct bb_macidcca_info macidcca_i[PHL_MAX_STA_NUM];
+};
+
+/* @ Power Ctrl part */
+struct bb_dtp_info {
+	/*u8	dyn_tx_power;
+	u8	last_tx_power;*/
+	u8	dyn_tx_pwr_lvl:4;
+	u8	last_pwr_lvl:4;
+
+	s8	pwr_val[2]; /* S(8,1) */
+	bool	en_pwr[2];
+};
+
+struct bb_tssi_info {
+	u32 tssi_dbw_table[TSSI_CFG_NUM][TSSI_SBW_NUM];
+};
+
+struct bb_pwr_ctrl_info {
+	u8 pwr;
+	u8 enhance_pwr_th[HALBB_PWR_STATE_NUM];
+	u8 set_pwr_th[HALBB_PWR_STATE_NUM];
+	u8 set_pwr_th_in_noise[HALBB_PWR_STATE_NUM];
+	s8 pwr_lv_dbm[HALBB_PWR_STATE_NUM];
+	u8 nhm_ratio_thd;
+	bool dyn_set_pwr_th_en;
+	bool is_noisy_pre;
+	struct bb_dtp_info dtp_i[PHL_MAX_STA_NUM];
+	struct bb_tssi_info tssi_i;
+};
+
+struct bb_info;
+/*@--------------------------[Prptotype]-------------------------------------*/
+#ifdef HALBB_PWR_CTRL_SUPPORT
+void halbb_pwr_ctrl(struct bb_info *bb);
+void halbb_pwr_ctrl_init(struct bb_info *bb);
+void halbb_txdiff_tbl_init(struct bb_info* bb);
+void halbb_tssi_ctrl_set_dbw_table(struct bb_info *bb);
+void halbb_set_pwr_macid_idx(struct bb_info *bb, u16 macid, s8 pwr, bool pwr_en, u8 idx);
+void halbb_pwr_ctrl_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+		   char *output, u32 *_out_len);
+#endif
+void halbb_macid_ctrl_init(struct bb_info *bb);
+void halbb_per_macid_ctrl_init(struct bb_info *bb, u16 macid);
+void halbb_tpu_mac_cr_init(struct bb_info *bb, enum phl_phy_idx phy_idx);
+void halbb_tssi_ctrl_mac_cr_init(struct bb_info *bb, enum phl_phy_idx phy_idx);
+void halbb_tssi_ctrl_set_fast_mode_cfg(struct bb_info *bb, enum phl_band_idx band,
+						enum tssi_bandedge_cfg bandedge_cfg);
+void halbb_pwr_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+		   char *output, u32 *_out_len);
+
+#endif

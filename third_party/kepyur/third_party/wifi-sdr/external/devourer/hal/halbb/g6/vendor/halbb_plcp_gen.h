@@ -1,1 +1,253 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpZm5kZWYgX0hBTEJCX1BMQ1BfR0VOX0hfDQojZGVmaW5lIF9IQUxCQl9QTENQX0dFTl9IXw0KDQovKiAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogCQkJICAgZGVmaW5lDQogICAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQoqLw0KI2RlZmluZSBOX1VTRVIJNA0KDQovKiAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogCQkJICAgc3RydWN0dXJlDQogICAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQoqLw0KDQoNCnN0cnVjdCBwbGNwX21jc190YWJsZV9pbl90IHsNCgl1OCBzcGVjX2lkeCA6IDM7DQoJdTggcnN2ZDAgOiA1Ow0KCXU4IG1jcyA6IDY7DQoJdTggcnN2ZDEgOiAyOw0KCXU4IG5zcyA6IDQ7DQoJdTggYncgOiAzOy8vMDpCVzIwLCAxOkJXNDAsIDI6Qlc4MCwgMzpCVzE2MCA0OkJXMzIwIC8qZW51bSBjaGFubmVsX3dpZHRoKi8NCgl1OCByc3ZkMiA6IDE7DQoJdTggcnVfc2l6ZSA6IDU7IC8vMDpSVTI2LCAxOlJVNTIsIDI6UlUxMDYsIDM6UlUyNDIsIDQ6UlU0ODQsIDU6UlU5OTYsIDY6UlU5OTZ4MiwgNzpoZXNpZ2IsIDg6UlU5OTZ4NCwgOTpSVTUyXzI2LCAxMDpSVTEwNl8yNiwgMTE6UlU0ODRfMjQyLCAxMjpSVTk5Nl80ODQsIC4uLiwgMTY6UlU5OTZYM180ODQNCgl1OCByc3ZkMyA6IDM7DQoJYm9vbCBkY207DQoJYm9vbCBmZWM7DQp9Ow0KDQpzdHJ1Y3QgcGxjcF9tY3NfdGFibGVfb3V0X3Qgew0KCXUzMiBuX2RicHMgOiAxOTsNCgl1MzIgcnN2ZDAgOiAxMzsNCgl1MzIgaGVfbl9kYnBzX3Nob3J0IDogMTc7DQoJdTMyIHJzdmQxIDogMTU7DQoJdTMyIG5fY2JwcyA6IDE5Ow0KCXUzMiByc3ZkMiA6IDEzOw0KCXUzMiBuX2VzIDogNDsNCgl1MzIgdmFsaWQgOiAxOw0KCXUzMiBjb2RlX3JhdGUgOiAyOw0KCXUzMiBuc3MgOiAzOw0KCXUzMiBoZV9uX2NicHNfc2hvcnQgOiAxNzsNCgl1MzIgcnN2ZDMgOiA0Ow0KCWJvb2wgZGNtOw0KCWJvb2wgZmVjOw0KfTsNCi8vPT09PT09PT09PSBbUGFyXSA9PT09PT09PT09Ly8NCnN0cnVjdCBjb21fcHJlX2ZlY19wYXIgew0KCXUxNiBuX3N5bV9pbml0IDogMTE7DQoJdTE2IHNwZWNfaWR4IDogMzsNCgl1MTYgcHJlX2ZlY19wYWRkaW5nX2ZhY3Rvcl9pbml0IDogMzsNCgl1MTYgbmRwX2VuIDogMTsNCgl1MTYgcHJlYW1ibGVfMHA0dXMgOiAxNjsNCgl1OCBtX3N0YmMgOiAyOw0KCXU4IHN0YmMgOiAxOw0KCXU4IGRvcHBsZXJfbW9kZSA6IDI7DQoJdTggZ2kgOiAyOw0KCXUzMiB0X3N5bV8wcDR1cyA6IDY7DQoJdTMyIHRfbHRmX3N5bV8wcDR1cyA6IDY7DQoJdTMyIG5fbHRmX3N5bSA6IDQ7DQoJdTMyIG5fc3RzX21heCA6IDQ7DQoJdTMyIG5fbWEgOiA2Ow0KCXUzMiBtX21hIDogNTsNCgl1MzIgdGJfdHJpZyA6IDE7DQoJdTMyIG5faGVzaWdiX3N5bSA6IDg7CQ0KCXUzMiBuX3Vzcl9yZWZpbmUgOiA4Ow0KCXUzMiB0Yl90cmlnX3RfcGUgOiAzOw0KCXUzMiB0Yl9sZHBjX2V4dHJhIDogMTsNCgl1MzIgcnN2ZDEgOiAxMjsNCn07DQoNCnN0cnVjdCB1c3JfcHJlX2ZlY19wYXIgew0KCXUzMiBuX2V4Y2VzcyA6IDE1Ow0KCXUzMiBwcmVfZmVjX3BhZGRpbmdfZmFjdG9yX2luaXQgOiAzOw0KCXUzMiBuX3N5bV9pbml0IDogMTE7DQoJdTMyIHJzdmQwIDogMzsNCgl1MzIgbl9kYnBzX2xhc3RfaW5pdCA6IDE3Ow0KCXUzMiBuX21wZHVfcmVmaW5lIDogMTA7DQoJdTMyIHJzdmQxIDogNTsNCgl1MzIgbl9jYnBzX2xhc3RfaW5pdCA6IDE4Ow0KCXUzMiBtcGR1X2xlbmd0aF9ieXRlX3JlZmluZSA6IDE0Ow0KCXUzMiBhcGVwX3JlZmluZSA6IDIyOw0KCXUzMiBydV9zaXplX3JlZmluZSA6IDU7DQoJdTMyIHJzdmQzIDogNTsNCn07DQoNCnN0cnVjdCBwbGNwX3R4X3ByZV9mZWNfcGFkZGluZ19zZXR0aW5nX3Bhcl90IHsNCglzdHJ1Y3QgY29tX3ByZV9mZWNfcGFyIGNvbTsNCglzdHJ1Y3QgcGxjcF9tY3NfdGFibGVfb3V0X3QgdXNyX21jc19vdXRbNF07DQoJc3RydWN0IHVzcl9wcmVfZmVjX3BhciB1c3JbTl9VU0VSXTsNCn07DQovLz09PT09PT09PT0gW0lucHV0XSA9PT09PT09PT09Ly8NCnN0cnVjdCB1c3JfcHJlX2ZlY19pbiB7DQoJdTggcnVfc2l6ZV9pZHggOiA1Ow0KCXU4IHJzdmQwIDogMzsNCgl1OCBuc3MgOiA0Ow0KCXU4IHJzdmQxIDogNDsNCgl1OCBtY3MgOiA2Ow0KCXU4IHJzdmQyIDogMjsNCgl1MzIgYXBlcCA6IDIyOw0KCXUzMiBuX21wZHUgOiAxMDsNCgl1MTYgbXBkdV9sZW5ndGhfYnl0ZSA6IDE0Ow0KCXUxNiByc3ZkNCA6IDI7DQoJYm9vbCBkY207DQoJYm9vbCBmZWM7DQp9Ow0KDQpzdHJ1Y3QgcGxjcF90eF9wcmVfZmVjX3BhZGRpbmdfc2V0dGluZ19pbl90IHsNCgl1OCBmb3JtYXRfaWR4IDogNDsNCgl1OCBzdGJjIDogMTsNCgl1OCBoZV9kY21fc2lnYiA6IDE7DQoJdTggZG9wcGxlcl9tb2RlIDogMjsgLy8wOiBkaWFibGUgLDE6TUExMCwgMjpNQTIwDQoJdTE2IG5faGVzaWdiX3N5bSA6IDExOyAvLyBTaGFyZWQgcGFyYS4gd2l0aCBuX2VodHNpZ19zeW0NCgl1MTYgaGVfbWNzX3NpZ2IgOiAzOw0KCXUxNiBub21pbmFsX3RfcGUgOiAyOw0KDQoJdTggZGJ3IDogMzsgLy8wOkJXMjAsIDE6Qlc0MCwgMjpCVzgwLCAzOkJXMTYwIDQ6QlczMjAgLyplbnVtIGNoYW5uZWxfd2lkdGgqLw0KCXU4IHJzdmQwIDogNTsNCg0KCXUxNiBnaSA6IDI7IC8vMC40LDAuOCwxLjYsMy4yDQoJdTE2IGx0Zl90eXBlIDogMjsgLy8xeCwgMngsIDR4DQoJdTE2IG5lc3MgOiAyOw0KCXUxNiByc3ZkMSA6IDEwOw0KDQoJdTMyIG1vZGVfaWR4IDogMjsgLy8wOmFwZXAsIDE6bWF4X3R4X3RpbWUsIDI6bl9tcGR1LG1wZHVfbGVuLCAzOnRiX3RyaWdnZXJfbW9kZQ0KCXUzMiBtYXhfdHhfdGltZV8wcDR1cyA6IDE0Ow0KCXUzMiBuX3VzZXIgOiA4Ow0KDQoJdTMyIG5kcCA6IDE7IA0KCXUzMiBoZV9lcl91MTA2cnVfZW4gOiAxOyAvL2RvbmUNCgl1MzIgcnN2ZDIgOiA2Ow0KCXUzMiB0Yl9sX2xlbiA6IDEyOw0KCXUzMiB0Yl9ydV90b3Rfc3RzX21heCA6IDM7DQoJdTMyIHRiX2Rpc2FtIDogMTsNCgl1MzIgdGJfbGRwY19leHRyYSA6IDE7DQoJdTMyIHRiX3ByZV9mZWNfcGFkZGluZ19mYWN0b3IgOiAyOw0KCXUzMiBodF9sX2xlbiA6IDEyOw0KCXUzMiByc3ZkMyA6IDEwOw0KCXN0cnVjdCB1c3JfcHJlX2ZlY19pbiB1c3JbTl9VU0VSXTsNCn07DQoNCg0KLy89PT09PT09PT09IFtPdXRwdXRdID09PT09PT09PT0vLw0Kc3RydWN0IHVzcl9wcmVfZmVjX291dCB7DQoJdTMyIG5zcyA6IDQ7DQoJdTMyIG5zdHMgOiA0Ow0KCXUzMiBtcGR1X2xlbmd0aF9ieXRlIDogMTQ7DQoJdTMyIG5fbXBkdSA6IDEwOw0KCXUzMiBlb2ZfcGFkZGluZ19sZW5ndGggOiAzMjsNCgl1MzIgYXBlcF9sZW4gOiAyMjsNCgl1MzIgcnVfc2l6ZSA6IDg7DQoJdTMyIG1jc192YWxpZCA6IDE7DQoJdTMyIHJzdmQxIDogMTsNCg0KCXUzMiBydV9pZHggOiA4Ow0KCXUzMiBmZWMgOiAxOw0KCXUzMiBkY20gOiAxOw0KCXUzMiByc3ZkMiA6IDIyOw0KfTsNCnN0cnVjdCBwbGNwX3R4X3ByZV9mZWNfcGFkZGluZ19zZXR0aW5nX291dF90IHsNCgl1MzIgcHJlX2ZlY19wYWRkaW5nX2ZhY3RvciA6IDI7IC8vIDA6NCwgMToxLCAyOjIsIDM6Mw0KCXUzMiBuX3N5bSA6IDExOw0KCXUzMiBsZHBjX2V4dHJhIDogMTsNCgl1MzIgbl9zeW1fZWh0c2lnIDogNTsNCgl1MzIgcHVuY19jaF9pbmZvIDogNTsNCgl1MzIgcHBkdV90eXBlX2NvbXBfbW9kZSA6IDI7DQoJdTMyIHJzdmQgOiAyOw0KCXUzMiB0X3BlIDogMzsgLy8wOiAwdXMsIDE6NHVzLCAyOjh1cywgMzoxMnVzLCA0OjE2dXMsIDU6MjB1cw0KCXUzMiB2YWxpZCA6IDE7DQoJdTE2IGxfbGVuIDogMTI7DQoJdTE2IGRpc2FtYiA6IDE7DQoJdTE2IG5fbHRmIDogMzsNCgl1MzIgdHhfdGltZV8wcDR1czsNCgl1MzIgc3RiYyA6IDE7DQoJdTMyIGRvcHBsZXJfZW4gOiAxOw0KCXUzMiBtaWRhbWJsZSA6IDI7DQoJdTMyIG5fdXNyIDogODsNCgl1MzIgbmRwIDogMTsNCgl1MzIgZ2kgOiAyOw0KCXUzMiBuX3N5bV9oZXNpZ2IgOiA2Ow0KCXUzMiBwbGNwX3ZhbGlkIDogODsNCgl1MzIgcnZzZDAgOiAzOw0KCXN0cnVjdCB1c3JfcHJlX2ZlY19vdXQgdXNyW05fVVNFUl07DQp9Ow0KDQovKiAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogCQkJRW51bWVyYXRpb24NCiAgICA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCiovDQplbnVtIHNwZWNfbGlzdCB7DQoJU1BFQ19CX01PREUJPSAwLA0KCVNQRUNfTEVHQUNZCT0gMSwNCglTUEVDX0hUCQk9IDIsDQoJU1BFQ19WSFQJPSAzLA0KCVNQRUNfSEUJCT0gNCwNCglTUEVDX0VIVAk9IDUNCn07DQoNCmVudW0gZmVjX3Qgew0KCUJDQyAJCT0gMCwNCglMRFBDDQp9Ow0KDQplbnVtIGNvZGluZ19yYXRlX3R7DQoJUjEyIAkJPSAwLA0KCVIyMywNCglSMzQsDQoJUjU2DQp9Ow0KDQovKiAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogCQkgICAgIEZ1bmN0aW9uIFByb3RvdHlwZQ0KICAgID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KKi8NCg0Kc3RydWN0IGJiX2luZm87DQoNCnUzMiBoYWxiYl9jZWlsKHUzMiBudW1lcmF0b3IsIHUzMiBkZW5vbWluYXRvcik7DQp1MzIgaGFsYmJfbW9kKHUzMiBudW1lcmF0b3IsIHUzMiBkZW5vbWluYXRvcik7DQp1MzIgaGFsYmJfbWluKHUzMiB2YWxfMSwgdTMyIHZhbF8yKTsNCnUzMiBoYWxiYl9tYXgodTMyIHZhbF8xLCB1MzIgdmFsXzIpOw0Kdm9pZCBoYWxiYl9zZXRfYml0KHU4IHN0cnQsIHU4IGxlbiwgdTMyIGluLCB1MzIqIG91dCk7DQplbnVtIHBsY3Bfc3RzIGhhbGJiX3R4X3BsY3BfY2FsKHN0cnVjdCBiYl9pbmZvICpiYiwNCgljb25zdCBzdHJ1Y3QgcGxjcF90eF9wcmVfZmVjX3BhZGRpbmdfc2V0dGluZ19pbl90ICppbiwNCglzdHJ1Y3QgcGxjcF90eF9wcmVfZmVjX3BhZGRpbmdfc2V0dGluZ19vdXRfdCAqb3V0KTsNCg0KDQojZW5kaWYNCg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef _HALBB_PLCP_GEN_H_
+#define _HALBB_PLCP_GEN_H_
+
+/*  ============================================================
+ 			   define
+    ============================================================
+*/
+#define N_USER	4
+
+/*  ============================================================
+ 			   structure
+    ============================================================
+*/
+
+
+struct plcp_mcs_table_in_t {
+	u8 spec_idx : 3;
+	u8 rsvd0 : 5;
+	u8 mcs : 6;
+	u8 rsvd1 : 2;
+	u8 nss : 4;
+	u8 bw : 3;//0:BW20, 1:BW40, 2:BW80, 3:BW160 4:BW320 /*enum channel_width*/
+	u8 rsvd2 : 1;
+	u8 ru_size : 5; //0:RU26, 1:RU52, 2:RU106, 3:RU242, 4:RU484, 5:RU996, 6:RU996x2, 7:hesigb, 8:RU996x4, 9:RU52_26, 10:RU106_26, 11:RU484_242, 12:RU996_484, ..., 16:RU996X3_484
+	u8 rsvd3 : 3;
+	bool dcm;
+	bool fec;
+};
+
+struct plcp_mcs_table_out_t {
+	u32 n_dbps : 19;
+	u32 rsvd0 : 13;
+	u32 he_n_dbps_short : 17;
+	u32 rsvd1 : 15;
+	u32 n_cbps : 19;
+	u32 rsvd2 : 13;
+	u32 n_es : 4;
+	u32 valid : 1;
+	u32 code_rate : 2;
+	u32 nss : 3;
+	u32 he_n_cbps_short : 17;
+	u32 rsvd3 : 4;
+	bool dcm;
+	bool fec;
+};
+//========== [Par] ==========//
+struct com_pre_fec_par {
+	u16 n_sym_init : 11;
+	u16 spec_idx : 3;
+	u16 pre_fec_padding_factor_init : 3;
+	u16 ndp_en : 1;
+	u16 preamble_0p4us : 16;
+	u8 m_stbc : 2;
+	u8 stbc : 1;
+	u8 doppler_mode : 2;
+	u8 gi : 2;
+	u32 t_sym_0p4us : 6;
+	u32 t_ltf_sym_0p4us : 6;
+	u32 n_ltf_sym : 4;
+	u32 n_sts_max : 4;
+	u32 n_ma : 6;
+	u32 m_ma : 5;
+	u32 tb_trig : 1;
+	u32 n_hesigb_sym : 8;	
+	u32 n_usr_refine : 8;
+	u32 tb_trig_t_pe : 3;
+	u32 tb_ldpc_extra : 1;
+	u32 rsvd1 : 12;
+};
+
+struct usr_pre_fec_par {
+	u32 n_excess : 15;
+	u32 pre_fec_padding_factor_init : 3;
+	u32 n_sym_init : 11;
+	u32 rsvd0 : 3;
+	u32 n_dbps_last_init : 17;
+	u32 n_mpdu_refine : 10;
+	u32 rsvd1 : 5;
+	u32 n_cbps_last_init : 18;
+	u32 mpdu_length_byte_refine : 14;
+	u32 apep_refine : 22;
+	u32 ru_size_refine : 5;
+	u32 rsvd3 : 5;
+};
+
+struct plcp_tx_pre_fec_padding_setting_par_t {
+	struct com_pre_fec_par com;
+	struct plcp_mcs_table_out_t usr_mcs_out[4];
+	struct usr_pre_fec_par usr[N_USER];
+};
+//========== [Input] ==========//
+struct usr_pre_fec_in {
+	u8 ru_size_idx : 5;
+	u8 rsvd0 : 3;
+	u8 nss : 4;
+	u8 rsvd1 : 4;
+	u8 mcs : 6;
+	u8 rsvd2 : 2;
+	u32 apep : 22;
+	u32 n_mpdu : 10;
+	u16 mpdu_length_byte : 14;
+	u16 rsvd4 : 2;
+	bool dcm;
+	bool fec;
+};
+
+struct plcp_tx_pre_fec_padding_setting_in_t {
+	u8 format_idx : 4;
+	u8 stbc : 1;
+	u8 he_dcm_sigb : 1;
+	u8 doppler_mode : 2; //0: diable ,1:MA10, 2:MA20
+	u16 n_hesigb_sym : 11; // Shared para. with n_ehtsig_sym
+	u16 he_mcs_sigb : 3;
+	u16 nominal_t_pe : 2;
+
+	u8 dbw : 3; //0:BW20, 1:BW40, 2:BW80, 3:BW160 4:BW320 /*enum channel_width*/
+	u8 rsvd0 : 5;
+
+	u16 gi : 2; //0.4,0.8,1.6,3.2
+	u16 ltf_type : 2; //1x, 2x, 4x
+	u16 ness : 2;
+	u16 rsvd1 : 10;
+
+	u32 mode_idx : 2; //0:apep, 1:max_tx_time, 2:n_mpdu,mpdu_len, 3:tb_trigger_mode
+	u32 max_tx_time_0p4us : 14;
+	u32 n_user : 8;
+
+	u32 ndp : 1; 
+	u32 he_er_u106ru_en : 1; //done
+	u32 rsvd2 : 6;
+	u32 tb_l_len : 12;
+	u32 tb_ru_tot_sts_max : 3;
+	u32 tb_disam : 1;
+	u32 tb_ldpc_extra : 1;
+	u32 tb_pre_fec_padding_factor : 2;
+	u32 ht_l_len : 12;
+	u32 rsvd3 : 10;
+	struct usr_pre_fec_in usr[N_USER];
+};
+
+
+//========== [Output] ==========//
+struct usr_pre_fec_out {
+	u32 nss : 4;
+	u32 nsts : 4;
+	u32 mpdu_length_byte : 14;
+	u32 n_mpdu : 10;
+	u32 eof_padding_length : 32;
+	u32 apep_len : 22;
+	u32 ru_size : 8;
+	u32 mcs_valid : 1;
+	u32 rsvd1 : 1;
+
+	u32 ru_idx : 8;
+	u32 fec : 1;
+	u32 dcm : 1;
+	u32 rsvd2 : 22;
+};
+struct plcp_tx_pre_fec_padding_setting_out_t {
+	u32 pre_fec_padding_factor : 2; // 0:4, 1:1, 2:2, 3:3
+	u32 n_sym : 11;
+	u32 ldpc_extra : 1;
+	u32 n_sym_ehtsig : 5;
+	u32 punc_ch_info : 5;
+	u32 ppdu_type_comp_mode : 2;
+	u32 rsvd : 2;
+	u32 t_pe : 3; //0: 0us, 1:4us, 2:8us, 3:12us, 4:16us, 5:20us
+	u32 valid : 1;
+	u16 l_len : 12;
+	u16 disamb : 1;
+	u16 n_ltf : 3;
+	u32 tx_time_0p4us;
+	u32 stbc : 1;
+	u32 doppler_en : 1;
+	u32 midamble : 2;
+	u32 n_usr : 8;
+	u32 ndp : 1;
+	u32 gi : 2;
+	u32 n_sym_hesigb : 6;
+	u32 plcp_valid : 8;
+	u32 rvsd0 : 3;
+	struct usr_pre_fec_out usr[N_USER];
+};
+
+/*  ============================================================
+ 			Enumeration
+    ============================================================
+*/
+enum spec_list {
+	SPEC_B_MODE	= 0,
+	SPEC_LEGACY	= 1,
+	SPEC_HT		= 2,
+	SPEC_VHT	= 3,
+	SPEC_HE		= 4,
+	SPEC_EHT	= 5
+};
+
+enum fec_t {
+	BCC 		= 0,
+	LDPC
+};
+
+enum coding_rate_t{
+	R12 		= 0,
+	R23,
+	R34,
+	R56
+};
+
+/*  ============================================================
+ 		     Function Prototype
+    ============================================================
+*/
+
+struct bb_info;
+
+u32 halbb_ceil(u32 numerator, u32 denominator);
+u32 halbb_mod(u32 numerator, u32 denominator);
+u32 halbb_min(u32 val_1, u32 val_2);
+u32 halbb_max(u32 val_1, u32 val_2);
+void halbb_set_bit(u8 strt, u8 len, u32 in, u32* out);
+enum plcp_sts halbb_tx_plcp_cal(struct bb_info *bb,
+	const struct plcp_tx_pre_fec_padding_setting_in_t *in,
+	struct plcp_tx_pre_fec_padding_setting_out_t *out);
+
+
+#endif
+

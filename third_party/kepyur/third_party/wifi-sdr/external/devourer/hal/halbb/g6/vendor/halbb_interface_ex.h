@@ -1,1 +1,53 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfSU5URVJGQUNFX0VYX0hfXw0KI2RlZmluZSBfX0hBTEJCX0lOVEVSRkFDRV9FWF9IX18NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiANCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1BycHRvdHlwZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCnN0cnVjdCBiYl9pbmZvOw0Kdm9pZCBoYWxiYl9zZXRfcmVnKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIGFkZHIsIHUzMiBtYXNrLCB1MzIgdmFsKTsNCnUzMiBoYWxiYl9nZXRfcmVnKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIGFkZHIsIHUzMiBiaXRfbWFzayk7DQp2b2lkIGhhbGJiX3NldF9yZWdfY21uKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIGFkZHIsIHUzMiBtYXNrLCB1MzIgdmFsLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KdTMyIGhhbGJiX2dldF9yZWdfY21uKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIGFkZHIsIHUzMiBtYXNrLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KdTMyIHJ0d19oYWxiYl9jMmhfcGFyc2luZyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGNsYXNzaWQsIHU4IGNtZGlkLCB1MTYgbGVuLCB1OCAqYzJoKTsNCnU4IGhhbGJiX3NldF9jbWFjX3R4cHdyX21vZGUoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQp1OCBoYWxiYl9zZXRfY21hY19udHhfZW4oc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQp1OCBoYWxiYl9zZXRfY21hY19wYXRoX21hcF9hKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IHJ0d19waGxfc3RhaW5mb190ICpwaGxfc3RhX2kpOw0KdTggaGFsYmJfc2V0X2NtYWNfcGF0aF9tYXBfYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHN0cnVjdCBydHdfcGhsX3N0YWluZm9fdCAqcGhsX3N0YV9pKTsNCnU4IGhhbGJiX3NldF9jbWFjX3BhdGhfbWFwX2Moc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQp1OCBoYWxiYl9zZXRfY21hY19wYXRoX21hcF9kKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IHJ0d19waGxfc3RhaW5mb190ICpwaGxfc3RhX2kpOw0KdTggaGFsYmJfc2V0X2NtYWNfYW50c2VsX2Eoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQp1OCBoYWxiYl9zZXRfY21hY19hbnRzZWxfYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHN0cnVjdCBydHdfcGhsX3N0YWluZm9fdCAqcGhsX3N0YV9pKTsNCnU4IGhhbGJiX3NldF9jbWFjX2FudHNlbF9jKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IHJ0d19waGxfc3RhaW5mb190ICpwaGxfc3RhX2kpOw0KdTggaGFsYmJfc2V0X2NtYWNfYW50c2VsX2Qoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQp1OCBoYWxiYl9zZXRfY21hY19wd3JfdG9sKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IHJ0d19waGxfc3RhaW5mb190ICpwaGxfc3RhX2kpOw0KdTggaGFsYmJfc2V0X2NtYWNfZGF0YWJ3X2VyKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IHJ0d19waGxfc3RhaW5mb190ICpwaGxfc3RhX2kpOw0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_INTERFACE_EX_H__
+#define __HALBB_INTERFACE_EX_H__
+
+/*@--------------------------[Define] ---------------------------------------*/
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+/*@--------------------------[Structure]-------------------------------------*/
+ 
+/*@--------------------------[Prptotype]-------------------------------------*/
+struct bb_info;
+void halbb_set_reg(struct bb_info *bb, u32 addr, u32 mask, u32 val);
+u32 halbb_get_reg(struct bb_info *bb, u32 addr, u32 bit_mask);
+void halbb_set_reg_cmn(struct bb_info *bb, u32 addr, u32 mask, u32 val, enum phl_phy_idx phy_idx);
+u32 halbb_get_reg_cmn(struct bb_info *bb, u32 addr, u32 mask, enum phl_phy_idx phy_idx);
+u32 rtw_halbb_c2h_parsing(struct bb_info *bb, u8 classid, u8 cmdid, u16 len, u8 *c2h);
+u8 halbb_set_cmac_txpwr_mode(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_ntx_en(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_path_map_a(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_path_map_b(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_path_map_c(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_path_map_d(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_antsel_a(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_antsel_b(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_antsel_c(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_antsel_d(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_pwr_tol(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_set_cmac_databw_er(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i);
+#endif

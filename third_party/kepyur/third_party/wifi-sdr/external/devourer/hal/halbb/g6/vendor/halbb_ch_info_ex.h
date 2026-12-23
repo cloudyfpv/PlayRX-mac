@@ -1,1 +1,174 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfQ0hfSU5GT19FWF9IX18NCiNkZWZpbmUgX19IQUxCQl9DSF9JTkZPX0VYX0hfXw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtEZWZpbmVdIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQojZGVmaW5lIENIX0RFU0lfT1BUX05VTSA0IC8qQ0ggaW5mbyBkZWNpbWF0aW9uIG51bWJlciAxLzIvNC8xNiAqLw0KI2RlZmluZSBDSF9JTkZPX0JXX05VTSA0IC8qMjAvNDAvODAvMTYwKi8NCiNkZWZpbmUgQ0hfSU5GT19SWERfTEVOIDggLypsZW4gb2YgYSBjaF9pbmZvICovDQojZGVmaW5lIENIX0lORk9fU05SX0JJTl9OVU0gOSAvKlNOUiBCSU4gbnVtYmVyKi8NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRW51bV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KZW51bSBiYl9jaF9pbmZvX2VuX3Qgew0KCUNIX0lORk9fRElTQUJMRSA9IDAsDQoJQ0hfSU5GT19GUk9NX1BIWV9TVFMgPSBCSVQwLCAvKlJlcG9ydCBDSCBpbmZvIGZvcm0gcGh5LXN0YXR1cyovDQoJQ0hfSU5GT19GUk9NX0NIX1NUUyA9IEJJVDEgLypSZXBvcnQgQ0ggaW5mbyBmb3JtIENIX2luZm8tc3RhdHVzKi8NCn07DQoNCmVudW0gYmJfY2hfaW5mb190IHsNCglCQl9DSF9JTkZPX1NVQ0NFU1MgPSAwLCAvKkdldCBjaF9pbmZvIHNlZ21lbnQgc3VjY2VzcyovDQoJQkJfQ0hfSU5GT19MQVNUX1NFRywgLypHZXQgY2hfaW5mbyBzZWdtZW50IHN1Y2Nlc3MsIGFuZCB3aGljaCBpcyB0aGUgbGFzdCBzZWdtZW50Ki8NCglCQl9DSF9JTkZPX0ZBSUwsIC8qR2V0IGNoX2luZm8gc2VnbWVudCBmYWlsKi8NCn07DQoNCmVudW0gYmJfY2hfbW9kZV90IHsNCglCQl9DSF9MRUdBQ1lfQ0ggPSAwLA0KCUJCX0NIX01JTU9fQ0ggPSAxDQp9Ow0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtTdHJ1Y3R1cmVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCnN0cnVjdCBiYl9jaF9ycHRfc2l6ZV9pbmZvIHsNCgl1OCBkYXRhX2J5dGU7IC8qIDEmMiBCeXRlLCAxQnl0ZTpTKDgsNCksIDJCeXRlOlMoMTYsMTIpKi8NCgl1OCBuX2M7IC8qY29sdW1uIG9mIGNoYW5uZWwgbWF0cml4LCBSWCBwYXRoIG51bWJlciovDQoJdTggbl9yOyAvKnJvdyBvZiBjaGFubmVsIG1hdHJpeCwgVFggcGF0aCBudW1iZXIqLw0KCXUxNiBjaF9pbmZvX3JwdF9sZW5bQ0hfSU5GT19CV19OVU1dOyAvKjIwLDQwLDgwOyBVbml0OiBCeXRlOyBjaF9pbmZvIHJwdCBsZW5ndGggY2FsY3VsYXRlZCBieSBjdXJyZW50IHRvbmUgZGVjaW1hdGluIGNvbmZpZ3VyYXRpb24qLw0KCXUxNiBjaF9pbmZvX3JwdF9sZW5faGVbQ0hfSU5GT19CV19OVU1dOyAvKkhFIDIwLDQwLDgwOyBCeXRlOyBjaF9pbmZvIHJwdCBsZW5ndGggY2FsY3VsYXRlZCBieSBjdXJyZW50IHRvbmUgZGVjaW1hdGluIGNvbmZpZ3VyYXRpb24qLw0KCXUxNiBjaF9pbmZvX3RvbmVfbnVtX2xnY3lbQ0hfSU5GT19CV19OVU1dOyAvKjIwLDQwLDgwOyovDQoJdTE2IGNoX2luZm9fdG9uZV9udW1bQ0hfSU5GT19CV19OVU1dOyAvKjIwLDQwLDgwOyBCeXRlOyBjdXJyZW50IHRvbmUgZGVjaW1hdGluIGNvbmZpZ3VyYXRpb24qLw0KCXUxNiBjaF9pbmZvX3RvbmVfbnVtX2hlW0NIX0lORk9fQldfTlVNXTsgLypIRSAyMCw0MCw4MDsgQnl0ZTsgY3VycmVudCB0b25lIGRlY2ltYXRpbiBjb25maWd1cmF0aW9uKi8NCgl1MTYgcGVyX3RvbmVfY2hfcnB0X3NpemU7IC8qUGVyIHRvbmUgY2hfaW5mbyBzaXplKi8NCgl1MTYgdG9uZV9udW1fbGdjeVtDSF9JTkZPX0JXX05VTV1bQ0hfREVTSV9PUFRfTlVNXTsNCgl1MTYgdG9uZV9udW1bQ0hfSU5GT19CV19OVU1dW0NIX0RFU0lfT1BUX05VTV07IC8qbG9vayB1cCB0YWJsZSBmb3IgdG9uZSBudW1iZXIgdW5kZXIgZGlmZmVyZW50IHRvbmUgZGVjaW1hdGluIENSIGNvbmZpZ3VyYXRpb24qLw0KCXUxNiB0b25lX251bV9oZVtDSF9JTkZPX0JXX05VTV1bQ0hfREVTSV9PUFRfTlVNXTsvKmxvb2sgdXAgdGFibGUgZm9yIEhFIHRvbmUgbnVtYmVyIHVuZGVyIGRpZmZlcmVudCB0b25lIGRlY2ltYXRpbiBDUiBjb25maWd1cmF0aW9uKi8NCglib29sIHZhbGlkX3NpemVfcGh5c3RzX2xnY3lbQ0hfSU5GT19CV19OVU1dOyAvKjwxMDI0IEJ5dGUqLw0KCWJvb2wgdmFsaWRfc2l6ZV9waHlzdHNfaHRbQ0hfSU5GT19CV19OVU1dOyAvKjwxMDI0IEJ5dGUqLw0KCWJvb2wgdmFsaWRfc2l6ZV9waHlzdHNfdmh0W0NIX0lORk9fQldfTlVNXTsgLyo8MTAyNCBCeXRlKi8NCglib29sIHZhbGlkX3NpemVfcGh5c3RzX2hlW0NIX0lORk9fQldfTlVNXTsgLyo8MTAyNCBCeXRlKi8NCn07DQoNCnN0cnVjdCBiYl9jaF9pbmZvX2NyX2NmZ19pbmZvIHsNCglib29sCWNoX2lfZGF0YV9zcmM7IC8qMH4xOiBDSC1lc3RpbWF0aW9uLCBDSC1zbW9vdGhpbmcqLw0KCWJvb2wJY2hfaV9jbXByczsgLyowfjE6IDgvMTYgYml0LCAwOlMoOCw0KSwgMTpTKDE2LDEyKSovDQoJdTgJY2hfaV9ncnBfbnVtOyAvKltMZ2N5L0hUL1ZIVF0gMH4zOiBkZWNpbWF0aW9uIHRvIDEvMSwgMS8yLCAxLzQsIDEvMTYqLw0KCXU4CWNoX2lfZ3JwX251bV9oZTsgLypbSEVdMH4zOiBkZWNpbWF0aW9uIHRvIDEvMSwgMS8yLCAxLzQsIDEvMTYqLw0KCXU4CWNoX2lfYmxrX3N0YXJ0X2lkeDsgLyoxfjEwKi8NCgl1OAljaF9pX2Jsa19lbmRfaWR4OyAvKjF+MTAqLw0KCXUzMgljaF9pX2VsZV9iaXRtYXA7IC8qQ2hhbm5lbCBtYXRyaXggc2l6ZSwgZXg6IDB4MzAzOjJYMiwgMHgxOiAxWDEsIGxlZ2FjeSBDU0kgb25seSBzdXBwb3J0IDB4MTAxIG9yIDB4MSwgMVQxUiBJQyBvbmx5IHN1cHBvcnQgMHgxKi8NCgllbnVtIGJiX2NoX21vZGVfdCBjaF9pX3R5cGU7IC8qMH4xOiBMZWdhY3ktQ0gsIE1JTU8tQ0gqLw0KCXU4CWNoX2lfc2VnX2xlbjsgLyowfjM6IDEyLzI4LzYwLzEyNCAoOGJ5dGUpKi8NCn07DQoNCnN0cnVjdCBiYl9jaF9pbmZvX2J1Zl9jZmdfaW5mbyB7DQoJdTgJY2hfaV9ibGtfc3RhcnRfaWR4OyAvKjF+MTAqLw0KCXU4CWNoX2lfYmxrX2VuZF9pZHg7IC8qMX4xMCovDQoJdTgJY2hfaV9zZWdfbGVuOyAvKjB+MzogMTIvMjgvNjAvMTI0ICg4Ynl0ZSkqLw0KfTsNCg0Kc3RydWN0IGJiX2NoX3JwdF9oZHJfaW5mbyB7DQoJdTE2IHRvdGFsX2xlbl9sOyAvKmhlYWRlcigxNmJ5dGUpICsgUmF3IGRhdGEgbGVuZ3RoKFVuaXQ6IGJ5dGUpKi8NCgkjaWYgKFBMQVRGT01fSVNfTElUVExFX0VORElBTikNCgl1OCB0b3RhbF9sZW5fbToxOw0KCXU4IHRvdGFsX3NlZ19udW06NzsNCgkjZWxzZQ0KCXU4IHRvdGFsX3NlZ19udW06NzsNCgl1OCB0b3RhbF9sZW5fbToxOw0KCSNlbmRpZg0KDQoJdTggYXZnX25vaXNlX3BvdzsgLypVKDgsMSkqLw0KCSNpZiAoUExBVEZPTV9JU19MSVRUTEVfRU5ESUFOKQ0KCXU4IGlzX3BrdF9lbmQ6MTsNCgl1OCBzZXRfdmFsaWQ6MTsNCgl1OCBuX3J4OjM7DQoJdTggbl9zdHM6MzsNCgkjZWxzZQ0KCXU4IG5fc3RzOjM7DQoJdTggbl9yeDozOw0KCXU4IHNldF92YWxpZDoxOw0KCXU4IGlzX3BrdF9lbmQ6MTsNCgkjZW5kaWYNCgl1OCBzZWdtZW50X3NpemU7IC8qdW5pdCAoOEJ5dGUpKi8NCgl1OCBzdHMwX2V2bTsNCgl1OCBzZXFfbnVtOw0KfTsNCg0Kc3RydWN0IGJiX3BoeV9pbmZvX3JwdCB7DQoJdTgJcnNzaVsyXTsNCgl1MTYJcnN2ZF8wOw0KCXU4CXJzc2lfYXZnOw0KCSNpZiAoUExBVEZPTV9JU19MSVRUTEVfRU5ESUFOKQ0KCXU4CXJ4c2M6NDsNCgl1OAlzdHMxX2V2bV9sOjQ7DQoJdTgJc3RzMV9ldm1fbTo0OyAvKihzdHMxX2V2bV9tIDw8IDQgfCBzdHMxX2V2bV9sKTogVSg4LDIpKi8NCgl1OAlyc3ZkXzE6NDsNCgkjZWxzZQ0KCXU4CXJzdmRfMTo0Ow0KCXU4CXN0czFfZXZtX206NDsNCgl1OAlzdHMxX2V2bV9sOjQ7DQoJdTgJcnhzYzo0Ow0KCSNlbmRpZg0KCXU4CXJzdmRfMjsNCn07DQoNCnN0cnVjdCBiYl9jaF9pbmZvX2Rydl9ycHQgew0KCXUzMiByYXdfZGF0YV9sZW47DQoJdTggc2VnX2lkeF9jdXJyOw0KCWJvb2wgZ2V0X2NoX3JwdF9zdWNjZXNzOw0KfTsNCg0Kc3RydWN0IGJiX2NoX2luZm9fc25yX2Jpbl9pbmZvew0KCXU4IGNoX2luZm9fc25yWzRdW0NIX0lORk9fU05SX0JJTl9OVU1dOw0KfTsNCg0KZW51bSBiYl9jaF9pbmZvX2V2ZW50X3R5cGUgew0KCUNIX1JQVF9UUklHX09OQ0UgPSAwLA0KCUNIX1JQVF9UUklHX0FMV0FZUz0gMQ0KfTsNCg0Kc3RydWN0IGJiX2luZm87DQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtQcnB0b3R5cGVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQpib29sIGhhbGJiX2NoX2luZm9fd2FpdF9mcm9tX3BoeXN0cyhzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUzMiBkbHksIHUzMiBkbHlfbWF4LA0KCQkJCSAgICB1MzIgYml0bWFwLCBib29sIHZhbGlkX3JwdF9vbmx5KTsNCnZvaWQgaGFsYmJfY2hfaW5mb19jZmdfbXVfYnVmZl9jcihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgZW4pOw0KYm9vbCBoYWxiYl9jZmdfY2hfaW5mb19jcihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHN0cnVjdCBiYl9jaF9pbmZvX2NyX2NmZ19pbmZvICpjZmcpOw0Kdm9pZCBoYWxiYl9jaF9pbmZvX3NpemVfcXVlcnkoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgYmJfY2hfcnB0X3NpemVfaW5mbyAqZXhwX3JwdF9zaXplLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9jaF9pbmZvX3BoeXN0c19lbihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgZW4sDQoJCQkgICAgIHUzMiBiaXRtYXAsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQp2b2lkIGhhbGJiX2NoX2luZm9fc3RhdHVzX2VuKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBlbiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfY2hfdHJpZ19zZWxlY3Qoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBldmVudCk7DQp2b2lkIGhhbGJiX2NoX2luZm9fY2xvc2VfcG93ZXJzYXZpbmcoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KYm9vbCBoYWxiYl9jaF9pbmZvX2NhbGNfcGVydG9uZV9zbnIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBzbnJ2YWx1ZSwgdTE2ICphZGRyLCB1MzIgbGVuKTsNCnU4IGhhbGJiX2NoX2luZm9fYWNrX3ZlcmlmeShzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiAqYWRkciwgdTggZGF0YXNpemUsIHUxNiBsZW4pOw0KdTMyIGhhbGJiX2NoX2luZm9faWNfY2ZnKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBiYl9jaF9tb2RlX3QgY2hfaV90eXBlKTsNCg0KZW51bSBiYl9jaF9pbmZvX3QgaGFsYmJfY2hfaW5mb19wYXJzaW5nKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggKmFkZHIsIHUzMiBsZW4sDQoJCQkJCXN0cnVjdCBwaHlzdHNfcnhkICpkZXNjLA0KCQkJCQl1OCAqcnB0X2J1ZiwNCgkJCQkJc3RydWN0IGJiX2NoX3JwdF9oZHJfaW5mbyAqaGRyLA0KCQkJCQlzdHJ1Y3QgYmJfcGh5X2luZm9fcnB0ICpwaHlfaW5mbywNCgkJCQkJc3RydWN0IGJiX2NoX2luZm9fZHJ2X3JwdCAqZHJ2KTsNCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_CH_INFO_EX_H__
+#define __HALBB_CH_INFO_EX_H__
+
+/*@--------------------------[Define] ---------------------------------------*/
+#define CH_DESI_OPT_NUM 4 /*CH info decimation number 1/2/4/16 */
+#define CH_INFO_BW_NUM 4 /*20/40/80/160*/
+#define CH_INFO_RXD_LEN 8 /*len of a ch_info */
+#define CH_INFO_SNR_BIN_NUM 9 /*SNR BIN number*/
+
+/*@--------------------------[Enum]------------------------------------------*/
+enum bb_ch_info_en_t {
+	CH_INFO_DISABLE = 0,
+	CH_INFO_FROM_PHY_STS = BIT0, /*Report CH info form phy-status*/
+	CH_INFO_FROM_CH_STS = BIT1 /*Report CH info form CH_info-status*/
+};
+
+enum bb_ch_info_t {
+	BB_CH_INFO_SUCCESS = 0, /*Get ch_info segment success*/
+	BB_CH_INFO_LAST_SEG, /*Get ch_info segment success, and which is the last segment*/
+	BB_CH_INFO_FAIL, /*Get ch_info segment fail*/
+};
+
+enum bb_ch_mode_t {
+	BB_CH_LEGACY_CH = 0,
+	BB_CH_MIMO_CH = 1
+};
+
+/*@--------------------------[Structure]-------------------------------------*/
+
+struct bb_ch_rpt_size_info {
+	u8 data_byte; /* 1&2 Byte, 1Byte:S(8,4), 2Byte:S(16,12)*/
+	u8 n_c; /*column of channel matrix, RX path number*/
+	u8 n_r; /*row of channel matrix, TX path number*/
+	u16 ch_info_rpt_len[CH_INFO_BW_NUM]; /*20,40,80; Unit: Byte; ch_info rpt length calculated by current tone decimatin configuration*/
+	u16 ch_info_rpt_len_he[CH_INFO_BW_NUM]; /*HE 20,40,80; Byte; ch_info rpt length calculated by current tone decimatin configuration*/
+	u16 ch_info_tone_num_lgcy[CH_INFO_BW_NUM]; /*20,40,80;*/
+	u16 ch_info_tone_num[CH_INFO_BW_NUM]; /*20,40,80; Byte; current tone decimatin configuration*/
+	u16 ch_info_tone_num_he[CH_INFO_BW_NUM]; /*HE 20,40,80; Byte; current tone decimatin configuration*/
+	u16 per_tone_ch_rpt_size; /*Per tone ch_info size*/
+	u16 tone_num_lgcy[CH_INFO_BW_NUM][CH_DESI_OPT_NUM];
+	u16 tone_num[CH_INFO_BW_NUM][CH_DESI_OPT_NUM]; /*look up table for tone number under different tone decimatin CR configuration*/
+	u16 tone_num_he[CH_INFO_BW_NUM][CH_DESI_OPT_NUM];/*look up table for HE tone number under different tone decimatin CR configuration*/
+	bool valid_size_physts_lgcy[CH_INFO_BW_NUM]; /*<1024 Byte*/
+	bool valid_size_physts_ht[CH_INFO_BW_NUM]; /*<1024 Byte*/
+	bool valid_size_physts_vht[CH_INFO_BW_NUM]; /*<1024 Byte*/
+	bool valid_size_physts_he[CH_INFO_BW_NUM]; /*<1024 Byte*/
+};
+
+struct bb_ch_info_cr_cfg_info {
+	bool	ch_i_data_src; /*0~1: CH-estimation, CH-smoothing*/
+	bool	ch_i_cmprs; /*0~1: 8/16 bit, 0:S(8,4), 1:S(16,12)*/
+	u8	ch_i_grp_num; /*[Lgcy/HT/VHT] 0~3: decimation to 1/1, 1/2, 1/4, 1/16*/
+	u8	ch_i_grp_num_he; /*[HE]0~3: decimation to 1/1, 1/2, 1/4, 1/16*/
+	u8	ch_i_blk_start_idx; /*1~10*/
+	u8	ch_i_blk_end_idx; /*1~10*/
+	u32	ch_i_ele_bitmap; /*Channel matrix size, ex: 0x303:2X2, 0x1: 1X1, legacy CSI only support 0x101 or 0x1, 1T1R IC only support 0x1*/
+	enum bb_ch_mode_t ch_i_type; /*0~1: Legacy-CH, MIMO-CH*/
+	u8	ch_i_seg_len; /*0~3: 12/28/60/124 (8byte)*/
+};
+
+struct bb_ch_info_buf_cfg_info {
+	u8	ch_i_blk_start_idx; /*1~10*/
+	u8	ch_i_blk_end_idx; /*1~10*/
+	u8	ch_i_seg_len; /*0~3: 12/28/60/124 (8byte)*/
+};
+
+struct bb_ch_rpt_hdr_info {
+	u16 total_len_l; /*header(16byte) + Raw data length(Unit: byte)*/
+	#if (PLATFOM_IS_LITTLE_ENDIAN)
+	u8 total_len_m:1;
+	u8 total_seg_num:7;
+	#else
+	u8 total_seg_num:7;
+	u8 total_len_m:1;
+	#endif
+
+	u8 avg_noise_pow; /*U(8,1)*/
+	#if (PLATFOM_IS_LITTLE_ENDIAN)
+	u8 is_pkt_end:1;
+	u8 set_valid:1;
+	u8 n_rx:3;
+	u8 n_sts:3;
+	#else
+	u8 n_sts:3;
+	u8 n_rx:3;
+	u8 set_valid:1;
+	u8 is_pkt_end:1;
+	#endif
+	u8 segment_size; /*unit (8Byte)*/
+	u8 sts0_evm;
+	u8 seq_num;
+};
+
+struct bb_phy_info_rpt {
+	u8	rssi[2];
+	u16	rsvd_0;
+	u8	rssi_avg;
+	#if (PLATFOM_IS_LITTLE_ENDIAN)
+	u8	rxsc:4;
+	u8	sts1_evm_l:4;
+	u8	sts1_evm_m:4; /*(sts1_evm_m << 4 | sts1_evm_l): U(8,2)*/
+	u8	rsvd_1:4;
+	#else
+	u8	rsvd_1:4;
+	u8	sts1_evm_m:4;
+	u8	sts1_evm_l:4;
+	u8	rxsc:4;
+	#endif
+	u8	rsvd_2;
+};
+
+struct bb_ch_info_drv_rpt {
+	u32 raw_data_len;
+	u8 seg_idx_curr;
+	bool get_ch_rpt_success;
+};
+
+struct bb_ch_info_snr_bin_info{
+	u8 ch_info_snr[4][CH_INFO_SNR_BIN_NUM];
+};
+
+enum bb_ch_info_event_type {
+	CH_RPT_TRIG_ONCE = 0,
+	CH_RPT_TRIG_ALWAYS= 1
+};
+
+struct bb_info;
+/*@--------------------------[Prptotype]-------------------------------------*/
+bool halbb_ch_info_wait_from_physts(struct bb_info *bb, u32 dly, u32 dly_max,
+				    u32 bitmap, bool valid_rpt_only);
+void halbb_ch_info_cfg_mu_buff_cr(struct bb_info *bb, bool en);
+bool halbb_cfg_ch_info_cr(struct bb_info *bb, struct bb_ch_info_cr_cfg_info *cfg);
+void halbb_ch_info_size_query(struct bb_info *bb, struct bb_ch_rpt_size_info *exp_rpt_size, enum phl_phy_idx phy_idx);
+void halbb_ch_info_physts_en(struct bb_info *bb, bool en,
+			     u32 bitmap, enum phl_phy_idx phy_idx);
+void halbb_ch_info_status_en(struct bb_info *bb, bool en, enum phl_phy_idx phy_idx);
+void halbb_ch_trig_select(struct bb_info *bb, u8 event);
+void halbb_ch_info_close_powersaving(struct bb_info *bb, bool en, enum phl_phy_idx phy_idx);
+bool halbb_ch_info_calc_pertone_snr(struct bb_info *bb, u8 snrvalue, u16 *addr, u32 len);
+u8 halbb_ch_info_ack_verify(struct bb_info *bb, u16 *addr, u8 datasize, u16 len);
+u32 halbb_ch_info_ic_cfg(struct bb_info *bb, enum bb_ch_mode_t ch_i_type);
+
+enum bb_ch_info_t halbb_ch_info_parsing(struct bb_info *bb, u8 *addr, u32 len,
+					struct physts_rxd *desc,
+					u8 *rpt_buf,
+					struct bb_ch_rpt_hdr_info *hdr,
+					struct bb_phy_info_rpt *phy_info,
+					struct bb_ch_info_drv_rpt *drv);
+
+#endif

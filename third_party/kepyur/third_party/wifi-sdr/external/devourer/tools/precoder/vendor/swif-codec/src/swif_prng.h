@@ -1,1 +1,74 @@
-LyoqDQogKiBTV2lGIENvZGVjOiBhbiBvcGVuLXNvdXJjZSBzbGlkaW5nIHdpbmRvdyBGRUMgY29kZWMgaW4gQw0KICogaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvc3dpZi1jb2RlYw0KICovDQoNCi8qKg0KICogVGlueSBNZXJzZW5uZSBUd2lzdGVyLCBvbmx5IDEyNyBiaXQgaW50ZXJuYWwgc3RhdGUuDQogKiBEZXJpdmVkIGZyb20gdGhlIHJlZmVyZW5jZSBpbXBsZW1lbnRhdGlvbiB2ZXJzaW9uIDEuMSAoMjAxNS8wNC8yNCkNCiAqIGJ5IE11dHN1byBTYWl0byAoSGlyb3NoaW1hIFVuaXZlcnNpdHkpIGFuZCBNYWtvdG8gTWF0c3Vtb3RvDQogKiAoSGlyb3NoaW1hIFVuaXZlcnNpdHkpLg0KICoNCiAqIFBSTkcgY29taW5nIGZyb20gUkxDIEZFQyBTY2hlbWUgYW5kIFRpbnlNVCBQUk5HIEludGVybmV0LURyYWZ0czoNCiAqIGh0dHBzOi8vZGF0YXRyYWNrZXIuaWV0Zi5vcmcvZG9jL2RyYWZ0LWlldGYtdHN2d2ctcmxjLWZlYy1zY2hlbWUvDQogKiBodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL2RvYy9kcmFmdC1yb2NhLXRzdndnLXRpbnltdDMyLw0KICovDQoNCg0KLyoqDQogKiB0aW55bXQzMiBpbnRlcm5hbCBzdGF0ZSB2ZWN0b3IgYW5kIHBhcmFtZXRlcnMNCiAqLw0KdHlwZWRlZiBzdHJ1Y3Qgew0KICAgIHVpbnQzMl90IHN0YXR1c1s0XTsNCiAgICB1aW50MzJfdCBtYXQxOw0KICAgIHVpbnQzMl90IG1hdDI7DQogICAgdWludDMyX3QgdG1hdDsNCn0gdGlueW10MzJfdDsNCg0KDQovKioNCiAqIFRoaXMgZnVuY3Rpb24gaW5pdGlhbGl6ZXMgdGhlIGludGVybmFsIHN0YXRlIGFycmF5IHdpdGggYSAzMi1iaXQNCiAqIHVuc2lnbmVkIGludGVnZXIgc2VlZC4NCiAqIEBwYXJhbSBzIHBvaW50ZXIgdG8gdGlueW10IGludGVybmFsIHN0YXRlLg0KICogQHBhcmFtIHNlZWQgIGEgMzItYml0IHVuc2lnbmVkIGludGVnZXIgdXNlZCBhcyBhIHNlZWQuDQogKi8NCnZvaWQgdGlueW10MzJfaW5pdCAgICAgKHRpbnltdDMyX3QgKglzLA0KCQkJdWludDMyX3QJc2VlZCk7DQoNCg0KLyoqDQogKiBUaGlzIGZ1bmN0aW9uIG91dHB1dHMgYSAzMi1iaXQgdW5zaWduZWQgaW50ZWdlciBmcm9tDQogKiB0aGUgaW50ZXJuYWwgc3RhdGUuDQogKiBAcGFyYW0gcwlwb2ludGVyIHRvIHRpbnltdCBpbnRlcm5hbCBzdGF0ZS4NCiAqIEByZXR1cm4JMzItYml0IHVuc2lnbmVkIGludGVnZXIgciAoMCA8PSByIDwgMl4zMikuDQogKi8NCnVpbnQzMl90IHRpbnltdDMyX2dlbmVyYXRlX3VpbnQzMiAodGlueW10MzJfdCAqIHMpOw0KDQoNCi8qKg0KICogVGhpcyBmdW5jdGlvbiBvdXRwdXRzIGEgcHNldWRvLXJhbmRvbSBpbnRlZ2VyIGluIFswIC4uIDE1XSByYW5nZS4NCiAqIFVzZWQgYnkgUkxDIEZFQyBTY2hlbWU6DQogKiBodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL2RvYy9kcmFmdC1pZXRmLXRzdndnLXJsYy1mZWMtc2NoZW1lLw0KICoNCiAqIEBwYXJhbSBzICAgICBwb2ludGVyIHRvIHRpbnltdCBpbnRlcm5hbCBzdGF0ZS4NCiAqIEByZXR1cm4gICAgICB1bnNpZ25lZCBpbnRlZ2VyIGJldHdlZW4gMCBhbmQgMTUgaW5jbHVzaXZlLg0KICovDQpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHRpbnltdDMyX3JhbmQxNih0aW55bXQzMl90ICpzKQ0Kew0KICAgIHJldHVybiAodGlueW10MzJfZ2VuZXJhdGVfdWludDMyKHMpICYgMHhGKTsNCn0NCg0KDQovKioNCiAqIFRoaXMgZnVuY3Rpb24gb3V0cHV0cyBhIHBzZXVkby1yYW5kb20gaW50ZWdlciBpbiBbMCAuLiAyNTVdIHJhbmdlLg0KICogVXNlZCBieSBSTEMgRkVDIFNjaGVtZToNCiAqIGh0dHBzOi8vZGF0YXRyYWNrZXIuaWV0Zi5vcmcvZG9jL2RyYWZ0LWlldGYtdHN2d2ctcmxjLWZlYy1zY2hlbWUvDQogKg0KICogQHBhcmFtIHMgICAgIHBvaW50ZXIgdG8gdGlueW10IGludGVybmFsIHN0YXRlLg0KICogQHJldHVybiAgICAgIHVuc2lnbmVkIGludGVnZXIgYmV0d2VlbiAwIGFuZCAyNTUgaW5jbHVzaXZlLg0KICovDQpzdGF0aWMgaW5saW5lIHVpbnQzMl90IHRpbnltdDMyX3JhbmQyNTYodGlueW10MzJfdCAqcykNCnsNCiAgICByZXR1cm4gKHRpbnltdDMyX2dlbmVyYXRlX3VpbnQzMihzKSAmIDB4RkYpOw0KfQ0KDQo=
+/**
+ * SWiF Codec: an open-source sliding window FEC codec in C
+ * https://github.com/irtf-nwcrg/swif-codec
+ */
+
+/**
+ * Tiny Mersenne Twister, only 127 bit internal state.
+ * Derived from the reference implementation version 1.1 (2015/04/24)
+ * by Mutsuo Saito (Hiroshima University) and Makoto Matsumoto
+ * (Hiroshima University).
+ *
+ * PRNG coming from RLC FEC Scheme and TinyMT PRNG Internet-Drafts:
+ * https://datatracker.ietf.org/doc/draft-ietf-tsvwg-rlc-fec-scheme/
+ * https://datatracker.ietf.org/doc/draft-roca-tsvwg-tinymt32/
+ */
+
+
+/**
+ * tinymt32 internal state vector and parameters
+ */
+typedef struct {
+    uint32_t status[4];
+    uint32_t mat1;
+    uint32_t mat2;
+    uint32_t tmat;
+} tinymt32_t;
+
+
+/**
+ * This function initializes the internal state array with a 32-bit
+ * unsigned integer seed.
+ * @param s pointer to tinymt internal state.
+ * @param seed  a 32-bit unsigned integer used as a seed.
+ */
+void tinymt32_init     (tinymt32_t *	s,
+			uint32_t	seed);
+
+
+/**
+ * This function outputs a 32-bit unsigned integer from
+ * the internal state.
+ * @param s	pointer to tinymt internal state.
+ * @return	32-bit unsigned integer r (0 <= r < 2^32).
+ */
+uint32_t tinymt32_generate_uint32 (tinymt32_t * s);
+
+
+/**
+ * This function outputs a pseudo-random integer in [0 .. 15] range.
+ * Used by RLC FEC Scheme:
+ * https://datatracker.ietf.org/doc/draft-ietf-tsvwg-rlc-fec-scheme/
+ *
+ * @param s     pointer to tinymt internal state.
+ * @return      unsigned integer between 0 and 15 inclusive.
+ */
+static inline uint32_t tinymt32_rand16(tinymt32_t *s)
+{
+    return (tinymt32_generate_uint32(s) & 0xF);
+}
+
+
+/**
+ * This function outputs a pseudo-random integer in [0 .. 255] range.
+ * Used by RLC FEC Scheme:
+ * https://datatracker.ietf.org/doc/draft-ietf-tsvwg-rlc-fec-scheme/
+ *
+ * @param s     pointer to tinymt internal state.
+ * @return      unsigned integer between 0 and 255 inclusive.
+ */
+static inline uint32_t tinymt32_rand256(tinymt32_t *s)
+{
+    return (tinymt32_generate_uint32(s) & 0xFF);
+}
+

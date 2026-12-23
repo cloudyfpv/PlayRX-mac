@@ -1,1 +1,55 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfREJDQ19IX18NCiNkZWZpbmUgX19IQUxCQl9EQkNDX0hfXw0KI2lmZGVmIEhBTEJCX0RCQ0NfU1VQUE9SVA0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KCSNkZWZpbmUJSEFMQkJfR0VUX1BIWV9QVFIoYmIsIGJiX291dCwgcGh5X2lkeClcDQoJZG8gewkJCQkJCQkJXA0KCQlpZiAoKGJiLT5iYl9waHlfaG9va2VyKSAmJiAocGh5X2lkeCAhPSBiYi0+YmJfcGh5X2lkeCkgJiYgKGJiLT5waGxfY29tLT5kZXZfY2FwLmRiY2Nfc3VwKSkJXA0KCQkJCWJiX291dCA9IGJiLT5iYl9waHlfaG9va2VyOwkJXA0KCQllbHNlCQkJCQkJCVwNCgkJCQliYl9vdXQgPSBiYjsJCQkJXA0KCX0gd2hpbGUgKDApDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0VudW1dLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bU3RydWN0dXJlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0Kc3RydWN0IGJiX2RiY2NfaW5mbyB7DQoJYm9vbCB0bXBfdmFsOw0KfTsNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0Kc3RydWN0IGJiX2luZm87DQp2b2lkIGhhbGJiX2Nmb190cmtfam9pbnRfcGh5X2RlYyhzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0KZW51bSBiYl9wYXRoIGhhbGJiX2dldF9jdXJfcGh5X3ZhbGlkX3BhdGgoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfZGJjY19lYXJseV9pbml0KHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX2RiY2NfZGJnKHN0cnVjdCBiYl9pbmZvICpiYiwgY2hhciBpbnB1dFtdWzE2XSwgdTMyICpfdXNlZCwNCgkJICAgICAgIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQpzdHJ1Y3QgYmJfaW5mbyAqaGFsYmJfZ2V0X2N1cnJfYmJfcG9pbnRlcihzdHJ1Y3QgYmJfaW5mbyAqYmIsDQoJCQkJCSAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnUzMiBoYWxiYl9idWZmZXJfaW5pdF9waHkxKHN0cnVjdCBiYl9pbmZvICpiYl9waHlfMCk7DQojZW5kaWYNCiNlbmRpZg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_DBCC_H__
+#define __HALBB_DBCC_H__
+#ifdef HALBB_DBCC_SUPPORT
+/*@--------------------------[Define] ---------------------------------------*/
+	#define	HALBB_GET_PHY_PTR(bb, bb_out, phy_idx)\
+	do {								\
+		if ((bb->bb_phy_hooker) && (phy_idx != bb->bb_phy_idx) && (bb->phl_com->dev_cap.dbcc_sup))	\
+				bb_out = bb->bb_phy_hooker;		\
+		else							\
+				bb_out = bb;				\
+	} while (0)
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+/*@--------------------------[Structure]-------------------------------------*/
+struct bb_dbcc_info {
+	bool tmp_val;
+};
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+struct bb_info;
+void halbb_cfo_trk_joint_phy_dec(struct bb_info *bb);
+enum bb_path halbb_get_cur_phy_valid_path(struct bb_info *bb);
+void halbb_dbcc_early_init(struct bb_info *bb);
+void halbb_dbcc_dbg(struct bb_info *bb, char input[][16], u32 *_used,
+		       char *output, u32 *_out_len);
+struct bb_info *halbb_get_curr_bb_pointer(struct bb_info *bb,
+					  enum phl_phy_idx phy_idx);
+u32 halbb_buffer_init_phy1(struct bb_info *bb_phy_0);
+#endif
+#endif

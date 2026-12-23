@@ -1,1 +1,142 @@
-LyoqDQogKiBTV2lGIENvZGVjOiBhbiBvcGVuLXNvdXJjZSBzbGlkaW5nIHdpbmRvdyBGRUMgY29kZWMgaW4gQw0KICogaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvc3dpZi1jb2RlYw0KICovDQoNCi8qKg0KICogVGlueSBNZXJzZW5uZSBUd2lzdGVyLCBvbmx5IDEyNyBiaXQgaW50ZXJuYWwgc3RhdGUuDQogKiBEZXJpdmVkIGZyb20gdGhlIHJlZmVyZW5jZSBpbXBsZW1lbnRhdGlvbiB2ZXJzaW9uIDEuMSAoMjAxNS8wNC8yNCkNCiAqIGJ5IE11dHN1byBTYWl0byAoSGlyb3NoaW1hIFVuaXZlcnNpdHkpIGFuZCBNYWtvdG8gTWF0c3Vtb3RvDQogKiAoSGlyb3NoaW1hIFVuaXZlcnNpdHkpLg0KICoNCiAqIFBSTkcgY29taW5nIGZyb20gUkxDIEZFQyBTY2hlbWUgYW5kIFRpbnlNVCBQUk5HIEludGVybmV0LURyYWZ0czoNCiAqIGh0dHBzOi8vZGF0YXRyYWNrZXIuaWV0Zi5vcmcvZG9jL2RyYWZ0LWlldGYtdHN2d2ctcmxjLWZlYy1zY2hlbWUvDQogKiBodHRwczovL2RhdGF0cmFja2VyLmlldGYub3JnL2RvYy9kcmFmdC1yb2NhLXRzdndnLXRpbnltdDMyLw0KICovDQoNCiNpbmNsdWRlICJzd2lmX2luY2x1ZGVzLmgiDQoNCnN0YXRpYyB2b2lkIHRpbnltdDMyX25leHRfc3RhdGUgKHRpbnltdDMyX3QgKiBzKTsNCnN0YXRpYyB1aW50MzJfdCB0aW55bXQzMl90ZW1wZXIgKHRpbnltdDMyX3QgKiBzKTsNCg0KLyoqDQogKiBQYXJhbWV0ZXIgc2V0IHRvIHVzZSBmb3IgdGhpcyBJRVRGIHNwZWNpZmljYXRpb24uIERvbid0IGNoYW5nZS4NCiAqIFRoaXMgcGFyYW1ldGVyIHNldCBpcyB0aGUgZmlyc3QgZW50cnkgb2YgdGhlIHByZWNhbGN1bGF0ZWQNCiAqIHBhcmFtZXRlciBzZXRzIGluIGZpbGUgdGlueW10MzJkYy4wLjEwNDg1NzYudHh0LCBieSBLZW5qaQ0KICogUmlraXRha2UsIGF2YWlsYWJsZSBhdDoNCiAqICAgIGh0dHBzOi8vZ2l0aHViLmNvbS9qajFiZHgvdGlueW10ZGMtbG9uZ2JhdGNoL2Jsb2IvbWFzdGVyLw0KICogICAgdGlueW10MzJkYy90aW55bXQzMmRjLjAuMTA0ODU3Ni50eHQNCiAqIEl0IGlzIGFsc28gdGhlIHBhcmFtZXRlciBzZXQgdXNlZDoNCiAqICAgIFJpa2l0YWtlLCBLLiwgIlRpbnlNVCBQc2V1ZG8gUmFuZG9tIE51bWJlciBHZW5lcmF0b3IgZm9yDQogKiAgICBFcmxhbmciLCBBQ00gMTF0aCBTSUdQTEFOIEVybGFuZyBXb3Jrc2hvcCAoRXJsYW5nJzEyKSwNCiAqICAgIFNlcHRlbWJlciwgMjAxMi4NCiAqLw0KY29uc3QgdWludDMyX3QgIFRJTllNVDMyX01BVDFfUEFSQU0gPSBVSU5UMzJfQygweDhmNzAxMWVlKTsNCmNvbnN0IHVpbnQzMl90ICBUSU5ZTVQzMl9NQVQyX1BBUkFNID0gVUlOVDMyX0MoMHhmYzc4ZmYxZik7DQpjb25zdCB1aW50MzJfdCAgVElOWU1UMzJfVE1BVF9QQVJBTSA9IFVJTlQzMl9DKDB4Mzc5M2ZkZmYpOw0KDQovKioNCiAqIFRoaXMgZnVuY3Rpb24gaW5pdGlhbGl6ZXMgdGhlIGludGVybmFsIHN0YXRlIGFycmF5IHdpdGggYQ0KICogMzItYml0IHVuc2lnbmVkIGludGVnZXIgc2VlZC4NCiAqIEBwYXJhbSBzICAgICBwb2ludGVyIHRvIHRpbnltdCBpbnRlcm5hbCBzdGF0ZS4NCiAqIEBwYXJhbSBzZWVkICBhIDMyLWJpdCB1bnNpZ25lZCBpbnRlZ2VyIHVzZWQgYXMgYSBzZWVkLg0KICovDQp2b2lkIHRpbnltdDMyX2luaXQgKHRpbnltdDMyX3QgKiBzLCB1aW50MzJfdCBzZWVkKQ0Kew0KICAgIGNvbnN0IHVpbnQzMl90ICAgIE1JTl9MT09QID0gODsNCiAgICBjb25zdCB1aW50MzJfdCAgICBQUkVfTE9PUCA9IDg7DQogICAgcy0+c3RhdHVzWzBdID0gc2VlZDsNCiAgICBzLT5zdGF0dXNbMV0gPSBzLT5tYXQxID0gVElOWU1UMzJfTUFUMV9QQVJBTTsNCiAgICBzLT5zdGF0dXNbMl0gPSBzLT5tYXQyID0gVElOWU1UMzJfTUFUMl9QQVJBTTsNCiAgICBzLT5zdGF0dXNbM10gPSBzLT50bWF0ID0gVElOWU1UMzJfVE1BVF9QQVJBTTsNCiAgICBmb3IgKGludCBpID0gMTsgaSA8IE1JTl9MT09QOyBpKyspIHsNCiAgICAgICAgcy0+c3RhdHVzW2kgJiAzXSBePSBpICsgVUlOVDMyX0MoMTgxMjQzMzI1MykNCiAgICAgICAgICAgICogKHMtPnN0YXR1c1soaSAtIDEpICYgM10NCiAgICAgICAgICAgICAgIF4gKHMtPnN0YXR1c1soaSAtIDEpICYgM10gPj4gMzApKTsNCiAgICB9DQogICAgLyoNCiAgICAgKiBOQjogdGhlIHBhcmFtZXRlciBzZXQgb2YgdGhpcyBzcGVjaWZpY2F0aW9uIHdhcnJhbnRzDQogICAgICogdGhhdCBub25lIG9mIHRoZSBwb3NzaWJsZSAyXl4zMiBzZWVkcyBsZWFkcyB0byBhbg0KICAgICAqIGFsbC16ZXJvIDEyNy1iaXQgaW50ZXJuYWwgc3RhdGUuIFRoZXJlZm9yZSwgdGhlDQogICAgICogcGVyaW9kX2NlcnRpZmljYXRpb24oKSBmdW5jdGlvbiBvZiB0aGUgb3JpZ2luYWwNCiAgICAgKiBUaW55TVQzMiBzb3VyY2UgY29kZSBoYXMgYmVlbiBzYWZlbHkgcmVtb3ZlZC4gSWYNCiAgICAgKiBhbm90aGVyIHBhcmFtZXRlciBzZXQgaXMgdXNlZCwgdGhpcyBmdW5jdGlvbiB3aWxsDQogICAgICogaGF2ZSB0byBiZSByZS1pbnRyb2R1Y2VkIGhlcmUuDQogICAgICovDQogICAgZm9yIChpbnQgaSA9IDA7IGkgPCBQUkVfTE9PUDsgaSsrKSB7DQogICAgICAgIHRpbnltdDMyX25leHRfc3RhdGUocyk7DQogICAgfQ0KfQ0KDQovKioNCiAqIFRoaXMgZnVuY3Rpb24gb3V0cHV0cyBhIDMyLWJpdCB1bnNpZ25lZCBpbnRlZ2VyIGZyb20NCiAqIHRoZSBpbnRlcm5hbCBzdGF0ZS4NCiAqIEBwYXJhbSBzCXBvaW50ZXIgdG8gdGlueW10IGludGVybmFsIHN0YXRlLg0KICogQHJldHVybgkzMi1iaXQgdW5zaWduZWQgaW50ZWdlciByICgwIDw9IHIgPCAyXjMyKS4NCiAqLw0KdWludDMyX3QgdGlueW10MzJfZ2VuZXJhdGVfdWludDMyICh0aW55bXQzMl90ICogcykNCnsNCiAgICB0aW55bXQzMl9uZXh0X3N0YXRlKHMpOw0KICAgIHJldHVybiB0aW55bXQzMl90ZW1wZXIocyk7DQp9DQoNCi8qKg0KICogSW50ZXJuYWwgdGlueW10MzIgY29uc3RhbnRzIGFuZCBmdW5jdGlvbnMuDQogKiBVc2VycyBzaG91bGQgbm90IGNhbGwgdGhlc2UgZnVuY3Rpb25zIGRpcmVjdGx5Lg0KICovDQpjb25zdCB1aW50MzJfdAlUSU5ZTVQzMl9TSDAgPSAxOw0KY29uc3QgdWludDMyX3QJVElOWU1UMzJfU0gxID0gMTA7DQpjb25zdCB1aW50MzJfdAlUSU5ZTVQzMl9TSDggPSA4Ow0KY29uc3QgdWludDMyX3QJVElOWU1UMzJfTUFTSyA9IFVJTlQzMl9DKDB4N2ZmZmZmZmYpOw0KDQovKioNCiAqIFRoaXMgZnVuY3Rpb24gY2hhbmdlcyB0aGUgaW50ZXJuYWwgc3RhdGUgb2YgdGlueW10MzIuDQogKiBAcGFyYW0gcwlwb2ludGVyIHRvIHRpbnltdCBpbnRlcm5hbCBzdGF0ZS4NCiAqLw0Kc3RhdGljIHZvaWQgdGlueW10MzJfbmV4dF9zdGF0ZSAodGlueW10MzJfdCAqIHMpDQp7DQogICAgdWludDMyX3QgeDsNCiAgICB1aW50MzJfdCB5Ow0KDQogICAgeSA9IHMtPnN0YXR1c1szXTsNCiAgICB4ID0gKHMtPnN0YXR1c1swXSAmIFRJTllNVDMyX01BU0spDQogICAgICAgIF4gcy0+c3RhdHVzWzFdDQogICAgICAgIF4gcy0+c3RhdHVzWzJdOw0KICAgIHggXj0gKHggPDwgVElOWU1UMzJfU0gwKTsNCiAgICB5IF49ICh5ID4+IFRJTllNVDMyX1NIMCkgXiB4Ow0KICAgIHMtPnN0YXR1c1swXSA9IHMtPnN0YXR1c1sxXTsNCiAgICBzLT5zdGF0dXNbMV0gPSBzLT5zdGF0dXNbMl07DQogICAgcy0+c3RhdHVzWzJdID0geCBeICh5IDw8IFRJTllNVDMyX1NIMSk7DQogICAgcy0+c3RhdHVzWzNdID0geTsNCiAgICAvKg0KICAgICAqIFRoZSBpZiAoeSAmIDEpIHsuLi59IGJsb2NrIGJlbG93IHJlcGxhY2VzOg0KICAgICAqICAgICBzLT5zdGF0dXNbMV0gXj0gLSgoaW50MzJfdCkoeSAmIDEpKSAmIHMtPm1hdDE7DQogICAgICogICAgIHMtPnN0YXR1c1syXSBePSAtKChpbnQzMl90KSh5ICYgMSkpICYgcy0+bWF0MjsNCiAgICAgKiBUaGUgYWRvcHRlZCBjb2RlIGlzIGVxdWl2YWxlbnQgdG8gdGhlIG9yaWdpbmFsIGNvZGUNCiAgICAgKiBidXQgZG9lcyBub3QgZGVwZW5kIG9uIHRoZSByZXByZXNlbnRhdGlvbiBvZiBuZWdhdGl2ZQ0KICAgICAqIGludGVnZXJzIGJ5IDIncyBjb21wbGVtZW50cy4gSXQgaXMgdGhlcmVmb3JlIG1vcmUNCiAgICAgKiBwb3J0YWJsZSwgYnV0IGluY2x1ZGVzIGFuIGlmLWJyYW5jaCB3aGljaCBtYXkgc2xvdw0KICAgICAqIGRvd24gdGhlIGdlbmVyYXRpb24gc3BlZWQuDQogICAgICovDQogICAgaWYgKHkgJiAxKSB7DQogICAgICAgICBzLT5zdGF0dXNbMV0gXj0gcy0+bWF0MTsNCiAgICAgICAgIHMtPnN0YXR1c1syXSBePSBzLT5tYXQyOw0KICAgICB9DQp9DQoNCi8qKg0KICogVGhpcyBmdW5jdGlvbiBvdXRwdXRzIGEgMzItYml0IHVuc2lnbmVkIGludGVnZXIgZnJvbQ0KICogdGhlIGludGVybmFsIHN0YXRlLg0KICogQHBhcmFtIHMJcG9pbnRlciB0byB0aW55bXQgaW50ZXJuYWwgc3RhdGUuDQogKiBAcmV0dXJuCTMyLWJpdCB1bnNpZ25lZCBwc2V1ZG8tcmFuZG9tIG51bWJlci4NCiAqLw0Kc3RhdGljIHVpbnQzMl90IHRpbnltdDMyX3RlbXBlciAodGlueW10MzJfdCAqIHMpDQp7DQogICAgdWludDMyX3QgdDAsIHQxOw0KICAgIHQwID0gcy0+c3RhdHVzWzNdOw0KICAgIHQxID0gcy0+c3RhdHVzWzBdICsgKHMtPnN0YXR1c1syXSA+PiBUSU5ZTVQzMl9TSDgpOw0KICAgIHQwIF49IHQxOw0KICAgIHQwIF49IC0oKGludDMyX3QpKHQxICYgMSkpICYgcy0+dG1hdDsNCiAgICByZXR1cm4gdDA7DQp9DQoNCg==
+/**
+ * SWiF Codec: an open-source sliding window FEC codec in C
+ * https://github.com/irtf-nwcrg/swif-codec
+ */
+
+/**
+ * Tiny Mersenne Twister, only 127 bit internal state.
+ * Derived from the reference implementation version 1.1 (2015/04/24)
+ * by Mutsuo Saito (Hiroshima University) and Makoto Matsumoto
+ * (Hiroshima University).
+ *
+ * PRNG coming from RLC FEC Scheme and TinyMT PRNG Internet-Drafts:
+ * https://datatracker.ietf.org/doc/draft-ietf-tsvwg-rlc-fec-scheme/
+ * https://datatracker.ietf.org/doc/draft-roca-tsvwg-tinymt32/
+ */
+
+#include "swif_includes.h"
+
+static void tinymt32_next_state (tinymt32_t * s);
+static uint32_t tinymt32_temper (tinymt32_t * s);
+
+/**
+ * Parameter set to use for this IETF specification. Don't change.
+ * This parameter set is the first entry of the precalculated
+ * parameter sets in file tinymt32dc.0.1048576.txt, by Kenji
+ * Rikitake, available at:
+ *    https://github.com/jj1bdx/tinymtdc-longbatch/blob/master/
+ *    tinymt32dc/tinymt32dc.0.1048576.txt
+ * It is also the parameter set used:
+ *    Rikitake, K., "TinyMT Pseudo Random Number Generator for
+ *    Erlang", ACM 11th SIGPLAN Erlang Workshop (Erlang'12),
+ *    September, 2012.
+ */
+const uint32_t  TINYMT32_MAT1_PARAM = UINT32_C(0x8f7011ee);
+const uint32_t  TINYMT32_MAT2_PARAM = UINT32_C(0xfc78ff1f);
+const uint32_t  TINYMT32_TMAT_PARAM = UINT32_C(0x3793fdff);
+
+/**
+ * This function initializes the internal state array with a
+ * 32-bit unsigned integer seed.
+ * @param s     pointer to tinymt internal state.
+ * @param seed  a 32-bit unsigned integer used as a seed.
+ */
+void tinymt32_init (tinymt32_t * s, uint32_t seed)
+{
+    const uint32_t    MIN_LOOP = 8;
+    const uint32_t    PRE_LOOP = 8;
+    s->status[0] = seed;
+    s->status[1] = s->mat1 = TINYMT32_MAT1_PARAM;
+    s->status[2] = s->mat2 = TINYMT32_MAT2_PARAM;
+    s->status[3] = s->tmat = TINYMT32_TMAT_PARAM;
+    for (int i = 1; i < MIN_LOOP; i++) {
+        s->status[i & 3] ^= i + UINT32_C(1812433253)
+            * (s->status[(i - 1) & 3]
+               ^ (s->status[(i - 1) & 3] >> 30));
+    }
+    /*
+     * NB: the parameter set of this specification warrants
+     * that none of the possible 2^^32 seeds leads to an
+     * all-zero 127-bit internal state. Therefore, the
+     * period_certification() function of the original
+     * TinyMT32 source code has been safely removed. If
+     * another parameter set is used, this function will
+     * have to be re-introduced here.
+     */
+    for (int i = 0; i < PRE_LOOP; i++) {
+        tinymt32_next_state(s);
+    }
+}
+
+/**
+ * This function outputs a 32-bit unsigned integer from
+ * the internal state.
+ * @param s	pointer to tinymt internal state.
+ * @return	32-bit unsigned integer r (0 <= r < 2^32).
+ */
+uint32_t tinymt32_generate_uint32 (tinymt32_t * s)
+{
+    tinymt32_next_state(s);
+    return tinymt32_temper(s);
+}
+
+/**
+ * Internal tinymt32 constants and functions.
+ * Users should not call these functions directly.
+ */
+const uint32_t	TINYMT32_SH0 = 1;
+const uint32_t	TINYMT32_SH1 = 10;
+const uint32_t	TINYMT32_SH8 = 8;
+const uint32_t	TINYMT32_MASK = UINT32_C(0x7fffffff);
+
+/**
+ * This function changes the internal state of tinymt32.
+ * @param s	pointer to tinymt internal state.
+ */
+static void tinymt32_next_state (tinymt32_t * s)
+{
+    uint32_t x;
+    uint32_t y;
+
+    y = s->status[3];
+    x = (s->status[0] & TINYMT32_MASK)
+        ^ s->status[1]
+        ^ s->status[2];
+    x ^= (x << TINYMT32_SH0);
+    y ^= (y >> TINYMT32_SH0) ^ x;
+    s->status[0] = s->status[1];
+    s->status[1] = s->status[2];
+    s->status[2] = x ^ (y << TINYMT32_SH1);
+    s->status[3] = y;
+    /*
+     * The if (y & 1) {...} block below replaces:
+     *     s->status[1] ^= -((int32_t)(y & 1)) & s->mat1;
+     *     s->status[2] ^= -((int32_t)(y & 1)) & s->mat2;
+     * The adopted code is equivalent to the original code
+     * but does not depend on the representation of negative
+     * integers by 2's complements. It is therefore more
+     * portable, but includes an if-branch which may slow
+     * down the generation speed.
+     */
+    if (y & 1) {
+         s->status[1] ^= s->mat1;
+         s->status[2] ^= s->mat2;
+     }
+}
+
+/**
+ * This function outputs a 32-bit unsigned integer from
+ * the internal state.
+ * @param s	pointer to tinymt internal state.
+ * @return	32-bit unsigned pseudo-random number.
+ */
+static uint32_t tinymt32_temper (tinymt32_t * s)
+{
+    uint32_t t0, t1;
+    t0 = s->status[3];
+    t1 = s->status[0] + (s->status[2] >> TINYMT32_SH8);
+    t0 ^= t1;
+    t0 ^= -((int32_t)(t1 & 1)) & s->tmat;
+    return t0;
+}
+

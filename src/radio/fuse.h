@@ -1,1 +1,46 @@
-Ly8gRnVzaW9uOiB0aGUgdHdvIGFudGVubmFzIG9mIHRoZSA4ODEyQlUgYWRkZWQgdGhyb3VnaCBhIHNob3J0IGZpbHRlciBlYWNoLCBpbnN0ZWFkIG9mIG9uZSB3ZWlnaHQgZWFjaCAoY29tYmluZS5oKS4KLy8KLy8gRGl2ZXJzaXR5J3Mgb25lIHdlaWdodCBwZXIgYW50ZW5uYSBpcyB0aGUgYmVzdCB0aGVyZSBpcyB3aGVuIGFsbCBvZiB0aGUgc2lnbmFsIHJlYWNoZXMgYW4gYW50ZW5uYSBhdCBvbmUgbW9tZW50LgovLyBPZmYgd2FsbHMgYW5kIHRoZSBncm91bmQgcGFydCBvZiBpdCBhcnJpdmVzIGxhdGVyLCB3aGljaCB3ZWFrZW5zIHNvbWUgZnJlcXVlbmNpZXMgYW5kIG5vdCBvdGhlcnMsIGRpZmZlcmVudGx5IG9uCi8vIGVhY2ggYW50ZW5uYTsgYW5kIGF0IDIwIE1TL3MgYSBnb29kIHBhcnQgb2YgdGhlIG5vaXNlIGxpZXMgb3V0c2lkZSB0aGUgc2lnbmFsLiBBIGZpbHRlciBvZiBrVGFwcyBzYW1wbGVzIHBlcgovLyBhbnRlbm5hIGNhbiBhbnN3ZXIgYm90aC4gSXRzIGNvZWZmaWNpZW50cyBjb21lIGZyb20gdGhlIHNpZ25hbCBpdHNlbGY6IGFuIEZNIGNhcnJpZXIncyBzdHJlbmd0aCBuZXZlciBjaGFuZ2VzLCBzbwovLyB0aGV5IGFyZSB0aGUgb25lcyB0aGF0IGJyaW5nIHdoYXQgY29tZXMgb3V0IGNsb3Nlc3QgdG8gYSBjYXJyaWVyIG9mIGNvbnN0YW50IHN0cmVuZ3RoICh0aGUgbGVhc3Qtc3F1YXJlcyBjb25zdGFudAovLyBtb2R1bHVzIG1ldGhvZCksIHdvcmtlZCBvdXQgYWZyZXNoIGV2ZXJ5IGJsb2NrICh+NTAgdXMpIHdpdGggYSBtZW1vcnkgb2YgYSBmZXcgYmxvY2tzLgovLwovLyBPbiBhIGNsZWFuIHNpZ25hbCB0aGUgZmlsdGVycyBjYW4gb25seSBhZGQgdGhlaXIgb3duIHNtYWxsIGVycm9ycywgc28gd2hhdCBpcyB1c2VkIG1vdmVzIG92ZXIgdG8gRGl2ZXJzaXR5J3MKLy8gd2VpZ2h0cyBhcyB0aGUgc2lnbmFsIGdldHMgY2xlYW4sIGFuZCBhbHNvIHdoZXJlIHRoZXJlIGlzIG5vIHNpZ25hbCB0byBnbyBieSAoc3RhdGljIHN0YXlzIHN0YXRpYykuIFRoZSBzaWduYWwKLy8gY29tZXMgb3V0IGtEZWxheSBzYW1wbGVzICgwLjEgdXMpIGxhdGVyIHRoYW4gaXQgd2VudCBpbiwgYWx3YXlzLCBzbyBtb3ZpbmcgYmV0d2VlbiB0aGUgdHdvIG5ldmVyIHNob3dzLgojcHJhZ21hIG9uY2UKI2luY2x1ZGUgPGNvbXBsZXg+CiNpbmNsdWRlIDxjc3RkZGVmPgoKbmFtZXNwYWNlIGFyeCB7CgpjbGFzcyBGdXNlciB7CnB1YmxpYzoKICB1c2luZyBjZiA9IHN0ZDo6Y29tcGxleDxmbG9hdD47CiAgc3RhdGljIGNvbnN0ZXhwciBpbnQga1RhcHMgPSA1LCBrRGVsYXkgPSBrVGFwcyAvIDI7CiAgc3RhdGljIGNvbnN0ZXhwciBzaXplX3Qga01heCA9IDEwMjQ7ICAvLyB0aGUgbG9uZ2VzdCBibG9jawoKICB2b2lkIHJlc2V0KCkgeyAqdGhpcyA9IEZ1c2Vye307IH0KICAvLyBhLCBiOiB0aGUgcGF0aHMgb2Ygb25lIGJsb2NrLCBpbiBzdGVwIGluIHRpbWU7IGRjYSwgZGNiOiB0aGVpciBEQzsgd2EsIHdiOiBEaXZlcnNpdHkncyB3ZWlnaHRzIGZvciB0aGlzIGJsb2NrLgogIC8vIGEgaXMgcmVwbGFjZWQgYnkgdGhlIGZ1c2VkIHNpZ25hbC4KICB2b2lkIGJsb2NrKGNmICphLCBjb25zdCBjZiAqYiwgc2l6ZV90IG4sIGNmIGRjYSwgY2YgZGNiLCBjZiB3YSwgY2Ygd2IpOwogIC8vIEhvdyBtdWNoIG9mIHRoZSBvdXRwdXQgdGhlIGZpbHRlcnMgbWFkZSBzaW5jZSB0aGUgbGFzdCBjYWxsICgwLi4xKQogIGZsb2F0IHRha2Vfc2hhcmUoKTsKCnByaXZhdGU6CiAgdXNpbmcgY2QgPSBzdGQ6OmNvbXBsZXg8ZG91YmxlPjsKICBzdGF0aWMgY29uc3RleHByIGludCBrTiA9IDIgKiBrVGFwcywga0ggPSBrVGFwcyAtIDE7CiAgYm9vbCBzb2x2ZShjb25zdCBjZCAqcCwgY2QgKncpIGNvbnN0OwoKICBhbGlnbmFzKDY0KSBmbG9hdCBfclsyXVtrSCArIGtNYXhdID0ge30sIF9pWzJdW2tIICsga01heF0gPSB7fTsgIC8vIGVhY2ggcGF0aDogdGhlIGxhc3Qga0ggc2FtcGxlcywgdGhlbiB0aGUgYmxvY2sKICBjZCBfY1trTl1ba05dID0ge30sIF9wW2tOXSA9IHt9OyAgLy8gb3ZlciB0aGUgbGFzdCBmZXcgYmxvY2tzOiB4X3UgKiBjb25qKHhfdiksIGFuZCB0YXJnZXQgKiBjb25qKHhfdSkgKGxvd2VyIGhhbGYpCiAgZG91YmxlIF9tMiA9IDAsIF9tNCA9IDA7ICAvLyBEaXZlcnNpdHkncyBvdXRwdXQ6IGl0cyBzdHJlbmd0aCdzIG1vbWVudHMKICBjZiBfd1trTl0gPSB7fTsgICAgICAgICAgIC8vIHRoZSBjb2VmZmljaWVudHMgYXQgdGhlIGVuZCBvZiB0aGUgbGFzdCBibG9jayAob3V0cHV0ID0gc3VtIG9mIF93W2tdICogeF9rKQogIGJvb2wgX2luaXQgPSBmYWxzZTsKICBkb3VibGUgX2cgPSAwOwogIHNpemVfdCBfbmcgPSAwOwp9OwoKfSAgLy8gbmFtZXNwYWNlIGFyeAo=
+// Fusion: the two antennas of the 8812BU added through a short filter each, instead of one weight each (combine.h).
+//
+// Diversity's one weight per antenna is the best there is when all of the signal reaches an antenna at one moment.
+// Off walls and the ground part of it arrives later, which weakens some frequencies and not others, differently on
+// each antenna; and at 20 MS/s a good part of the noise lies outside the signal. A filter of kTaps samples per
+// antenna can answer both. Its coefficients come from the signal itself: an FM carrier's strength never changes, so
+// they are the ones that bring what comes out closest to a carrier of constant strength (the least-squares constant
+// modulus method), worked out afresh every block (~50 us) with a memory of a few blocks.
+//
+// On a clean signal the filters can only add their own small errors, so what is used moves over to Diversity's
+// weights as the signal gets clean, and also where there is no signal to go by (static stays static). The signal
+// comes out kDelay samples (0.1 us) later than it went in, always, so moving between the two never shows.
+#pragma once
+#include <complex>
+#include <cstddef>
+
+namespace arx {
+
+class Fuser {
+public:
+  using cf = std::complex<float>;
+  static constexpr int kTaps = 5, kDelay = kTaps / 2;
+  static constexpr size_t kMax = 1024;  // the longest block
+
+  void reset() { *this = Fuser{}; }
+  // a, b: the paths of one block, in step in time; dca, dcb: their DC; wa, wb: Diversity's weights for this block.
+  // a is replaced by the fused signal.
+  void block(cf *a, const cf *b, size_t n, cf dca, cf dcb, cf wa, cf wb);
+  // How much of the output the filters made since the last call (0..1)
+  float take_share();
+
+private:
+  using cd = std::complex<double>;
+  static constexpr int kN = 2 * kTaps, kH = kTaps - 1;
+  bool solve(const cd *p, cd *w) const;
+
+  alignas(64) float _r[2][kH + kMax] = {}, _i[2][kH + kMax] = {};  // each path: the last kH samples, then the block
+  cd _c[kN][kN] = {}, _p[kN] = {};  // over the last few blocks: x_u * conj(x_v), and target * conj(x_u) (lower half)
+  double _m2 = 0, _m4 = 0;  // Diversity's output: its strength's moments
+  cf _w[kN] = {};           // the coefficients at the end of the last block (output = sum of _w[k] * x_k)
+  bool _init = false;
+  double _g = 0;
+  size_t _ng = 0;
+};
+
+}  // namespace arx

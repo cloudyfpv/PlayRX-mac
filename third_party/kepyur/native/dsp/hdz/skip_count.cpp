@@ -1,1 +1,181 @@
-I2luY2x1ZGUgInNraXBfY291bnQuaCINCg0KI2luY2x1ZGUgPGFsZ29yaXRobT4NCiNpbmNsdWRlIDxjbWF0aD4NCiNpbmNsdWRlIDxjc3RyaW5nPg0KDQojaW5jbHVkZSAiZG91YnQuaCINCiNpbmNsdWRlICJzeW1ib2xfa2luZC5oIg0KDQpuYW1lc3BhY2UgaGR6IHsNCg0KbmFtZXNwYWNlIHsNCi8vIG1vdmFibGUoKTogYSB0YWtlbiBzeW1ib2wgZ29lcyB3aGVuIGl0IGxpZXMgdGhpcyBtdWNoIGxpa2Ugb25lIHdpdGhvdXQgY2VsbHM7IG9uZSBwYXNzZWQgb3ZlciBjb21lcyBiYWNrIG9ubHkNCi8vIHdoZW4gaXQgbGllcyBsZXNzIGxpa2Ugb25lIHRoYW4gdGhpcy4gYWxpa2UoKTogdHdvIHN5bWJvbHMgbHlpbmcgd2l0aGluIHRoaXMgb2YgZWFjaCBvdGhlci4NCmNvbnN0ZXhwciBmbG9hdCBEUk9QX0hPVyA9IDAuMTVmLCBUQUtFX0hPVyA9IDAuM2YsIEFMSUtFID0gMC4yZjsNCn0gIC8vIG5hbWVzcGFjZQ0KDQpTa2lwQ291bnQ6OlNraXBDb3VudCgpIHsgdW5zdXJlXy5yZXNlcnZlKDEwMjQpOyB9ICAvLyAobW9yZSB0aGFuIGEgZnJhbWUgaGFzIHN5bWJvbHM6IDg1MyBhdCBtb3N0LCBtb2RlLmgpDQoNCnZvaWQgU2tpcENvdW50Ojptb2RlKCkgew0KICBzdGQ6OmZpbGwoc3RkOjpiZWdpbihoYWRfKSwgc3RkOjplbmQoaGFkXyksIHVpbnQxNl90KDApKTsNCiAgdGF1Z2h0XyA9IDAsIGtub3duXyA9IGZhbHNlOw0KfQ0KDQpib29sIFNraXBDb3VudDo6aGFzKGludCBjb3VudCkgY29uc3Qgew0KICByZXR1cm4gY291bnQgPj0gMCAmJiBjb3VudCA8IENPVU5UUyAmJiBoYWRfW2NvdW50XSA+PSBzdGQ6Om1heChUV0lDRSwgdGF1Z2h0XyAvIFNIQVJFKTsNCn0NCg0Kdm9pZCBTa2lwQ291bnQ6OnRlYWNoKGludCBjb3VudCkgew0KICBoYWRfW3N0ZDo6bWluKGNvdW50LCBDT1VOVFMgLSAxKV0rKzsNCiAgaWYgKCsrdGF1Z2h0XyA9PSBGVUxMKSB7DQogICAgdGF1Z2h0XyA9IDA7DQogICAgZm9yICh1aW50MTZfdCAmbiA6IGhhZF8pIG4gLz0gMiwgdGF1Z2h0XyArPSBuOw0KICB9DQogIGtub3duXyA9IGZhbHNlOw0KICBmb3IgKGludCBjID0gMDsgYyA8IENPVU5UUyAmJiAha25vd25fOyBjKyspIGtub3duXyA9IGhhcyhjKTsNCn0NCg0KLy8gVGhlIGNvdW50IHRoZSBmcmFtZSBpcyB0byBoYXZlOiBpdHMgb3duIHdoZW4gdGhhdCBpcyBvbmUgb2YgdGhlIG1vZGUncyBhbmQgbm9uZSBvZiBpdHMgc3ltYm9scyB3YXMgbG9zdC4gV2l0aCBsb3N0DQovLyBzeW1ib2xzLCBhbnkgb2Ygd2hpY2ggbWF5IGhhdmUgYmVlbiBvbmUgd2l0aG91dCBjZWxscywgdGhlIGNvbW1vbmVzdCBvZiB0aGUgbW9kZSdzIGNvdW50cyBpdCBjYW4gaGF2ZSB3aXRoIHNvbWUgb2YNCi8vIHRoZW0gdGFrZW4gb3V0LiBFbHNlIHRoZSBuZWFyZXN0IG9mIHRoZSBtb2RlJ3MgY291bnRzLCB0aGUgY29tbW9uZXIgb2YgdHdvIGFzIG5lYXIuDQppbnQgU2tpcENvdW50OjphaW0oKSBjb25zdCB7DQogIGludCBsb3N0ID0gMDsNCiAgZm9yIChjb25zdCBFbnRyeSAmZSA6IHVuc3VyZV8pIGxvc3QgKz0gZS5kLnRvb2sgPT0gVG9vazo6TG9zdCAmJiBlLmQubGVuOw0KICBpbnQgYmVzdCA9IC0xOw0KICBmb3IgKGludCBjID0gc2tpcHNfOyBjIDw9IHNraXBzXyArIGxvc3Q7IGMrKykNCiAgICBpZiAoaGFzKGMpICYmIChiZXN0IDwgMCB8fCBoYWRfW2NdID4gaGFkX1tiZXN0XSkpIGJlc3QgPSBjOw0KICBmb3IgKGludCBkID0gMTsgYmVzdCA8IDAgJiYgZCA8IENPVU5UUzsgZCsrKSB7DQogICAgY29uc3QgYm9vbCBsbyA9IGhhcyhza2lwc18gLSBkKSwgaGkgPSBoYXMoc2tpcHNfICsgZCk7DQogICAgaWYgKGxvIHx8IGhpKSBiZXN0ID0gbG8gJiYgKCFoaSB8fCBoYWRfW3NraXBzXyAtIGRdID49IGhhZF9bc2tpcHNfICsgZF0pID8gc2tpcHNfIC0gZCA6IHNraXBzXyArIGQ7DQogIH0NCiAgcmV0dXJuIGJlc3QgPCAwID8gc2tpcHNfIDogYmVzdDsNCn0NCg0KLy8gV2hldGhlciBzZXR0bGUoKSBtYXkgbW92ZSBhIGRvdWJ0ZnVsIHN5bWJvbDogdGFrZSBvbmUgdGhhdCB3YXMgdGFrZW4gb3V0LCBvciBvbmUgcGFzc2VkIG92ZXIgYmFjay4gVGhhdCB0aGUgY291bnQNCi8vIGlzIG5vdCBvbmUgb2YgdGhlIG1vZGUncyBpcyBubyByZWFzb24gYnkgaXRzZWxmOiB0aGUgc3ltYm9sIG11c3QgYWxzbyBsb29rIGxpa2UgdGhlIG90aGVyIGtpbmQuIE9uZSB3aXRob3V0IGNlbGxzDQovLyBoYXMgaXRzIHBvaW50cyBvbiB0aGUgYXhlcyAoaG93IDEuMDsgYSBwaWN0dXJlIHN5bWJvbCAtMC45KSBhbmQgaXMgMS4zIHggYXMgbG91ZCBhcyBpdHMgbmVpZ2hib3VycyAoYSBwaWN0dXJlIHN5bWJvbA0KLy8gMS4wKS4gTUVBU1VSRUQgKGFwb29ydjFpbi9mcHZEUk9JRCwgUzI1IFVsdHJhLCAyMDI2LTEyLTE1LCByZWMtMDcyNjIyIGFuZCByZWMtMjA0MDM0KTogYnkgdGhlIGNvdW50IGFsb25lIHBpY3R1cmUNCi8vIHN5bWJvbHMgaW4gbm9pc2Ugd2VyZSB0YWtlbiBvdXQgKGhvdyAtMC4xOSAuLiAtMC4wMyksIGFuZCBzeW1ib2xzIHRha2VuIGJhY2sgdGhhdCB3ZXJlIGxvdWQgb25lcywgdGhlIGZyYW1lIG5vaXNlDQovLyBmcm9tIHRoZXJlIGRvd24uIEFuZCBvbmUgdGFrZW4gYmFjayBtdXN0IGxpZSBtb3JlIGxpa2UgYSBwaWN0dXJlIHN5bWJvbCB0aGFuIGxpa2Ugb25lIHdpdGhvdXQgY2VsbHMgKFRBS0VfSE9XKTogaW4NCi8vIDU0MHA5MCB0aGUgaGVhZGVyJ3Mga2luZCBhdCB0aGUgcGljdHVyZSdzIGZpcnN0IHN5bWJvbCAoMzgpIGNvbWVzIGluIHNvbWUgZnJhbWVzIGFuZCBub3QgaW4gb3RoZXJzLCBhbmQgaXMgYmFyZWx5DQovLyBsb3VkZXIgdGhhbiBpdHMgbmVpZ2hib3VycyAoMS4wOCAuLiAxLjEyKTsgdGFrZW4gYmFjayBieSBpdHMgbG91ZG5lc3MgYWxvbmUsIHRoZSBmcmFtZSdzIGV2ZXJ5IGNlbGwgd2VudCBhIHN5bWJvbA0KLy8gb2ZmIChrcF9oZHpfdGVzdHMgdHdvX3N0YXJ0c19hc19yZWNvcmRlZCBhdCA4IGRCKS4gQSBsb3N0IHN5bWJvbCBtYXkgZ28gZWl0aGVyIHdheS4NCmJvb2wgU2tpcENvdW50Ojptb3ZhYmxlKGNvbnN0IERvdWJ0ZnVsICZkKSB7DQogIGlmICghZC5sZW4pIHJldHVybiBmYWxzZTsNCiAgaWYgKGQudG9vayA9PSBUb29rOjpMb3N0KSByZXR1cm4gdHJ1ZTsNCiAgY29uc3QgYm9vbCBsb3VkID0gZC5sb3VkID4gU3ltYm9sS2luZHM6OkxPVURFUjsNCiAgcmV0dXJuIHRha2VuKGQpID8gZC5ob3cgPiBEUk9QX0hPVyB8fCBsb3VkIDogIWxvdWQgJiYgZC5ob3cgPCBUQUtFX0hPVzsNCn0NCg0KYm9vbCBTa2lwQ291bnQ6OmFsaWtlKGNvbnN0IERvdWJ0ZnVsICZhLCBjb25zdCBEb3VidGZ1bCAmYikgew0KICByZXR1cm4gdGFrZW4oYSkgPT0gdGFrZW4oYikgJiYgc3RkOjpmYWJzKGEuaG93IC0gYi5ob3cpIDwgQUxJS0U7DQp9DQoNCnZvaWQgU2tpcENvdW50Ojpkb3VidGZ1bChjb25zdCBEb3VidGZ1bCAmZCwgY29uc3QgdWludDhfdCAqY2VsbHMpIHsNCiAgc2tpcHNfICs9ICF0YWtlbihkKTsNCiAgdW5zdXJlXy5wdXNoX2JhY2soe2QsIHVpbnQzMl90KHNwYXJlXy5zaXplKCkpLCBmYWxzZSwgMCwgMH0pOw0KICBpZiAoIXRha2VuKGQpKSBzcGFyZV8uaW5zZXJ0KHNwYXJlXy5lbmQoKSwgY2VsbHMsIGNlbGxzICsgZC5sZW4pOw0KICAvLyBmaXJtKCk6IGEgc3ltYm9sIHRoYXQgbWF5IG1vdmUgaG9sZHMgdGhlIGNlbGxzIGZyb20gaXRzIG93biBvbi4gKE5vdCBmcm9tIGFuIGVhcmxpZXIgb25lIHRoYXQgbGllcyBsaWtlIGl0OiB0aGUNCiAgLy8gY2VsbHMgYmVmb3JlIGl0IG1heSBiZSBnaXZlbiBhbHJlYWR5OiBzZXR0bGUoKSBkb3VidHMgbm9uZSBvZiB0aGVtLikNCiAgaWYgKG1vdmFibGUoZCkpIGhvbGRfID0gc3RkOjptaW48c2l6ZV90Pihob2xkXywgZC5hdCk7DQp9DQoNCmJvb2wgU2tpcENvdW50OjpzZXR0bGUodWludDhfdCAqY2VsbHMsIHNpemVfdCAmbl9jZWxscywgc2l6ZV90IHJvb20sIGJvb2wgcmh5dGhtLCBib29sIGhlYWRlcikgew0KICBzZXR0bGVkXyA9IHRydWU7DQogIC8vIE5vIHN5bWJvbCB0aGF0IG1heSBtb3ZlOiB0aGUgY291bnQgaXMgdGhlIGZyYW1lJ3Mgb3duLCBhcyBzdXJlbHkgYXMgYW55IGlzLCBhbmQgaXQgdGVhY2hlcyBpdA0KICBpZiAocmh5dGhtICYmIGhlYWRlciAmJiBzdGQ6Om5vbmVfb2YodW5zdXJlXy5iZWdpbigpLCB1bnN1cmVfLmVuZCgpLCBbXShjb25zdCBFbnRyeSAmZSkgeyByZXR1cm4gbW92YWJsZShlLmQpOyB9KSkNCiAgICB0ZWFjaChza2lwc18pOw0KICBpZiAodW5zdXJlXy5lbXB0eSgpIHx8ICFrbm93bl8pIHJldHVybiB0cnVlOw0KICBjb25zdCBpbnQgYWltID0gdGhpcy0+YWltKCk7DQogIGlmIChhaW0gPT0gc2tpcHNfKSByZXR1cm4gdHJ1ZTsNCg0KICAvLyBXaGljaCBzeW1ib2xzIHRvIG1vdmU6IHRvbyBmZXcgcGFzc2VkIG92ZXIsIGFuZCBhIHRha2VuIG9uZSBnb2VzICh0aGUgb25lIGx5aW5nIG1vc3QgbGlrZSBhIHN5bWJvbCB3aXRob3V0DQogIC8vIGNlbGxzKTsgdG9vIG1hbnksIGFuZCBvbmUgcGFzc2VkIG92ZXIgY29tZXMgYmFjayAodGhlIG9uZSBseWluZyBsZWFzdCBsaWtlIG9uZSkuDQogIGNvbnN0IGJvb2wgZHJvcCA9IHNraXBzXyA8IGFpbTsNCiAgYm9vbCB3aG9sZSA9IHRydWU7DQogIHNpemVfdCBzaXplID0gbl9jZWxsczsgIC8vIHRoZSBjZWxscyB0aGVyZSB3aWxsIGJlDQogIHdoaWxlIChza2lwc18gIT0gYWltKSB7DQogICAgRW50cnkgKmJlc3QgPSBudWxscHRyOw0KICAgIGZvciAoRW50cnkgJmUgOiB1bnN1cmVfKQ0KICAgICAgaWYgKCFlLm1vdmVkICYmIHRha2VuKGUuZCkgPT0gZHJvcCAmJiBtb3ZhYmxlKGUuZCkgJiYNCiAgICAgICAgICAoIWJlc3QgfHwgKGRyb3AgPyBlLmQuaG93ID4gYmVzdC0+ZC5ob3cgOiBlLmQuaG93IDwgYmVzdC0+ZC5ob3cpKSkNCiAgICAgICAgYmVzdCA9ICZlOw0KICAgIC8vIE5vdGhpbmcgZG91YnRmdWwgdGhhdCB3YXksIHRob3VnaCB0aGUgY291bnQgaXMgbm90IG9uZSBvZiB0aGUgbW9kZSdzOiB0aGUgcGljdHVyZSdzIGZpcnN0IHBpZWNlIGlzIGFzIGxpa2VseQ0KICAgIC8vIHRoZSBvbmUgdGhhdCB3YXMgbWlzc2VkIChpdHMgc3RhcnQgZm91bmQgYSBzeW1ib2wgbGF0ZSwgYWZ0ZXIgYSBuZXcgbG9jayksIGFuZCB0aGVuIG5vIGNlbGwgaXMgaW4gaXRzIHBsYWNlLiBPbg0KICAgIC8vIHRoZSBmcmFtZXMnIHJoeXRobSB0aGUgZnJhbWUgYmVnYW4gd2hlcmUgaXQgc2hvdWxkOiB0aGUgY2VsbHMgc3RheSBhcyB0aGV5IGFyZS4NCiAgICBpZiAoIWJlc3QpIHsNCiAgICAgIGlmIChyaHl0aG0pIGJyZWFrOw0KICAgICAgbl9jZWxscyA9IDA7DQogICAgICByZXR1cm4gZmFsc2U7DQogICAgfQ0KICAgIC8vIExvc3Qgc3ltYm9scycgY2VsbHMgZGlmZmVyIGluIG51bWJlciBieSB0aGVpciBwaWxvdCBwaGFzZSwgYW5kIHdoaWNoIG9mIHRoZW0gd2FzIHRoZSBvbmUgd2l0aG91dCBjZWxscyBpcyBub3QNCiAgICAvLyBrbm93bjogdGhlIHdyb25nIG9uZSB0YWtlbiBvdXQgbGVhdmVzIGV2ZXJ5dGhpbmcgYWZ0ZXIgaXQgc29tZSBjZWxscyBvZmYuIFRoZSBjZWxscyBhcmUgaW4gcGxhY2UgdXAgdG8gdGhlDQogICAgLy8gZmlyc3Qgc3ltYm9sIHRoYXQgbWF5IG1vdmUuDQogICAgaWYgKGRyb3AgJiYgYmVzdC0+ZC50b29rID09IFRvb2s6Okxvc3QpDQogICAgICBmb3IgKGNvbnN0IEVudHJ5ICZlIDogdW5zdXJlXykNCiAgICAgICAgaWYgKCFlLm1vdmVkICYmIGUuZC50b29rID09IFRvb2s6Okxvc3QgJiYgZS5kLmxlbiAhPSBiZXN0LT5kLmxlbikgew0KICAgICAgICAgIG5fY2VsbHMgPSBzdGQ6Om1pbihuX2NlbGxzLCBob2xkXyk7DQogICAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgICAgICB9DQogICAgaWYgKCFkcm9wICYmIHNpemUgKyBiZXN0LT5kLmxlbiA+IHJvb20pIHsgIC8vIChubyByb29tIGZvciBpdDogdGhlIGZyYW1lIGlzIGdpdmVuIGFzIGZhciBhcyBpdCBnb2VzKQ0KICAgICAgd2hvbGUgPSBmYWxzZTsNCiAgICAgIGJyZWFrOw0KICAgIH0NCiAgICBiZXN0LT5tb3ZlZCA9IHRydWU7DQogICAgLy8gYXMgbGlrZWx5IGFub3RoZXIgdGhhdCBsaWVzIGxpa2UgaXQ6IHRoZSBmaXJzdCBhbmQgdGhlIGxhc3Qgb2YgdGhvc2UNCiAgICBiZXN0LT5sbyA9IGJlc3QtPmhpID0gdWludDMyX3QoYmVzdCAtIHVuc3VyZV8uZGF0YSgpKTsNCiAgICBmb3IgKHVpbnQzMl90IGkgPSAwOyBpIDwgdW5zdXJlXy5zaXplKCk7IGkrKykNCiAgICAgIGlmICghdW5zdXJlX1tpXS5tb3ZlZCAmJiBhbGlrZSh1bnN1cmVfW2ldLmQsIGJlc3QtPmQpKSBiZXN0LT5sbyA9IHN0ZDo6bWluKGJlc3QtPmxvLCBpKSwgYmVzdC0+aGkgPSBzdGQ6Om1heChiZXN0LT5oaSwgaSk7DQogICAgc2l6ZSArPSBkcm9wID8gMCAtIHNpemVfdChiZXN0LT5kLmxlbikgOiBzaXplX3QoYmVzdC0+ZC5sZW4pOw0KICAgIHNraXBzXyArPSBkcm9wID8gMSA6IC0xOw0KICB9DQogIGlmIChzaXplID09IG5fY2VsbHMpIHJldHVybiB3aG9sZTsNCiAgbW92ZShkcm9wLCBjZWxscywgbl9jZWxscyk7DQogIC8vIFdoZXJlIGFub3RoZXIgc3ltYm9sIHdhcyBhcyBsaWtlbHkgdGhlIG9uZSwgdGhlIGNlbGxzIGZyb20gdGhlIGZpcnN0IG9mIHRoZSB0d28gdG8gdGhlIGVuZCBvZiB0aGUgbGFzdCBhcmUgaW4NCiAgLy8gZG91YnQ6IHdpdGggdGhlIG90aGVyIG9uZSBtb3ZlZCBpbnN0ZWFkLCBlYWNoIG9mIHRoZW0gd291bGQgYmUgYW5vdGhlciBjZWxsLiBCdXQgbm90IHRob3NlIGJlZm9yZSB0aGUgZmlyc3QNCiAgLy8gc3ltYm9sIHRoYXQgbWF5IG1vdmUgKGZpcm0oKSk6IGluIHN0cmlwcyB0aGV5IG1heSBiZSBvbiB0aGUgc2NyZWVuIGFscmVhZHksIGFzIHRoZXkgY2FtZSwgYW5kIGEgZnJhbWUgZ2l2ZW4gd2hvbGUNCiAgLy8gaGFzIHRoZW0gdGhlIHNhbWUsIHNvIHRoYXQgdGhlIHR3byBnaXZlIHRoZSBzYW1lIHBpY3R1cmVzIChibG9ja3MuaCBIaWRlU3RhdGUpLg0KICBmb3IgKGNvbnN0IEVudHJ5ICZlIDogdW5zdXJlXykgew0KICAgIGlmICghZS5tb3ZlZCB8fCBlLmxvID09IGUuaGkpIGNvbnRpbnVlOw0KICAgIGNvbnN0IEVudHJ5ICZsYXN0ID0gdW5zdXJlX1tlLmhpXTsNCiAgICBjb25zdCBib29sIGluX2NlbGxzID0gdGFrZW4obGFzdC5kKSAhPSBsYXN0Lm1vdmVkOyAgLy8gKHRha2VuIGFuZCBsZWZ0LCBvciBwYXNzZWQgb3ZlciBhbmQgdGFrZW4gYmFjaykNCiAgICBjb25zdCBzaXplX3QgdG8gPSBzdGQ6Om1pbjxzaXplX3Q+KG5fY2VsbHMsIGxhc3QuZC5hdCArIChpbl9jZWxscyA/IGxhc3QuZC5sZW4gOiAwKSk7DQogICAgZm9yIChzaXplX3QgaSA9IHN0ZDo6bWF4PHNpemVfdD4odW5zdXJlX1tlLmxvXS5kLmF0LCBob2xkXyk7IGkgPCB0bzsgaSsrKSBjZWxsc1tpXSB8PSBrQWxsRG91YnRzOw0KICB9DQogIHJldHVybiB3aG9sZTsNCn0NCg0KLy8gVGhlIHN5bWJvbHMgc2V0dGxlKCkgbWFya2VkLCBvdXQgb2YgdGhlIGZyYW1lJ3MgY2VsbHMgKGRyb3ApIG9yIGJhY2sgaW50byB0aGVtIGZyb20gc3BhcmVfLCBpbiBvbmUgcGFzcyBvdmVyIHRoZQ0KLy8gY2VsbHM6IGZvcndhcmRzIHdoZW4gY2VsbHMgZ28sIGJhY2t3YXJkcyB3aGVuIHRoZXkgY29tZS4gRXZlcnkgc3ltYm9sJ3MgYGF0YCBpcyB3aGVyZSBpdHMgY2VsbHMgYXJlIChvciBiZWxvbmcpIGFmdGVyLg0Kdm9pZCBTa2lwQ291bnQ6Om1vdmUoYm9vbCBkcm9wLCB1aW50OF90ICpjLCBzaXplX3QgJm4pIHsNCiAgaWYgKGRyb3ApIHsNCiAgICBzaXplX3QgdyA9IDAsIHIgPSAwOyAgLy8gdGhlIGNlbGxzIGJlZm9yZSByIGFyZSB3cml0dGVuIHVwIHRvIHcNCiAgICB1aW50MzJfdCBnb25lID0gMDsNCiAgICBmb3IgKEVudHJ5ICZlIDogdW5zdXJlXykgew0KICAgICAgY29uc3QgdWludDMyX3QgYXQgPSBlLmQuYXQ7DQogICAgICBlLmQuYXQgLT0gZ29uZTsNCiAgICAgIGlmICghZS5tb3ZlZCkgY29udGludWU7DQogICAgICBzdGQ6Om1lbW1vdmUoYyArIHcsIGMgKyByLCBhdCAtIHIpOw0KICAgICAgdyArPSBhdCAtIHIsIHIgPSBhdCArIGUuZC5sZW4sIGdvbmUgKz0gZS5kLmxlbjsNCiAgICB9DQogICAgc3RkOjptZW1tb3ZlKGMgKyB3LCBjICsgciwgbiAtIHIpOw0KICAgIG4gLT0gZ29uZTsNCiAgfSBlbHNlIHsNCiAgICB1aW50MzJfdCBsZWZ0ID0gMDsgIC8vIGNlbGxzIHN0aWxsIHRvIGNvbWUgaW4gYmVmb3JlIHRoZSBwbGFjZSBpbiBoYW5kDQogICAgZm9yIChjb25zdCBFbnRyeSAmZSA6IHVuc3VyZV8pIGxlZnQgKz0gZS5tb3ZlZCA/IGUuZC5sZW4gOiAwOw0KICAgIHNpemVfdCByID0gbjsgIC8vIHRoZSBjZWxscyBmcm9tIHIgb24gYXJlIGluIHRoZWlyIG5ldyBwbGFjZXMNCiAgICBuICs9IGxlZnQ7DQogICAgZm9yIChhdXRvIGl0ID0gdW5zdXJlXy5yYmVnaW4oKTsgaXQgIT0gdW5zdXJlXy5yZW5kKCk7ICsraXQpIHsNCiAgICAgIEVudHJ5ICZlID0gKml0Ow0KICAgICAgaWYgKGUubW92ZWQpIHsNCiAgICAgICAgc3RkOjptZW1tb3ZlKGMgKyBlLmQuYXQgKyBsZWZ0LCBjICsgZS5kLmF0LCByIC0gZS5kLmF0KTsNCiAgICAgICAgciA9IGUuZC5hdCwgbGVmdCAtPSBlLmQubGVuOw0KICAgICAgICBzdGQ6Om1lbWNweShjICsgZS5kLmF0ICsgbGVmdCwgc3BhcmVfLmRhdGEoKSArIGUuc3BhcmUsIGUuZC5sZW4pOw0KICAgICAgfQ0KICAgICAgZS5kLmF0ICs9IGxlZnQ7DQogICAgfQ0KICB9DQp9DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+#include "skip_count.h"
+
+#include <algorithm>
+#include <cmath>
+#include <cstring>
+
+#include "doubt.h"
+#include "symbol_kind.h"
+
+namespace hdz {
+
+namespace {
+// movable(): a taken symbol goes when it lies this much like one without cells; one passed over comes back only
+// when it lies less like one than this. alike(): two symbols lying within this of each other.
+constexpr float DROP_HOW = 0.15f, TAKE_HOW = 0.3f, ALIKE = 0.2f;
+}  // namespace
+
+SkipCount::SkipCount() { unsure_.reserve(1024); }  // (more than a frame has symbols: 853 at most, mode.h)
+
+void SkipCount::mode() {
+  std::fill(std::begin(had_), std::end(had_), uint16_t(0));
+  taught_ = 0, known_ = false;
+}
+
+bool SkipCount::has(int count) const {
+  return count >= 0 && count < COUNTS && had_[count] >= std::max(TWICE, taught_ / SHARE);
+}
+
+void SkipCount::teach(int count) {
+  had_[std::min(count, COUNTS - 1)]++;
+  if (++taught_ == FULL) {
+    taught_ = 0;
+    for (uint16_t &n : had_) n /= 2, taught_ += n;
+  }
+  known_ = false;
+  for (int c = 0; c < COUNTS && !known_; c++) known_ = has(c);
+}
+
+// The count the frame is to have: its own when that is one of the mode's and none of its symbols was lost. With lost
+// symbols, any of which may have been one without cells, the commonest of the mode's counts it can have with some of
+// them taken out. Else the nearest of the mode's counts, the commoner of two as near.
+int SkipCount::aim() const {
+  int lost = 0;
+  for (const Entry &e : unsure_) lost += e.d.took == Took::Lost && e.d.len;
+  int best = -1;
+  for (int c = skips_; c <= skips_ + lost; c++)
+    if (has(c) && (best < 0 || had_[c] > had_[best])) best = c;
+  for (int d = 1; best < 0 && d < COUNTS; d++) {
+    const bool lo = has(skips_ - d), hi = has(skips_ + d);
+    if (lo || hi) best = lo && (!hi || had_[skips_ - d] >= had_[skips_ + d]) ? skips_ - d : skips_ + d;
+  }
+  return best < 0 ? skips_ : best;
+}
+
+// Whether settle() may move a doubtful symbol: take one that was taken out, or one passed over back. That the count
+// is not one of the mode's is no reason by itself: the symbol must also look like the other kind. One without cells
+// has its points on the axes (how 1.0; a picture symbol -0.9) and is 1.3 x as loud as its neighbours (a picture symbol
+// 1.0). MEASURED (apoorv1in/fpvDROID, S25 Ultra, 2026-12-15, rec-072622 and rec-204034): by the count alone picture
+// symbols in noise were taken out (how -0.19 .. -0.03), and symbols taken back that were loud ones, the frame noise
+// from there down. And one taken back must lie more like a picture symbol than like one without cells (TAKE_HOW): in
+// 540p90 the header's kind at the picture's first symbol (38) comes in some frames and not in others, and is barely
+// louder than its neighbours (1.08 .. 1.12); taken back by its loudness alone, the frame's every cell went a symbol
+// off (kp_hdz_tests two_starts_as_recorded at 8 dB). A lost symbol may go either way.
+bool SkipCount::movable(const Doubtful &d) {
+  if (!d.len) return false;
+  if (d.took == Took::Lost) return true;
+  const bool loud = d.loud > SymbolKinds::LOUDER;
+  return taken(d) ? d.how > DROP_HOW || loud : !loud && d.how < TAKE_HOW;
+}
+
+bool SkipCount::alike(const Doubtful &a, const Doubtful &b) {
+  return taken(a) == taken(b) && std::fabs(a.how - b.how) < ALIKE;
+}
+
+void SkipCount::doubtful(const Doubtful &d, const uint8_t *cells) {
+  skips_ += !taken(d);
+  unsure_.push_back({d, uint32_t(spare_.size()), false, 0, 0});
+  if (!taken(d)) spare_.insert(spare_.end(), cells, cells + d.len);
+  // firm(): a symbol that may move holds the cells from its own on. (Not from an earlier one that lies like it: the
+  // cells before it may be given already: settle() doubts none of them.)
+  if (movable(d)) hold_ = std::min<size_t>(hold_, d.at);
+}
+
+bool SkipCount::settle(uint8_t *cells, size_t &n_cells, size_t room, bool rhythm, bool header) {
+  settled_ = true;
+  // No symbol that may move: the count is the frame's own, as surely as any is, and it teaches it
+  if (rhythm && header && std::none_of(unsure_.begin(), unsure_.end(), [](const Entry &e) { return movable(e.d); }))
+    teach(skips_);
+  if (unsure_.empty() || !known_) return true;
+  const int aim = this->aim();
+  if (aim == skips_) return true;
+
+  // Which symbols to move: too few passed over, and a taken one goes (the one lying most like a symbol without
+  // cells); too many, and one passed over comes back (the one lying least like one).
+  const bool drop = skips_ < aim;
+  bool whole = true;
+  size_t size = n_cells;  // the cells there will be
+  while (skips_ != aim) {
+    Entry *best = nullptr;
+    for (Entry &e : unsure_)
+      if (!e.moved && taken(e.d) == drop && movable(e.d) &&
+          (!best || (drop ? e.d.how > best->d.how : e.d.how < best->d.how)))
+        best = &e;
+    // Nothing doubtful that way, though the count is not one of the mode's: the picture's first piece is as likely
+    // the one that was missed (its start found a symbol late, after a new lock), and then no cell is in its place. On
+    // the frames' rhythm the frame began where it should: the cells stay as they are.
+    if (!best) {
+      if (rhythm) break;
+      n_cells = 0;
+      return false;
+    }
+    // Lost symbols' cells differ in number by their pilot phase, and which of them was the one without cells is not
+    // known: the wrong one taken out leaves everything after it some cells off. The cells are in place up to the
+    // first symbol that may move.
+    if (drop && best->d.took == Took::Lost)
+      for (const Entry &e : unsure_)
+        if (!e.moved && e.d.took == Took::Lost && e.d.len != best->d.len) {
+          n_cells = std::min(n_cells, hold_);
+          return false;
+        }
+    if (!drop && size + best->d.len > room) {  // (no room for it: the frame is given as far as it goes)
+      whole = false;
+      break;
+    }
+    best->moved = true;
+    // as likely another that lies like it: the first and the last of those
+    best->lo = best->hi = uint32_t(best - unsure_.data());
+    for (uint32_t i = 0; i < unsure_.size(); i++)
+      if (!unsure_[i].moved && alike(unsure_[i].d, best->d)) best->lo = std::min(best->lo, i), best->hi = std::max(best->hi, i);
+    size += drop ? 0 - size_t(best->d.len) : size_t(best->d.len);
+    skips_ += drop ? 1 : -1;
+  }
+  if (size == n_cells) return whole;
+  move(drop, cells, n_cells);
+  // Where another symbol was as likely the one, the cells from the first of the two to the end of the last are in
+  // doubt: with the other one moved instead, each of them would be another cell. But not those before the first
+  // symbol that may move (firm()): in strips they may be on the screen already, as they came, and a frame given whole
+  // has them the same, so that the two give the same pictures (blocks.h HideState).
+  for (const Entry &e : unsure_) {
+    if (!e.moved || e.lo == e.hi) continue;
+    const Entry &last = unsure_[e.hi];
+    const bool in_cells = taken(last.d) != last.moved;  // (taken and left, or passed over and taken back)
+    const size_t to = std::min<size_t>(n_cells, last.d.at + (in_cells ? last.d.len : 0));
+    for (size_t i = std::max<size_t>(unsure_[e.lo].d.at, hold_); i < to; i++) cells[i] |= kAllDoubts;
+  }
+  return whole;
+}
+
+// The symbols settle() marked, out of the frame's cells (drop) or back into them from spare_, in one pass over the
+// cells: forwards when cells go, backwards when they come. Every symbol's `at` is where its cells are (or belong) after.
+void SkipCount::move(bool drop, uint8_t *c, size_t &n) {
+  if (drop) {
+    size_t w = 0, r = 0;  // the cells before r are written up to w
+    uint32_t gone = 0;
+    for (Entry &e : unsure_) {
+      const uint32_t at = e.d.at;
+      e.d.at -= gone;
+      if (!e.moved) continue;
+      std::memmove(c + w, c + r, at - r);
+      w += at - r, r = at + e.d.len, gone += e.d.len;
+    }
+    std::memmove(c + w, c + r, n - r);
+    n -= gone;
+  } else {
+    uint32_t left = 0;  // cells still to come in before the place in hand
+    for (const Entry &e : unsure_) left += e.moved ? e.d.len : 0;
+    size_t r = n;  // the cells from r on are in their new places
+    n += left;
+    for (auto it = unsure_.rbegin(); it != unsure_.rend(); ++it) {
+      Entry &e = *it;
+      if (e.moved) {
+        std::memmove(c + e.d.at + left, c + e.d.at, r - e.d.at);
+        r = e.d.at, left -= e.d.len;
+        std::memcpy(c + e.d.at + left, spare_.data() + e.spare, e.d.len);
+      }
+      e.d.at += left;
+    }
+  }
+}
+
+}  // namespace hdz

@@ -1,1 +1,219 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfUFJFQ09NUF9IX18NCiNkZWZpbmUgX19IQUxCQl9QUkVDT01QX0hfXw0KDQojaW5jbHVkZSAiaGFsYmJfY2ZnX2ljLmgiDQoNCi8qLS0tW0RlZmluZSBPbmx5XSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNpbmNsdWRlICIuLi8uLi9oYWxfaGVhZGVyc19sZS5oIg0KI2luY2x1ZGUgImhhbGJiX3R5cGVzLmgiDQojaW5jbHVkZSAiaGFsYmJfZmVhdHVyZXMuaCINCiNpbmNsdWRlICJoYWxiYl9pY19od19pbmZvLmgiDQojaW5jbHVkZSAiaGFsYmJfaWNfc3dfaW5mby5oIg0KI2luY2x1ZGUgImhhbGJiX2ludGVyZmFjZS5oIg0KI2luY2x1ZGUgImhhbGJiX2RiZy5oIg0KI2luY2x1ZGUgImhhbGJiX2RiZ19leC5oIg0KI2luY2x1ZGUgImhhbGJiX2RiZ19jbnNsX291dC5oIg0KI2luY2x1ZGUgImhhbGJiX3J1YV90YmxfZXguaCINCiNpbmNsdWRlICJoYWxiYl9kdl9kYmcuaCINCg0KI2lmIChQTEFURk9NX0lTX0xJVFRMRV9FTkRJQU4pDQoJI2luY2x1ZGUgImhhbGJiX3BoeXN0c19pZV9sX2VuZGlhbi5oIg0KCSNpbmNsdWRlICJoYWxiYl9waHlzdHNfaWVfbF9lbmRpYW5fNy5oIg0KCSNpbmNsdWRlICJoYWxiYl9yYV9sX2VuZGlhbi5oIg0KCSNpbmNsdWRlICJoYWxiYl9ydWFfdGJsX2xfZW5kaWFuLmgiDQoJI2luY2x1ZGUgImhhbGJiX3BsY3BfdHhfbF9lbmRpYW4uaCINCiNlbHNlDQoJI2luY2x1ZGUgImhhbGJiX3BoeXN0c19pZV9iX2VuZGlhbi5oIg0KCSNpbmNsdWRlICJoYWxiYl9waHlzdHNfaWVfYl9lbmRpYW5fNy5oIg0KCSNpbmNsdWRlICJoYWxiYl9yYV9iX2VuZGlhbi5oIg0KCSNpbmNsdWRlICJoYWxiYl9ydWFfdGJsX2JfZW5kaWFuLmgiDQoJI2luY2x1ZGUgImhhbGJiX3BsY3BfdHhfYl9lbmRpYW4uaCINCiNlbmRpZg0KDQovKi0tLVtJbmNsdWRlIHN0cnVjdHVyZSAmIHByb3RvdHlwZV0gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQojaWZkZWYgQkJfODg1MkFfMl9TVVBQT1JUDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJhXzIvaGFsYmJfY3JfaW5mb184ODUyYV8yLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJhXzIvaGFsYmJfODg1MmFfMi5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYV8yL2hhbGJiXzg4NTJhXzJfYXBpLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJhXzIvaGFsYmJfODg1MmFfMl9hcGlfZXguaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmFfMi9oYWxiYl9od2ltZ184ODUyYV8yLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJhXzIvaGFsYmJfcmVnX2NmZ184ODUyYV8yLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJhXzIvaGFsYmJfdmVyc2lvbl9ydGw4ODUyYV8yLmgiDQojZW5kaWYNCg0KI2lmZGVmIEJCXzg4NTJCX1NVUFBPUlQNCgkjaW5jbHVkZSAiaGFsYmJfODg1MmIvaGFsYmJfY3JfaW5mb184ODUyYi5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYi9oYWxiYl84ODUyYi5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYi9oYWxiYl84ODUyYl9hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmIvaGFsYmJfODg1MmJfYXBpX2V4LmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJiL2hhbGJiXzg4NTJiX2Z3b2ZsZF9hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmIvaGFsYmJfaHdpbWdfODg1MmIuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmIvaGFsYmJfcmVnX2NmZ184ODUyYi5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYi9oYWxiYl92ZXJzaW9uX3J0bDg4NTJiLmgiDQojZW5kaWYNCg0KI2lmZGVmIEJCXzg4NTJDX1NVUFBPUlQNCgkjaW5jbHVkZSAiaGFsYmJfODg1MmMvaGFsYmJfY3JfaW5mb184ODUyYy5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYy9oYWxiYl84ODUyYy5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYy9oYWxiYl84ODUyY19hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmMvaGFsYmJfODg1MmNfYXBpX2V4LmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJjL2hhbGJiXzg4NTJjX2Z3b2ZsZF9hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmMvaGFsYmJfaHdpbWdfODg1MmMuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmMvaGFsYmJfcmVnX2NmZ184ODUyYy5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYy9oYWxiYl92ZXJzaW9uX3J0bDg4NTJjLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJjL2hhbGJiXzg4NTJjX2RjcmEuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MmMvaGFsYmJfODg1MmNfZGNyYV9leC5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUyYy9oYWxiYl92ZXJzaW9uX3J0bDg4NTJkLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTJjL2hhbGJiX3ZlcnNpb25fcnRsODg0MmEuaCINCiNlbmRpZg0KDQojaWZkZWYgQkJfODE5MlhCX1NVUFBPUlQNCgkjaW5jbHVkZSAiaGFsYmJfODE5MnhiL2hhbGJiX2NyX2luZm9fODE5MnhiLmgiDQoJI2luY2x1ZGUgImhhbGJiXzgxOTJ4Yi9oYWxiYl84MTkyeGIuaCINCgkjaW5jbHVkZSAiaGFsYmJfODE5MnhiL2hhbGJiXzgxOTJ4Yl9hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODE5MnhiL2hhbGJiXzgxOTJ4Yl9hcGlfZXguaCINCgkjaW5jbHVkZSAiaGFsYmJfODE5MnhiL2hhbGJiX2h3aW1nXzgxOTJ4Yi5oIg0KCSNpbmNsdWRlICJoYWxiYl84MTkyeGIvaGFsYmJfcmVnX2NmZ184MTkyeGIuaCINCgkjaW5jbHVkZSAiaGFsYmJfODE5MnhiL2hhbGJiX3ZlcnNpb25fcnRsODE5MnhiLmgiDQojZW5kaWYNCg0KI2lmZGVmIEJCXzExMTVfU1VQUE9SVA0KCSNpbmNsdWRlICJoYWxiYl84OTIyYS9oYWxiYl9jcl9pbmZvXzg5MjJhLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg5MjJhL2hhbGJiXzg5MjJhLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg5MjJhL2hhbGJiXzg5MjJhX2FwaS5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTIyYS9oYWxiYl9od2ltZ184OTIyYS5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTIyYS9oYWxiYl9yZWdfY2ZnXzg5MjJhLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg5MjJhL2hhbGJiX3ZlcnNpb25fcnRsODkyMmEuaCINCgkjaW5jbHVkZSAiYmJtY3UvYmJtY3VfcHJlY29tcC5oIg0KI2VuZGlmDQoNCiNpZmRlZiBCQl84OTIyQV9TVVBQT1JUDQoJI2luY2x1ZGUgImhhbGJiXzg5MjJhXzIvaGFsYmJfY3JfaW5mb184OTIyYV8yLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg5MjJhXzIvaGFsYmJfODkyMmFfMi5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTIyYV8yL2hhbGJiXzg5MjJhXzJfYXBpLmgiDQoJI2luY2x1ZGUgImhhbGJiXzg5MjJhXzIvaGFsYmJfaHdpbWdfODkyMmFfMi5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTIyYV8yL2hhbGJiX3JlZ19jZmdfODkyMmFfMi5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTIyYV8yL2hhbGJiX3ZlcnNpb25fcnRsODkyMmFfMi5oIg0KCSNpbmNsdWRlICJiYm1jdS9iYm1jdV9wcmVjb21wLmgiDQojZW5kaWYNCg0KI2lmZGVmIEJCXzg4NTFCX1NVUFBPUlQNCgkjaW5jbHVkZSAiaGFsYmJfODg1MWIvaGFsYmJfY3JfaW5mb184ODUxYi5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUxYi9oYWxiYl84ODUxYi5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUxYi9oYWxiYl84ODUxYl9hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MWIvaGFsYmJfODg1MWJfYXBpX2V4LmgiDQoJI2luY2x1ZGUgImhhbGJiXzg4NTFiL2hhbGJiXzg4NTFiX2Z3b2ZsZF9hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MWIvaGFsYmJfaHdpbWdfODg1MWIuaCINCgkjaW5jbHVkZSAiaGFsYmJfODg1MWIvaGFsYmJfcmVnX2NmZ184ODUxYi5oIg0KCSNpbmNsdWRlICJoYWxiYl84ODUxYi9oYWxiYl92ZXJzaW9uX3J0bDg4NTFiLmgiDQojZW5kaWYNCg0KI2lmZGVmIEJCXzg5MzRBX1NVUFBPUlQNCgkjaW5jbHVkZSAiaGFsYmJfODkzNGEvaGFsYmJfY3JfaW5mb184OTM0YS5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTM0YS9oYWxiYl84OTM0YS5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTM0YS9oYWxiYl84OTM0YV9hcGkuaCINCgkjaW5jbHVkZSAiaGFsYmJfODkzNGEvaGFsYmJfaHdpbWdfODkzNGEuaCINCgkjaW5jbHVkZSAiaGFsYmJfODkzNGEvaGFsYmJfcmVnX2NmZ184OTM0YS5oIg0KCSNpbmNsdWRlICJoYWxiYl84OTM0YS9oYWxiYl92ZXJzaW9uX3J0bDg5MzRhLmgiDQojZW5kaWYNCg0KI2luY2x1ZGUgImhhbGJiX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfcmEuaCINCiNpbmNsdWRlICJoYWxiYl9yYV9leC5oIg0KI2luY2x1ZGUgImhhbGJiX2h3X2NmZy5oIg0KI2luY2x1ZGUgImhhbGJiX2h3X2NmZ19leC5oIg0KI2luY2x1ZGUgImhhbGJiX2FwaV9iZV9ody5oIg0KI2luY2x1ZGUgImhhbGJiX2FwaV9iZV9zdy5oIg0KI2luY2x1ZGUgImhhbGJiX2FwaV9iZV9pbnRnLmgiDQojaW5jbHVkZSAiaGFsYmJfYXBpLmgiDQojaW5jbHVkZSAiaGFsYmJfYXBpX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfYXBpX2JlLmgiDQojaW5jbHVkZSAiaGFsYmJfYXBpX2JlX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfaW50ZXJmYWNlX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfbWF0aF9saWJfZXguaCINCiNpbmNsdWRlICJoYWxiYl9tYXRoX2xpYi5oIg0KI2luY2x1ZGUgImhhbGJiX2RiZ19jbWQuaCINCiNpbmNsdWRlICJoYWxiYl9kYmdfY21kX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfcGh5c3RzX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfcGh5c3RzLmgiDQojaW5jbHVkZSAiaGFsYmJfcGh5c3RzXzcuaCINCiNpbmNsdWRlICJoYWxiYl9jbW5fcnB0X2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfY21uX3JwdC5oIg0KI2luY2x1ZGUgImhhbGJiX2luaXQuaCINCiNpbmNsdWRlICJoYWxiYl9pbml0X2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfcG1hY19zZXR0aW5nLmgiDQojaW5jbHVkZSAiaGFsYmJfcG1hY19zZXR0aW5nX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfb3V0c3JjX2RlZi5oIg0KI2luY2x1ZGUgImhhbGJiX3BsY3BfdHguaCINCiNpbmNsdWRlICJoYWxiYl9wbGNwX3R4XzcuaCINCiNpbmNsdWRlICJoYWxiYl9wbGNwX2dlbi5oIg0KI2luY2x1ZGUgImhhbGJiX3BsY3Bfc2lnYl9nZW4uaCINCiNpbmNsdWRlICJoYWxiYl9sYV9tb2RlX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfbGFfbW9kZS5oIg0KI2luY2x1ZGUgImhhbGJiX3BzZC5oIg0KI2luY2x1ZGUgImhhbGJiX3VsX3RiX2N0cmwuaCINCiNpbmNsdWRlICJoYWxiYl9wd3JfY3RybF9leC5oIg0KI2luY2x1ZGUgImhhbGJiX3B3cl9jdHJsLmgiDQojaW5jbHVkZSAiaGFsYmJfYmJfd3JhcHBlci5oIg0KI2luY2x1ZGUgImhhbGJiX2JiX3dyYXBwZXJfb3V0c3JjLmgiDQojaW5jbHVkZSAiaGFsYmJfbXBfZXguaCINCiNpbmNsdWRlICJoYWxiYl9kZnMuaCINCiNpbmNsdWRlICJoYWxiYl9kZnNfZXguaCINCiNpbmNsdWRlICJoYWxiYl9jZm9fdHJrLmgiDQojaW5jbHVkZSAiaGFsYmJfZWRjY2EuaCINCiNpbmNsdWRlICJoYWxiYl9lZGNjYV9leC5oIg0KI2luY2x1ZGUgImhhbGJiX2Vudl9tbnRyX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfZW52X21udHIuaCINCiNpbmNsdWRlICJoYWxiYl9kaWdfZXguaCINCiNpbmNsdWRlICJoYWxiYl9kaWcuaCINCiNpbmNsdWRlICJoYWxiYl9keW5fY3NpX3JzcC5oIg0KI2luY2x1ZGUgImhhbGJiX2R5bl9jc2lfcnNwX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfYW50X2Rpdi5oIg0KI2luY2x1ZGUgImhhbGJiX2FudF9kaXZfZXguaCINCiNpbmNsdWRlICJoYWxiYl9wYXRoX2Rpdi5oIg0KI2luY2x1ZGUgImhhbGJiX3N0YXRpc3RpY3MuaCINCiNpbmNsdWRlICJoYWxiYl9zdGF0aXN0aWNzX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfZGJnX2Nuc2xfb3V0X2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfY2hfaW5mb19leC5oIg0KI2luY2x1ZGUgImhhbGJiX2NoX2luZm8uaCINCiNpbmNsdWRlICJoYWxiYl9hdXRvX2RiZ19leC5oIg0KI2luY2x1ZGUgImhhbGJiX2F1dG9fZGJnLmgiDQojaW5jbHVkZSAiaGFsYmJfZGJjY19leC5oIg0KI2luY2x1ZGUgImhhbGJiX2RiY2MuaCINCiNpbmNsdWRlICJoYWxiYl9zbmlmX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfc25pZi5oIg0KI2luY2x1ZGUgImhhbGJiX3J1YV90YmwuaCINCiNpbmNsdWRlICJoYWxiYl9zcHVyX3N1cHByZXNzLmgiDQojaW5jbHVkZSAiaGFsYmJfZndvZmxkLmgiDQojaW5jbHVkZSAiaGFsYmJfZndvZmxkX2V4LmgiDQojaW5jbHVkZSAiaGFsYmJfZHluXzFyX2NjYS5oIg0KI2luY2x1ZGUgImhhbGJiX2R5bl9kdHIuaCINCiNpbmNsdWRlICJoYWxiYl9zcGF0aWFsX3JldXNlLmgiDQojaW5jbHVkZSAiaGFsYmJfc3BhdGlhbF9yZXVzZV9leC5oIg0KI2luY2x1ZGUgImhhbGJiLmgiDQoNCiNlbmRpZg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_PRECOMP_H__
+#define __HALBB_PRECOMP_H__
+
+#include "halbb_cfg_ic.h"
+
+/*---[Define Only] ----------------------------------------------------------*/
+#include "../../hal_headers_le.h"
+#include "halbb_types.h"
+#include "halbb_features.h"
+#include "halbb_ic_hw_info.h"
+#include "halbb_ic_sw_info.h"
+#include "halbb_interface.h"
+#include "halbb_dbg.h"
+#include "halbb_dbg_ex.h"
+#include "halbb_dbg_cnsl_out.h"
+#include "halbb_rua_tbl_ex.h"
+#include "halbb_dv_dbg.h"
+
+#if (PLATFOM_IS_LITTLE_ENDIAN)
+	#include "halbb_physts_ie_l_endian.h"
+	#include "halbb_physts_ie_l_endian_7.h"
+	#include "halbb_ra_l_endian.h"
+	#include "halbb_rua_tbl_l_endian.h"
+	#include "halbb_plcp_tx_l_endian.h"
+#else
+	#include "halbb_physts_ie_b_endian.h"
+	#include "halbb_physts_ie_b_endian_7.h"
+	#include "halbb_ra_b_endian.h"
+	#include "halbb_rua_tbl_b_endian.h"
+	#include "halbb_plcp_tx_b_endian.h"
+#endif
+
+/*---[Include structure & prototype] ----------------------------------------*/
+#ifdef BB_8852A_2_SUPPORT
+	#include "halbb_8852a_2/halbb_cr_info_8852a_2.h"
+	#include "halbb_8852a_2/halbb_8852a_2.h"
+	#include "halbb_8852a_2/halbb_8852a_2_api.h"
+	#include "halbb_8852a_2/halbb_8852a_2_api_ex.h"
+	#include "halbb_8852a_2/halbb_hwimg_8852a_2.h"
+	#include "halbb_8852a_2/halbb_reg_cfg_8852a_2.h"
+	#include "halbb_8852a_2/halbb_version_rtl8852a_2.h"
+#endif
+
+#ifdef BB_8852B_SUPPORT
+	#include "halbb_8852b/halbb_cr_info_8852b.h"
+	#include "halbb_8852b/halbb_8852b.h"
+	#include "halbb_8852b/halbb_8852b_api.h"
+	#include "halbb_8852b/halbb_8852b_api_ex.h"
+	#include "halbb_8852b/halbb_8852b_fwofld_api.h"
+	#include "halbb_8852b/halbb_hwimg_8852b.h"
+	#include "halbb_8852b/halbb_reg_cfg_8852b.h"
+	#include "halbb_8852b/halbb_version_rtl8852b.h"
+#endif
+
+#ifdef BB_8852C_SUPPORT
+	#include "halbb_8852c/halbb_cr_info_8852c.h"
+	#include "halbb_8852c/halbb_8852c.h"
+	#include "halbb_8852c/halbb_8852c_api.h"
+	#include "halbb_8852c/halbb_8852c_api_ex.h"
+	#include "halbb_8852c/halbb_8852c_fwofld_api.h"
+	#include "halbb_8852c/halbb_hwimg_8852c.h"
+	#include "halbb_8852c/halbb_reg_cfg_8852c.h"
+	#include "halbb_8852c/halbb_version_rtl8852c.h"
+	#include "halbb_8852c/halbb_8852c_dcra.h"
+	#include "halbb_8852c/halbb_8852c_dcra_ex.h"
+	#include "halbb_8852c/halbb_version_rtl8852d.h"
+	#include "halbb_8852c/halbb_version_rtl8842a.h"
+#endif
+
+#ifdef BB_8192XB_SUPPORT
+	#include "halbb_8192xb/halbb_cr_info_8192xb.h"
+	#include "halbb_8192xb/halbb_8192xb.h"
+	#include "halbb_8192xb/halbb_8192xb_api.h"
+	#include "halbb_8192xb/halbb_8192xb_api_ex.h"
+	#include "halbb_8192xb/halbb_hwimg_8192xb.h"
+	#include "halbb_8192xb/halbb_reg_cfg_8192xb.h"
+	#include "halbb_8192xb/halbb_version_rtl8192xb.h"
+#endif
+
+#ifdef BB_1115_SUPPORT
+	#include "halbb_8922a/halbb_cr_info_8922a.h"
+	#include "halbb_8922a/halbb_8922a.h"
+	#include "halbb_8922a/halbb_8922a_api.h"
+	#include "halbb_8922a/halbb_hwimg_8922a.h"
+	#include "halbb_8922a/halbb_reg_cfg_8922a.h"
+	#include "halbb_8922a/halbb_version_rtl8922a.h"
+	#include "bbmcu/bbmcu_precomp.h"
+#endif
+
+#ifdef BB_8922A_SUPPORT
+	#include "halbb_8922a_2/halbb_cr_info_8922a_2.h"
+	#include "halbb_8922a_2/halbb_8922a_2.h"
+	#include "halbb_8922a_2/halbb_8922a_2_api.h"
+	#include "halbb_8922a_2/halbb_hwimg_8922a_2.h"
+	#include "halbb_8922a_2/halbb_reg_cfg_8922a_2.h"
+	#include "halbb_8922a_2/halbb_version_rtl8922a_2.h"
+	#include "bbmcu/bbmcu_precomp.h"
+#endif
+
+#ifdef BB_8851B_SUPPORT
+	#include "halbb_8851b/halbb_cr_info_8851b.h"
+	#include "halbb_8851b/halbb_8851b.h"
+	#include "halbb_8851b/halbb_8851b_api.h"
+	#include "halbb_8851b/halbb_8851b_api_ex.h"
+	#include "halbb_8851b/halbb_8851b_fwofld_api.h"
+	#include "halbb_8851b/halbb_hwimg_8851b.h"
+	#include "halbb_8851b/halbb_reg_cfg_8851b.h"
+	#include "halbb_8851b/halbb_version_rtl8851b.h"
+#endif
+
+#ifdef BB_8934A_SUPPORT
+	#include "halbb_8934a/halbb_cr_info_8934a.h"
+	#include "halbb_8934a/halbb_8934a.h"
+	#include "halbb_8934a/halbb_8934a_api.h"
+	#include "halbb_8934a/halbb_hwimg_8934a.h"
+	#include "halbb_8934a/halbb_reg_cfg_8934a.h"
+	#include "halbb_8934a/halbb_version_rtl8934a.h"
+#endif
+
+#include "halbb_ex.h"
+#include "halbb_ra.h"
+#include "halbb_ra_ex.h"
+#include "halbb_hw_cfg.h"
+#include "halbb_hw_cfg_ex.h"
+#include "halbb_api_be_hw.h"
+#include "halbb_api_be_sw.h"
+#include "halbb_api_be_intg.h"
+#include "halbb_api.h"
+#include "halbb_api_ex.h"
+#include "halbb_api_be.h"
+#include "halbb_api_be_ex.h"
+#include "halbb_interface_ex.h"
+#include "halbb_math_lib_ex.h"
+#include "halbb_math_lib.h"
+#include "halbb_dbg_cmd.h"
+#include "halbb_dbg_cmd_ex.h"
+#include "halbb_physts_ex.h"
+#include "halbb_physts.h"
+#include "halbb_physts_7.h"
+#include "halbb_cmn_rpt_ex.h"
+#include "halbb_cmn_rpt.h"
+#include "halbb_init.h"
+#include "halbb_init_ex.h"
+#include "halbb_pmac_setting.h"
+#include "halbb_pmac_setting_ex.h"
+#include "halbb_outsrc_def.h"
+#include "halbb_plcp_tx.h"
+#include "halbb_plcp_tx_7.h"
+#include "halbb_plcp_gen.h"
+#include "halbb_plcp_sigb_gen.h"
+#include "halbb_la_mode_ex.h"
+#include "halbb_la_mode.h"
+#include "halbb_psd.h"
+#include "halbb_ul_tb_ctrl.h"
+#include "halbb_pwr_ctrl_ex.h"
+#include "halbb_pwr_ctrl.h"
+#include "halbb_bb_wrapper.h"
+#include "halbb_bb_wrapper_outsrc.h"
+#include "halbb_mp_ex.h"
+#include "halbb_dfs.h"
+#include "halbb_dfs_ex.h"
+#include "halbb_cfo_trk.h"
+#include "halbb_edcca.h"
+#include "halbb_edcca_ex.h"
+#include "halbb_env_mntr_ex.h"
+#include "halbb_env_mntr.h"
+#include "halbb_dig_ex.h"
+#include "halbb_dig.h"
+#include "halbb_dyn_csi_rsp.h"
+#include "halbb_dyn_csi_rsp_ex.h"
+#include "halbb_ant_div.h"
+#include "halbb_ant_div_ex.h"
+#include "halbb_path_div.h"
+#include "halbb_statistics.h"
+#include "halbb_statistics_ex.h"
+#include "halbb_dbg_cnsl_out_ex.h"
+#include "halbb_ch_info_ex.h"
+#include "halbb_ch_info.h"
+#include "halbb_auto_dbg_ex.h"
+#include "halbb_auto_dbg.h"
+#include "halbb_dbcc_ex.h"
+#include "halbb_dbcc.h"
+#include "halbb_snif_ex.h"
+#include "halbb_snif.h"
+#include "halbb_rua_tbl.h"
+#include "halbb_spur_suppress.h"
+#include "halbb_fwofld.h"
+#include "halbb_fwofld_ex.h"
+#include "halbb_dyn_1r_cca.h"
+#include "halbb_dyn_dtr.h"
+#include "halbb_spatial_reuse.h"
+#include "halbb_spatial_reuse_ex.h"
+#include "halbb.h"
+
+#endif

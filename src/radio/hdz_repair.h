@@ -1,1 +1,29 @@
-Ly8gUGxheSBMZWFndWU6IHN0cmF5IGJsb2NrcyB0YWtlbiBvdXQgb2YgYSBkZWNvZGVkIEhEWmVybyBwaWN0dXJlLiBIRFplcm8gaGFzIG5vIGVycm9yIGNvcnJlY3Rpb24gYW5kIGNvZGVzIGV2ZXJ5Ci8vIGJsb2NrIGFsb25lLCBzbyBhIHdyb25nIGJpdCBzcG9pbHMgb25lIDggeCA4IHNxdWFyZSAob3IgdGhlIGNvbG91ciBvZiBhIDE2IHggOCBvbmUpIGFuZCBub3RoaW5nIGFyb3VuZCBpdC4gVGhlCi8vIGRlY29kZXIncyBvd24gaGlkaW5nIChkc3AvaGR6L2Jsb2Nrcy5oIEhpZGUpIGtlZXBzIGJhY2sgYmxvY2tzIHRoZSByYWRpbyB3YXMgdW5zdXJlIG9mOyB0aGlzIHRha2VzIHRoZSBvbmVzIGl0IHdhcwovLyBzdXJlIG9mIGFuZCB3cm9uZzogYSBibG9jayB0aGF0IGJyZWFrcyBvZmYgZnJvbSBpdHMgbmVpZ2hib3VycyBvbiBhdCBsZWFzdCB0aHJlZSBzaWRlcywgd2hlcmUgd2hhdCB3YXMgc2hvd24gdGhlcmUKLy8gdGhlIGZyYW1lIGJlZm9yZSBzdGlsbCBmaXRzIHRoZW0sIGlzIHNob3duIGFzIGl0IHdhcyB0aGVuLiBPbmx5IHBpY3R1cmVzIGFscmVhZHkgc2hvd24gYXJlIHVzZWQ6IG5vIGRlbGF5LgojcHJhZ21hIG9uY2UKI2luY2x1ZGUgPGNzdGRkZWY+CiNpbmNsdWRlIDxjc3RkaW50PgojaW5jbHVkZSA8dmVjdG9yPgoKbmFtZXNwYWNlIGtwIHsKCmNsYXNzIEJsb2NrUmVwYWlyIHsKIHB1YmxpYzoKICAvLyBSb3dzIHJvdzAgPD0gciA8IHJvdzEgKDggbGluZXMgZWFjaCkgb2YgdGhlIHcgeCBoIFJHQlggcGljdHVyZSB3ZXJlIGp1c3QgZHJhd246IHJlcGFpcmVkIGluIHBsYWNlLiBBIHBpY3R1cmUgY29tZXMKICAvLyB3aG9sZSBvciBpbiBzdHJpcHMsIHRvcCB0byBib3R0b20uCiAgdm9pZCByb3dzKHVpbnQ4X3QgKnJnYngsIGludCB3LCBpbnQgaCwgaW50IHJvdzAsIGludCByb3cxKTsKICB2b2lkIGNsZWFyKCkgeyBfdyA9IDA7IH0gIC8vIG5vdGhpbmcgYmVmb3JlIHRoZSBuZXh0IHBpY3R1cmUKICB1aW50NjRfdCByZXBhaXJlZCgpIGNvbnN0IHsgcmV0dXJuIF9yZXBhaXJlZDsgfQoKIHByaXZhdGU6CiAgdm9pZCBibG9jayh1aW50OF90ICpweCwgaW50IGJ4LCBpbnQgYnksIGludCBidywgaW50IHJvdzAsIGludCByb3cxLCBib29sIGNvbG91cik7CiAgc3RkOjp2ZWN0b3I8dWludDhfdD4gX2JlZm9yZTsgIC8vIHRoZSBsYXN0IHBpY3R1cmUgYXMgc2hvd24KICBzdGQ6OnZlY3Rvcjx1aW50OF90PiBfYWdlWzJdOyAgLy8gcGVyIGJsb2NrIChsdW1hLCBjb2xvdXIpOiBmcmFtZXMgaW4gYSByb3cgaXQgd2FzIHJlcGFpcmVkCiAgaW50IF93ID0gMCwgX2ggPSAwOwogIHVpbnQ2NF90IF9yZXBhaXJlZCA9IDA7Cn07Cgp9ICAvLyBuYW1lc3BhY2Uga3AK
+// Play League: stray blocks taken out of a decoded HDZero picture. HDZero has no error correction and codes every
+// block alone, so a wrong bit spoils one 8 x 8 square (or the colour of a 16 x 8 one) and nothing around it. The
+// decoder's own hiding (dsp/hdz/blocks.h Hide) keeps back blocks the radio was unsure of; this takes the ones it was
+// sure of and wrong: a block that breaks off from its neighbours on at least three sides, where what was shown there
+// the frame before still fits them, is shown as it was then. Only pictures already shown are used: no delay.
+#pragma once
+#include <cstddef>
+#include <cstdint>
+#include <vector>
+
+namespace kp {
+
+class BlockRepair {
+ public:
+  // Rows row0 <= r < row1 (8 lines each) of the w x h RGBX picture were just drawn: repaired in place. A picture comes
+  // whole or in strips, top to bottom.
+  void rows(uint8_t *rgbx, int w, int h, int row0, int row1);
+  void clear() { _w = 0; }  // nothing before the next picture
+  uint64_t repaired() const { return _repaired; }
+
+ private:
+  void block(uint8_t *px, int bx, int by, int bw, int row0, int row1, bool colour);
+  std::vector<uint8_t> _before;  // the last picture as shown
+  std::vector<uint8_t> _age[2];  // per block (luma, colour): frames in a row it was repaired
+  int _w = 0, _h = 0;
+  uint64_t _repaired = 0;
+};
+
+}  // namespace kp

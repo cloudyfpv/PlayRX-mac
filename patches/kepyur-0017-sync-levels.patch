@@ -1,1 +1,82 @@
-ZGlmZiAtLWdpdCBhL25hdGl2ZS9kc3AvdmlkZW8uY3BwIGIvbmF0aXZlL2RzcC92aWRlby5jcHAKaW5kZXggMzgyNThmMC4uNzU0ZGM3ZiAxMDA2NDQKLS0tIGEvbmF0aXZlL2RzcC92aWRlby5jcHAKKysrIGIvbmF0aXZlL2RzcC92aWRlby5jcHAKQEAgLTU2Myw5ICs1NjMsMzkgQEAgcHJpdmF0ZToKICAgICByZXR1cm4gZmFsc2U7CiAgIH0KIAorICAvLyBBbmFsb2dSWDogdGhlIGhpc3RvZ3JhbSB0YWtlcyB0aGUgZmlyc3QgYnVtcCBhYm92ZSB0aGUgc3luYyB0aXAgZm9yIGJsYW5raW5nLiBJbiBhIHdlYWsgc2lnbmFsIHRoYXQgY2FuIGJlIG5vaXNlIG9uCisgIC8vIHRoZSB0aXAgaXRzZWxmLCBvciB0aGUgcGljdHVyZSdzIGJsYWNrOiB0aGVuIHRoZSBzeW5jIHRocmVzaG9sZCBpcyBvZmYgYW5kIGxpbmVzIGFyZSBtaXNzZWQuIFRoZSBwdWxzZXMgYXJlIGtub3duCisgIC8vIG5vdywgc28gbWVhc3VyZSB3aGVyZSBlYWNoIGxldmVsIGlzIHNlbnQ6IHRoZSB0aXAgaW5zaWRlIHRoZSBwdWxzZSwgYmxhbmtpbmcgb24gdGhlIGJhY2sgcG9yY2ggYWZ0ZXIgaXQuCisgIC8vIEZyb20gdGhlIGxhc3QgbGluZXMgb25seTogZGVjb2RpbmcgZ29lcyBvbiB3aGVyZSB0aGV5IGVuZCwgYW5kIHRoZSBsZXZlbHMgbWF5IHNhZyB3aXRoaW4gYSBmaWVsZC4KKyAgYm9vbCBwb3JjaF9sZXZlbHMoY29uc3Qgc3RkOjp2ZWN0b3I8ZG91YmxlPiAmZWRnZXMsIGZsb2F0IHNnbiwgZmxvYXQgJnQsIGZsb2F0ICZiKSB7CisgICAgY29uc3QgZG91YmxlIHVzID0gMWUtNiAqIGZzOworICAgIHN0ZDo6dmVjdG9yPGZsb2F0PiB0cywgYnM7CisgICAgZm9yIChzaXplX3QgayA9IGVkZ2VzLnNpemUoKSAtIDE7IGsgPiAwICYmIHRzLnNpemUoKSA8IDI0OyBrLS0pIHsKKyAgICAgIGNvbnN0IGRvdWJsZSBpdiA9IChlZGdlc1trXSAtIGVkZ2VzW2sgLSAxXSkgLyB1czsKKyAgICAgIGlmIChpdiA8IDYyLjUgfHwgaXYgPiA2NS4wKSBjb250aW51ZTsgIC8vIGEgbGluZSBhcGFydDogYm90aCByZWFsCisgICAgICBhdXRvIG1lYW4gPSBbJl0oZG91YmxlIGZyb20sIGRvdWJsZSB0bykgeworICAgICAgICBjb25zdCBzaXplX3QgaTAgPSBzdGF0aWNfY2FzdDxzaXplX3Q+KGVkZ2VzW2sgLSAxXSArIGZyb20gKiB1cyksIGkxID0gc3RhdGljX2Nhc3Q8c2l6ZV90PihlZGdlc1trIC0gMV0gKyB0byAqIHVzKTsKKyAgICAgICAgZmxvYXQgcyA9IDA7CisgICAgICAgIGZvciAoc2l6ZV90IGkgPSBpMDsgaSA8IGkxOyBpKyspIHMgKz0gYWNxW2ldOworICAgICAgICByZXR1cm4gc2duICogcyAvIHN0YXRpY19jYXN0PGZsb2F0PihpMSAtIGkwKTsKKyAgICAgIH07CisgICAgICB0cy5wdXNoX2JhY2sobWVhbigxLjIsIDMuNikpOyAgLy8gKGFzIG1lYXN1cmVfbGV2ZWxzKQorICAgICAgYnMucHVzaF9iYWNrKG1lYW4oNS44LCA4LjgpKTsKKyAgICB9CisgICAgaWYgKHRzLnNpemUoKSA8IDEwKSByZXR1cm4gZmFsc2U7CisgICAgc3RkOjpudGhfZWxlbWVudCh0cy5iZWdpbigpLCB0cy5iZWdpbigpICsgdHMuc2l6ZSgpIC8gMiwgdHMuZW5kKCkpOworICAgIHN0ZDo6bnRoX2VsZW1lbnQoYnMuYmVnaW4oKSwgYnMuYmVnaW4oKSArIGJzLnNpemUoKSAvIDIsIGJzLmVuZCgpKTsKKyAgICBjb25zdCBmbG9hdCB0bSA9IHRzW3RzLnNpemUoKSAvIDJdLCBibSA9IGJzW2JzLnNpemUoKSAvIDJdOworICAgIGlmIChibSAtIHRtIDwgMC4wNWYpIHJldHVybiBmYWxzZTsKKyAgICB0ID0gdG07CisgICAgYiA9IGJtOworICAgIHJldHVybiB0cnVlOworICB9CisKICAgLy8gYWNxdWlzaXRpb246IHBpY2sgcG9sYXJpdHkgKyBsZXZlbHMgKyBsaW5lIHBlcmlvZCBmcm9tIGEgNjAgbXMgYnVmZmVyCiAgIHZvaWQgYWNxdWlyZSgpIHsKICAgICBmbG9hdCBiZXN0ID0gMCwgYnQgPSAwLCBiYiA9IDAsIGJzID0gMDsKKyAgICBzdGQ6OnZlY3Rvcjxkb3VibGU+IGJlc3RfZWRnZXM7CiAgICAgZm9yIChmbG9hdCBzZ24gOiB7KzEuZiwgLTEuZn0pIHsKICAgICAgIGlmIChvLmZvcmNlX2ludmVydCAmJiBzZ24gPiAwKSBjb250aW51ZTsKICAgICAgIGZsb2F0IHQsIGI7CkBAIC01OTgsNiArNjI4LDcgQEAgcHJpdmF0ZToKICAgICAgICAgYnMgPSBzZ247CiAgICAgICAgIGJ0ID0gdDsKICAgICAgICAgYmIgPSBiOworICAgICAgICBiZXN0X2VkZ2VzID0gZWRnZXM7CiAgICAgICAgIHN0ZDo6c29ydChnb29kLmJlZ2luKCksIGdvb2QuZW5kKCkpOwogICAgICAgICBjb25zdCBkb3VibGUgVHVzID0gZ29vZFtnb29kLnNpemUoKSAvIDJdOwogICAgICAgICBpZiAoIW8uc3RkX2ZvcmNlKSB7CkBAIC02MDgsNiArNjM5LDcgQEAgcHJpdmF0ZToKICAgICAgIH0KICAgICB9CiAgICAgaWYgKGJlc3QgPiAwLjNmKSB7CisgICAgICBnYXRlZF9saW5lcyA9IHBvcmNoX2xldmVscyhiZXN0X2VkZ2VzLCBicywgYnQsIGJiKSA/IDY0IDogMDsgIC8vIG1lYXN1cmVkIGFscmVhZHk6IG5vIGhpc3RvZ3JhbSBlaXRoZXIKICAgICAgIHNpZ24gPSBiczsKICAgICAgIHRpcCA9IGJ0OwogICAgICAgYmxhbmsgPSBiYjsKQEAgLTk2MiwxNCArOTk0LDE4IEBAIHByaXZhdGU6CiAgICAgcmV0dXJuIHNpZ24gKiBzIC8gc3RhdGljX2Nhc3Q8ZmxvYXQ+KGkxIC0gaTApOwogICB9CiAKKyAgc3RhdGljIGNvbnN0ZXhwciBmbG9hdCBrRm9sbG93ID0gMS5mIC8gMTY7CiAgIHZvaWQgbWVhc3VyZV9sZXZlbHMoZG91YmxlIGxzKSB7CiAgICAgY29uc3QgZG91YmxlIHVzID0gMWUtNiAqIGZzOwogICAgIGNvbnN0IGZsb2F0IHQgPSByaW5nX21lYW4obHMgKyAxLjIgKiB1cywgbHMgKyAzLjYgKiB1cyk7ICAvLyBoc3luYyBpcyA0LjcgdXMKICAgICBjb25zdCBmbG9hdCBiID0gcmluZ19tZWFuKGxzICsgNS44ICogdXMsIGxzICsgOC44ICogdXMpOyAgLy8gYmFjayBwb3JjaCAoYnVyc3QgYXZlcmFnZXMgb3V0KQogICAgIGlmIChzdGQ6OmlzbmFuKHQpIHx8IHN0ZDo6aXNuYW4oYikgfHwgYiAtIHQgPCAwLjA1ZikgcmV0dXJuOwotICAgIGNvbnN0IGZsb2F0IGEgPSBnYXRlZF9saW5lcyA8IDY0ID8gMC4xZiA6IDEuZiAvIDY0OwotICAgIHRpcCArPSBhICogKHQgLSB0aXApOwotICAgIGJsYW5rICs9IGEgKiAoYiAtIGJsYW5rKTsKKyAgICAvLyBBbmFsb2dSWDogYSBjYW1lcmEncyBvciB0cmFuc21pdHRlcidzIGNvdXBsaW5nIGNhbiBsZXQgdGhlIHdob2xlIHNpZ25hbCBzYWcgYW5kIHJpc2Ugd2l0aGluIGV2ZXJ5IGZpZWxkLCBieSBtb3N0CisgICAgLy8gb2YgYSBzeW5jJ3MgZGVwdGguIFRoZSB0d28gbGV2ZWxzIG1vdmUgdG9nZXRoZXIgdGhlbjogdGhhdCBwYXJ0IGlzIGZvbGxvd2VkIHdpdGhpbiBzb21lIDE2IGxpbmVzLCBhbmQgdGhlIGRpc3RhbmNlCisgICAgLy8gYmV0d2VlbiB0aGVtLCB3aGljaCBoYXJkbHkgZXZlciBjaGFuZ2VzLCBzbG93bHkgYXMgYmVmb3JlLgorICAgIGNvbnN0IGZsb2F0IGEgPSBnYXRlZF9saW5lcyA8IDY0ID8gMC4xZiA6IDEuZiAvIDY0LCBib3RoID0gMC41ZiAqICgodCAtIHRpcCkgKyAoYiAtIGJsYW5rKSk7CisgICAgdGlwICs9IGEgKiAodCAtIHRpcCAtIGJvdGgpICsga0ZvbGxvdyAqIGJvdGg7CisgICAgYmxhbmsgKz0gYSAqIChiIC0gYmxhbmsgLSBib3RoKSArIGtGb2xsb3cgKiBib3RoOwogICAgIHRociA9IDAuNWYgKiAodGlwICsgYmxhbmspOwogICAgIGdhdGVkX2xpbmVzKys7CiAgIH0K
+diff --git a/native/dsp/video.cpp b/native/dsp/video.cpp
+index 38258f0..754dc7f 100644
+--- a/native/dsp/video.cpp
++++ b/native/dsp/video.cpp
+@@ -563,9 +563,39 @@ private:
+     return false;
+   }
+ 
++  // AnalogRX: the histogram takes the first bump above the sync tip for blanking. In a weak signal that can be noise on
++  // the tip itself, or the picture's black: then the sync threshold is off and lines are missed. The pulses are known
++  // now, so measure where each level is sent: the tip inside the pulse, blanking on the back porch after it.
++  // From the last lines only: decoding goes on where they end, and the levels may sag within a field.
++  bool porch_levels(const std::vector<double> &edges, float sgn, float &t, float &b) {
++    const double us = 1e-6 * fs;
++    std::vector<float> ts, bs;
++    for (size_t k = edges.size() - 1; k > 0 && ts.size() < 24; k--) {
++      const double iv = (edges[k] - edges[k - 1]) / us;
++      if (iv < 62.5 || iv > 65.0) continue;  // a line apart: both real
++      auto mean = [&](double from, double to) {
++        const size_t i0 = static_cast<size_t>(edges[k - 1] + from * us), i1 = static_cast<size_t>(edges[k - 1] + to * us);
++        float s = 0;
++        for (size_t i = i0; i < i1; i++) s += acq[i];
++        return sgn * s / static_cast<float>(i1 - i0);
++      };
++      ts.push_back(mean(1.2, 3.6));  // (as measure_levels)
++      bs.push_back(mean(5.8, 8.8));
++    }
++    if (ts.size() < 10) return false;
++    std::nth_element(ts.begin(), ts.begin() + ts.size() / 2, ts.end());
++    std::nth_element(bs.begin(), bs.begin() + bs.size() / 2, bs.end());
++    const float tm = ts[ts.size() / 2], bm = bs[bs.size() / 2];
++    if (bm - tm < 0.05f) return false;
++    t = tm;
++    b = bm;
++    return true;
++  }
++
+   // acquisition: pick polarity + levels + line period from a 60 ms buffer
+   void acquire() {
+     float best = 0, bt = 0, bb = 0, bs = 0;
++    std::vector<double> best_edges;
+     for (float sgn : {+1.f, -1.f}) {
+       if (o.force_invert && sgn > 0) continue;
+       float t, b;
+@@ -598,6 +628,7 @@ private:
+         bs = sgn;
+         bt = t;
+         bb = b;
++        best_edges = edges;
+         std::sort(good.begin(), good.end());
+         const double Tus = good[good.size() / 2];
+         if (!o.std_force) {
+@@ -608,6 +639,7 @@ private:
+       }
+     }
+     if (best > 0.3f) {
++      gated_lines = porch_levels(best_edges, bs, bt, bb) ? 64 : 0;  // measured already: no histogram either
+       sign = bs;
+       tip = bt;
+       blank = bb;
+@@ -962,14 +994,18 @@ private:
+     return sign * s / static_cast<float>(i1 - i0);
+   }
+ 
++  static constexpr float kFollow = 1.f / 16;
+   void measure_levels(double ls) {
+     const double us = 1e-6 * fs;
+     const float t = ring_mean(ls + 1.2 * us, ls + 3.6 * us);  // hsync is 4.7 us
+     const float b = ring_mean(ls + 5.8 * us, ls + 8.8 * us);  // back porch (burst averages out)
+     if (std::isnan(t) || std::isnan(b) || b - t < 0.05f) return;
+-    const float a = gated_lines < 64 ? 0.1f : 1.f / 64;
+-    tip += a * (t - tip);
+-    blank += a * (b - blank);
++    // AnalogRX: a camera's or transmitter's coupling can let the whole signal sag and rise within every field, by most
++    // of a sync's depth. The two levels move together then: that part is followed within some 16 lines, and the distance
++    // between them, which hardly ever changes, slowly as before.
++    const float a = gated_lines < 64 ? 0.1f : 1.f / 64, both = 0.5f * ((t - tip) + (b - blank));
++    tip += a * (t - tip - both) + kFollow * both;
++    blank += a * (b - blank - both) + kFollow * both;
+     thr = 0.5f * (tip + blank);
+     gated_lines++;
+   }

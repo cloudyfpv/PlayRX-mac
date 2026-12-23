@@ -1,1 +1,66 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQoNCiNpZm5kZWYgX0hBTEJCX1BMQ1BfU0lHQl9HRU5fSF8NCiNkZWZpbmUgX0hBTEJCX1BMQ1BfU0lHQl9HRU5fSF8NCg0KI2RlZmluZSBOVU1fUlVfU0laRSA2DQojZGVmaW5lIE5VTV9TVUIyMF9QIDQNCiNkZWZpbmUgTUFYX0RBVEFfU1RBQ0tfU0laRSA5DQojZGVmaW5lIE1BWF9VQl9OVU0gNQ0KI2RlZmluZSBFTVBUWV9VRiAweDBGRkMwMQ0KDQpzdGF0aWMgY29uc3QgdTggbXNiMmxzYl90YWIxNlsxNl0gPSB7MCwgOCwgNCwgMTIsIDIsIDEwLCA2LCAxNCwgMSwgOSwgNSwgMTMsIDMsIDExLCA3LCAxNX07DQoNCnN0YXRpYyBjb25zdCB1OCBjcmN0YWJfbXBbMjU2XSA9IHsNCgkweDAsIDB4NywgMHhlLCAweDksIDB4MWMsIDB4MWIsIDB4MTIsIDB4MTUsIDB4MzgsIDB4M2YsIDB4MzYsIDB4MzEsIDB4MjQsIDB4MjMsIDB4MmEsIDB4MmQsDQoJMHg3MCwgMHg3NywgMHg3ZSwgMHg3OSwgMHg2YywgMHg2YiwgMHg2MiwgMHg2NSwgMHg0OCwgMHg0ZiwgMHg0NiwgMHg0MSwgMHg1NCwgMHg1MywgMHg1YSwgMHg1ZCwNCgkweGUwLCAweGU3LCAweGVlLCAweGU5LCAweGZjLCAweGZiLCAweGYyLCAweGY1LCAweGQ4LCAweGRmLCAweGQ2LCAweGQxLCAweGM0LCAweGMzLCAweGNhLCAweGNkLA0KCTB4OTAsIDB4OTcsIDB4OWUsIDB4OTksIDB4OGMsIDB4OGIsIDB4ODIsIDB4ODUsIDB4YTgsIDB4YWYsIDB4YTYsIDB4YTEsIDB4YjQsIDB4YjMsIDB4YmEsIDB4YmQsDQoJMHhjNywgMHhjMCwgMHhjOSwgMHhjZSwgMHhkYiwgMHhkYywgMHhkNSwgMHhkMiwgMHhmZiwgMHhmOCwgMHhmMSwgMHhmNiwgMHhlMywgMHhlNCwgMHhlZCwgMHhlYSwNCgkweGI3LCAweGIwLCAweGI5LCAweGJlLCAweGFiLCAweGFjLCAweGE1LCAweGEyLCAweDhmLCAweDg4LCAweDgxLCAweDg2LCAweDkzLCAweDk0LCAweDlkLCAweDlhLA0KCTB4MjcsIDB4MjAsIDB4MjksIDB4MmUsIDB4M2IsIDB4M2MsIDB4MzUsIDB4MzIsIDB4MWYsIDB4MTgsIDB4MTEsIDB4MTYsIDB4MywgMHg0LCAweGQsIDB4YSwNCgkweDU3LCAweDUwLCAweDU5LCAweDVlLCAweDRiLCAweDRjLCAweDQ1LCAweDQyLCAweDZmLCAweDY4LCAweDYxLCAweDY2LCAweDczLCAweDc0LCAweDdkLCAweDdhLA0KCTB4ODksIDB4OGUsIDB4ODcsIDB4ODAsIDB4OTUsIDB4OTIsIDB4OWIsIDB4OWMsIDB4YjEsIDB4YjYsIDB4YmYsIDB4YjgsIDB4YWQsIDB4YWEsIDB4YTMsIDB4YTQsDQoJMHhmOSwgMHhmZSwgMHhmNywgMHhmMCwgMHhlNSwgMHhlMiwgMHhlYiwgMHhlYywgMHhjMSwgMHhjNiwgMHhjZiwgMHhjOCwgMHhkZCwgMHhkYSwgMHhkMywgMHhkNCwNCgkweDY5LCAweDZlLCAweDY3LCAweDYwLCAweDc1LCAweDcyLCAweDdiLCAweDdjLCAweDUxLCAweDU2LCAweDVmLCAweDU4LCAweDRkLCAweDRhLCAweDQzLCAweDQ0LA0KCTB4MTksIDB4MWUsIDB4MTcsIDB4MTAsIDB4NSwgMHgyLCAweGIsIDB4YywgMHgyMSwgMHgyNiwgMHgyZiwgMHgyOCwgMHgzZCwgMHgzYSwgMHgzMywgMHgzNCwNCgkweDRlLCAweDQ5LCAweDQwLCAweDQ3LCAweDUyLCAweDU1LCAweDVjLCAweDViLCAweDc2LCAweDcxLCAweDc4LCAweDdmLCAweDZhLCAweDZkLCAweDY0LCAweDYzLA0KCTB4M2UsIDB4MzksIDB4MzAsIDB4MzcsIDB4MjIsIDB4MjUsIDB4MmMsIDB4MmIsIDB4NiwgMHgxLCAweDgsIDB4ZiwgMHgxYSwgMHgxZCwgMHgxNCwgMHgxMywNCgkweGFlLCAweGE5LCAweGEwLCAweGE3LCAweGIyLCAweGI1LCAweGJjLCAweGJiLCAweDk2LCAweDkxLCAweDk4LCAweDlmLCAweDhhLCAweDhkLCAweDg0LCAweDgzLA0KCTB4ZGUsIDB4ZDksIDB4ZDAsIDB4ZDcsIDB4YzIsIDB4YzUsIDB4Y2MsIDB4Y2IsIDB4ZTYsIDB4ZTEsIDB4ZTgsIDB4ZWYsIDB4ZmEsIDB4ZmQsIDB4ZjQsIDB4ZjMNCn07DQovKiAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQogCQkgICAgIEZ1bmN0aW9uIFByb3RvdHlwZQ0KICAgID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KKi8NCg0Kc3RydWN0IGJiX2luZm87DQoNCnZvaWQgaGFsYmJfc2lnYl9nZW4oc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgaGFsYmJfcGxjcF9pbmZvICppbiwNCgkJICAgIHU4ICpjYzFfc2lnYl9jb250ZW50X3B0ciwgdTggKmNjMl9zaWdiX2NvbnRlbnRfcHRyLA0KCQkgICAgdTE2ICpjY19sZW4sIHU4ICpzaWdiX25fc3ltKTsNCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef _HALBB_PLCP_SIGB_GEN_H_
+#define _HALBB_PLCP_SIGB_GEN_H_
+
+#define NUM_RU_SIZE 6
+#define NUM_SUB20_P 4
+#define MAX_DATA_STACK_SIZE 9
+#define MAX_UB_NUM 5
+#define EMPTY_UF 0x0FFC01
+
+static const u8 msb2lsb_tab16[16] = {0, 8, 4, 12, 2, 10, 6, 14, 1, 9, 5, 13, 3, 11, 7, 15};
+
+static const u8 crctab_mp[256] = {
+	0x0, 0x7, 0xe, 0x9, 0x1c, 0x1b, 0x12, 0x15, 0x38, 0x3f, 0x36, 0x31, 0x24, 0x23, 0x2a, 0x2d,
+	0x70, 0x77, 0x7e, 0x79, 0x6c, 0x6b, 0x62, 0x65, 0x48, 0x4f, 0x46, 0x41, 0x54, 0x53, 0x5a, 0x5d,
+	0xe0, 0xe7, 0xee, 0xe9, 0xfc, 0xfb, 0xf2, 0xf5, 0xd8, 0xdf, 0xd6, 0xd1, 0xc4, 0xc3, 0xca, 0xcd,
+	0x90, 0x97, 0x9e, 0x99, 0x8c, 0x8b, 0x82, 0x85, 0xa8, 0xaf, 0xa6, 0xa1, 0xb4, 0xb3, 0xba, 0xbd,
+	0xc7, 0xc0, 0xc9, 0xce, 0xdb, 0xdc, 0xd5, 0xd2, 0xff, 0xf8, 0xf1, 0xf6, 0xe3, 0xe4, 0xed, 0xea,
+	0xb7, 0xb0, 0xb9, 0xbe, 0xab, 0xac, 0xa5, 0xa2, 0x8f, 0x88, 0x81, 0x86, 0x93, 0x94, 0x9d, 0x9a,
+	0x27, 0x20, 0x29, 0x2e, 0x3b, 0x3c, 0x35, 0x32, 0x1f, 0x18, 0x11, 0x16, 0x3, 0x4, 0xd, 0xa,
+	0x57, 0x50, 0x59, 0x5e, 0x4b, 0x4c, 0x45, 0x42, 0x6f, 0x68, 0x61, 0x66, 0x73, 0x74, 0x7d, 0x7a,
+	0x89, 0x8e, 0x87, 0x80, 0x95, 0x92, 0x9b, 0x9c, 0xb1, 0xb6, 0xbf, 0xb8, 0xad, 0xaa, 0xa3, 0xa4,
+	0xf9, 0xfe, 0xf7, 0xf0, 0xe5, 0xe2, 0xeb, 0xec, 0xc1, 0xc6, 0xcf, 0xc8, 0xdd, 0xda, 0xd3, 0xd4,
+	0x69, 0x6e, 0x67, 0x60, 0x75, 0x72, 0x7b, 0x7c, 0x51, 0x56, 0x5f, 0x58, 0x4d, 0x4a, 0x43, 0x44,
+	0x19, 0x1e, 0x17, 0x10, 0x5, 0x2, 0xb, 0xc, 0x21, 0x26, 0x2f, 0x28, 0x3d, 0x3a, 0x33, 0x34,
+	0x4e, 0x49, 0x40, 0x47, 0x52, 0x55, 0x5c, 0x5b, 0x76, 0x71, 0x78, 0x7f, 0x6a, 0x6d, 0x64, 0x63,
+	0x3e, 0x39, 0x30, 0x37, 0x22, 0x25, 0x2c, 0x2b, 0x6, 0x1, 0x8, 0xf, 0x1a, 0x1d, 0x14, 0x13,
+	0xae, 0xa9, 0xa0, 0xa7, 0xb2, 0xb5, 0xbc, 0xbb, 0x96, 0x91, 0x98, 0x9f, 0x8a, 0x8d, 0x84, 0x83,
+	0xde, 0xd9, 0xd0, 0xd7, 0xc2, 0xc5, 0xcc, 0xcb, 0xe6, 0xe1, 0xe8, 0xef, 0xfa, 0xfd, 0xf4, 0xf3
+};
+/*  ============================================================
+ 		     Function Prototype
+    ============================================================
+*/
+
+struct bb_info;
+
+void halbb_sigb_gen(struct bb_info *bb, struct halbb_plcp_info *in,
+		    u8 *cc1_sigb_content_ptr, u8 *cc2_sigb_content_ptr,
+		    u16 *cc_len, u8 *sigb_n_sym);
+
+#endif

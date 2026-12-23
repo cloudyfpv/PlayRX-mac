@@ -1,1 +1,129 @@
-Ly8gVGhlIGN5Y2xpYyBwcmVmaXggaW4gdGhlIGZyb250IGVuZCdzIHJpbmcgb2Ygc2FtcGxlcyAoRnJvbnRFbmQpOiBvZmRtLmNwX3N0YXJ0LCB0aGUgcGxhY2UgaW4gdGhlIHN5bWJvbCBwZXJpb2QNCi8vIHdoZXJlIHRoZSBwcmVmaXggc3RhcnRzIGFuZCB0aGUgY2FycmllcidzIG9mZnNldCB3aXRoaW4gYSBjYXJyaWVyIHNwYWNpbmcsIG92ZXIgYSBsb2NrJ3MgMjAwIHN5bWJvbHMgKGFjcXVpcmUpIG9yDQovLyB0aGUgOCBiZWZvcmUgdGhlIHdpbmRvdyAodHJhY2s6IHByZWZpeF9tb3ZlKTsgYW5kIGEgdHJ5IGZvciBhIGxvY2sgd2l0aCBubyBzaWduYWwsIHdoaWNoIGxvb2tzIGJlZm9yZSBpdCBhc2tzDQovLyBjcF9zdGFydCAoYWNxX3ByZWZpeDsgZG9jcy9kZXZlbG9wbWVudC5tZCwgIk5vIHNpZ25hbCIpLg0KI2luY2x1ZGUgImZyb250ZW5kLmgiDQoNCiNpbmNsdWRlIDxhbGdvcml0aG0+DQojaW5jbHVkZSA8Y21hdGg+DQojaW5jbHVkZSA8Y29tcGxleD4NCg0KbmFtZXNwYWNlIGhkeiB7DQoNCm5hbWVzcGFjZSB7DQoNCi8vIGNwX3N0YXJ0J3MgbGluZTogdGhlIHByZWZpeCBpcyB0aGUgQ1AgcGxhY2VzIHRoYXQgYWdyZWUgdG8gaGFsZiB0aGUgc2FtcGxlcycgcG93ZXIgKG9mZG0ucHkpOyBhbmQgdGhlIGxpbmUgb2YgYSB0cnkNCi8vIGZvciBhIGxvY2sgdGhhdCBsb29rcyBmaXJzdCAoRnJvbnRFbmQ6OmFjcV9wcmVmaXgpLCBhIGZpZnRpZXRoIHVuZGVyIGl0LiBUaGUgbG9vaydzIHN1bXMgYXJlIGNwX3N0YXJ0J3MgYWRkZWQgaW4NCi8vIGFub3RoZXIgb3JkZXIsIHdoaWNoIHJvdW5kaW5nIGFsb25lIHRlbGxzIGFwYXJ0OiBlYWNoIHBsYWNlJ3Mgc3VtIGlzIG9mIHVwIHRvIDQwMCBmbG9hdCBwcm9kdWN0cyAodHdvIGFudGVubmFzKSwgc28NCi8vIGVhY2ggb2YgdGhlIHR3byBpcyB3aXRoaW4gNDAyIHggMl4tMjQgb2YgdGhlIHByb2R1Y3RzJyBtYWduaXR1ZGVzIHN1bW1lZCwgYW5kIHRob3NlLCBvdmVyIHRoZSBwcmVmaXgncyAzMiBwbGFjZXMsDQovLyBjb21lIHRvIGF0IG1vc3QgdGhlIDIwMCBzeW1ib2xzJyBwb3dlciAoQ2F1Y2h5LVNjaHdhcno7IHRoZSBzYW1wbGVzIE4gb24gYXMgc3Ryb25nKSwgMzMgdGltZXMgdGhlIGxpbmUncyBzY2FsZTogdGhlDQovLyB0d28gZGlmZmVyIGJ5IDAuNjUgJSBvZiB0aGUgbGluZSBhdCB0aGUgdmVyeSBtb3N0LCB0aGUgcG93ZXIncyBvd24gcm91bmRpbmcgaW5jbHVkZWQgKDAuMDIgJSB3aXRoIHRoZSBwb3dlciBzcHJlYWQNCi8vIG92ZXIgdGhlIHBlcmlvZCwgYXMgbm9pc2UncyBhbmQgYSBzaWduYWwncyBpczsgTUVBU1VSRUQ6IDNlLTcpLiBTbyB3aGVyZSBjcF9zdGFydCBmaW5kcyB0aGUgcHJlZml4LCB0aGUgbG9vayBkb2VzLg0KY29uc3RleHByIGRvdWJsZSBQUkVGSVhfTElORSA9IDAuNSwgTE9PS19MSU5FID0gMC40OTsNCg0KLy8gKGZyLCBmaSlbaV0gKz0geFtpXSAqIGNvbmooeVtpXSkgb3ZlciByZSwgaW0gcGFpcnM7IHJldHVybnMgdGhlIHN1bSBvZiB8eFtpXXxeMg0KZmxvYXQgY29ycl9hZGQoY29uc3QgZmxvYXQgKl9fcmVzdHJpY3QgeCwgY29uc3QgZmxvYXQgKl9fcmVzdHJpY3QgeSwgZmxvYXQgKl9fcmVzdHJpY3QgZnIsIGZsb2F0ICpfX3Jlc3RyaWN0IGZpLCBpbnQgbikgew0KICBmbG9hdCBwdyA9IDA7DQogIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSB7DQogICAgY29uc3QgZmxvYXQgeHIgPSB4WzIgKiBpXSwgeGkgPSB4WzIgKiBpICsgMV0sIHlyID0geVsyICogaV0sIHlpID0geVsyICogaSArIDFdOw0KICAgIGZyW2ldICs9IHhyICogeXIgKyB4aSAqIHlpLCBmaVtpXSArPSB4aSAqIHlyIC0geHIgKiB5aSwgcHcgKz0geHIgKiB4ciArIHhpICogeGk7DQogIH0NCiAgcmV0dXJuIHB3Ow0KfQ0KDQp9ICAvLyBuYW1lc3BhY2UNCg0KLy8gb2ZkbS5jcF9zdGFydCdzIHN1bXMgb2YgYHN5bXNgIHN5bWJvbHMgb2Ygc2FtcGxlcyBmcm9tIGBhdGAgb24uDQovLyAodHdvIGFudGVubmFzOiBvbmUgc3VtLiBFYWNoIGFudGVubmEncyBwcm9kdWN0cyB0dXJuIGJ5IHRoZSBjYXJyaWVyIG9mZnNldCBhbG9uZSwgd2hhdGV2ZXIgaXRzIGNoYW5uZWwuKQ0KLy8gKHNhbXBsZSBieSBzYW1wbGUgaW4gZG91YmxlIHRoaXMgd2FzIG9uZSBibG9jaydzIHdvcmsgMjAgdGltZXMgb3ZlciBmb3IgYSByZS1sb2NrIChhIGZhZGUgYXNrcyBmb3IgbWFueSBpbiBhIHJvdyBhbmQNCi8vIHRoZSBRdWVzdCdzIGZyb250IGVuZCB0aGVuIGZlbGwgYmVoaW5kKTogZmxvYXQgc3VtcyBvdmVyIHRoZSByaW5nJ3Mgc3RyYWlnaHQgcnVucywgc3ltYm9sIGJ5IHN5bWJvbCkNCkZyb250RW5kOjpQcmVmaXhTdW1zIEZyb250RW5kOjpwcmVmaXhfc3Vtcyh1aW50NjRfdCBhdCwgaW50IHN5bXMpIGNvbnN0IHsNCiAgUHJlZml4U3VtcyBzey5zeW1zID0gc3ltcywgLmF0ID0gYXR9Ow0KICBmb3IgKGludCB4ID0gMDsgeCA8IGFudHNfOyB4KyspDQogICAgZm9yIChpbnQgayA9IDA7IGsgPCBzeW1zOyBrKyspDQogICAgICBmb3IgKGludCBuID0gMDsgbiA8IFQ7KSB7DQogICAgICAgIGNvbnN0IHVpbnQ2NF90IGkgPSAoYXQgKyB1aW50NjRfdChrKSAqIFQgKyBuKSAmIChSSU5HIC0gMSksIGogPSAoaSArIE4pICYgKFJJTkcgLSAxKTsNCiAgICAgICAgY29uc3QgaW50IGxlbiA9IGludChzdGQ6Om1pbjx1aW50NjRfdD4oVCAtIG4sIFJJTkcgLSBzdGQ6Om1heChpLCBqKSkpOw0KICAgICAgICBzLnBvd2VyICs9IGNvcnJfYWRkKHJlaW50ZXJwcmV0X2Nhc3Q8Y29uc3QgZmxvYXQgKj4oJnJpbmdfW3hdW2ldKSwgcmVpbnRlcnByZXRfY2FzdDxjb25zdCBmbG9hdCAqPigmcmluZ19beF1bal0pLCBzLnJlICsgbiwgcy5pbSArIG4sIGxlbik7DQogICAgICAgIG4gKz0gbGVuOw0KICAgICAgfQ0KICByZXR1cm4gczsNCn0NCg0Kdm9pZCBGcm9udEVuZDo6UHJlZml4U3Vtczo6YWRkKGNvbnN0IFByZWZpeFN1bXMgJm5leHQpIHsNCiAgZm9yIChpbnQgbiA9IDA7IG4gPCBUOyBuKyspIHJlW25dICs9IG5leHQucmVbbl0sIGltW25dICs9IG5leHQuaW1bbl07DQogIHBvd2VyICs9IG5leHQucG93ZXIsIHN5bXMgKz0gbmV4dC5zeW1zOw0KfQ0KDQovLyBUaGUgcGxhY2UgaW4gdGhlIHBlcmlvZCBmcm9tIHdoaWNoIHRoZSBDUCBwbGFjZXMgYWdyZWUgYmVzdCAoYmVzdF9pLCBhbmQgdGhlaXIgc3VtIGJlc3RfdykuIEZhbHNlIHdoZW4gdGhhdCBpcyB1bmRlcg0KLy8gYGxpbmVgIG9mIHRoZSBzYW1wbGVzJyBwb3dlci4NCmJvb2wgRnJvbnRFbmQ6OlByZWZpeFN1bXM6OnNlYXJjaChkb3VibGUgbGluZSwgaW50ICZiZXN0X2ksIHN0ZDo6Y29tcGxleDxkb3VibGU+ICZiZXN0X3cpIGNvbnN0IHsNCiAgY29uc3QgZG91YmxlIHAgPSBwb3dlciAvIChkb3VibGUoc3ltcykgKiBUKTsNCiAgc3RkOjpjb21wbGV4PGRvdWJsZT4gZltUXTsNCiAgZm9yIChpbnQgbiA9IDA7IG4gPCBUOyBuKyspIGZbbl0gPSB7cmVbbl0sIGltW25dfTsNCiAgc3RkOjpjb21wbGV4PGRvdWJsZT4gdyA9IDA7DQogIGJlc3RfdyA9IDAsIGJlc3RfaSA9IDA7DQogIGZvciAoaW50IG0gPSAwOyBtIDwgQ1A7IG0rKykgdyArPSBmW21dOw0KICBmb3IgKGludCBpID0gMDsgaSA8IFQ7IGkrKykgew0KICAgIGlmIChzdGQ6OmFicyh3KSA+IHN0ZDo6YWJzKGJlc3RfdykpIGJlc3RfdyA9IHcsIGJlc3RfaSA9IGk7DQogICAgdyArPSBmWyhpICsgQ1ApICUgVF0gLSBmW2ldOw0KICB9DQogIHJldHVybiBzdGQ6OmFicyhiZXN0X3cpID49IGxpbmUgKiAoQ1AgKiBzeW1zICogcCArIDFlLTMwKTsNCn0NCg0KLy8gb2ZkbS5jcF9zdGFydDogd2hlcmUgaW4gYSBzeW1ib2wgcGVyaW9kIHRoZSBjeWNsaWMgcHJlZml4IHN0YXJ0cywgZnJvbSBgc3ltc2Agc3ltYm9scyBvZiBzYW1wbGVzIGF0IGBhYCBvbiAodGhlDQovLyBwcmVmaXggaXMgdGhlIDMyIHBsYWNlcyB0aGF0IGFncmVlKS4gRmFsc2Ugd2hlbiB0aGVyZSBpcyBubyBzdWNoIHBsYWNlLiBiZXN0X3cncyBhbmdsZSBpcyB0aGUgY2FycmllcidzIG9mZnNldA0KLy8gd2l0aGluIGEgY2FycmllciBzcGFjaW5nLg0KYm9vbCBGcm9udEVuZDo6Y3Bfc3RhcnQodWludDY0X3QgYSwgaW50IHN5bXMsIGludCAmYmVzdF9pLCBzdGQ6OmNvbXBsZXg8ZG91YmxlPiAmYmVzdF93KSBjb25zdCB7DQogIHJldHVybiBwcmVmaXhfc3VtcyhhLCBzeW1zKS5zZWFyY2goUFJFRklYX0xJTkUsIGJlc3RfaSwgYmVzdF93KTsNCn0NCg0KLy8gY3Bfc3RhcnQgb3ZlciBhY3F1aXJlJ3MgMjAwIHN5bWJvbHMgYXQgYGFgLiBXaXRoIG5vIHNpZ25hbCB0aGUgdHJpZXMgY29tZSAxMDAgc3ltYm9scyBhcGFydCwgc28gY3Bfc3RhcnQgc3VtbWVkIGV2ZXJ5DQovLyBzYW1wbGUgdHdpY2UsIGFuZCB0aGF0IHdhcyBuZWFybHkgYWxsIHRoZSB0aHJlYWQgZGlkIChkb2NzL2RldmVsb3BtZW50Lm1kLCAiTm8gc2lnbmFsIikuIFNvIGEgdHJ5IHRoYXQgZmluZHMgbm8NCi8vIHByZWZpeCBrZWVwcyBpdHMgc2Vjb25kIGhhbGYncyBzdW1zIChrZXB0XyksIGFuZCB0aGUgbmV4dCB0cnksIHdob3NlIGZpcnN0IGhhbGYgdGhhdCBpcywgc3VtcyBpdHMgb3duIHNlY29uZCBoYWxmDQovLyBhbG9uZSBhbmQgbG9va3MgZmlyc3Q6IHRoZSB0d28gaGFsdmVzJyBzdW1zIGFkZGVkLCBhbmQgdGhlIHNlYXJjaCB3aXRoIExPT0tfTElORS4gT25seSB3aGVyZSB0aGF0IG1heSBmaW5kIHRoZSBwcmVmaXgNCi8vIGlzIGNwX3N0YXJ0IGFza2VkLCBhbmQgaXQgdGFrZXMgaXQgYXMgaXQgYWx3YXlzIGRpZDogZXZlcnkgbG9jayBpcyB0aGUgb25lIGl0IHdhcy4gQWZ0ZXIgYSBwcmVmaXggd2FzIGZvdW5kIChhIGxvY2ssDQovLyBvciBhIHNpZ25hbCB0b28gd2VhayBmb3IgdGhlIGJhbmQncyBtYXNrKSB0aGUgbmV4dCB0cnkgYXNrcyBjcF9zdGFydCBzdHJhaWdodCBhd2F5Lg0KYm9vbCBGcm9udEVuZDo6YWNxX3ByZWZpeCh1aW50NjRfdCBhLCBpbnQgJmJlc3RfaSwgc3RkOjpjb21wbGV4PGRvdWJsZT4gJmJlc3Rfdykgew0KICBjb25zdCB1aW50NjRfdCBzZWNvbmQgPSBhICsgdWludDY0X3QoQUNRX1NZTVMgLyAyKSAqIFQ7DQogIGlmIChrZXB0Xy5hdCA9PSBhKSB7DQogICAgUHJlZml4U3VtcyBib3RoID0ga2VwdF87DQogICAga2VwdF8gPSBwcmVmaXhfc3VtcyhzZWNvbmQsIEFDUV9TWU1TIC8gMik7DQogICAgYm90aC5hZGQoa2VwdF8pOw0KICAgIGludCBhdDsNCiAgICBzdGQ6OmNvbXBsZXg8ZG91YmxlPiB3Ow0KICAgIGlmICghYm90aC5zZWFyY2goTE9PS19MSU5FLCBhdCwgdykpIHJldHVybiBmYWxzZTsNCiAgfQ0KICBpZiAoY3Bfc3RhcnQoYSwgQUNRX1NZTVMsIGJlc3RfaSwgYmVzdF93KSkgew0KICAgIGtlcHRfLmF0ID0gUHJlZml4U3Vtczo6Tk9ORTsNCiAgICByZXR1cm4gdHJ1ZTsNCiAgfQ0KICBpZiAoa2VwdF8uYXQgIT0gc2Vjb25kKSBrZXB0XyA9IHByZWZpeF9zdW1zKHNlY29uZCwgQUNRX1NZTVMgLyAyKTsNCiAgcmV0dXJuIGZhbHNlOw0KfQ0KDQovLyBXaGVyZSB0aGUgY3ljbGljIHByZWZpeCBwdXRzIHRoZSBzeW1ib2xzJyBzdGFydCwgYnkgdGhlIDggc3ltYm9scyBiZWZvcmUgdGhlIG9uZSBhdCBzeW1fdF86IGBtb3ZlYCBzYW1wbGVzIGZyb20gdGhlDQovLyB3aW5kb3cncyBwbGFjZSAoLVQgLyAyIDwgbW92ZSA8PSBUIC8gMikuIEZhbHNlOiB0aGV5IHNob3cgbm8gcHJlZml4IChubyBzaWduYWwpLg0KLy8gU3ltYm9scyB3aXRoIHBsYWNlaG9sZGVycyBhbW9uZyB0aGVpciBzYW1wbGVzIChwdXNoX2xvc3QpIGFyZSBsZWZ0IG91dCwgYW5kIHdpdGggZmV3ZXIgdGhhbiA0IGxlZnQgdGhlcmUgaXMgbm8NCi8vIGFuc3dlcjogcGxhY2Vob2xkZXJzIGFyZSBmYWludCwgc28gdGhleSB0YWtlIHRoZSBzYW1wbGVzJyBwb3dlciBkb3duLCB3aGljaCBpcyB3aGF0IHRoZSBwcmVmaXgncyBzdW0gaXMgaGVsZA0KLy8gYWdhaW5zdCwgYW5kIHRoZSBmZXcgc2FtcGxlcyBvZiB0aGUgc2lnbmFsIGJlc2lkZSB0aGVtIHRoZW4gcGFzcyBmb3IgYSBwcmVmaXggd2hlcmV2ZXIgdGhleSBmYWxsLiBNRUFTVVJFRA0KLy8gKDIwMjYtMTItMTcsIHJlYy0yMTM1NTEgdGhyb3VnaCB0aGUgYXBwJ3Mgd2F0Y2ggd2l0aCAyMyBsb3NzIHJ1bnMgYSBzZWNvbmQpOiBvZiAyNCBhc2tzIHdob3NlIDggc3ltYm9scyBoZWxkDQovLyBwbGFjZWhvbGRlcnMgMTMgZm91bmQgYSBwcmVmaXgsIGF0IHVwIHRvIDUwMCBzYW1wbGVzIGZyb20gdGhlIHdpbmRvdydzIHBsYWNlLCBhbmQgdGhlIHdpbmRvdyB3YXMgbW92ZWQgb2ZmIHN5bWJvbHMNCi8vIHRoYXQgaGFkIG5vdCBtb3ZlZC4NCmJvb2wgRnJvbnRFbmQ6OnByZWZpeF9tb3ZlKGludCAmbW92ZSkgY29uc3Qgew0KICBjb25zdCB1aW50NjRfdCBmcm9tID0gdWludDY0X3Qoc3ltX3RfKSAtIDggKiBUOw0KICBzdGQ6OmNvbXBsZXg8ZG91YmxlPiBjdzsNCiAgaW50IGF0Ow0KICBpZiAoIWxvc3RfLmFtb25nKGRvdWJsZShmcm9tKSwgZG91YmxlKGZyb20gKyA4ICogVCArIE4pKSkgeyAgLy8gKG5vIHBsYWNlaG9sZGVycyBhbW9uZyB0aGVtOiB0aGUgOCBzdW1tZWQgYXMgb25lKQ0KICAgIGlmICghY3Bfc3RhcnQoZnJvbSwgOCwgYXQsIGN3KSkgcmV0dXJuIGZhbHNlOw0KICB9IGVsc2Ugew0KICAgIFByZWZpeFN1bXMgc3Vtc3suc3ltcyA9IDAsIC5hdCA9IGZyb219Ow0KICAgIGZvciAoaW50IGsgPSAwOyBrIDwgODsgaysrKQ0KICAgICAgaWYgKGNvbnN0IHVpbnQ2NF90IGEgPSBmcm9tICsgdWludDY0X3QoaykgKiBUOyAhbG9zdF8uYW1vbmcoZG91YmxlKGEpLCBkb3VibGUoYSArIFQgKyBOKSkpIHN1bXMuYWRkKHByZWZpeF9zdW1zKGEsIDEpKTsNCiAgICBpZiAoc3Vtcy5zeW1zIDwgNCB8fCAhc3Vtcy5zZWFyY2goUFJFRklYX0xJTkUsIGF0LCBjdykpIHJldHVybiBmYWxzZTsNCiAgfQ0KICBtb3ZlID0gYXQgPD0gVCAvIDIgPyBhdCA6IGF0IC0gVDsNCiAgcmV0dXJuIHRydWU7DQp9DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+// The cyclic prefix in the front end's ring of samples (FrontEnd): ofdm.cp_start, the place in the symbol period
+// where the prefix starts and the carrier's offset within a carrier spacing, over a lock's 200 symbols (acquire) or
+// the 8 before the window (track: prefix_move); and a try for a lock with no signal, which looks before it asks
+// cp_start (acq_prefix; docs/development.md, "No signal").
+#include "frontend.h"
+
+#include <algorithm>
+#include <cmath>
+#include <complex>
+
+namespace hdz {
+
+namespace {
+
+// cp_start's line: the prefix is the CP places that agree to half the samples' power (ofdm.py); and the line of a try
+// for a lock that looks first (FrontEnd::acq_prefix), a fiftieth under it. The look's sums are cp_start's added in
+// another order, which rounding alone tells apart: each place's sum is of up to 400 float products (two antennas), so
+// each of the two is within 402 x 2^-24 of the products' magnitudes summed, and those, over the prefix's 32 places,
+// come to at most the 200 symbols' power (Cauchy-Schwarz; the samples N on as strong), 33 times the line's scale: the
+// two differ by 0.65 % of the line at the very most, the power's own rounding included (0.02 % with the power spread
+// over the period, as noise's and a signal's is; MEASURED: 3e-7). So where cp_start finds the prefix, the look does.
+constexpr double PREFIX_LINE = 0.5, LOOK_LINE = 0.49;
+
+// (fr, fi)[i] += x[i] * conj(y[i]) over re, im pairs; returns the sum of |x[i]|^2
+float corr_add(const float *__restrict x, const float *__restrict y, float *__restrict fr, float *__restrict fi, int n) {
+  float pw = 0;
+  for (int i = 0; i < n; i++) {
+    const float xr = x[2 * i], xi = x[2 * i + 1], yr = y[2 * i], yi = y[2 * i + 1];
+    fr[i] += xr * yr + xi * yi, fi[i] += xi * yr - xr * yi, pw += xr * xr + xi * xi;
+  }
+  return pw;
+}
+
+}  // namespace
+
+// ofdm.cp_start's sums of `syms` symbols of samples from `at` on.
+// (two antennas: one sum. Each antenna's products turn by the carrier offset alone, whatever its channel.)
+// (sample by sample in double this was one block's work 20 times over for a re-lock (a fade asks for many in a row and
+// the Quest's front end then fell behind): float sums over the ring's straight runs, symbol by symbol)
+FrontEnd::PrefixSums FrontEnd::prefix_sums(uint64_t at, int syms) const {
+  PrefixSums s{.syms = syms, .at = at};
+  for (int x = 0; x < ants_; x++)
+    for (int k = 0; k < syms; k++)
+      for (int n = 0; n < T;) {
+        const uint64_t i = (at + uint64_t(k) * T + n) & (RING - 1), j = (i + N) & (RING - 1);
+        const int len = int(std::min<uint64_t>(T - n, RING - std::max(i, j)));
+        s.power += corr_add(reinterpret_cast<const float *>(&ring_[x][i]), reinterpret_cast<const float *>(&ring_[x][j]), s.re + n, s.im + n, len);
+        n += len;
+      }
+  return s;
+}
+
+void FrontEnd::PrefixSums::add(const PrefixSums &next) {
+  for (int n = 0; n < T; n++) re[n] += next.re[n], im[n] += next.im[n];
+  power += next.power, syms += next.syms;
+}
+
+// The place in the period from which the CP places agree best (best_i, and their sum best_w). False when that is under
+// `line` of the samples' power.
+bool FrontEnd::PrefixSums::search(double line, int &best_i, std::complex<double> &best_w) const {
+  const double p = power / (double(syms) * T);
+  std::complex<double> f[T];
+  for (int n = 0; n < T; n++) f[n] = {re[n], im[n]};
+  std::complex<double> w = 0;
+  best_w = 0, best_i = 0;
+  for (int m = 0; m < CP; m++) w += f[m];
+  for (int i = 0; i < T; i++) {
+    if (std::abs(w) > std::abs(best_w)) best_w = w, best_i = i;
+    w += f[(i + CP) % T] - f[i];
+  }
+  return std::abs(best_w) >= line * (CP * syms * p + 1e-30);
+}
+
+// ofdm.cp_start: where in a symbol period the cyclic prefix starts, from `syms` symbols of samples at `a` on (the
+// prefix is the 32 places that agree). False when there is no such place. best_w's angle is the carrier's offset
+// within a carrier spacing.
+bool FrontEnd::cp_start(uint64_t a, int syms, int &best_i, std::complex<double> &best_w) const {
+  return prefix_sums(a, syms).search(PREFIX_LINE, best_i, best_w);
+}
+
+// cp_start over acquire's 200 symbols at `a`. With no signal the tries come 100 symbols apart, so cp_start summed every
+// sample twice, and that was nearly all the thread did (docs/development.md, "No signal"). So a try that finds no
+// prefix keeps its second half's sums (kept_), and the next try, whose first half that is, sums its own second half
+// alone and looks first: the two halves' sums added, and the search with LOOK_LINE. Only where that may find the prefix
+// is cp_start asked, and it takes it as it always did: every lock is the one it was. After a prefix was found (a lock,
+// or a signal too weak for the band's mask) the next try asks cp_start straight away.
+bool FrontEnd::acq_prefix(uint64_t a, int &best_i, std::complex<double> &best_w) {
+  const uint64_t second = a + uint64_t(ACQ_SYMS / 2) * T;
+  if (kept_.at == a) {
+    PrefixSums both = kept_;
+    kept_ = prefix_sums(second, ACQ_SYMS / 2);
+    both.add(kept_);
+    int at;
+    std::complex<double> w;
+    if (!both.search(LOOK_LINE, at, w)) return false;
+  }
+  if (cp_start(a, ACQ_SYMS, best_i, best_w)) {
+    kept_.at = PrefixSums::NONE;
+    return true;
+  }
+  if (kept_.at != second) kept_ = prefix_sums(second, ACQ_SYMS / 2);
+  return false;
+}
+
+// Where the cyclic prefix puts the symbols' start, by the 8 symbols before the one at sym_t_: `move` samples from the
+// window's place (-T / 2 < move <= T / 2). False: they show no prefix (no signal).
+// Symbols with placeholders among their samples (push_lost) are left out, and with fewer than 4 left there is no
+// answer: placeholders are faint, so they take the samples' power down, which is what the prefix's sum is held
+// against, and the few samples of the signal beside them then pass for a prefix wherever they fall. MEASURED
+// (2026-12-17, rec-213551 through the app's watch with 23 loss runs a second): of 24 asks whose 8 symbols held
+// placeholders 13 found a prefix, at up to 500 samples from the window's place, and the window was moved off symbols
+// that had not moved.
+bool FrontEnd::prefix_move(int &move) const {
+  const uint64_t from = uint64_t(sym_t_) - 8 * T;
+  std::complex<double> cw;
+  int at;
+  if (!lost_.among(double(from), double(from + 8 * T + N))) {  // (no placeholders among them: the 8 summed as one)
+    if (!cp_start(from, 8, at, cw)) return false;
+  } else {
+    PrefixSums sums{.syms = 0, .at = from};
+    for (int k = 0; k < 8; k++)
+      if (const uint64_t a = from + uint64_t(k) * T; !lost_.among(double(a), double(a + T + N))) sums.add(prefix_sums(a, 1));
+    if (sums.syms < 4 || !sums.search(PREFIX_LINE, at, cw)) return false;
+  }
+  move = at <= T / 2 ? at : at - T;
+  return true;
+}
+
+}  // namespace hdz

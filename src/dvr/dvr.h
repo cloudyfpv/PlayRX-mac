@@ -1,1 +1,103 @@
-Ly8gVGhlIERWUjogZXZlcnkgc2xvdCdzIHBpY3R1cmUgcmVjb3JkZWQgYWxsIHRoZSB0aW1lIGFzIEguMjY0IE1QNCAoaDI2NF9maWxlLmgpLCBpbiBzZWdtZW50cyBvZiBhIGZldyBtaW51dGVzOgovLyAgIDxkaXI+LzxZWVlZLU1NLUREPi88SEhNTVNTPl9zbG90PE4+XzxwaWxvdD4ubXA0ICBhbmQgYmVzaWRlIGl0ICAuLi5tcDQuanNvbiAgKHNsb3QsIHBpbG90LCBjaGFubmVsLCBzdGFydCBhbmQKLy8gICBlbmQgaW4gZXBvY2ggbXMsIGZyYW1lcywga2VlcCkuIFRoZSAuanNvbiBpcyB3aGF0IHRoZSBSZXBsYXkgcGFnZSBsaW5lcyB1cCB3aXRoIHJhY2VzLgovLyBMaXZlIHZpZGVvIG5ldmVyIHdhaXRzIG9uIGl0OiBmcmFtZSgpIG9ubHkgY29waWVzIHRoZSBuZXdlc3QgcGljdHVyZSBpbnRvIHRoZSBzbG90J3MgcmVjb3JkZXIsIHdob3NlIG93biB0aHJlYWQKLy8gZW5jb2RlcyAoYSBwaWN0dXJlIGl0IGNhbid0IHRha2UgaW4gdGltZSBpcyBza2lwcGVkKS4gT2xkZXN0IHNlZ21lbnRzIGdvIHdoZW4gdGhlIGZvbGRlciBwYXNzZXMgdGhlIHNpemUgbGltaXQ7Ci8vIHNlZ21lbnRzIG1hcmtlZCBrZWVwIG5ldmVyIGRvLgojcHJhZ21hIG9uY2UKI2luY2x1ZGUgPGF0b21pYz4KI2luY2x1ZGUgPGNvbmRpdGlvbl92YXJpYWJsZT4KI2luY2x1ZGUgPGNzdGRpbnQ+CiNpbmNsdWRlIDxmaWxlc3lzdGVtPgojaW5jbHVkZSA8bWVtb3J5PgojaW5jbHVkZSA8bXV0ZXg+CiNpbmNsdWRlIDxzdHJpbmc+CiNpbmNsdWRlIDx0aHJlYWQ+CiNpbmNsdWRlIDx2ZWN0b3I+CgpuYW1lc3BhY2UgYXJ4IHsKCmNsYXNzIER2ciB7CnB1YmxpYzoKICBzdGF0aWMgY29uc3RleHByIGludCBrU2xvdHMgPSA4OwogIHN0YXRpYyBjb25zdGV4cHIgZG91YmxlIGtTZWdtZW50UyA9IDMwMDsgIC8vIGEgbmV3IGZpbGUgZXZlcnkgNSBtaW51dGVzCgogIER2cigpOwogIH5EdnIoKTsKICAvLyBXaGVyZSwgaG93IG11Y2gsIG9uIC8gb2ZmLCBob3cgZ29vZC4gU2FmZSB0byBjYWxsIGFnYWluOiBhIG5ldyBmb2xkZXIgb3IgYml0cmF0ZSBjbG9zZXMgdGhlIG9wZW4gZmlsZXMgKGVhY2gKICAvLyBmaW5pc2hlZCB3aGVyZSBpdCB3YXMgc3RhcnRlZCkgYW5kIGdvZXMgb24gaW4gbmV3IG9uZXMuIG1icHM6IG1lZ2FiaXRzIGEgc2Vjb25kIGZvciBhbiBhbmFsb2cgcGljdHVyZQogIC8vICg3MjAgeCA0ODAsIDYwIGEgc2Vjb25kKTsgc2NhbGVkOiBiaWdnZXIgb3IgZmFzdGVyIHBpY3R1cmVzIChIRFplcm8pIGdldCBtb3JlLCBlbHNlIGV2ZXJ5IGZlZWQgZ2V0cyBleGFjdGx5IG1icHMuCiAgdm9pZCBjb25maWd1cmUoY29uc3Qgc3RkOjpmaWxlc3lzdGVtOjpwYXRoICZkaXIsIGRvdWJsZSBtYXhfZ2IsIGJvb2wgb24sIGRvdWJsZSBtYnBzID0gNCwgYm9vbCBzY2FsZWQgPSB0cnVlKTsKICB2b2lkIHN0b3AoKTsKCiAgLy8gRnJvbSB0aGUgZGVjb2RlciB0aHJlYWRzOiBzbG90IG4ncyBuZXdlc3QgcGljdHVyZSAoQiwgRywgUiwgeCksIGNvcGllZC4KICAvLyBTdGF0aWM6IHdoYXQgYSByZWNlaXZlciB3aXRoIG5vIHNpZ25hbCBzaG93czsgcmVjb3JkZWQgb25seSB3aGlsZSB0aGUgc2xvdCBpcyBoZWxkIG9yIGZpbGxlZC4gU3RyYXk6IGEgbG9uZSBwaWN0dXJlCiAgLy8gb3V0IG9mIGEgdmVyeSB3ZWFrIHNpZ25hbDsgcmVjb3JkZWQsIGJ1dCBuZXZlciBhIHJlYXNvbiBmb3IgYSBuZXcgZmlsZS4KICBlbnVtIGNsYXNzIEtpbmQgeyBQaWN0dXJlLCBTdGF0aWMsIFN0cmF5IH07CiAgdm9pZCBmcmFtZShpbnQgc2xvdCwgY29uc3QgdWludDhfdCAqYmdyeCwgaW50IHcsIGludCBoLCBLaW5kIGtpbmQgPSBLaW5kOjpQaWN0dXJlKTsKICAvLyBBIGZlZWQgdGhhdCBpcyBsb3N0OiBpdHMgcmVjb3JkaW5nIGdvZXMgb24gdGhpcyBsb25nIChzdGF0aWMsIGVsc2UgYmxhY2spIGFuZCBpbnRvIHRoZSBzYW1lIGZpbGUgaWYgaXQgaXMgYmFjawogIHZvaWQgc2V0X2hvbGQoZG91YmxlIHMpIHsgX2hvbGQgPSBzOyB9CiAgLy8gV2hvIGlzIGluIHRoZSBzbG90ICh0aGUgbmV4dCBzZWdtZW50IGNhcnJpZXMgaXQ7IGEgY2hhbmdlIG9mIHBpbG90IHN0YXJ0cyBhIG5ldyBzZWdtZW50KS4KICB2b2lkIHNldF9waWxvdChpbnQgc2xvdCwgY29uc3Qgc3RkOjpzdHJpbmcgJm5hbWUsIGNvbnN0IHN0ZDo6c3RyaW5nICZjaGFubmVsLCBpbnQ2NF90IHBpbG90X2lkKTsKICAvLyBXaGlsZSBzbG90IG4gc2VuZHMgbm8gcGljdHVyZXM6IHRydWUgPSByZWNvcmQgb24sIGluIGJsYWNrIChpdHMgc3RhdGljIGNvbWVzIHRocm91Z2ggZnJhbWUoKSwgaWYgaXQgaGFzIGFueSk7CiAgLy8gZmFsc2UgPSBpdHMgZmlsZSBlbmRzIGFmdGVyIHRoZSBob2xkLgogIHZvaWQgc2V0X2ZpbGwoaW50IHNsb3QsIGJvb2wgb24pOwogIC8vIENsb3NlIGV2ZXJ5IHNsb3QncyBmaWxlIG5vdyBhbmQgZ28gb24gaW4gYSBuZXcgb25lOiBhIHJhY2UganVzdCBmaW5pc2hlZCBpcyB0aGVuIGluIGZpbmlzaGVkIGZpbGVzLCB3aGljaAogIC8vIGNhcnJ5IHRoZWlyIGluZGV4IChhIGZpbGUgc3RpbGwgYmVpbmcgcmVjb3JkZWQgaGFzIG5vbmUsIHNvIHNlZWtpbmcgaW4gaXQgaXMgc2xvdzogdGhlIFJlcGxheSBwYWdlLCBPQlMpLgogIHZvaWQgY3V0KCk7CgogIHN0cnVjdCBTZWdtZW50IHsKICAgIHN0ZDo6c3RyaW5nIHJlbDsgICAgICAgICAgIC8vIHBhdGggdW5kZXIgdGhlIGZvbGRlciwgJy8nIHNlcGFyYXRlZCAoIjIwMjYtMTEtMTMvMTIwNTAxX3Nsb3QxX1BpbG90Lm1wNCIpCiAgICBpbnQgc2xvdCA9IDA7CiAgICBzdGQ6OnN0cmluZyBwaWxvdCwgY2hhbm5lbDsKICAgIGludDY0X3QgcGlsb3RfaWQgPSAwOwogICAgaW50NjRfdCBzdGFydF9tcyA9IDAsIGVuZF9tcyA9IDA7ICAvLyBlcG9jaDsgZW5kIDAgPSBzdGlsbCByZWNvcmRpbmcKICAgIHVpbnQ2NF90IGZyYW1lcyA9IDAsIGJ5dGVzID0gMDsKICAgIGludCB3ID0gMCwgaCA9IDA7CiAgICBib29sIGtlZXAgPSBmYWxzZTsKICB9OwogIC8vIFNlZ21lbnRzIG92ZXJsYXBwaW5nIFtmcm9tX21zLCB0b19tc10gKDAgPSBvcGVuLWVuZGVkKSwgc2xvdCAwID0gYWxsLCBvbGRlc3QgZmlyc3QuCiAgc3RkOjp2ZWN0b3I8U2VnbWVudD4gc2VnbWVudHMoaW50NjRfdCBmcm9tX21zLCBpbnQ2NF90IHRvX21zLCBpbnQgc2xvdCA9IDApOwogIGJvb2wgc2V0X2tlZXAoY29uc3Qgc3RkOjpzdHJpbmcgJnJlbCwgYm9vbCBrZWVwKTsKICAvLyBEZWxldGUgcmVjb3JkaW5ncyAodGhlIC5tcDQgYW5kIGl0cyAuanNvbikgYnkgdGhlaXIgcmVsIHBhdGguIE9ubHkgZmlsZXMgdGhpcyBEVlIgbGlzdHM7IG5ldmVyIG9uZSBzdGlsbAogIC8vIGJlaW5nIHJlY29yZGVkLiBLZXB0IGZpbGVzIGdvIG9ubHkgd2l0aCBmb3JjZV9rZXB0LiBBIGZpbGUgYmVpbmcgcmVhZCB0aGlzIGluc3RhbnQgaXMgdHJpZWQgYWdhaW4uCiAgc3RydWN0IFJlbW92ZWQgewogICAgaW50IGRlbGV0ZWQgPSAwLCBsaXZlID0gMCwga2VwdCA9IDAsIGZhaWxlZCA9IDA7CiAgICB1aW50NjRfdCBieXRlcyA9IDA7CiAgfTsKICBSZW1vdmVkIHJlbW92ZShjb25zdCBzdGQ6OnZlY3RvcjxzdGQ6OnN0cmluZz4gJnJlbHMsIGJvb2wgZm9yY2Vfa2VwdCk7CiAgc3RkOjpzdHJpbmcgc3RhdHVzX2pzb24oKTsgIC8vIG9uLCBmb2xkZXIsIGxpbWl0LCB1c2VkLCBmcmVlLCByZWNvcmRpbmcgcGVyIHNsb3QsIGVycm9yCiAgLy8gRm9yIHRoZSBhcHAncyBzdGF0ZSwgYXNrZWQgZm9yIG9mdGVuIChubyBkaXNrIGFjY2Vzcyk6IHtvbiwgcnVuX3MsIHNsb3RzLCB3YWl0aW5nLCBlcnJvcn0uIHJ1bl9zOiBzZWNvbmRzIHJlY29yZGVkCiAgLy8gc2luY2UgcmVjb3JkaW5nIHdhcyBzd2l0Y2hlZCBvbiAob3IgdGhlIGFwcCBzdGFydGVkKTsgaXQgc3RhbmRzIHN0aWxsIHdoaWxlIG5vIHNsb3QgaGFzIGEgcGljdHVyZS4gd2FpdGluZzogc2xvdHMgd2hvc2UKICAvLyBmZWVkIHdhcyBsb3N0IGZvciBsb25nZXIgdGhhbiB0aGUgaG9sZDogdGhhdCBmaWxlIGlzIGZpbmlzaGVkLCBhbmQgYSBuZXcgb25lIHN0YXJ0cyB3aGVuIHRoZSBmZWVkIGlzIGJhY2suIHtzbG90LCBpZCAobmV3CiAgLy8gZm9yIGVhY2ggbG9zcyksIGFmdGVyICh0aGUgaG9sZCwgcyl9CiAgc3RkOjpzdHJpbmcgYnJpZWZfanNvbigpOwogIHN0ZDo6ZmlsZXN5c3RlbTo6cGF0aCBkaXIoKTsKCnByaXZhdGU6CiAgc3RydWN0IFJlYzsKICB2b2lkIHJ1bihSZWMgJnIpOwogIHZvaWQgaG91c2VrZWVwaW5nKCk7CiAgdm9pZCBzY2FuKCk7CiAgc3RhdGljIGJvb2wgd3JpdGVfbWV0YShjb25zdCBzdGQ6OmZpbGVzeXN0ZW06OnBhdGggJnJvb3QsIGNvbnN0IFNlZ21lbnQgJnMpOwogIHZvaWQgc2V0X3JlY29yZGluZyhSZWMgJnIsIGJvb2wgb24pOyAgLy8gd2l0aCBfbSBoZWxkOiB0aGUgc2xvdCdzIHN0YXRlIGFuZCB0aGUgcnVuIGNsb2NrCiAgc3RkOjpzdHJpbmcgZXJyb3Jfbm93KCk7ICAgICAgICAgICAgICAvLyB3aXRoIF9tIGhlbGQKICBzdGQ6Om11dGV4IF9tOyAgLy8gX2RpciwgX21heCwgX29uLCBfbWJwcywgX3NlZ3MsIF9lcnIsIHRoZSBydW4gY2xvY2ssIFJlYzo6ZXJyCiAgc3RkOjpmaWxlc3lzdGVtOjpwYXRoIF9kaXI7CiAgZG91YmxlIF9tYXhfZ2IgPSAxMDA7CiAgYm9vbCBfb24gPSBmYWxzZTsKICBkb3VibGUgX21icHMgPSA0OwogIHN0ZDo6YXRvbWljPGRvdWJsZT4gX2hvbGR7MTB9OwogIHN0ZDo6YXRvbWljPGludD4gX2xvc3Nlc3swfTsgICAgICAgIC8vIGNvdW50cyBsb3N0IGZlZWRzOiB0aGUgaWQgaW4gYnJpZWZfanNvbidzIHdhaXRpbmcKICBib29sIF9zY2FsZWQgPSB0cnVlOwogIGludCBfYWN0aXZlID0gMDsgICAgICAgICAgICAgICAgICAgIC8vIHNsb3RzIHJlY29yZGluZyBub3cKICBkb3VibGUgX3J1bl9zID0gMCwgX3J1bl90MCA9IDA7ICAgICAvLyB0aGUgcnVuIGNsb2NrOiBzZWNvbmRzIHNvIGZhciwgYW5kIHdoZW4gdGhlIGN1cnJlbnQgc3RyZXRjaCBiZWdhbgogIHN0ZDo6dmVjdG9yPFNlZ21lbnQ+IF9zZWdzOwogIHN0ZDo6c3RyaW5nIF9lcnI7CiAgc3RkOjp1bmlxdWVfcHRyPFJlYz4gX3JlY1trU2xvdHMgKyAxXTsKICBzdGQ6OnRocmVhZCBfaG91c2U7CiAgc3RkOjphdG9taWM8Ym9vbD4gX3N0b3B7ZmFsc2V9OwogIHN0ZDo6Y29uZGl0aW9uX3ZhcmlhYmxlIF9oY3Y7Cn07Cgp9ICAvLyBuYW1lc3BhY2UgYXJ4Cg==
+// The DVR: every slot's picture recorded all the time as H.264 MP4 (h264_file.h), in segments of a few minutes:
+//   <dir>/<YYYY-MM-DD>/<HHMMSS>_slot<N>_<pilot>.mp4  and beside it  ...mp4.json  (slot, pilot, channel, start and
+//   end in epoch ms, frames, keep). The .json is what the Replay page lines up with races.
+// Live video never waits on it: frame() only copies the newest picture into the slot's recorder, whose own thread
+// encodes (a picture it can't take in time is skipped). Oldest segments go when the folder passes the size limit;
+// segments marked keep never do.
+#pragma once
+#include <atomic>
+#include <condition_variable>
+#include <cstdint>
+#include <filesystem>
+#include <memory>
+#include <mutex>
+#include <string>
+#include <thread>
+#include <vector>
+
+namespace arx {
+
+class Dvr {
+public:
+  static constexpr int kSlots = 8;
+  static constexpr double kSegmentS = 300;  // a new file every 5 minutes
+
+  Dvr();
+  ~Dvr();
+  // Where, how much, on / off, how good. Safe to call again: a new folder or bitrate closes the open files (each
+  // finished where it was started) and goes on in new ones. mbps: megabits a second for an analog picture
+  // (720 x 480, 60 a second); scaled: bigger or faster pictures (HDZero) get more, else every feed gets exactly mbps.
+  void configure(const std::filesystem::path &dir, double max_gb, bool on, double mbps = 4, bool scaled = true);
+  void stop();
+
+  // From the decoder threads: slot n's newest picture (B, G, R, x), copied.
+  // Static: what a receiver with no signal shows; recorded only while the slot is held or filled. Stray: a lone picture
+  // out of a very weak signal; recorded, but never a reason for a new file.
+  enum class Kind { Picture, Static, Stray };
+  void frame(int slot, const uint8_t *bgrx, int w, int h, Kind kind = Kind::Picture);
+  // A feed that is lost: its recording goes on this long (static, else black) and into the same file if it is back
+  void set_hold(double s) { _hold = s; }
+  // Who is in the slot (the next segment carries it; a change of pilot starts a new segment).
+  void set_pilot(int slot, const std::string &name, const std::string &channel, int64_t pilot_id);
+  // While slot n sends no pictures: true = record on, in black (its static comes through frame(), if it has any);
+  // false = its file ends after the hold.
+  void set_fill(int slot, bool on);
+  // Close every slot's file now and go on in a new one: a race just finished is then in finished files, which
+  // carry their index (a file still being recorded has none, so seeking in it is slow: the Replay page, OBS).
+  void cut();
+
+  struct Segment {
+    std::string rel;           // path under the folder, '/' separated ("2026-11-13/120501_slot1_Pilot.mp4")
+    int slot = 0;
+    std::string pilot, channel;
+    int64_t pilot_id = 0;
+    int64_t start_ms = 0, end_ms = 0;  // epoch; end 0 = still recording
+    uint64_t frames = 0, bytes = 0;
+    int w = 0, h = 0;
+    bool keep = false;
+  };
+  // Segments overlapping [from_ms, to_ms] (0 = open-ended), slot 0 = all, oldest first.
+  std::vector<Segment> segments(int64_t from_ms, int64_t to_ms, int slot = 0);
+  bool set_keep(const std::string &rel, bool keep);
+  // Delete recordings (the .mp4 and its .json) by their rel path. Only files this DVR lists; never one still
+  // being recorded. Kept files go only with force_kept. A file being read this instant is tried again.
+  struct Removed {
+    int deleted = 0, live = 0, kept = 0, failed = 0;
+    uint64_t bytes = 0;
+  };
+  Removed remove(const std::vector<std::string> &rels, bool force_kept);
+  std::string status_json();  // on, folder, limit, used, free, recording per slot, error
+  // For the app's state, asked for often (no disk access): {on, run_s, slots, waiting, error}. run_s: seconds recorded
+  // since recording was switched on (or the app started); it stands still while no slot has a picture. waiting: slots whose
+  // feed was lost for longer than the hold: that file is finished, and a new one starts when the feed is back. {slot, id (new
+  // for each loss), after (the hold, s)}
+  std::string brief_json();
+  std::filesystem::path dir();
+
+private:
+  struct Rec;
+  void run(Rec &r);
+  void housekeeping();
+  void scan();
+  static bool write_meta(const std::filesystem::path &root, const Segment &s);
+  void set_recording(Rec &r, bool on);  // with _m held: the slot's state and the run clock
+  std::string error_now();              // with _m held
+  std::mutex _m;  // _dir, _max, _on, _mbps, _segs, _err, the run clock, Rec::err
+  std::filesystem::path _dir;
+  double _max_gb = 100;
+  bool _on = false;
+  double _mbps = 4;
+  std::atomic<double> _hold{10};
+  std::atomic<int> _losses{0};        // counts lost feeds: the id in brief_json's waiting
+  bool _scaled = true;
+  int _active = 0;                    // slots recording now
+  double _run_s = 0, _run_t0 = 0;     // the run clock: seconds so far, and when the current stretch began
+  std::vector<Segment> _segs;
+  std::string _err;
+  std::unique_ptr<Rec> _rec[kSlots + 1];
+  std::thread _house;
+  std::atomic<bool> _stop{false};
+  std::condition_variable _hcv;
+};
+
+}  // namespace arx

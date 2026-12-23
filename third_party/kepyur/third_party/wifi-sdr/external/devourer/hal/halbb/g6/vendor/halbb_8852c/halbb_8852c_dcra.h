@@ -1,1 +1,78 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMQkJfWEJPWF9SQV9IXw0KI2RlZmluZSBfSEFMQkJfWEJPWF9SQV9IXw0KI2lmZGVmIEJCXzg4NTJDX1NVUFBPUlQNCiNpZmRlZiBIQUxCQl9EQ1JBX0VODQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0RlZmluZV0gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KI2RlZmluZSBSQVRFX1VQX1RIIDcNCg0KZW51bSBoaWdoZXN0X21jcyB7DQoJTDBfSElHSEVTVF9NQ1MgPSAweDgyLA0KCUwxX0hJR0hFU1RfTUNTID0gMHg4MywNCglMMl9ISUdIRVNUX01DUyA9IDB4ODYsDQoJTDNfSElHSEVTVF9NQ1MgPSAweDg3DQp9Ow0KDQplbnVtIHBvd2VyX3NldHRpbmcgew0KCXBvd2VyX2Jvb3N0ID0gMHgxRSwNCglub25fcG93ZXJfYm9vc3QgPSAweDE0DQp9Ow0KDQplbnVtIG1zZnRfcmF0ZSB7DQoJTUNTMCA9IDB4MCwNCglNQ1MxID0gMHgxLA0KCU1DUzIgPSAweDIsDQoJTUNTMyA9IDB4MywNCglNQ1M0ID0gMHg0LA0KCU1DUzUgPSAweDUsDQoJTUNTNiA9IDB4NiwNCglNQ1M3ID0gMHg3LA0KCU1DUzggPSAweDgsDQoJTUNTOSA9IDB4OQ0KfTsNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bU3RydWN0dXJlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQpzdHJ1Y3QgYmJfY2F0ZWdvcnlfaW5mbyB7DQoJdTggdG90YWw7DQoJdTggcGt0X29rX251bTsNCgl1OCBib29zdF9wd3I6IDQ7DQoJdTggcmF0ZV9kb3duX2ZsYWc6IDQ7DQoJdTggcmF0ZV91cF9jbnQ7DQoJdTE2IGluaXRpYWxfcmF0ZTsNCgl1MTYgYWJzb2x1dGVfaGlnaGVzdF9tY3M7DQoJdTE2IHJlcG9ydF9oaWdoZXN0X3N1Y2Nlc3NfbWNzOw0KCXUxNiByZXBvcnRfbG93ZXN0X2ZhaWxfbWNzOw0KCXUzMiBzdGFydF90aW1lOw0KfTsNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bUHJwdG90eXBlXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQp2b2lkIGhhbGJiX3VwdF9tY3NfdGFibGUoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSwgc3RydWN0IHJ0d194cGx0Zm1fbWNzX3RhYmxlICptY3NfdGFibGUpOw0Kdm9pZCBoYWxiYl9jYXRlZ29yeV9pbml0KGJiLCBiYl9jYXRlZ29yeSk7DQp2b2lkIGhhbGJiX21jc19pbmZvX3BhcnNpbmcoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgYmJfY2F0ZWdvcnlfaW5mbyAqY2F0ZWdvcnksIHN0cnVjdCBydHdfcGhsX3N0YWluZm9fdCAqcGhsX3N0YV9pLCBzdHJ1Y3QgcnR3X3hwbHRmbV9tY3NfdGFibGUgKm1jc190YWJsZSk7DQp2b2lkIGhhbGJiX3R4X3JlcG9ydF9wYXJzaW5nKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IGJiX2NhdGVnb3J5X2luZm8gKmNhdGVnb3J5LCBzdHJ1Y3QgcnR3X3BobF9zdGFpbmZvX3QgKnBobF9zdGFfaSk7DQp2b2lkIGhhbGJiX3JhdGVfZGVjaXNpb24oc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgYmJfY2F0ZWdvcnlfaW5mbyAqY2F0ZWdvcnksIHN0cnVjdCBydHdfeHBsdGZtX21jc190YWJsZSAqbWNzX3RhYmxlKTsNCnZvaWQgaGFsYmJfcmF0ZV9kb3duKHN0cnVjdCBiYl9pbmZvICpiYiwgc3RydWN0IGJiX2NhdGVnb3J5X2luZm8gKmNhdGVnb3J5LCBzdHJ1Y3QgcnR3X3hwbHRmbV9tY3NfdGFibGUgKm1jc190YWJsZSwgdTggbGVuZ3RoX2NhdGVnb3J5KTsNCnZvaWQgaGFsYmJfcmF0ZV91cChzdHJ1Y3QgYmJfaW5mbyAqYmIsIHN0cnVjdCBiYl9jYXRlZ29yeV9pbmZvICpjYXRlZ29yeSwgc3RydWN0IHJ0d194cGx0Zm1fbWNzX3RhYmxlICptY3NfdGFibGUsIHU4IGxlbmd0aF9jYXRlZ29yeSk7DQp2b2lkIGhhbGJiX21vZGlmeV90aW1lcihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHN0cnVjdCBiYl9jYXRlZ29yeV9pbmZvICpjYXRlZ29yeSwgc3RydWN0IHJ0d19waGxfc3RhaW5mb190ICpwaGxfc3RhX2kpOw0KdTggaGFsYmJfYXJmcl90YWJsZShzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiBpbml0X3JhdGUsIHU4IHN3aXRjaF90YWJsZSk7DQoNCiNlbmRpZg0KI2VuZGlmDQojZW5kaWYNCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALBB_XBOX_RA_H_
+#define _HALBB_XBOX_RA_H_
+#ifdef BB_8852C_SUPPORT
+#ifdef HALBB_DCRA_EN
+
+/*@--------------------------[Define] ---------------------------------------*/
+
+#define RATE_UP_TH 7
+
+enum highest_mcs {
+	L0_HIGHEST_MCS = 0x82,
+	L1_HIGHEST_MCS = 0x83,
+	L2_HIGHEST_MCS = 0x86,
+	L3_HIGHEST_MCS = 0x87
+};
+
+enum power_setting {
+	power_boost = 0x1E,
+	non_power_boost = 0x14
+};
+
+enum msft_rate {
+	MCS0 = 0x0,
+	MCS1 = 0x1,
+	MCS2 = 0x2,
+	MCS3 = 0x3,
+	MCS4 = 0x4,
+	MCS5 = 0x5,
+	MCS6 = 0x6,
+	MCS7 = 0x7,
+	MCS8 = 0x8,
+	MCS9 = 0x9
+};
+
+/*@--------------------------[Structure]-------------------------------------*/
+
+struct bb_category_info {
+	u8 total;
+	u8 pkt_ok_num;
+	u8 boost_pwr: 4;
+	u8 rate_down_flag: 4;
+	u8 rate_up_cnt;
+	u16 initial_rate;
+	u16 absolute_highest_mcs;
+	u16 report_highest_success_mcs;
+	u16 report_lowest_fail_mcs;
+	u32 start_time;
+};
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+
+void halbb_upt_mcs_table(struct bb_info *bb, struct rtw_phl_stainfo_t *phl_sta_i, struct rtw_xpltfm_mcs_table *mcs_table);
+void halbb_category_init(bb, bb_category);
+void halbb_mcs_info_parsing(struct bb_info *bb, struct bb_category_info *category, struct rtw_phl_stainfo_t *phl_sta_i, struct rtw_xpltfm_mcs_table *mcs_table);
+void halbb_tx_report_parsing(struct bb_info *bb, struct bb_category_info *category, struct rtw_phl_stainfo_t *phl_sta_i);
+void halbb_rate_decision(struct bb_info *bb, struct bb_category_info *category, struct rtw_xpltfm_mcs_table *mcs_table);
+void halbb_rate_down(struct bb_info *bb, struct bb_category_info *category, struct rtw_xpltfm_mcs_table *mcs_table, u8 length_category);
+void halbb_rate_up(struct bb_info *bb, struct bb_category_info *category, struct rtw_xpltfm_mcs_table *mcs_table, u8 length_category);
+void halbb_modify_timer(struct bb_info *bb, struct bb_category_info *category, struct rtw_phl_stainfo_t *phl_sta_i);
+u8 halbb_arfr_table(struct bb_info *bb, u16 init_rate, u8 switch_table);
+
+#endif
+#endif
+#endif

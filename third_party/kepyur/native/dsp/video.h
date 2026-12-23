@@ -1,1 +1,199 @@
-Ly8ga2VweXVyOiBhbmFsb2cgRlBWIHZpZGVvIGRlY29kZXIgKEZNIGNvbXBvc2l0ZSAtPiA4LWJpdCBncmV5IGZyYW1lcykuIFNoYXJlZCBieSB0aGUgYXBwIGFuZCB0aGUgZGVza3RvcA0KLy8gdG9vbHMuIEdyb3duIGZyb20gdnR4LXNwaWtlL3ZpZXdlci92dHh2aWV3LmNwcC4NCi8vDQovLyAgIEZyb250RW5kIGZlKGZzX2luLCBzaGlmdF9oeiwgb25fZnJhbWUpOyAgIC8vIGZzX2luIDQwZTYgKGhhbGZiYW5kIHRvIDIwIE1TL3MpIG9yIDIwZTYNCi8vICAgZm9yIChlYWNoIElRIHNhbXBsZSkgZmUuZmVlZCh4KTsNCi8vDQovLyBTaW5nbGUtdGhyZWFkZWQ6IGZlZWQoKSBhbmQgZXZlcnkgY2FsbGJhY2sgcnVuIG9uIHRoZSBjYWxsZXIncyB0aHJlYWQgKEFuYWxvZ1JYIHR3by1jb3JlIGRlY29kaW5nOiB0aGUgY2FsbGJhY2tzDQovLyBvbiB0aGUgZGVjb2RlcidzIHNlY29uZCB0aHJlYWQ7IGFzeW5jIGZyYW1lczogdGhlIEZyYW1lU2luayBvbiB0aGUgZnJhbWUgdGhyZWFkKS4NCiNwcmFnbWEgb25jZQ0KI2luY2x1ZGUgPGF0b21pYz4NCiNpbmNsdWRlIDxjb21wbGV4Pg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQojaW5jbHVkZSA8ZnVuY3Rpb25hbD4NCiNpbmNsdWRlIDx2ZWN0b3I+DQoNCm5hbWVzcGFjZSBrcCB7DQoNCnVzaW5nIGNmID0gc3RkOjpjb21wbGV4PGZsb2F0PjsNCg0Kc3RydWN0IFZpZGVvU3RkIHsNCiAgZG91YmxlIFRfdXM7ICAgLy8gbGluZSBwZXJpb2QNCiAgZG91YmxlIGEwX3VzOyAgLy8gYWN0aXZlIHZpZGVvIHN0YXJ0IGFmdGVyIHRoZSBoc3luYyBsZWFkaW5nIGVkZ2UNCiAgZG91YmxlIGF3X3VzOyAgLy8gYWN0aXZlIHZpZGVvIHdpZHRoDQogIGludCBhY3RpdmU7ICAgIC8vIGFjdGl2ZSBsaW5lcyBwZXIgZmllbGQNCiAgaW50IHNraXA7ICAgICAgLy8gbGluZXMgZnJvbSB0aGUgZmllbGQncyBmaXJzdCBicm9hZCBwdWxzZSB0byB0aGUgZmlyc3QgYWN0aXZlIGxpbmUNCiAgY29uc3QgY2hhciAqbmFtZTsNCn07DQpleHRlcm4gY29uc3QgVmlkZW9TdGQga050c2MsIGtQYWw7DQoNCi8vIEEgZmluaXNoZWQgcGljdHVyZSwgNCBieXRlcyBwZXIgcGl4ZWwgKFIsIEcsIEIsIDB4ZmYpLiBWYWxpZCBvbmx5IGR1cmluZyB0aGUgY2FsbGJhY2suDQpzdHJ1Y3QgRnJhbWUgew0KICBjb25zdCB1aW50OF90ICpkYXRhOw0KICBpbnQgd2lkdGgsIGhlaWdodDsgIC8vIDcyMCB4IDQ4MCAoTlRTQykgLyA3MjAgeCA1NzYgKFBBTCkNCiAgY29uc3QgVmlkZW9TdGQgKnN0ZDsNCn07DQp1c2luZyBGcmFtZVNpbmsgPSBzdGQ6OmZ1bmN0aW9uPHZvaWQoY29uc3QgRnJhbWUgJik+Ow0KDQovLyBBbmFsb2dSWCBsb3cgbGF0ZW5jeTogb25lIHBpY3R1cmUgbGluZSwgaGFuZGVkIG91dCB0aGUgbW9tZW50IHRoZSBkZWNvZGVyIGhhcyBkcmF3biBpdCAoYWJvdXQgYSBsaW5lIGFmdGVyIGl0DQovLyBhcnJpdmVkKSBpbnN0ZWFkIG9mIGF0IHRoZSBlbmQgb2YgaXRzIGZpZWxkLiA0IGJ5dGVzIHBlciBwaXhlbCAoUiwgRywgQiwgMHhmZik7IHZhbGlkIG9ubHkgZHVyaW5nIHRoZSBjYWxsYmFjay4NCi8vIHJvdzogdGhlIGxpbmUgd2l0aGluIGl0cyBmaWVsZCAoMCAuLiBhY3RpdmUtMSk7IGZpZWxkIDAgaXMgdGhlIGxvd2VyIGZpZWxkIChmcmFtZSBsaW5lcyAyKnJvdyArIDEpLCBmaWVsZCAxIHRoZQ0KLy8gdXBwZXIgKDIqcm93KS4gQSBsaW5lIHBhdGNoZWQgYWdhaW4gbGF0ZXIgKHNwYXJrbGUgcmVwYWlyKSBpcyBoYW5kZWQgb3V0IGFnYWluLg0Kc3RydWN0IExpbmUgew0KICBjb25zdCB1aW50OF90ICpkYXRhOw0KICBpbnQgd2lkdGgsIHJvdywgZmllbGQsIGFjdGl2ZTsNCiAgY29uc3QgVmlkZW9TdGQgKnN0ZDsNCiAgZG91YmxlIHRfcyA9IDA7ICAvLyB3aGVuIHRoZSBuZXdlc3Qgc2FtcGxlcyBvZiB0aGUgbGluZSBhcnJpdmVkIChzdGVhZHkgY2xvY2ssIHMpOiBzZXQgYnkgdGhlIGNhbGxlciBvZiBkZWNvZGUoKSwgMCA9IHVua25vd24NCn07DQp1c2luZyBMaW5lU2luayA9IHN0ZDo6ZnVuY3Rpb248dm9pZChjb25zdCBMaW5lICYpPjsNCg0Kc3RydWN0IERlY29kZXJTdGF0cyB7DQogIGJvb2wgYWNxdWlyaW5nID0gdHJ1ZTsNCiAgZmxvYXQgc2lnbiA9IDEsIHRpcCA9IDAsIGJsYW5rID0gMDsgICAgIC8vIGxldmVscyBpbiBNSHogb2YgZGlzY3JpbWluYXRvciBvdXRwdXQNCiAgdWludDY0X3QgbGluZXMgPSAwLCBsaW5lc19sb2NrZWQgPSAwOyAgIC8vIHNpbmNlIHRoZSBsYXN0IGFjcXVpc2l0aW9uDQogIHVpbnQ2NF90IGZpZWxkcyA9IDAsIGZyYW1lcyA9IDA7ICAgICAgICAvLyBzaW5jZSBjb25zdHJ1Y3Rpb24NCiAgLy8gQW5hbG9nUlggdmVydGljYWwgZmx5d2hlZWw6IGZpZWxkcyBub3Qgb2YgdGhlIHN0YW5kYXJkJ3MgbGVuZ3RoIG9yIG5vdCBhZnRlciB0aGUgb3RoZXIga2luZCAoYmVuY2gpLCBmaWVsZHMNCiAgLy8gYmVndW4gd2hlcmUgdGhleSB3ZXJlIGR1ZSB3aXRoIG5vIHZzeW5jIGZvdW5kIChhIGZhZGUpLCBhbmQgYmVndW4gb24gYSB2c3luYyBmb3VuZCByaWdodCB3aGVyZSBpdCB3YXMgZHVlDQogIHVpbnQ2NF90IGZpZWxkX2JhZCA9IDAsIHZmcmVlID0gMCwgdmNvbmZpcm0gPSAwOw0KICB1aW50NjRfdCB2Z2FwcyA9IDAsIGJyaWRnZWQgPSAwOyAgLy8gQW5hbG9nUlggRnJvbnRFbmQ6OmdhcCgpOiBmaWVsZHMgY3V0IHNob3J0IGJ5IGEgZ2FwLCBhbmQgZ2FwcyBicmlkZ2VkDQogIHVpbnQ2NF90IGFjcXVpc2l0aW9ucyA9IDAsIGxvc3NlcyA9IDA7ICAvLyBzdWNjZXNzZnVsIGFjcXVpc2l0aW9ucywgbG9jayBsb3NzZXMNCiAgdWludDY0X3QgcmVwaGFzZXMgPSAwOyAgICAgICAgICAgICAgICAgIC8vIGxpbmUgZ3JpZCBtb3ZlZCBvbnRvIGEganVtcGVkIHNpZ25hbCB3aXRob3V0IHJlLWFjcXVpcmluZw0KICAvLyBBbmFsb2dSWCBzcGFya2xlIHJlcGFpciAoc2V0X3JlcGFpcik6IEZNIGNsaWNrcyBwYXRjaGVkIG92ZXIsIGFuZCBiYWRseSBoaXQgbGluZXMga2VwdCBmcm9tIHRoZSBsYXN0IGZpZWxkDQogIHVpbnQ2NF90IGNsaWNrc19yZXBhaXJlZCA9IDAsIGxpbmVzX2tlcHQgPSAwOw0KICBkb3VibGUgbGluZV91cyA9IDA7ICAgICAgICAgICAgICAgICAgICAgLy8gdHJhY2tlZCBsaW5lIHBlcmlvZA0KICBmbG9hdCBsb2NrX3JlY2VudCA9IDA7ICAgICAgICAgICAgICAgICAgLy8gbG9ja2VkIGZyYWN0aW9uIG92ZXIgdGhlIGxhc3QgfjIgZmllbGRzDQogIGJvb2wgY29sb3VyID0gZmFsc2U7ICAgICAgICAgICAgICAgICAgICAvLyBjb2xvdXIgaXMgYmVpbmcgZGVjb2RlZCAoYnVyc3QgcHJlc2VudCBhbmQgc3RlYWR5KQ0KICBmbG9hdCBidXJzdF9lcnIgPSAwOyAgICAgICAgICAgICAgICAgICAgLy8gbWVhbiBidXJzdCBwaGFzZSBlcnJvciAocmFkKQ0KICBmbG9hdCBkbl9ub2lzZSA9IDA7ICAgICAgICAgICAgICAgICAgICAgLy8gQW5hbG9nUlggZGVub2lzZTogdGhlIHBpY3R1cmUncyBlc3RpbWF0ZWQgbm9pc2UgKDAuLjI1NSBzdGVwcykNCiAgZmxvYXQgZG5fc3RpbGwgPSAwOyAgICAgICAgICAgICAgICAgICAgIC8vIC4uLiBhbmQgdGhlIGZyYWN0aW9uIG9mIHRoZSBsYXN0IGZpZWxkIGl0IGJsZW5kZWQgKDAuLjEpDQogIGludCB3aWRlID0gLTE7ICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBBbmFsb2dSWDogdGhlIGNhbWVyYSdzIHdpZGVzY3JlZW4gc2lnbmFsIChQQUwgV1NTIC8gTlRTQyBJRC0xKTogLTEgbm9uZSwgMCA0OjMsIDEgMTY6OQ0KICBjb25zdCBjaGFyICpzdGRfbmFtZSA9ICI/IjsNCn07DQoNCnN0cnVjdCBEZWNvZGVyT3B0cyB7DQogIGludCB3aWR0aCA9IDcyMDsNCiAgYm9vbCBmaWVsZHMgPSB0cnVlOyAgICAgICAgICAvLyB0cnVlOiBldmVyeSBmaWVsZCwgbGluZS1kb3VibGVkICg2MC81MCBIeiwgbm8gY29tYmluZyk7IGZhbHNlOiB3b3ZlbiBmcmFtZXMNCiAgaW50IHN0ZF9mb3JjZSA9IDA7ICAgICAgICAgICAvLyAwIGF1dG8sIDEgTlRTQywgMiBQQUwNCiAgYm9vbCBmb3JjZV9pbnZlcnQgPSBmYWxzZTsgICAvLyBvbmx5IHRyeSBzeW5jIGF0IHRoZSBoaWdoLWZyZXF1ZW5jeSBlbmQNCiAgYm9vbCBjb2xvdXIgPSB0cnVlOyAgICAgICAgICAvLyBkZWNvZGUgY29sb3VyIChmYWxscyBiYWNrIHRvIGdyZXkgd2hlbiB0aGVyZSBpcyBubyB1c2FibGUgYnVyc3QpDQogIC8vIEFuYWxvZ1JYOiBob3cgY29sb3VyIGlzIGtlcHQgb3V0IG9mIHRoZSBwaWN0dXJlJ3MgYnJpZ2h0bmVzcyAoTlRTQzsgUEFMIGFsd2F5cyB1c2VzIHRoZSBub3RjaCkuDQogIC8vICAwID0gY2xhc3NpYzogMyBNSHogNHRoLW9yZGVyIGxvdy1wYXNzICsgYSBub3RjaCBhdCB0aGUgc3ViY2FycmllciAocmluZ3MgfjQgcHggYWZ0ZXIgZXZlcnkgZWRnZSkNCiAgLy8gIDEgPSBjb21iOiBhIGdlbnRsZSA0LjggTUh6IGxvdy1wYXNzLCBjb2xvdXIgY2FuY2VsbGVkIHdpdGggdGhlIGxpbmUgYmVmb3JlIChubyByaW5naW5nLCBzaGFycGVyKQ0KICAvLyAtMSA9IGZyb20gdGhlIGVudmlyb25tZW50LCBBUlhfTFVNQT1jbGFzc2ljfGNvbWIgKGRlZmF1bHQgY29tYikNCiAgaW50IGx1bWFfZmlsdGVyID0gLTE7DQogIExpbmVTaW5rIGxpbmVzOyAgLy8gQW5hbG9nUlggbG93IGxhdGVuY3k6IGV2ZXJ5IGxpbmUgYXMgaXQgaXMgZHJhd24gKG9uIHRoZSBkZWNvZGluZyB0aHJlYWQpOyBlbXB0eSA9IG5vbmUNCn07DQoNCmNsYXNzIERlY29kZXI7DQoNCi8vIEFuYWxvZ1JYOiBzcGFya2xlIHJlcGFpciwgZm9yIGV2ZXJ5IGRlY29kZXIgaW4gdGhlIHByb2Nlc3MgKHRha2VzIGVmZmVjdCBhdCBvbmNlKS4gVGhlIHdoaXRlIC8gYmxhY2sNCi8vIHNwYXJrbGVzIG9mIGEgd2VhayBzaWduYWwgYXJlIEZNICJjbGlja3MiOiB0aGUgY2FycmllcidzIGVudmVsb3BlIGNvbGxhcHNlcyBhbmQgaXRzIHBoYXNlIHNsaXBzIGEgdHVybi4gVGhlDQovLyBmcm9udCBlbmQgbWFya3MgdGhvc2UgaW5zdGFudHM7IHRoZSBkZWNvZGVyLCB3aGljaCBkcmF3cyBlYWNoIGxpbmUgYWJvdXQgYSBsaW5lIGFmdGVyIGl0IGFycml2ZXMsIHBhdGNoZXMgdGhlDQovLyBwaWN0dXJlIG92ZXIgZWFjaCBtYXJrIChhIHN0cmFpZ2h0IGxpbmUgYmV0d2VlbiB0aGUgZ29vZCBwb2ludHMgZWl0aGVyIHNpZGU7IHN5bmMgaXMgbGVmdCBhbG9uZSkgYW5kIHJlZHJhd3MNCi8vIGEgYmFkbHkgaGl0IGxpbmUgZnJvbSB0aGUgbGluZXMgYWJvdmUgYW5kIGJlbG93IGl0LiBOb3RoaW5nIGlzIGhlbGQgYmFjazogbm8gZGVsYXkgaXMgYWRkZWQuDQp2b2lkIHNldF9yZXBhaXIoYm9vbCBvbik7DQpib29sIHJlcGFpcl9vbigpOw0KDQovLyBBbmFsb2dSWDogYWRhcHRpdmUgY29tYiAoTlRTQyBjb21iIG1vZGUpLCBmb3IgZXZlcnkgZGVjb2RlciBpbiB0aGUgcHJvY2Vzcy4gVGhlIGNvbWIgc2VwYXJhdGVzIGNvbG91ciBmcm9tDQovLyBicmlnaHRuZXNzIGJ5IGNvbXBhcmluZyBlYWNoIGxpbmUgd2l0aCB0aGUgb25lIGJlZm9yZTsgd2hlcmUgdGhhdCBsaW5lIGlzIGNsZWFybHkgZGlmZmVyZW50IChPU0QgdGV4dCwNCi8vIGhvcml6b25zKSBpdCBsZWF2ZXMgYSBoYWxvIGFuZCBmYWxzZSBjb2xvdXIuIFRoZXJlIHRoZSBicmlnaHRuZXNzIGZhbGxzIGJhY2sgdG8gdGhlIG5vdGNoIGZpbHRlciBhbmQgdGhlDQovLyBjb2xvdXIgaXMgZmFkZWQgb3V0LiBVc2VzIG9ubHkgdGhlIGxpbmUgYmVmb3JlOiBubyBkZWxheSBpcyBhZGRlZC4NCnZvaWQgc2V0X2FkYXB0aXZlX2NvbWIoYm9vbCBvbik7DQpib29sIGFkYXB0aXZlX2NvbWJfb24oKTsNCg0KLy8gQW5hbG9nUlg6IHNtb290aCBsaW5lcyAoRGVjb2Rlck9wdHM6OmZpZWxkcyksIGZvciBldmVyeSBkZWNvZGVyIGluIHRoZSBwcm9jZXNzLiBBIGZpZWxkIGlzIGV2ZXJ5IG90aGVyIGxpbmUgb2YNCi8vIHRoZSBwaWN0dXJlOyBpdCB1c2VkIHRvIGJlIHNob3duIHdpdGggZWFjaCBsaW5lIHR3aWNlIChzdGFpci1zdGVwcGVkIGVkZ2VzLCBhbmQgdGhlIHR3byBmaWVsZHMgaGFsZiBhIGxpbmUNCi8vIGFwYXJ0LCBzbyB0aGUgcGljdHVyZSBzaGltbWVyZWQgdXAgYW5kIGRvd24pLiBPbjogZWFjaCBmaWVsZCdzIGxpbmVzIGdvIGluIHRoZWlyIG93biBwbGFjZSBhbmQgdGhlIGxpbmVzDQovLyBiZXR3ZWVuIGFyZSBpbnRlcnBvbGF0ZWQgYWxvbmcgZWRnZXMgKGVkZ2UtYmFzZWQgbGluZSBhdmVyYWdpbmcpLiBEb25lIGFzIGVhY2ggZmllbGQgZW5kczogbm8gZGVsYXkuDQp2b2lkIHNldF9zbW9vdGhfbGluZXMoYm9vbCBvbik7DQpib29sIHNtb290aF9saW5lc19vbigpOw0KDQovLyBBbmFsb2dSWCB0d28tY29yZSBkZWNvZGluZywgZm9yIGV2ZXJ5IGRlY29kZXIgaW4gdGhlIHByb2Nlc3MgKHRha2VzIGVmZmVjdCBhdCB0aGUgbmV4dCBkZWNvZGUoKSBjYWxsKS4gT25lIGZlZWQncw0KLy8gZGVjb2RpbmcgaXMgdGhlIHBlci1zYW1wbGUgZmlsdGVycyAoc3luYywgYnJpZ2h0bmVzcywgY29tYiwgYWRhcHRpdmUgY29tYikgYW5kIHRoZW4gZXZlcnl0aGluZyB0aGF0IGZvbGxvd3MgdGhlbQ0KLy8gKGNvbG91ciwgbGluZSBzeW5jLCBkcmF3aW5nIHRoZSBsaW5lcywgYnVpbGRpbmcgdGhlIHBpY3R1cmVzKS4gT246IHRoZSBmaWx0ZXJzIHN0YXkgb24gdGhlIGRlY29kZSgpIGNhbGxlcidzDQovLyB0aHJlYWQgYW5kIHRoZSByZXN0IHJ1bnMgb24gYSBzZWNvbmQgdGhyZWFkIG9mIHRoZSBkZWNvZGVyJ3Mgb3duLCBhIGZldyBodW5kcmVkIG1pY3Jvc2Vjb25kcyBiZWhpbmQsIHNvIG9uZSBmZWVkDQovLyB1c2VzIHR3byBjb3Jlcy4gVGhlIHBpY3R1cmUgaXMgdGhlIHNhbWU7IGZvciBzbG93ZXIgUENzIHdob3NlIG9uZSBjb3JlIGNhbid0IGtlZXAgdXAgd2l0aCBvbmUgZmVlZC4NCnZvaWQgc2V0X3R3b19jb3JlX2RlY29kZShib29sIG9uKTsNCmJvb2wgdHdvX2NvcmVfZGVjb2RlX29uKCk7DQovLyBDYWxsZWQgYXQgdGhlIHN0YXJ0IG9mIGVhY2ggdGhyZWFkIHRoZSBkZWNvZGVyIHN0YXJ0cyAodGhlIHNlY29uZCBkZWNvZGluZyB0aHJlYWQpOiBlLmcuIHRvIHJhaXNlIGl0cyBwcmlvcml0eQ0KLy8gbGlrZSB0aGUgY2FsbGVyJ3MuIHdoYXQ6ICJkZWNvZGUgMiIsIG9yICJwaWN0dXJlcyIgKHRoZSBhc3luYyBmcmFtZXMgdGhyZWFkKS4NCnZvaWQgc2V0X3RocmVhZF9ob29rKHZvaWQgKCpob29rKShjb25zdCBjaGFyICp3aGF0KSk7DQovLyBBIGxhYmVsIGZvciB0aGlzIHRocmVhZCAoZS5nLiAic2xvdCAzIjsgdGhlIHN0cmluZyBtdXN0IG91dGxpdmUgdGhlIGRlY29kZXIpLiBUaGUgdGhyZWFkcyBhIGRlY29kZXIgc3RhcnRzIGZyb20NCi8vIGl0IGdldCB0aGUgc2FtZSBsYWJlbCwgc28gdGhlIGhvb2sgY2FuIHRlbGwgd2hvc2UgdGhleSBhcmUgKHRocmVhZF90YWcoKTogdGhpcyB0aHJlYWQncywgb3IgbnVsbCkuDQp2b2lkIHNldF90aHJlYWRfdGFnKGNvbnN0IGNoYXIgKnRhZyk7DQpjb25zdCBjaGFyICp0aHJlYWRfdGFnKCk7DQp2b2lkIHJ1bl90aHJlYWRfaG9vayhjb25zdCBjaGFyICp3aGF0KTsgIC8vICh0aGUgZGVjb2RlcidzIG93biB0aHJlYWRzLCBhdCB0aGVpciBzdGFydCkNCi8vIFRyZWF0IGZsb2F0aW5nIHBvaW50IHZhbHVlcyB0b28gc21hbGwgdG8gbWF0dGVyIChkZW5vcm1hbHMsIGJlbG93IH4xZS0zOCkgYXMgemVybyBvbiB0aGlzIHRocmVhZC4gRmlsdGVycw0KLy8gZGVjYXlpbmcgdG93YXJkcyBzaWxlbmNlIHByb2R1Y2UgdGhlbSwgYW5kIHRoZSBDUFUgY29tcHV0ZXMgdGhlbSBtYW55IHRpbWVzIHNsb3dlci4gZGVtb2QoKSBhbmQgZGVjb2RlKCkgZG8gaXQNCi8vIGZvciB0aGVpciB0aHJlYWRzIHRoZW1zZWx2ZXMuDQp2b2lkIGZsdXNoX2Rlbm9ybWFscygpOw0KDQovLyBBbmFsb2dSWCBIRCBwaWN0dXJlOiB0aHJlZSBmZWF0dXJlcyBzd2l0Y2hlZCBwZXIgZnJvbnQgZW5kIChvbmUgZmVlZCksIGFueSB0aW1lLCBmcm9tIGFueSB0aHJlYWQuDQovLyAgZGVub2lzZSAgICAgICAgIHN0ZWFkeSBwaWN0dXJlLiBFYWNoIHBpeGVsIGlzIGNvbXBhcmVkIHdpdGggdGhlIHNhbWUgcGl4ZWwgb2YgdGhlIHByZXZpb3VzIGZpZWxkIG9mIHRoZSBzYW1lDQovLyAgICAgICAgICAgICAgICAgIGtpbmQgKGFscmVhZHkgc2hvd24pOyB3aGVyZSBpdCBiYXJlbHkgY2hhbmdlZCAoT1NEIHRleHQsIHNreSwgYSBwYXJrZWQgcXVhZCkgdGhlIHR3byBhcmUgYmxlbmRlZCwNCi8vICAgICAgICAgICAgICAgICAgc28gdGhlIG5vaXNlIGF2ZXJhZ2VzIG91dCBvdmVyIHNldmVyYWwgcGljdHVyZXM7IHdoZXJlIGl0IGNoYW5nZWQgKG1vdGlvbikgdGhlIG5ldyBwaXhlbCBpcyBzaG93bg0KLy8gICAgICAgICAgICAgICAgICBhcyBpdCBpcy4gVGhlIHRocmVzaG9sZCBmb2xsb3dzIHRoZSBwaWN0dXJlJ3Mgb3duIG5vaXNlLiBPbmx5IHBpY3R1cmVzIGFscmVhZHkgc2hvd246IG5vIGRlbGF5Lg0KLy8gIGVkZ2VfY29sb3VyICAgICBjbGVhbiBjb2xvdXIgYXQgc2hhcnAgZWRnZXMuIENvbG91ciB0cmF2ZWxzIGluIGEgbmFycm93IGJhbmQgKGFib3V0IDEuMiBNSHopLCBzbyByZWFsIGNvbG91ciBjYW4ndA0KLy8gICAgICAgICAgICAgICAgICBjaGFuZ2Ugd2l0aGluIGEgZmV3IHBpeGVsczsgdGhlIGZyaW5nZXMgZWl0aGVyIHNpZGUgb2YgYSBzaGFycCwgc3Ryb25nIGJyaWdodG5lc3Mgc3RlcCAoT1NEIHRleHQ6DQovLyAgICAgICAgICAgICAgICAgIHdoaXRlIGxldHRlcnMsIGJsYWNrIG91dGxpbmUpIGFyZSBicmlnaHRuZXNzIGRldGFpbCBtaXN0YWtlbiBmb3IgY29sb3VyLiBXaGVyZSB0aGUgYnJpZ2h0bmVzcw0KLy8gICAgICAgICAgICAgICAgICBzcGFucyBtb3N0IG9mIGJsYWNrLXRvLXdoaXRlIHdpdGhpbiArLTQgcGl4ZWxzIChvciBqdXN0IGFib3ZlKSwgdGhlIGNvbG91ciBmYWRlcyBvdXQuIE5vIGRlbGF5Lg0KLy8gIGNoYW5uZWxfZmlsdGVyICBiZWZvcmUgdGhlIEZNIGRpc2NyaW1pbmF0b3IsIHRoZSBzaWduYWwgaXMgY3V0IHRvIGFib3V0ICstNyBNSHogYXJvdW5kIHRoZSBjYXJyaWVyIChhbiBhbmFsb2cNCi8vICAgICAgICAgICAgICAgICAgVlRYJ3Mgb2NjdXBpZWQgd2lkdGgpIGluc3RlYWQgb2YgdGhlIHdob2xlIGNhcHR1cmVkIGJhbmQ6IGxlc3Mgbm9pc2UgcmVhY2hlcyB0aGUgZGlzY3JpbWluYXRvcg0KLy8gICAgICAgICAgICAgICAgICAoZmV3ZXIgc3BhcmtsZXMgbmVhciB0aGUgZWRnZSBvZiByYW5nZSkuIH4wLjc1IHVzIG9mIGZpbHRlciBkZWxheS4NCi8vICBzdGlsbF93ZWF2ZSAgICAgKHNtb290aCBsaW5lcyBvbikgd2hlcmUgbm90aGluZyBoYXMgbW92ZWQsIHRoZSBsaW5lIGJldHdlZW4gYSBmaWVsZCdzIGxpbmVzIGlzIHRoZSBvdGhlcg0KLy8gICAgICAgICAgICAgICAgICBmaWVsZCdzIHJlYWwgbGluZSAodGhlIGZpZWxkIGJlZm9yZTogYWxyZWFkeSBzaG93bikgaW5zdGVhZCBvZiBhbiBpbnRlcnBvbGF0aW9uOiBmdWxsIHZlcnRpY2FsDQovLyAgICAgICAgICAgICAgICAgIGRldGFpbCBvbiBPU0QgdGV4dCBhbmQgYW55dGhpbmcgZWxzZSBob2xkaW5nIHN0aWxsLiBNb3ZpbmcgcGFydHMgYXJlIGludGVycG9sYXRlZCBhcyBiZWZvcmUuDQpzdHJ1Y3QgUGljdHVyZU9wdHMgew0KICBib29sIGRlbm9pc2UgPSBmYWxzZSwgZWRnZV9jb2xvdXIgPSBmYWxzZSwgY2hhbm5lbF9maWx0ZXIgPSBmYWxzZSwgc3RpbGxfd2VhdmUgPSBmYWxzZTsNCn07DQoNCi8vIElRIChhdCBmc19pbikgLT4gREMgcmVtb3ZhbCAtPiBOQ08gLT4gW2hhbGZiYW5kIC8yIHdoZW4gZnNfaW4gPj0gNDBlNl0gLT4gRk0gZGlzY3JpbWluYXRvciAtPiBEZWNvZGVyLg0KY2xhc3MgRnJvbnRFbmQgew0KcHVibGljOg0KICBGcm9udEVuZChkb3VibGUgZnNfaW4sIGRvdWJsZSBzaGlmdF9oeiwgRnJhbWVTaW5rIHNpbmssIGNvbnN0IERlY29kZXJPcHRzICZvID0ge30pOw0KICB+RnJvbnRFbmQoKTsNCiAgdm9pZCBzZXRfc2hpZnQoZG91YmxlIHNoaWZ0X2h6KTsgIC8vIGNhcnJpZXIgb2Zmc2V0IGZyb20gdGhlIHN0cmVhbSBjZW50cmUgKEh6KSB0byBicmluZyB0byAwDQogIGRvdWJsZSBzaGlmdCgpIGNvbnN0IHsgcmV0dXJuIF9zaGlmdDsgfQ0KICB2b2lkIGZlZWQoY29uc3QgY2YgKngsIHNpemVfdCBuKTsgIC8vIGRlbW9kICsgZGVjb2RlDQogIC8vIFRoZSB0d28gaGFsdmVzLCBmb3IgcnVubmluZyB0aGVtIG9uIHR3byB0aHJlYWRzOiBkZW1vZCgpIC0+IGRpc2NyaW1pbmF0b3Igb3V0cHV0IChNSHogYXQgZnNfZGVtb2QpLA0KICAvLyBkZWNvZGUoKSAtPiBmcmFtZXMuIEVhY2ggaGFsZiBpcyBzaW5nbGUtdGhyZWFkZWQuDQogIC8vIGJhZCAob3B0aW9uYWwsIHNwYXJrbGUgcmVwYWlyKTogcGVyIG91dHB1dCBzYW1wbGUsIDEgPSB0aGUgY2FycmllcidzIGVudmVsb3BlIGNvbGxhcHNlZCB0aGVyZSAoYSBjbGljaykNCiAgdm9pZCBkZW1vZChjb25zdCBjZiAqeCwgc2l6ZV90IG4sIHN0ZDo6dmVjdG9yPGZsb2F0PiAmb3V0LCBzdGQ6OnZlY3Rvcjx1aW50OF90PiAqYmFkID0gbnVsbHB0cik7DQogIHZvaWQgZGVjb2RlKGNvbnN0IGZsb2F0ICpkLCBzaXplX3QgbiwgY29uc3QgdWludDhfdCAqYmFkID0gbnVsbHB0cik7DQogIC8vIEFuYWxvZ1JYOiBzYW1wbGVzIHdlcmUgbG9zdCBiZWZvcmUgdGhlIG5leHQgZGVjb2RlKCkgKHRoZSBQQyBmZWxsIGJlaGluZCkuIGxvc3Q6IGhvdyBtYW55LCBhdCBmc19kZW1vZCgpLCAwIHdoZW4NCiAgLy8gbm90IGtub3duLiBBIHNob3J0IGdhcCBvZiBhIGtub3duIGxlbmd0aCBpcyBicmlkZ2VkOiB0aGUgcGljdHVyZSBzdGF5cyBpbiBwbGFjZSBhbmQgdGhlIGxpbmVzIGl0IHRvb2sga2VlcCB3aGF0DQogIC8vIHRoZSBsYXN0IGZpZWxkIGhhZCB0aGVyZS4gT3RoZXJ3aXNlIHRoZSBwaWN0dXJlJ3MgdmVydGljYWwgcG9zaXRpb24gaXMgZm91bmQgYWdhaW4gZnJvbSB0aGUgbmV4dCB2c3luYy4gQ2FsbCBvbg0KICAvLyB0aGUgZGVjb2RlKCkgdGhyZWFkLg0KICB2b2lkIGdhcCh1aW50NjRfdCBsb3N0ID0gMCk7DQogIERlY29kZXJTdGF0cyBzdGF0cygpIGNvbnN0Ow0KICBkb3VibGUgZnNfZGVtb2QoKSBjb25zdCB7IHJldHVybiBfZnNfb3V0OyB9DQogIC8vIEFuYWxvZ1JYIGFzeW5jIGZyYW1lczogdHJ1ZSA9IHdob2xlIHBpY3R1cmVzIGFyZSBidWlsdCBhbmQgaGFuZGVkIHRvIHRoZSBGcmFtZVNpbmsgb24gYSB0aHJlYWQgb2YgdGhlaXIgb3duLA0KICAvLyBzbyB0aGUgZGVjb2RpbmcgdGhyZWFkIGdvZXMgc3RyYWlnaHQgb24gd2l0aCB0aGUgbmV4dCBsaW5lcyAobG93IGxhdGVuY3kpLiBDYWxsIG9uIHRoZSBkZWNvZGluZyB0aHJlYWQuDQogIHZvaWQgc2V0X2FzeW5jX2ZyYW1lcyhib29sIG9uKTsNCiAgLy8gQW5hbG9nUlggSEQgcGljdHVyZSAoUGljdHVyZU9wdHMpOiB0YWtlcyBlZmZlY3QgZnJvbSB0aGUgbmV4dCBsaW5lIC8gY2h1bmsNCiAgdm9pZCBzZXRfcGljdHVyZShjb25zdCBQaWN0dXJlT3B0cyAmcCk7DQogIFBpY3R1cmVPcHRzIHBpY3R1cmUoKSBjb25zdDsNCg0KcHJpdmF0ZToNCiAgZG91YmxlIF9mc19pbiwgX2ZzX291dCwgX3NoaWZ0ID0gMDsNCiAgYm9vbCBfZGVjaW1hdGU7DQogIHN0YXRpYyBjb25zdGV4cHIgaW50IGtIYiA9IDIzOyAgIC8vIGhhbGZiYW5kIHRhcHMNCiAgc3RhdGljIGNvbnN0ZXhwciBpbnQga1RhYiA9IDQwOTY7ICAvLyBtaXhlciB0YWJsZSAvIGNodW5rIGxlbmd0aA0KICBmbG9hdCBfaFtrSGJdOw0KICBzdGQ6OnZlY3RvcjxmbG9hdD4gX3RyLCBfdGk7ICAgICAvLyBzdGVwXmksIGkgPCBrVGFiDQogIGNmIF9zdGVwTnsxLCAwfSwgX3JvdHsxLCAwfSwgX2Rje30sIF9wcmV2ezEsIDB9Ow0KICBzdGQ6OnZlY3RvcjxmbG9hdD4gX3dyLCBfd2k7ICAgICAvLyBtaXhlZCBzYW1wbGVzIHdpdGgga0hiLTEgb2YgaGlzdG9yeSBpbiBmcm9udA0KICBzdGQ6OnZlY3RvcjxmbG9hdD4gX3lyLCBfeWk7ICAgICAvLyBkZWNpbWF0ZWQNCiAgaW50IF9waGFzZSA9IDA7ICAgICAgICAgICAgICAgICAgLy8gc3RhcnQgb2YgdGhlIG5leHQgaGFsZmJhbmQgd2luZG93IGluIHRoZSBuZXh0IGNodW5rICgwIG9yIDEpDQogIHN0ZDo6dmVjdG9yPGZsb2F0PiBfZGJ1ZjsNCiAgRGVjb2RlciAqX2RlYzsNCiAgc3RkOjp2ZWN0b3I8ZmxvYXQ+IF9lbnY7ICAvLyBzcGFya2xlIHJlcGFpcjogZWFjaCBvdXRwdXQgc2FtcGxlJ3MgZW52ZWxvcGUgKHBvd2VyKQ0KICBmbG9hdCBfcHJlZiA9IDA7ICAgICAgICAgIC8vIC4uLiBhbmQgaXRzIHJlY2VudCBsZXZlbA0KICAvLyBBbmFsb2dSWCBjaGFubmVsIGZpbHRlciAoUGljdHVyZU9wdHM6OmNoYW5uZWxfZmlsdGVyKTogc3dpdGNoLCB0YXBzIGFuZCBoaXN0b3J5IGF0IGZzX2RlbW9kDQogIHN0ZDo6YXRvbWljPGJvb2w+IF9jaGZpbHR7ZmFsc2V9Ow0KICBzdGF0aWMgY29uc3RleHByIGludCBrQ2ggPSAzMTsNCiAgZmxvYXQgX2NoW2tDaF07DQogIHN0ZDo6dmVjdG9yPGZsb2F0PiBfY3IsIF9jaTsgIC8vIGtDaC0xIG9mIGhpc3RvcnksIHRoZW4gdGhpcyBjaHVuaw0KfTsNCg0KfSAgLy8gbmFtZXNwYWNlIGtwDQo=
+// kepyur: analog FPV video decoder (FM composite -> 8-bit grey frames). Shared by the app and the desktop
+// tools. Grown from vtx-spike/viewer/vtxview.cpp.
+//
+//   FrontEnd fe(fs_in, shift_hz, on_frame);   // fs_in 40e6 (halfband to 20 MS/s) or 20e6
+//   for (each IQ sample) fe.feed(x);
+//
+// Single-threaded: feed() and every callback run on the caller's thread (AnalogRX two-core decoding: the callbacks
+// on the decoder's second thread; async frames: the FrameSink on the frame thread).
+#pragma once
+#include <atomic>
+#include <complex>
+#include <cstdint>
+#include <functional>
+#include <vector>
+
+namespace kp {
+
+using cf = std::complex<float>;
+
+struct VideoStd {
+  double T_us;   // line period
+  double a0_us;  // active video start after the hsync leading edge
+  double aw_us;  // active video width
+  int active;    // active lines per field
+  int skip;      // lines from the field's first broad pulse to the first active line
+  const char *name;
+};
+extern const VideoStd kNtsc, kPal;
+
+// A finished picture, 4 bytes per pixel (R, G, B, 0xff). Valid only during the callback.
+struct Frame {
+  const uint8_t *data;
+  int width, height;  // 720 x 480 (NTSC) / 720 x 576 (PAL)
+  const VideoStd *std;
+};
+using FrameSink = std::function<void(const Frame &)>;
+
+// AnalogRX low latency: one picture line, handed out the moment the decoder has drawn it (about a line after it
+// arrived) instead of at the end of its field. 4 bytes per pixel (R, G, B, 0xff); valid only during the callback.
+// row: the line within its field (0 .. active-1); field 0 is the lower field (frame lines 2*row + 1), field 1 the
+// upper (2*row). A line patched again later (sparkle repair) is handed out again.
+struct Line {
+  const uint8_t *data;
+  int width, row, field, active;
+  const VideoStd *std;
+  double t_s = 0;  // when the newest samples of the line arrived (steady clock, s): set by the caller of decode(), 0 = unknown
+};
+using LineSink = std::function<void(const Line &)>;
+
+struct DecoderStats {
+  bool acquiring = true;
+  float sign = 1, tip = 0, blank = 0;     // levels in MHz of discriminator output
+  uint64_t lines = 0, lines_locked = 0;   // since the last acquisition
+  uint64_t fields = 0, frames = 0;        // since construction
+  // AnalogRX vertical flywheel: fields not of the standard's length or not after the other kind (bench), fields
+  // begun where they were due with no vsync found (a fade), and begun on a vsync found right where it was due
+  uint64_t field_bad = 0, vfree = 0, vconfirm = 0;
+  uint64_t vgaps = 0, bridged = 0;  // AnalogRX FrontEnd::gap(): fields cut short by a gap, and gaps bridged
+  uint64_t acquisitions = 0, losses = 0;  // successful acquisitions, lock losses
+  uint64_t rephases = 0;                  // line grid moved onto a jumped signal without re-acquiring
+  // AnalogRX sparkle repair (set_repair): FM clicks patched over, and badly hit lines kept from the last field
+  uint64_t clicks_repaired = 0, lines_kept = 0;
+  double line_us = 0;                     // tracked line period
+  float lock_recent = 0;                  // locked fraction over the last ~2 fields
+  bool colour = false;                    // colour is being decoded (burst present and steady)
+  float burst_err = 0;                    // mean burst phase error (rad)
+  float dn_noise = 0;                     // AnalogRX denoise: the picture's estimated noise (0..255 steps)
+  float dn_still = 0;                     // ... and the fraction of the last field it blended (0..1)
+  int wide = -1;                          // AnalogRX: the camera's widescreen signal (PAL WSS / NTSC ID-1): -1 none, 0 4:3, 1 16:9
+  const char *std_name = "?";
+};
+
+struct DecoderOpts {
+  int width = 720;
+  bool fields = true;          // true: every field, line-doubled (60/50 Hz, no combing); false: woven frames
+  int std_force = 0;           // 0 auto, 1 NTSC, 2 PAL
+  bool force_invert = false;   // only try sync at the high-frequency end
+  bool colour = true;          // decode colour (falls back to grey when there is no usable burst)
+  // AnalogRX: how colour is kept out of the picture's brightness (NTSC; PAL always uses the notch).
+  //  0 = classic: 3 MHz 4th-order low-pass + a notch at the subcarrier (rings ~4 px after every edge)
+  //  1 = comb: a gentle 4.8 MHz low-pass, colour cancelled with the line before (no ringing, sharper)
+  // -1 = from the environment, ARX_LUMA=classic|comb (default comb)
+  int luma_filter = -1;
+  LineSink lines;  // AnalogRX low latency: every line as it is drawn (on the decoding thread); empty = none
+};
+
+class Decoder;
+
+// AnalogRX: sparkle repair, for every decoder in the process (takes effect at once). The white / black
+// sparkles of a weak signal are FM "clicks": the carrier's envelope collapses and its phase slips a turn. The
+// front end marks those instants; the decoder, which draws each line about a line after it arrives, patches the
+// picture over each mark (a straight line between the good points either side; sync is left alone) and redraws
+// a badly hit line from the lines above and below it. Nothing is held back: no delay is added.
+void set_repair(bool on);
+bool repair_on();
+
+// AnalogRX: adaptive comb (NTSC comb mode), for every decoder in the process. The comb separates colour from
+// brightness by comparing each line with the one before; where that line is clearly different (OSD text,
+// horizons) it leaves a halo and false colour. There the brightness falls back to the notch filter and the
+// colour is faded out. Uses only the line before: no delay is added.
+void set_adaptive_comb(bool on);
+bool adaptive_comb_on();
+
+// AnalogRX: smooth lines (DecoderOpts::fields), for every decoder in the process. A field is every other line of
+// the picture; it used to be shown with each line twice (stair-stepped edges, and the two fields half a line
+// apart, so the picture shimmered up and down). On: each field's lines go in their own place and the lines
+// between are interpolated along edges (edge-based line averaging). Done as each field ends: no delay.
+void set_smooth_lines(bool on);
+bool smooth_lines_on();
+
+// AnalogRX two-core decoding, for every decoder in the process (takes effect at the next decode() call). One feed's
+// decoding is the per-sample filters (sync, brightness, comb, adaptive comb) and then everything that follows them
+// (colour, line sync, drawing the lines, building the pictures). On: the filters stay on the decode() caller's
+// thread and the rest runs on a second thread of the decoder's own, a few hundred microseconds behind, so one feed
+// uses two cores. The picture is the same; for slower PCs whose one core can't keep up with one feed.
+void set_two_core_decode(bool on);
+bool two_core_decode_on();
+// Called at the start of each thread the decoder starts (the second decoding thread): e.g. to raise its priority
+// like the caller's. what: "decode 2", or "pictures" (the async frames thread).
+void set_thread_hook(void (*hook)(const char *what));
+// A label for this thread (e.g. "slot 3"; the string must outlive the decoder). The threads a decoder starts from
+// it get the same label, so the hook can tell whose they are (thread_tag(): this thread's, or null).
+void set_thread_tag(const char *tag);
+const char *thread_tag();
+void run_thread_hook(const char *what);  // (the decoder's own threads, at their start)
+// Treat floating point values too small to matter (denormals, below ~1e-38) as zero on this thread. Filters
+// decaying towards silence produce them, and the CPU computes them many times slower. demod() and decode() do it
+// for their threads themselves.
+void flush_denormals();
+
+// AnalogRX HD picture: three features switched per front end (one feed), any time, from any thread.
+//  denoise         steady picture. Each pixel is compared with the same pixel of the previous field of the same
+//                  kind (already shown); where it barely changed (OSD text, sky, a parked quad) the two are blended,
+//                  so the noise averages out over several pictures; where it changed (motion) the new pixel is shown
+//                  as it is. The threshold follows the picture's own noise. Only pictures already shown: no delay.
+//  edge_colour     clean colour at sharp edges. Colour travels in a narrow band (about 1.2 MHz), so real colour can't
+//                  change within a few pixels; the fringes either side of a sharp, strong brightness step (OSD text:
+//                  white letters, black outline) are brightness detail mistaken for colour. Where the brightness
+//                  spans most of black-to-white within +-4 pixels (or just above), the colour fades out. No delay.
+//  channel_filter  before the FM discriminator, the signal is cut to about +-7 MHz around the carrier (an analog
+//                  VTX's occupied width) instead of the whole captured band: less noise reaches the discriminator
+//                  (fewer sparkles near the edge of range). ~0.75 us of filter delay.
+//  still_weave     (smooth lines on) where nothing has moved, the line between a field's lines is the other
+//                  field's real line (the field before: already shown) instead of an interpolation: full vertical
+//                  detail on OSD text and anything else holding still. Moving parts are interpolated as before.
+struct PictureOpts {
+  bool denoise = false, edge_colour = false, channel_filter = false, still_weave = false;
+};
+
+// IQ (at fs_in) -> DC removal -> NCO -> [halfband /2 when fs_in >= 40e6] -> FM discriminator -> Decoder.
+class FrontEnd {
+public:
+  FrontEnd(double fs_in, double shift_hz, FrameSink sink, const DecoderOpts &o = {});
+  ~FrontEnd();
+  void set_shift(double shift_hz);  // carrier offset from the stream centre (Hz) to bring to 0
+  double shift() const { return _shift; }
+  void feed(const cf *x, size_t n);  // demod + decode
+  // The two halves, for running them on two threads: demod() -> discriminator output (MHz at fs_demod),
+  // decode() -> frames. Each half is single-threaded.
+  // bad (optional, sparkle repair): per output sample, 1 = the carrier's envelope collapsed there (a click)
+  void demod(const cf *x, size_t n, std::vector<float> &out, std::vector<uint8_t> *bad = nullptr);
+  void decode(const float *d, size_t n, const uint8_t *bad = nullptr);
+  // AnalogRX: samples were lost before the next decode() (the PC fell behind). lost: how many, at fs_demod(), 0 when
+  // not known. A short gap of a known length is bridged: the picture stays in place and the lines it took keep what
+  // the last field had there. Otherwise the picture's vertical position is found again from the next vsync. Call on
+  // the decode() thread.
+  void gap(uint64_t lost = 0);
+  DecoderStats stats() const;
+  double fs_demod() const { return _fs_out; }
+  // AnalogRX async frames: true = whole pictures are built and handed to the FrameSink on a thread of their own,
+  // so the decoding thread goes straight on with the next lines (low latency). Call on the decoding thread.
+  void set_async_frames(bool on);
+  // AnalogRX HD picture (PictureOpts): takes effect from the next line / chunk
+  void set_picture(const PictureOpts &p);
+  PictureOpts picture() const;
+
+private:
+  double _fs_in, _fs_out, _shift = 0;
+  bool _decimate;
+  static constexpr int kHb = 23;   // halfband taps
+  static constexpr int kTab = 4096;  // mixer table / chunk length
+  float _h[kHb];
+  std::vector<float> _tr, _ti;     // step^i, i < kTab
+  cf _stepN{1, 0}, _rot{1, 0}, _dc{}, _prev{1, 0};
+  std::vector<float> _wr, _wi;     // mixed samples with kHb-1 of history in front
+  std::vector<float> _yr, _yi;     // decimated
+  int _phase = 0;                  // start of the next halfband window in the next chunk (0 or 1)
+  std::vector<float> _dbuf;
+  Decoder *_dec;
+  std::vector<float> _env;  // sparkle repair: each output sample's envelope (power)
+  float _pref = 0;          // ... and its recent level
+  // AnalogRX channel filter (PictureOpts::channel_filter): switch, taps and history at fs_demod
+  std::atomic<bool> _chfilt{false};
+  static constexpr int kCh = 31;
+  float _ch[kCh];
+  std::vector<float> _cr, _ci;  // kCh-1 of history, then this chunk
+};
+
+}  // namespace kp

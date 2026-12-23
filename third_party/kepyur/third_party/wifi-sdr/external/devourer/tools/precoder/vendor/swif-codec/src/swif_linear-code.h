@@ -1,1 +1,230 @@
-LyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAqIENvcHlyaWdodCAyMDEzLTIwMTcgSW5yaWENCiAqDQogKiBQZXJtaXNzaW9uIGlzIGhlcmVieSBncmFudGVkLCBmcmVlIG9mIGNoYXJnZSwgdG8gYW55IHBlcnNvbiBvYnRhaW5pbmcNCiAqIGEgY29weSBvZiB0aGlzIHNvZnR3YXJlIGFuZCBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gZmlsZXMgKHRoZQ0KICogIlNvZnR3YXJlIiksIHRvIGRlYWwgaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZw0KICogd2l0aG91dCBsaW1pdGF0aW9uIHRoZSByaWdodHMgdG8gdXNlLCBjb3B5LCBtb2RpZnksIG1lcmdlLCBwdWJsaXNoLA0KICogZGlzdHJpYnV0ZSwgc3VibGljZW5zZSwgYW5kL29yIHNlbGwgY29waWVzIG9mIHRoZSBTb2Z0d2FyZSwgYW5kIHRvDQogKiBwZXJtaXQgcGVyc29ucyB0byB3aG9tIHRoZSBTb2Z0d2FyZSBpcyBmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8NCiAqIHRoZSBmb2xsb3dpbmcgY29uZGl0aW9uczoNCiAqDQogKiBUaGUgYWJvdmUgY29weXJpZ2h0IG5vdGljZSBhbmQgdGhpcyBwZXJtaXNzaW9uIG5vdGljZSBzaGFsbCBiZQ0KICogaW5jbHVkZWQgaW4gYWxsIGNvcGllcyBvciBzdWJzdGFudGlhbCBwb3J0aW9ucyBvZiB0aGUgU29mdHdhcmUuDQogKg0KICogVEhFIFNPRlRXQVJFIElTIFBST1ZJREVEICJBUyBJUyIsIFdJVEhPVVQgV0FSUkFOVFkgT0YgQU5ZIEtJTkQsDQogKiBFWFBSRVNTIE9SIElNUExJRUQsIElOQ0xVRElORyBCVVQgTk9UIExJTUlURUQgVE8gVEhFIFdBUlJBTlRJRVMgT0YNCiAqIE1FUkNIQU5UQUJJTElUWSwgRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UgQU5EDQogKiBOT05JTkZSSU5HRU1FTlQuIElOIE5PIEVWRU5UIFNIQUxMIFRIRSBBVVRIT1JTIE9SIENPUFlSSUdIVCBIT0xERVJTIEJFDQogKiBMSUFCTEUgRk9SIEFOWSBDTEFJTSwgREFNQUdFUyBPUiBPVEhFUiBMSUFCSUxJVFksIFdIRVRIRVIgSU4gQU4gQUNUSU9ODQogKiBPRiBDT05UUkFDVCwgVE9SVCBPUiBPVEhFUldJU0UsIEFSSVNJTkcgRlJPTSwgT1VUIE9GIE9SIElOIENPTk5FQ1RJT04NCiAqIFdJVEggVEhFIFNPRlRXQVJFIE9SIFRIRSBVU0UgT1IgT1RIRVIgREVBTElOR1MgSU4gVEhFIFNPRlRXQVJFLg0KICotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKioNCiAqIEBkZWZncm91cCAgICBTV0lGLWNvZGVjICAgIChmb3JtZXIpIExpbmVhciBDb2RpbmcgTGlicmFyeQ0KICogQGluZ3JvdXAgICAgIHN3aWYtY29kZWMNCiAqIEBicmllZiAgICAgICAoZm9ybWVyIGxpYi4gZm9yKSBsaW5lYXIgY29kaW5nIGFuZCBkZWNvZGluZyBvZiBwYWNrZXRzLg0KICogQHsNCiAqDQogKiBAZmlsZQ0KICogQGJyaWVmICAgQWxnZWJyYWljIG9wZXJhdGlvbnMgb24gdmVjdG9ycyAoc2VxdWVuY2UpIG9mIGVsZW1lbnRzIG9mDQogKiAgICAgICAgICB0aGUgZmluaXRlIGZpZWxkcyBHRigyKSwgR0YoNCksIEdGKDE2KSBvciBHRigyNTYpOg0KICogICAgICAgICAgYmFzaWNhbGx5IGFkZGl0aW9uLCBsaW5lYXIgY29tYmluYXRpb25zLg0KICoNCiAqIEBhdXRob3IgIENlZHJpYyBBZGppaCA8Y2VkcmljLmFkamloQGlucmlhLmZyPg0KICovDQoNCiNpZm5kZWYgX19MSU5FQVJfQ09ERV9IX18NCiNkZWZpbmUgX19MSU5FQVJfQ09ERV9IX18NCg0KI2lmZGVmIF9fY3BsdXNwbHVzDQpleHRlcm4gIkMiIHsNCiNlbmRpZg0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNpbmNsdWRlIDxzdGRpbnQuaD4NCg0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKioNCiAqIEBicmllZiBUaGUgImxvZzIgb2YgdGhlIG51bWJlciBvZiBiaXRzIChwZXIgZWxlbWVudCkiLCBhbHNvIGRlbm90ZWQgYExgLA0KICogICAgICAgIGlzIHVzZWQgZXZlcnl3aGVyZQ0KICogICAgICAgIHRvIHNwZWNpZnkgd2hpY2ggb2YgR0YoMiksIEdGKDQpLCBHRigxNiksIEdGKDI1NikgaXMgdXNlZA0KICogICAgICAgIChgTGAgaXMgYDAsMSwyLDNgIHJlc3BlY3RpdmVseSkuDQogKiAgICAgICAgVGhlIG1heGltdW0gKGluY2x1ZGVkKSBpcyAzIGZvciBHRigyNTYpLg0KICogQGRldGFpbHMgTm90aWNlOiBcZiQyXnsoMl4wKX0gPSAyXGYkLCBcZiQyXnsoMl4xKX0gPSA0XGYkLA0KICogICAgICAgICAgXGYkMl57KDJeMil9ID0gMTZcZiQsIFxmJDJeeygyXjMpfSA9IDI1NlxmJA0KICovDQojZGVmaW5lIE1BWF9MT0cyX05CX0JJVF9DT0VGIDMgLyogaW5jbHVkZWQgKi8NCg0KLyoqDQogKiBAYnJpZWYgUmV0dXJucyB0aGUgaW52ZXJzZSBvZiBhbiBlbGVtZW50DQogKiAgICAgICAgaW4gR0YoXGYkMl57KDJeTCl9XGYkKSB3aGVyZSBgTCA9IGxvZzJfbmJfYml0X2NvZWZgDQogKiBAcGFyYW1baW5dIHggLSBtdXN0IGJlIGRpZmZlcmVudCBmcm9tIGAwYA0KICogQHJldHVybiAgICB5IGluIHRoZSBmaW5pdGUgZmllbGQgc3VjaCB0aGF0IGB4LnkgPSAxYA0KICogQGRldGFpbHMgQW4gYGFzc2VydGAgdmVyaWZpZXMgdGhhdCBgeCAhPSAwYA0KICogICAgICAgIChpZiBhc3NlcnRpb25zIGFyZSBkaXNhYmxlZCwgYDBgIG9yIGAxYCBhcmUgZXhwZWN0ZWQgdG8gYmUgcmV0dXJuZWQpLg0KICovDQp1aW50OF90IGxjX2ludih1aW50OF90IHgsIHVpbnQ4X3QgbG9nMl9uYl9iaXRfY29lZik7DQoNCi8qKg0KICogQGJyaWVmIFJldHVybnMgdGhlIHByb2R1Y3Qgb2YgZWxlbWVudHMNCiAqICAgICAgICBpbiBHRihcZiQyXnsoMl5MKX1cZiQpIHdoZXJlIGBMID0gbG9nMl9uYl9iaXRfY29lZmANCiAqIEBwYXJhbVtpbl0geCBpcyBvbmUgZWxlbWVudCBvZiB0aGUgZmluaXRlIGZpZWxkDQogKiBAcGFyYW1baW5dIHkgaXMgb25lIGVsZW1lbnQgb2YgdGhlIGZpbml0ZSBmaWVsZA0KICogQHJldHVybiAgICB4LnkgaW4gdGhlIGdhbG9pcyBmaWVsZCAoMCA8PSB4LnkgPCBcZiQyXnsoMl5MKX1cZiQpDQogKi8NCnVpbnQ4X3QgbGNfbXVsKHVpbnQ4X3QgeCwgdWludDhfdCB5LCB1aW50OF90IGxvZzJfbmJfYml0X2NvZWYpOw0KDQovKioNCiAqIEBicmllZiBSZXR1cm5zIHRoZSBvcHBvc2l0ZSBvZiBzb21lIHZhbHVlDQogKiAgICAgICAgaW4gR0YoXGYkMl57KDJeTCl9XGYkKSB3aGVyZSBgTCA9IGxvZzJfbmJfYml0X2NvZWZgDQogKiBAcGFyYW1baW5dIHggaXMgb25lIGVsZW1lbnQgb2YgdGhlIGZpbml0ZSBmaWVsZA0KICogQHJldHVybiAgICAteCBpbiB0aGUgZ2Fsb2lzIGZpZWxkICgwIDw9IGAteGAgPCBcZiQyXnsoMl5MKX1cZiQpDQogKiBAZGV0YWlscyBpbiBjaGFyYWN0ZXJpc3RpYyAyIChlLmcuIEdGKFxmJDJeblxmJCksIGAteCA9PSB4YA0KICovDQpzdGF0aWMgaW5saW5lIHVpbnQ4X3QgbGNfbmVnKHVpbnQ4X3QgeCwgdWludDhfdCBsb2cyX25iX2JpdF9jb2VmKQ0KeyAodm9pZClsb2cyX25iX2JpdF9jb2VmOyByZXR1cm4geDsgLyogLXggPT0geCBpbiBHRigyXm4pICovIH0NCg0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKioNCiAqIEBicmllZiBEaXZpZGUgYSB2YWx1ZSBieSBhIHBvd2VyIG9mIDINCiAqIEBwYXJhbVtpbl0gdmFsdWUNCiAqIEBwYXJhbVtpbl0gbG9nMl9kaXZpc29yDQogKiBAcmV0dXJuICAgIHZhbHVlIC8gXGYkMl57bG9nMlxfZGl2aXNvcn1cZiQNCiAqLw0KI2RlZmluZSBESVZfTE9HMih2YWx1ZSwgbG9nMl9kaXZpc29yKSAoKHZhbHVlKT4+KGxvZzJfZGl2aXNvcikpDQoNCi8qKg0KICogQGJyaWVmIE11bHRpcGx5IGEgdmFsdWUgYnkgYSBwb3dlciBvZiAyDQogKiBAcGFyYW1baW5dIHZhbHVlDQogKiBAcGFyYW1baW5dIGxvZzJfZGl2aXNvcg0KICogQHJldHVybiAgICB2YWx1ZSAvIFxmJDJee2xvZzJcX2Rpdmlzb3J9XGYkDQogKi8NCiNkZWZpbmUgTVVMX0xPRzIodmFsdWUsIGxvZzJfbXVsdCkgKCh2YWx1ZSk8PChsb2cyX211bHQpKQ0KDQovKioNCiAqIEBicmllZiBSZXR1cm4gYSBtYXNrDQogKiBAcGFyYW1baW5dIG5iX2JpdCAgIE51bWJlciBvZiBiaXRzIGluIHRoZSBtYXNrDQogKiBAcmV0dXJuICAgIDExMTExMTExLi4xMSB3aXRoIGBuYl9iaXRgIGAxYA0KICogQGRldGFpbHMgICBpdCBpcyBhbiBgaW50YCwgY2hlY2sgb3ZlcmZsb3cgZm9yIGxhcmdlciBgbmJfYml0c2ANCiAqLw0KI2RlZmluZSBNQVNLKG5iX2JpdCkgKCgxIDw8IChuYl9iaXQpKS0xKQ0KDQovKioNCiAqIEBicmllZiBDb21wdXRlIHRoZSByZW1haW5kZXIgb2YgdmFsdWUgZGl2aWRlZCBieSBhIHBvd2VyIG9mIDINCiAqIEBwYXJhbVtpbl0gdmFsdWUNCiAqIEBwYXJhbVtpbl0gbG9nMl9kaXZpc29yDQogKiBAcmV0dXJuICAgIHZhbHVlIGBtb2R1bG9gIFxmJDJee2xvZzJcX2Rpdmlzb3J9XGYkDQogKi8NCiNkZWZpbmUgTU9EX0xPRzIodmFsdWUsIGxvZzJfZGl2aXNvcikgKCh2YWx1ZSkmTUFTSygobG9nMl9kaXZpc29yKSkpDQoNCg0KLyoqDQogKiBcZiQyXjNcZiQgPSA4IGJpdHMgcGVyIGJ5dGUuDQogKi8NCiNkZWZpbmUgTE9HMl9CSVRTX1BFUl9CWVRFIDMNCg0KLyoqDQogKiBAYnJpZWYgQ29tcHV0ZSB0aGUgc3VtIG9mIHR3byB2ZWN0b3JzIChzZXF1ZW5jZXMsIGFycmF5cykgb2YgZWxlbWVudHMNCiAqICAgICAgICAgb2YgYSBmaW5pdGUgZmllbGQNCiAqIEBwYXJhbVtpbl0gIGRhdGExICAgICAgIEZpcnN0IHZlY3RvciBvZiBlbGVtZW50cw0KICogQHBhcmFtW2luXSAgc2l6ZTEgICAgICAgTnVtYmVyIG9mIGJ5dGVzIChub3QgZWxlbWVudHMpIGluIHRoZSBmaXJzdCB2ZWN0b3IuDQogKiBAcGFyYW1baW5dICBkYXRhMiAgICAgICBTZWNvbmQgdmVjdG9yIG9mIGVsZW1lbnRzDQogKiBAcGFyYW1baW5dICBzaXplMiAgICAgICBOdW1iZXIgb2YgYnl0ZXMgKG5vdCBlbGVtZW50cykgaW4gdGhlIGZpcnN0IHZlY3Rvci4NCiAqIEBwYXJhbVtvdXRdIHJlc3VsdCAgICAgIE91dHB1dCB2ZWN0b3IgaG9sZGluZyB0aGUgc3VtIG9mIHRoZSBlbGVtZW50cywNCiAqICAgICAgICAgICAgICAgICAgICAgICAgIGUuZy4gYHJlc3VsdFtpXSA9IGRhdGExW2ldK2RhdGEyW2ldYA0KICogICAgICAgICAgICAgICAgICAgICAgICAgaW4gdGhlIGZpbml0ZSBmaWVsZDsgdGhlIHNob3J0ZXN0IG9mIHNlcXVlbmNlDQogKiAgICAgICAgICAgICAgICAgICAgICAgICBpcyBjb25zaWRlcmVkIHRvIGJ5IGV4dGVuZGVkIHdpdGggYDBgLg0KICogICAgICAgICAgICAgICAgICAgICAgICAgQ2FsbGVkIG11c3QgZW5zdXJlIHRoYXQgdGhlIG1lbW9yeSBhcmVhIG9mIGByZXN1bHRgDQogKiAgICAgICAgICAgICAgICAgICAgICAgICBoYXMgYXQgbGVhc3QgYHJlc3VsdF9zaXplYCBieXRlcy4NCiAqIEBwYXJhbVtvdXRdIHJlc3VsdF9zaXplIE1heGltdW0gb2YgYHNpemUxYCBhbmQgYHNpemUyYC4NCiAqIEBkZXRhaWxzIGBkYXRhMWAsIGBkYXRhMmAgYW5kIGByZXN1bHRgIGNvdWxkIGJlIGVxdWFsIGFzIHBvaW50ZXJzICh0d28gb2YNCiAqICAgICAgICAgIHRoZW0gb3IgYWxsIHRocmVlKSwgYW5kIHRoZSBgcmVzdWx0YCB3b3VsZCBzdGlsbCBiZSBjb3JyZWN0Lg0KICogICAgICAgICAgT3RoZXIgdGhhbiBzdWNoIHN0cmljdCBlcXVhbGl0eSwgYHJlc3VsdGAgc2hvdWxkIHBvaW50IHRvIG1lbW9yeQ0KICogICAgICAgICAgYXJlYXMgZGlzam9pbnQgZnJvbSBgZGF0YTFgIG9yIGBkYXRhMmAsDQogKiAgICAgICAgICBlLmcuIGBsY192ZWN0b3JfYWRkKHAsbC0xLHAsbC0xLHArMSwmbDIpYCBnaXZlcyBpbXByb3BlciByZXN1bHQuDQogKi8NCnZvaWQgbGNfdmVjdG9yX2FkZCh1aW50OF90KiBkYXRhMSwgdWludDE2X3Qgc2l6ZTEsDQoJCSAgIHVpbnQ4X3QqIGRhdGEyLCB1aW50MTZfdCBzaXplMiwNCgkJICAgdWludDhfdCogcmVzdWx0LCB1aW50MTZfdCogcmVzdWx0X3NpemUpOw0KDQovKioNCiAqIEBicmllZiBNdWx0aXBseSBlYWNoIGVsZW1lbnQgb2Ygb25lIHZlY3RvciAoc2VxdWVuY2VzLCBhcnJheXMpIG9mIGVsZW1lbnRzDQogKiAgICAgICAgYnkgb25lIGdpdmVuIGVsZW1lbnQgb2YgdGhlIGZpbml0ZSBmaWVsZC4NCiAqIEBwYXJhbVtpbl0gIGNvZWYgICAgICAgQ29lZmZpY2llbnQgb2YgdGhlIGZpbml0ZSBmaWVsZA0KICogQHBhcmFtW2luXSAgZGF0YSAgICAgICBWZWN0b3Igb2YgZWxlbWVudHMNCiAqIEBwYXJhbVtpbl0gIHNpemUgICAgICAgTnVtYmVyIG9mIGJ5dGVzIChub3QgZWxlbWVudHMpIGluIHRoZSB2ZWN0b3INCiAqIEBwYXJhbVtpbl0gIGxvZzJfbmJfYml0X2NvZWYgRGVmaW5lcyB0aGUgZmluaXRlIGZpZWxkLCBlLmcuDQogKiAgICAgICAgICAgICAgICAgICAgICAgIEdGKFxmJDJeeygyXkwpfVxmJCkgd2hlcmUgYEwgPSBsb2cyX25iX2JpdF9jb2VmYA0KICogQHBhcmFtW291dF0gcmVzdWx0ICAgICAgT3V0cHV0IHZlY3RvciBob2xkaW5nIHRoZSBzdW0gb2YgdGhlIGVsZW1lbnRzLA0KICogICAgICAgICAgICAgICAgICAgICAgICAgZS5nLiBgcmVzdWx0W2ldID0gY29lZiB4IGRhdGFbaV1gDQogKiAgICAgICAgICAgICAgICAgICAgICAgICBpbiB0aGUgZmluaXRlIGZpZWxkOw0KICogQGRldGFpbHMgYGRhdGFgIGFuZCBgcmVzdWx0YCBjb3VsZCBiZSBlcXVhbCBhcyBwb2ludGVycywNCiAqICAgICAgICAgIGFuZCB0aGUgYHJlc3VsdGAgd291bGQgc3RpbGwgYmUgY29ycmVjdC4NCiAqICAgICAgICAgIE90aGVyIHRoYW4gc3VjaCBzdHJpY3QgZXF1YWxpdHksIGByZXN1bHRgIHNob3VsZCBwb2ludCB0byBtZW1vcnkNCiAqICAgICAgICAgIGFyZWEgZGlzam9pbnQgZnJvbSBgZGF0YWAsDQogKiAgICAgICAgICBlLmcuIGBsY192ZWN0b3JfbXVsKGMscCxsLTEsTCxwKzEpYCBnaXZlcyBpbXByb3BlciByZXN1bHQuDQogKi8NCnZvaWQgbGNfdmVjdG9yX211bCh1aW50OF90IGNvZWYsIHVpbnQ4X3QqIGRhdGEsIHVpbnQxNl90IHNpemUsDQoJCSAgIHVpbnQ4X3QgbG9nMl9uYl9iaXRfY29lZiwgdWludDhfdCogcmVzdWx0KTsNCg0KLyoqDQogKiBAYnJpZWYgU2V0IHRoZSBuLXRoIGVsZW1lbnQgb2Ygb25lIHZlY3RvciAoc2VxdWVuY2VzLCBhcnJheXMpDQogKiAgICAgICAgIHRvIG9uZSBnaXZlbiBlbGVtZW50IG9mIG9uZSBmaW5pdGUgZmllbGQuDQogKiBAcGFyYW1baW5dICBkYXRhICAgICAgIFZlY3RvciBvZiBlbGVtZW50cw0KICogQHBhcmFtW2luXSAgc2l6ZSAgICAgICBOdW1iZXIgb2YgYnl0ZXMgKG5vdCBlbGVtZW50cykgaW4gdGhlIHZlY3Rvcg0KICogQHBhcmFtW2luXSAgbG9nMl9uYl9iaXRfY29lZiBEZWZpbmVzIHRoZSBmaW5pdGUgZmllbGQsIGUuZy4NCiAqICAgICAgICAgICAgICAgICAgICAgICAgR0YoXGYkMl57KDJeTCl9XGYkKSB3aGVyZSBgTCA9IGxvZzJfbmJfYml0X2NvZWZgDQogKiBAcGFyYW1baW5dICBjb2VmX3BvcyAgIFBvc2l0aW9uIG9mIHRoZSBlbGVtZW50IHRvIHNldCBpbiB0aGUgdmVjdG9yDQogKiAgICAgICAgICAgICAgICAgICAgICAgIChhcyBcZiRuLXRoXGYkIGVsZW1lbnQsIG5vdCBwb3NpdGlvbiBpbiBieXRlcykuDQogKiBAcGFyYW1baW5dICBjb2VmX3ZhbHVlIFRoZSB2YWx1ZSBvZiB0aGUgZmluaXRlIGZpZWxkIHRvIHB1dCBpbiB0aGUgdmVjdG9yDQogKiAgICAgICAgICAgICAgICAgICAgICAgIGF0IHRoZSBwb3NpdGlvbiBgY29lZl9wb3NgDQogKiBAZGV0YWlscyAgICBhc3NlcnRpb25zIHZlcmlmeSB0aGUgbGFjayBvZiBgb3V0IG9mIGJvdW5kYCBhY2Nlc3MNCiAqLw0Kdm9pZCBsY192ZWN0b3Jfc2V0KHVpbnQ4X3QqIGRhdGEsIHVpbnQxNl90IHNpemUsIHVpbnQ4X3QgbG9nMl9uYl9iaXRfY29lZiwNCgkJICAgdWludDE2X3QgY29lZl9wb3MsIHVpbnQ4X3QgY29lZl92YWx1ZSk7DQoNCi8qKg0KICogQGJyaWVmIEdldCB0aGUgbi10aCBlbGVtZW50IG9mIG9uZSB2ZWN0b3IgKHNlcXVlbmNlcywgYXJyYXlzKQ0KICogICAgICAgIG9mIGVsZW1lbnRzIG9mIG9uZSBmaW5pdGUgZmllbGQuDQogKiBAcGFyYW1baW5dICBkYXRhICAgICAgIFZlY3RvciBvZiBlbGVtZW50cw0KICogQHBhcmFtW2luXSAgc2l6ZSAgICAgICBOdW1iZXIgb2YgYnl0ZXMgKG5vdCBlbGVtZW50cykgaW4gdGhlIHZlY3Rvcg0KICogQHBhcmFtW2luXSAgbG9nMl9uYl9iaXRfY29lZiBEZWZpbmVzIHRoZSBmaW5pdGUgZmllbGQsIGUuZy4NCiAqICAgICAgICAgICAgICAgICAgICAgICAgR0YoXGYkMl57KDJeTCl9XGYkKSB3aGVyZSBgTCA9IGxvZzJfbmJfYml0X2NvZWZgDQogKiBAcGFyYW1baW5dICBjb2VmX3BvcyAgIFBvc2l0aW9uIG9mIHRoZSBlbGVtZW50IHRvIHNldCBpbiB0aGUgdmVjdG9yDQogKiAgICAgICAgICAgICAgICAgICAgICAgIChhcyBcZiRuLXRoXGYkIGVsZW1lbnQsIG5vdCBwb3NpdGlvbiBpbiBieXRlcykuDQogKiBAcmV0dXJuICAgICBUaGUgdmFsdWUgaW4gdGhlIHZlY3RvciBhdCB0aGUgcG9zaXRpb24gYGNvZWZfcG9zYCAoZS5nLg0KICogICAgICAgICAgICAgYSBmaW5pdGUgZmllbGQgZWxlbWVudCkNCiAqIEBkZXRhaWxzICAgIGFzc2VydGlvbnMgdmVyaWZ5IHRoZSBsYWNrIG9mIGBvdXQgb2YgYm91bmRgIGFjY2Vzcw0KICovDQp1aW50OF90IGxjX3ZlY3Rvcl9nZXQodWludDhfdCogZGF0YSwgdWludDE2X3Qgc2l6ZSwgdWludDhfdCBsb2cyX25iX2JpdF9jb2VmLA0KCQkgICAgICB1aW50MTZfdCBjb2VmX3Bvcyk7DQoNCiAgLyoqDQogKiBAYnJpZWYgQ29udmVydCB0aGUgcG9zaXRpb24gb2Ygbi10aCBlbGVtZW50IG9mIG9uZSB2ZWN0b3IgKHNlcXVlbmNlcywgYXJyYXlzKQ0KICogICAgICAgIG9mIG9uZSBmaW5pdGUgZmllbGQgdG8gdGhlIHBvc2l0aW9uIGluIGV4cHJlc3NlZCBpbiBieXRlcyAob2YgbWVtb3J5KS4NCiAqIEBwYXJhbVtpbl0gIGxvZzJfbmJfYml0X2NvZWYgRGVmaW5lcyB0aGUgZmluaXRlIGZpZWxkLCBlLmcuDQogKiAgICAgICAgICAgICAgICAgICAgICAgIEdGKFxmJDJeeygyXkwpfVxmJCkgd2hlcmUgYEwgPSBsb2cyX25iX2JpdF9jb2VmYA0KICogQHBhcmFtW2luXSAgY29lZl9wb3MgICBQb3NpdGlvbiBvZiB0aGUgZWxlbWVudCB0byBzZXQgaW4gdGhlIHZlY3Rvcg0KICogICAgICAgICAgICAgICAgICAgICAgICAoYXMgXGYkbi10aFxmJCBlbGVtZW50LCBub3QgcG9zaXRpb24gaW4gYnl0ZXMpLg0KICogQHJldHVybiAgICAgVGhlIHZhbHVlIGluIHRoZSB2ZWN0b3IgYXQgdGhlIHBvc2l0aW9uIGBjb2VmX3Bvc2AgKGUuZy4NCiAqICAgICAgICAgICAgIGEgZmluaXRlIGZpZWxkIGVsZW1lbnQpDQogKiBAZGV0YWlscyAgICBJbiBHRigyNTYpLCBwb3NpdGlvbiAoaW5kZXgpIGBjb2VmX3Bvc2AgaW4gdmVjdG9yIGlzIHNhbWUgDQogKiAgICAgICAgICAgICBhcyBwb3NpdGlvbiBpbiBieXRlczsNCiAqICAgICAgICAgICAgIGluIEdGKDIpLCBwb3NpdGlvbiBpbiBieXRlcyBpcyBgY29lZl9wb3MvOGAsIGV0Yy4NCiAqLw0KdWludDE2X3QgbGNfdmVjdG9yX2dldF9ieXRlX3Bvc19vZl9jb2VmKHVpbnQ4X3QgbG9nMl9uYl9iaXRfY29lZiwNCgkJCQkJdWludDE2X3QgY29lZl9wb3MpOw0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQojaWZkZWYgX19jcGx1c3BsdXMNCn0NCiNlbmRpZg0KDQojZW5kaWYgLyogX19MSU5FQVJfQ09ERV9IX18gKi8NCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCi8qKiBAfSAqLw0K
+/*---------------------------------------------------------------------------
+ * Copyright 2013-2017 Inria
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining
+ * a copy of this software and associated documentation files (the
+ * "Software"), to deal in the Software without restriction, including
+ * without limitation the rights to use, copy, modify, merge, publish,
+ * distribute, sublicense, and/or sell copies of the Software, and to
+ * permit persons to whom the Software is furnished to do so, subject to
+ * the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be
+ * included in all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ * EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ * MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ * NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ * LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ * OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ * WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ *---------------------------------------------------------------------------*/
+
+/**
+ * @defgroup    SWIF-codec    (former) Linear Coding Library
+ * @ingroup     swif-codec
+ * @brief       (former lib. for) linear coding and decoding of packets.
+ * @{
+ *
+ * @file
+ * @brief   Algebraic operations on vectors (sequence) of elements of
+ *          the finite fields GF(2), GF(4), GF(16) or GF(256):
+ *          basically addition, linear combinations.
+ *
+ * @author  Cedric Adjih <cedric.adjih@inria.fr>
+ */
+
+#ifndef __LINEAR_CODE_H__
+#define __LINEAR_CODE_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/*---------------------------------------------------------------------------*/
+
+#include <stdint.h>
+
+/*---------------------------------------------------------------------------*/
+
+/**
+ * @brief The "log2 of the number of bits (per element)", also denoted `L`,
+ *        is used everywhere
+ *        to specify which of GF(2), GF(4), GF(16), GF(256) is used
+ *        (`L` is `0,1,2,3` respectively).
+ *        The maximum (included) is 3 for GF(256).
+ * @details Notice: \f$2^{(2^0)} = 2\f$, \f$2^{(2^1)} = 4\f$,
+ *          \f$2^{(2^2)} = 16\f$, \f$2^{(2^3)} = 256\f$
+ */
+#define MAX_LOG2_NB_BIT_COEF 3 /* included */
+
+/**
+ * @brief Returns the inverse of an element
+ *        in GF(\f$2^{(2^L)}\f$) where `L = log2_nb_bit_coef`
+ * @param[in] x - must be different from `0`
+ * @return    y in the finite field such that `x.y = 1`
+ * @details An `assert` verifies that `x != 0`
+ *        (if assertions are disabled, `0` or `1` are expected to be returned).
+ */
+uint8_t lc_inv(uint8_t x, uint8_t log2_nb_bit_coef);
+
+/**
+ * @brief Returns the product of elements
+ *        in GF(\f$2^{(2^L)}\f$) where `L = log2_nb_bit_coef`
+ * @param[in] x is one element of the finite field
+ * @param[in] y is one element of the finite field
+ * @return    x.y in the galois field (0 <= x.y < \f$2^{(2^L)}\f$)
+ */
+uint8_t lc_mul(uint8_t x, uint8_t y, uint8_t log2_nb_bit_coef);
+
+/**
+ * @brief Returns the opposite of some value
+ *        in GF(\f$2^{(2^L)}\f$) where `L = log2_nb_bit_coef`
+ * @param[in] x is one element of the finite field
+ * @return    -x in the galois field (0 <= `-x` < \f$2^{(2^L)}\f$)
+ * @details in characteristic 2 (e.g. GF(\f$2^n\f$), `-x == x`
+ */
+static inline uint8_t lc_neg(uint8_t x, uint8_t log2_nb_bit_coef)
+{ (void)log2_nb_bit_coef; return x; /* -x == x in GF(2^n) */ }
+
+/*---------------------------------------------------------------------------*/
+
+/**
+ * @brief Divide a value by a power of 2
+ * @param[in] value
+ * @param[in] log2_divisor
+ * @return    value / \f$2^{log2\_divisor}\f$
+ */
+#define DIV_LOG2(value, log2_divisor) ((value)>>(log2_divisor))
+
+/**
+ * @brief Multiply a value by a power of 2
+ * @param[in] value
+ * @param[in] log2_divisor
+ * @return    value / \f$2^{log2\_divisor}\f$
+ */
+#define MUL_LOG2(value, log2_mult) ((value)<<(log2_mult))
+
+/**
+ * @brief Return a mask
+ * @param[in] nb_bit   Number of bits in the mask
+ * @return    11111111..11 with `nb_bit` `1`
+ * @details   it is an `int`, check overflow for larger `nb_bits`
+ */
+#define MASK(nb_bit) ((1 << (nb_bit))-1)
+
+/**
+ * @brief Compute the remainder of value divided by a power of 2
+ * @param[in] value
+ * @param[in] log2_divisor
+ * @return    value `modulo` \f$2^{log2\_divisor}\f$
+ */
+#define MOD_LOG2(value, log2_divisor) ((value)&MASK((log2_divisor)))
+
+
+/**
+ * \f$2^3\f$ = 8 bits per byte.
+ */
+#define LOG2_BITS_PER_BYTE 3
+
+/**
+ * @brief Compute the sum of two vectors (sequences, arrays) of elements
+ *         of a finite field
+ * @param[in]  data1       First vector of elements
+ * @param[in]  size1       Number of bytes (not elements) in the first vector.
+ * @param[in]  data2       Second vector of elements
+ * @param[in]  size2       Number of bytes (not elements) in the first vector.
+ * @param[out] result      Output vector holding the sum of the elements,
+ *                         e.g. `result[i] = data1[i]+data2[i]`
+ *                         in the finite field; the shortest of sequence
+ *                         is considered to by extended with `0`.
+ *                         Called must ensure that the memory area of `result`
+ *                         has at least `result_size` bytes.
+ * @param[out] result_size Maximum of `size1` and `size2`.
+ * @details `data1`, `data2` and `result` could be equal as pointers (two of
+ *          them or all three), and the `result` would still be correct.
+ *          Other than such strict equality, `result` should point to memory
+ *          areas disjoint from `data1` or `data2`,
+ *          e.g. `lc_vector_add(p,l-1,p,l-1,p+1,&l2)` gives improper result.
+ */
+void lc_vector_add(uint8_t* data1, uint16_t size1,
+		   uint8_t* data2, uint16_t size2,
+		   uint8_t* result, uint16_t* result_size);
+
+/**
+ * @brief Multiply each element of one vector (sequences, arrays) of elements
+ *        by one given element of the finite field.
+ * @param[in]  coef       Coefficient of the finite field
+ * @param[in]  data       Vector of elements
+ * @param[in]  size       Number of bytes (not elements) in the vector
+ * @param[in]  log2_nb_bit_coef Defines the finite field, e.g.
+ *                        GF(\f$2^{(2^L)}\f$) where `L = log2_nb_bit_coef`
+ * @param[out] result      Output vector holding the sum of the elements,
+ *                         e.g. `result[i] = coef x data[i]`
+ *                         in the finite field;
+ * @details `data` and `result` could be equal as pointers,
+ *          and the `result` would still be correct.
+ *          Other than such strict equality, `result` should point to memory
+ *          area disjoint from `data`,
+ *          e.g. `lc_vector_mul(c,p,l-1,L,p+1)` gives improper result.
+ */
+void lc_vector_mul(uint8_t coef, uint8_t* data, uint16_t size,
+		   uint8_t log2_nb_bit_coef, uint8_t* result);
+
+/**
+ * @brief Set the n-th element of one vector (sequences, arrays)
+ *         to one given element of one finite field.
+ * @param[in]  data       Vector of elements
+ * @param[in]  size       Number of bytes (not elements) in the vector
+ * @param[in]  log2_nb_bit_coef Defines the finite field, e.g.
+ *                        GF(\f$2^{(2^L)}\f$) where `L = log2_nb_bit_coef`
+ * @param[in]  coef_pos   Position of the element to set in the vector
+ *                        (as \f$n-th\f$ element, not position in bytes).
+ * @param[in]  coef_value The value of the finite field to put in the vector
+ *                        at the position `coef_pos`
+ * @details    assertions verify the lack of `out of bound` access
+ */
+void lc_vector_set(uint8_t* data, uint16_t size, uint8_t log2_nb_bit_coef,
+		   uint16_t coef_pos, uint8_t coef_value);
+
+/**
+ * @brief Get the n-th element of one vector (sequences, arrays)
+ *        of elements of one finite field.
+ * @param[in]  data       Vector of elements
+ * @param[in]  size       Number of bytes (not elements) in the vector
+ * @param[in]  log2_nb_bit_coef Defines the finite field, e.g.
+ *                        GF(\f$2^{(2^L)}\f$) where `L = log2_nb_bit_coef`
+ * @param[in]  coef_pos   Position of the element to set in the vector
+ *                        (as \f$n-th\f$ element, not position in bytes).
+ * @return     The value in the vector at the position `coef_pos` (e.g.
+ *             a finite field element)
+ * @details    assertions verify the lack of `out of bound` access
+ */
+uint8_t lc_vector_get(uint8_t* data, uint16_t size, uint8_t log2_nb_bit_coef,
+		      uint16_t coef_pos);
+
+  /**
+ * @brief Convert the position of n-th element of one vector (sequences, arrays)
+ *        of one finite field to the position in expressed in bytes (of memory).
+ * @param[in]  log2_nb_bit_coef Defines the finite field, e.g.
+ *                        GF(\f$2^{(2^L)}\f$) where `L = log2_nb_bit_coef`
+ * @param[in]  coef_pos   Position of the element to set in the vector
+ *                        (as \f$n-th\f$ element, not position in bytes).
+ * @return     The value in the vector at the position `coef_pos` (e.g.
+ *             a finite field element)
+ * @details    In GF(256), position (index) `coef_pos` in vector is same 
+ *             as position in bytes;
+ *             in GF(2), position in bytes is `coef_pos/8`, etc.
+ */
+uint16_t lc_vector_get_byte_pos_of_coef(uint8_t log2_nb_bit_coef,
+					uint16_t coef_pos);
+
+/*---------------------------------------------------------------------------*/
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __LINEAR_CODE_H__ */
+/*---------------------------------------------------------------------------*/
+/** @} */

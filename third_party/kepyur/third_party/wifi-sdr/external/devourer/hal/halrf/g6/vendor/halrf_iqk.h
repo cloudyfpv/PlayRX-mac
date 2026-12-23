@@ -1,1 +1,138 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfSVFLX0hfDQojZGVmaW5lIF9IQUxSRl9JUUtfSF8NCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1EZWZpbmUgUGFyYW1ldGVycy0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KI2RlZmluZSBUWElRSyAwDQojZGVmaW5lIFJYSVFLIDENCiNkZWZpbmUgUlhJUUsxIDINCiNkZWZpbmUgUlhJUUsyIDMNCiNkZWZpbmUgTkJUWEsgNA0KI2RlZmluZSBOQlJYSyA1DQovLyNkZWZpbmUgTlVNIDINCg0KI2RlZmluZSBJRF9UWEFHQyAweDANCiNkZWZpbmUgSURfRkxvS19jb2Fyc2UgMHgxDQojZGVmaW5lIElEX0ZMb0tfZmluZSAweDINCiNkZWZpbmUgSURfVFhLIDB4Mw0KI2RlZmluZSBJRF9SWEFHQyAweDQNCiNkZWZpbmUgSURfUlhLIDB4NQ0KI2RlZmluZSBJRF9OQlRYSyAweDYNCiNkZWZpbmUgSURfTkJSWEsgMHg3DQojZGVmaW5lIElEX0ZMT0tfdmJ1ZmZlciAweDgNCiNkZWZpbmUgSURfQV9GTG9LX2NvYXJzZSAweDkNCiNkZWZpbmUgSURfR19GTG9LX2NvYXJzZSAweGENCiNkZWZpbmUgSURfQV9GTG9LX2ZpbmUgMHhiDQojZGVmaW5lIElEX0dfRkxvS19maW5lIDB4Yw0KI2RlZmluZSBJRF9UWF9QQURfR2FpbkdhcEsgMHhlDQojZGVmaW5lIElEX1RYX1BBX0dhaW5HYXBLIDB4Zg0KI2RlZmluZSBJRF9JUUtfUmVzdG9yZSAweDEwDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tRW5kIERlZmluZSBQYXJhbWV0ZXJzLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQpzdHJ1Y3QgaGFscmZfaXFrX2luZm8gew0KCWJvb2wgbG9rX2Nvcl9mYWlsWzJdW05VTV07IC8qY2hhbm5lbC9wYXRoICovDQoJYm9vbCBsb2tfZmluX2ZhaWxbMl1bTlVNXTsgLypjaGFubmVsL3BhdGggKi8NCglib29sIGlxa190eF9mYWlsWzJdW05VTV07IC8qY2hhbm5lbC9wYXRoICovDQoJYm9vbCBpcWtfcnhfZmFpbFsyXVtOVU1dOyAvKmNoYW5uZWwvcGF0aCAqLw0KCXUzMiBpcWtfY250Ow0KCXUzMiBpcWtfZmFpbF9jbnQ7DQoJYm9vbCBzZWdtZW50X2lxazsNCglib29sIGlzX2lxa19lbmFibGU7DQoJYm9vbCBpc19pcWtfaW5pdDsNCglib29sIGlzX3JlbG9hZDsNCgl1MzIgaXFrX2NoYW5uZWxbMl07DQoJdTggaXFrX2JhbmRbTlVNXTsNCgl1OCBpcWtfY2hbTlVNXTsNCgl1OCBpcWtfYndbTlVNXTsNCgl1OCBrY291bnQ7DQoJdTggaXFrX3RpbWVzOw0KCXU4IHJ4aXFrX3N0ZXA7DQoJdTggaXFrX3N0ZXA7DQoJdTggdmVyc2lvbjsNCgl1MzIgbG9rX2lkYWNbMl1bTlVNXTsNCgl1MzIgbG9rX3ZidWZbMl1bTlVNXTsNCgl1MzIgaXFjX2dhaW47DQoJdTMyIHJmdHhnYWluW05VTV07DQoJdTMyIHJmcnhnYWluW05VTV07DQoJdTMyIG5iX3R4Y2ZpcltOVU1dOw0KCXUzMiBuYl9yeGNmaXJbTlVNXTsNCgl1MzIgcnhpbXJbTlVNXTsNCgl1MzIgc3luMXRvMjsNCgl1MzIgYnBfdHhrcmVzdWx0WzJdOw0KCXUzMiBicF9yeGtyZXN1bHRbMl07DQoJdTMyIGJwX2xva3Jlc3VsdFsyXTsNCgl1MzIgYnBfaXFrZW5hYmxlWzJdOw0KCXUzMiByZWxvYWRfY250Ow0KCWJvb2wgaXNfd2JfdHhpcWtbMl07DQoJYm9vbCBpc193Yl9yeGlxa1syXTsNCglib29sIGlzX25iaXFrOw0KCWJvb2wgaXFrX2ZmdF9lbjsNCglib29sIGlxa194eW1fZW47DQoJYm9vbCBpcWtfc3JhbV9lbjsNCglib29sIGlxa19jZmlyX2VuOw0KCXU4IHRoZXJfYXZnWzJdWzhdOwkvKnBhdGgqLw0KCXU4IHRoZXJfYXZnX2lkeDsNCgl1OCB0aGVybWFsWzJdOw0KCWJvb2wgdGhlcm1hbF9yZWtfZW47DQoJdTggaXFrX21jY19jaFsyXVtOVU1dOw0KCXU4IGlxa190YWJsZV9pZHhbTlVNXTsNCglib29sIGlzX2Z3X2lxazsNCgl1MzIJdGltZTsNCgl1MzIgbG9rXzB4NThbMl07DQoJdTMyIGxva18weDVjWzJdOw0KCXUzMiBsb2tfMHg3Y1syXTsJDQp9Ow0KDQplbnVtIGhhbHJmX2lxa19kensNCglEWl9JUUtfQUxJTVRLX1RJTUVPVVQxCT0gQklUKDApLA0KCURaX0lRS19BTElNVEtfVElNRU9VVDIJPSBCSVQoMSksDQoJRFpfTE9LX0FMSU1USwk9IEJJVCgyKSwJDQoJRFpfVFhJUUtfQUxJTVRLCT0gQklUKDMpLAkNCglEWl9SWElRS19BTElNVEsgPSBCSVQoNCksCQ0KCURaX1RYWFlNX0FMSU1USyA9IEJJVCg1KSwNCglEWl9SWFhZTV9BTElNVEsgPSBCSVQoNiksDQoJRFpfUlhBR0NfQUxJTVRLID0gQklUKDcpLA0KfTsNCg0KDQp2b2lkIGhhbHJmX2lxa19pbml0KHN0cnVjdCByZl9pbmZvICpyZik7DQp2b2lkIGhhbHJmX2lxayhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCwgYm9vbCBmb3JjZSk7DQp1MzIgaGFscmZfZ2V0X2lxa192ZXIoc3RydWN0IHJmX2luZm8gKnJmKTsNCnZvaWQgaGFscmZfaXFrX3RvbmVsZWFrYWdlKHZvaWQgKnJmX3ZvaWQsIHU4IHBhdGgpOw0Kdm9pZCBoYWxyZl9uYmlxa19lbmFibGUodm9pZCAqcmZfdm9pZCwgYm9vbCBpcWtfbmJpcWtfZW4pOw0Kdm9pZCBoYWxyZl9pcWtfdHhfYnlwYXNzKHZvaWQgKnJmX3ZvaWQsIHU4IHBhdGgpOw0Kdm9pZCBoYWxyZl9pcWtfcnhfYnlwYXNzKHZvaWQgKnJmX3ZvaWQsIHU4IHBhdGgpOw0Kdm9pZCBoYWxyZl9pcWtfbG9rX2J5cGFzcyh2b2lkICpyZl92b2lkLCB1OCBwYXRoKTsNCnZvaWQgaGFscmZfaXFrX3h5bV9lbmFibGUodm9pZCAqcmZfdm9pZCwgYm9vbCBpcWtfeHltX2VuKTsNCnZvaWQgaGFscmZfaXFrX2ZmdF9lbmFibGUodm9pZCAqcmZfdm9pZCwgYm9vbCBpcWtfZmZ0X2VuKTsNCnZvaWQgaGFscmZfaXFrX2NmaXJfZW5hYmxlKHZvaWQgKnJmX3ZvaWQsIGJvb2wgaXFrX2NmaXJfZW4pOw0Kdm9pZCBoYWxyZl9pcWtfc3JhbV9lbmFibGUodm9pZCAqcmZfdm9pZCwgYm9vbCBpcWtfc3JhbV9lbik7DQp2b2lkIGhhbHJmX2lxa19yZWxvYWQodm9pZCAqcmZfdm9pZCwgdTggcGF0aCk7DQp2b2lkIGhhbHJmX2lxa19kYmNjKHZvaWQgKnJmX3ZvaWQsIHU4IHBhdGgpOw0KI2lmZGVmIEhBTFJGX01DQ19EQkNDDQp1OCBoYWxyZl9pcWtfZ2V0X21jY19jaDAodm9pZCAqcmZfdm9pZCk7DQp1OCBoYWxyZl9pcWtfZ2V0X21jY19jaDEodm9pZCAqcmZfdm9pZCk7DQojZW5kaWYNCnZvaWQgaGFscmZfZW5hYmxlX2Z3X2lxayh2b2lkICpyZl92b2lkLCBib29sIGlzX2Z3X2lxayk7DQp1OCBoYWxyZl9pcWtfZ2V0X3J4ZXZtKHZvaWQgKnJmX3ZvaWQpOw0KdTMyIGhhbHJmX2lxa19nZXRfcnhpbXIodm9pZCAqcmZfdm9pZCwgdTggcGF0aCwgdTMyIGlkeCk7DQpib29sIGhhbHJmX2NoZWNrX2Z3aXFrX2RvbmUoc3RydWN0IHJmX2luZm8gKnJmKTsNCg0KDQoNCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_IQK_H_
+#define _HALRF_IQK_H_
+
+/*@--------------------------Define Parameters-------------------------------*/
+#define TXIQK 0
+#define RXIQK 1
+#define RXIQK1 2
+#define RXIQK2 3
+#define NBTXK 4
+#define NBRXK 5
+//#define NUM 2
+
+#define ID_TXAGC 0x0
+#define ID_FLoK_coarse 0x1
+#define ID_FLoK_fine 0x2
+#define ID_TXK 0x3
+#define ID_RXAGC 0x4
+#define ID_RXK 0x5
+#define ID_NBTXK 0x6
+#define ID_NBRXK 0x7
+#define ID_FLOK_vbuffer 0x8
+#define ID_A_FLoK_coarse 0x9
+#define ID_G_FLoK_coarse 0xa
+#define ID_A_FLoK_fine 0xb
+#define ID_G_FLoK_fine 0xc
+#define ID_TX_PAD_GainGapK 0xe
+#define ID_TX_PA_GainGapK 0xf
+#define ID_IQK_Restore 0x10
+
+/*@-----------------------End Define Parameters-----------------------*/
+
+struct halrf_iqk_info {
+	bool lok_cor_fail[2][NUM]; /*channel/path */
+	bool lok_fin_fail[2][NUM]; /*channel/path */
+	bool iqk_tx_fail[2][NUM]; /*channel/path */
+	bool iqk_rx_fail[2][NUM]; /*channel/path */
+	u32 iqk_cnt;
+	u32 iqk_fail_cnt;
+	bool segment_iqk;
+	bool is_iqk_enable;
+	bool is_iqk_init;
+	bool is_reload;
+	u32 iqk_channel[2];
+	u8 iqk_band[NUM];
+	u8 iqk_ch[NUM];
+	u8 iqk_bw[NUM];
+	u8 kcount;
+	u8 iqk_times;
+	u8 rxiqk_step;
+	u8 iqk_step;
+	u8 version;
+	u32 lok_idac[2][NUM];
+	u32 lok_vbuf[2][NUM];
+	u32 iqc_gain;
+	u32 rftxgain[NUM];
+	u32 rfrxgain[NUM];
+	u32 nb_txcfir[NUM];
+	u32 nb_rxcfir[NUM];
+	u32 rximr[NUM];
+	u32 syn1to2;
+	u32 bp_txkresult[2];
+	u32 bp_rxkresult[2];
+	u32 bp_lokresult[2];
+	u32 bp_iqkenable[2];
+	u32 reload_cnt;
+	bool is_wb_txiqk[2];
+	bool is_wb_rxiqk[2];
+	bool is_nbiqk;
+	bool iqk_fft_en;
+	bool iqk_xym_en;
+	bool iqk_sram_en;
+	bool iqk_cfir_en;
+	u8 ther_avg[2][8];	/*path*/
+	u8 ther_avg_idx;
+	u8 thermal[2];
+	bool thermal_rek_en;
+	u8 iqk_mcc_ch[2][NUM];
+	u8 iqk_table_idx[NUM];
+	bool is_fw_iqk;
+	u32	time;
+	u32 lok_0x58[2];
+	u32 lok_0x5c[2];
+	u32 lok_0x7c[2];	
+};
+
+enum halrf_iqk_dz{
+	DZ_IQK_ALIMTK_TIMEOUT1	= BIT(0),
+	DZ_IQK_ALIMTK_TIMEOUT2	= BIT(1),
+	DZ_LOK_ALIMTK	= BIT(2),	
+	DZ_TXIQK_ALIMTK	= BIT(3),	
+	DZ_RXIQK_ALIMTK = BIT(4),	
+	DZ_TXXYM_ALIMTK = BIT(5),
+	DZ_RXXYM_ALIMTK = BIT(6),
+	DZ_RXAGC_ALIMTK = BIT(7),
+};
+
+
+void halrf_iqk_init(struct rf_info *rf);
+void halrf_iqk(struct rf_info *rf, enum phl_phy_idx phy_idx, bool force);
+u32 halrf_get_iqk_ver(struct rf_info *rf);
+void halrf_iqk_toneleakage(void *rf_void, u8 path);
+void halrf_nbiqk_enable(void *rf_void, bool iqk_nbiqk_en);
+void halrf_iqk_tx_bypass(void *rf_void, u8 path);
+void halrf_iqk_rx_bypass(void *rf_void, u8 path);
+void halrf_iqk_lok_bypass(void *rf_void, u8 path);
+void halrf_iqk_xym_enable(void *rf_void, bool iqk_xym_en);
+void halrf_iqk_fft_enable(void *rf_void, bool iqk_fft_en);
+void halrf_iqk_cfir_enable(void *rf_void, bool iqk_cfir_en);
+void halrf_iqk_sram_enable(void *rf_void, bool iqk_sram_en);
+void halrf_iqk_reload(void *rf_void, u8 path);
+void halrf_iqk_dbcc(void *rf_void, u8 path);
+#ifdef HALRF_MCC_DBCC
+u8 halrf_iqk_get_mcc_ch0(void *rf_void);
+u8 halrf_iqk_get_mcc_ch1(void *rf_void);
+#endif
+void halrf_enable_fw_iqk(void *rf_void, bool is_fw_iqk);
+u8 halrf_iqk_get_rxevm(void *rf_void);
+u32 halrf_iqk_get_rximr(void *rf_void, u8 path, u32 idx);
+bool halrf_check_fwiqk_done(struct rf_info *rf);
+
+
+
+
+#endif

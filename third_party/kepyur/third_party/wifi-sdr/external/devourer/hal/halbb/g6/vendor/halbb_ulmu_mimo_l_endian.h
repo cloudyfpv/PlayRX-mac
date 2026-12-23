@@ -1,1 +1,73 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfVUxNVV9NSU1PX0xfRU5ESUFOX0hfXw0KI2RlZmluZSBfX0hBTEJCX1VMTVVfTUlNT19MX0VORElBTl9IX18NCg0KI2lmZGVmIEhBTEJCX1VMTVVfU1VQUE9SVA0KI2lmZGVmIFBITF9GRUFUVVJFX0FQDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0RlZmluZV0gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCi8qW0lPIFJlZ10qLw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCg0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtTdHJ1Y3R1cmVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQpzdHJ1Y3QgYmJfdWxtdV9pbmZvIHsNCgl1OCBzczsNCgl1OCBtY3M7DQoJdTggcnVfcG9zaXRpb247DQoJdTggdGFyZ2V0X3Jzc2k7DQp9Ow0KDQpzdHJ1Y3QgYmJfdWxtdV9pbml0IHsNCgl1OCBtYWNpZF9sOw0KCXU4IG1hY2lkX2g7DQoJdTggZW50cnk7DQoJdTggYmFuZDsNCn07DQoNCnN0cnVjdCBiYl91bG11X2ZpeF9pbmZvIHsNCgl1OCBmaXhfbW9kZTsNCgl1OCBncnBfaWR4Ow0KCXU4IGJ3Ow0KCXU4IGdpbHRmOw0KCXU4IGJhbmQ7DQoJdTggcnN2ZFszXTsNCgl1OCBzc1tNQVhfVUxNVV9FTlRSWV07DQoJdTggbWNzW01BWF9VTE1VX0VOVFJZXTsNCgl1OCBtb2RlW01BWF9VTE1VX0VOVFJZXTsNCgl1OCBydV9wb3NpdGlvbltNQVhfVUxNVV9FTlRSWV07DQoJdTggdGFyZ2V0X3Jzc2lbTUFYX1VMTVVfRU5UUlldOw0KfTsNCg0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtQcnB0b3R5cGVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCiNlbmRpZiAvKiBQSExfRkVBVFVSRV9BUCAqLw0KI2VuZGlmIC8qIEhBTEJCX1VMTVVfU1VQUE9SVCAqLw0KDQojZW5kaWY=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_ULMU_MIMO_L_ENDIAN_H__
+#define __HALBB_ULMU_MIMO_L_ENDIAN_H__
+
+#ifdef HALBB_ULMU_SUPPORT
+#ifdef PHL_FEATURE_AP
+
+/*@--------------------------[Define] ---------------------------------------*/
+/*[IO Reg]*/
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+
+
+/*@--------------------------[Structure]-------------------------------------*/
+struct bb_ulmu_info {
+	u8 ss;
+	u8 mcs;
+	u8 ru_position;
+	u8 target_rssi;
+};
+
+struct bb_ulmu_init {
+	u8 macid_l;
+	u8 macid_h;
+	u8 entry;
+	u8 band;
+};
+
+struct bb_ulmu_fix_info {
+	u8 fix_mode;
+	u8 grp_idx;
+	u8 bw;
+	u8 giltf;
+	u8 band;
+	u8 rsvd[3];
+	u8 ss[MAX_ULMU_ENTRY];
+	u8 mcs[MAX_ULMU_ENTRY];
+	u8 mode[MAX_ULMU_ENTRY];
+	u8 ru_position[MAX_ULMU_ENTRY];
+	u8 target_rssi[MAX_ULMU_ENTRY];
+};
+
+
+/*@--------------------------[Prptotype]-------------------------------------*/
+
+#endif /* PHL_FEATURE_AP */
+#endif /* HALBB_ULMU_SUPPORT */
+
+#endif

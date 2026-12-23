@@ -1,1 +1,25 @@
-LyoqDQogKiBTV2lGIENvZGVjOiBhbiBvcGVuLXNvdXJjZSBzbGlkaW5nIHdpbmRvdyBGRUMgY29kZWMgaW4gQw0KICogaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvc3dpZi1jb2RlYw0KICovDQoNCiNpZm5kZWYgU1dJRl9JTkNMVURFU19IDQojZGVmaW5lIFNXSUZfSU5DTFVERVNfSA0KDQojaW5jbHVkZSA8c3RkaW50Lmg+DQojaW5jbHVkZSA8c3RkbGliLmg+DQojaW5jbHVkZSA8c3RkaW8uaD4NCiNpbmNsdWRlIDxhc3NlcnQuaD4NCiNpbmNsdWRlIDxzdHJpbmcuaD4NCiNpbmNsdWRlIDxzdGRib29sLmg+DQoNCiNpbmNsdWRlICJzd2lmX2dlbmVyYWwuaCINCiNpbmNsdWRlICJzd2lmX2FwaS5oIg0KI2luY2x1ZGUgInN3aWZfcmxjX2NiLmgiDQojaW5jbHVkZSAic3dpZl9saW5lYXItY29kZS5oIg0KI2luY2x1ZGUgInN3aWZfcHJuZy5oIg0KI2luY2x1ZGUgInN3aWZfZnVsbF9zeW1ib2wuaCIgDQojaW5jbHVkZSAic3dpZl9mdWxsX3N5bWJvbF9pbXBsLmgiIA0KI2luY2x1ZGUgInN3aWZfc3ltYm9sLmgiDQoNCiNlbmRpZiAvKiBTV0lGX0lOQ0xVREVTX0ggKi8NCg==
+/**
+ * SWiF Codec: an open-source sliding window FEC codec in C
+ * https://github.com/irtf-nwcrg/swif-codec
+ */
+
+#ifndef SWIF_INCLUDES_H
+#define SWIF_INCLUDES_H
+
+#include <stdint.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <assert.h>
+#include <string.h>
+#include <stdbool.h>
+
+#include "swif_general.h"
+#include "swif_api.h"
+#include "swif_rlc_cb.h"
+#include "swif_linear-code.h"
+#include "swif_prng.h"
+#include "swif_full_symbol.h" 
+#include "swif_full_symbol_impl.h" 
+#include "swif_symbol.h"
+
+#endif /* SWIF_INCLUDES_H */

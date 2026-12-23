@@ -1,1 +1,55 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaW5jbHVkZSAiLi4vaGFscmZfcHJlY29tcC5oIg0KI2lmZGVmIFJGXzg4NTJDX1NVUFBPUlQNCg0Kc3RhdGljIHN0cnVjdCBoYWxyZl9yZmtfb3BzIHJma19vcHNfODg1MmM9IHsNCgkub3BzX3J4X2RjayA9IGhhbHJmX3J4X2Rja184ODUyYywNCgkub3BzX2RvX3R4Z2FwayA9IGhhbHJmX2RvX3R4Z2Fwa184ODUyYywNCgkub3BzX3Rzc2lfZGlzYWJsZSA9IGhhbHJmX3Rzc2lfZGlzYWJsZV84ODUyYywNCgkub3BzX2RvX3Rzc2kgPSBoYWxyZl9kb190c3NpXzg4NTJjLA0KCS5vcHNfZHBrID0gaGFscmZfZHBrXzg4NTJjLA0KCS5vcHNfZGFjayA9IGhhbHJmX2RhY19jYWxfODg1MmMsDQoJLm9wc19sY2sgPSBoYWxyZl9sY2tfODg1MmMsDQoJLm9wc19sY2tfdHJhY2tpbmcgPSBoYWxyZl9sY2tfdHJhY2tpbmdfODg1MmMsDQoJLm9wc19sb190ZXN0ID0gaGFscmZfbG9fdGVzdF84ODUyYywNCgkub3BzX2NvbmZpZ19yYWRpb190b19mdyA9IGhhbHJmX2NvbmZpZ184ODUyY19yYWRpb190b19mdywNCgkub3BzX3R4Z2Fwa193X3RhYmxlX2RlZmF1bHQgPSBoYWxyZl90eGdhcGtfd3JpdGVfdGFibGVfZGVmYXVsdF84ODUyYywNCgkub3BzX3R4Z2Fwa19lbmFibGUgPSBOVUxMLA0KCS5vcHNfdHhnYXBrX2luaXQgPSBoYWxyZl90eGdhcGtfaW5pdF84ODUyYywNCgkub3BzX2FkaWVfcG93X2N0cmwgPSBoYWxyZl9hZGllX3Bvd19jdHJsXzg4NTJjLA0KCS5vcHNfYWZlX3Bvd19jdHJsID0gaGFscmZfYWZlX3Bvd19jdHJsXzg4NTJjLA0KCS5vcHNfc2V0X2dwaW9fYnlfY2ggPSBoYWxyZl9zZXRfZ3Bpb19ieV9jaF84ODUyYywNCiNpZmRlZiBIQUxSRl9NQ0NfREJDQw0KCS5vcHNfY2hsa19yZWxvYWRfY2hlY2sgPSBoYWxyZl9jaGxrX3JlbG9hZF9jaGVja184ODUyYywNCiNlbmRpZg0KfTsNCg0Kdm9pZCByZl9zZXRfb3BzXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZikgew0KDQoJcmYtPnJmX3Jma19vcHMgPSAmcmZrX29wc184ODUyYzsNCn0NCg0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#include "../halrf_precomp.h"
+#ifdef RF_8852C_SUPPORT
+
+static struct halrf_rfk_ops rfk_ops_8852c= {
+	.ops_rx_dck = halrf_rx_dck_8852c,
+	.ops_do_txgapk = halrf_do_txgapk_8852c,
+	.ops_tssi_disable = halrf_tssi_disable_8852c,
+	.ops_do_tssi = halrf_do_tssi_8852c,
+	.ops_dpk = halrf_dpk_8852c,
+	.ops_dack = halrf_dac_cal_8852c,
+	.ops_lck = halrf_lck_8852c,
+	.ops_lck_tracking = halrf_lck_tracking_8852c,
+	.ops_lo_test = halrf_lo_test_8852c,
+	.ops_config_radio_to_fw = halrf_config_8852c_radio_to_fw,
+	.ops_txgapk_w_table_default = halrf_txgapk_write_table_default_8852c,
+	.ops_txgapk_enable = NULL,
+	.ops_txgapk_init = halrf_txgapk_init_8852c,
+	.ops_adie_pow_ctrl = halrf_adie_pow_ctrl_8852c,
+	.ops_afe_pow_ctrl = halrf_afe_pow_ctrl_8852c,
+	.ops_set_gpio_by_ch = halrf_set_gpio_by_ch_8852c,
+#ifdef HALRF_MCC_DBCC
+	.ops_chlk_reload_check = halrf_chlk_reload_check_8852c,
+#endif
+};
+
+void rf_set_ops_8852c(struct rf_info *rf) {
+
+	rf->rf_rfk_ops = &rfk_ops_8852c;
+}
+
+#endif

@@ -1,1 +1,49 @@
-UGxheSBSWAo9PT09PT09CgpQbGF5IFJYIHJlY2VpdmVzIGFuYWxvZyBhbmQgSERaZXJvIDUuOCBHSHogRlBWIHZpZGVvIHdpdGggUlRMODgxMkJVIFVTQiBXaS1GaSBhZGFwdGVycyB1c2VkCmFzIHNvZnR3YXJlLWRlZmluZWQgcmFkaW9zLCBhbmQgc2VydmVzIGVhY2ggZmVlZCdzIHZpZGVvIHRvIHRoZSBhcHAgd2luZG93LCB0byBPQlMsIHRvIEZQVgpUcmFja3NpZGUgYW5kIChvbiBXaW5kb3dzKSBhcyBjYW1lcmFzIGZvciBvdGhlciBwcm9ncmFtcy4gSXQgY2FuIHJlY29yZCB0aGUgZmVlZHMgYXMgdmlkZW8KZmlsZXMuCgpMaWNlbmNlCi0tLS0tLS0KVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU6IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQgdW5kZXIgdGhlIHRlcm1zCm9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSwgdmVyc2lvbiAyIChzZWUgbGljZW5zZXNcR1BMLTIuMC50eHQpLCBhcyBwdWJsaXNoZWQgYnkKdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4KCkl0IGlzIGRpc3RyaWJ1dGVkIGluIHRoZSBob3BlIHRoYXQgaXQgd2lsbCBiZSB1c2VmdWwsIGJ1dCBXSVRIT1VUIEFOWSBXQVJSQU5UWTsgd2l0aG91dApldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvciBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gU2VlIHRoZQpHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSBmb3IgbW9yZSBkZXRhaWxzLgoKVGhlIGNvbXBsZXRlIHNvdXJjZSBjb2RlIG9mIHRoaXMgdmVyc2lvbiBpcyBvbiB0aGUgcHJvamVjdCdzIEdpdEh1YiBwYWdlLCB3aXRoIGVhY2gKcmVsZWFzZSAocGxheXJ4LXNvdXJjZS08dmVyc2lvbj4udGFyLmd6KSBhbmQgaW4gdGhlIHJlcG9zaXRvcnkuCgpCdWlsdCB3aXRoCi0tLS0tLS0tLS0KLSBrZXB5dXIgKGFuYWxvZyBGUFYgdmlkZW8gcmVjZWl2ZXIgZm9yIFJUTDg4MTJCVSBhZGFwdGVycykgLSBHUEwtMi4wCi0gd2lmaS1zZHIgKHJhdyBzYW1wbGUgc3RyZWFtaW5nIGZyb20gdGhlIGFkYXB0ZXIpIC0gR1BMLTIuMC1vbmx5Ci0gZnB2RFJPSUQgYnkgQXVidXJuLCBnaXRodWIuY29tL0F1YnVybi9mcHZEUk9JRCAoSERaZXJvIGRlY29kZXIsIFVTQiAzIHJlY292ZXJ5LCBhbnRlbm5hCiAgYWxpZ25tZW50LCBzdGVhZHkgZmllbGRzIGluIGEgd2VhayBzaWduYWw7IHRoZSBsYXN0IGJyb3VnaHQgb3ZlciBieSBVbmNsZS1XYWRlKSAtIEdQTC0yLjAKLSBkZXZvdXJlciAodXNlcnNwYWNlIFJlYWx0ZWsgVVNCIGRyaXZlcikgLSBHUEwtMi4wIChsaWNlbnNlc1xHUEwtMi4wLnR4dCkKLSBsaWJ1c2IgLSBMR1BMLTIuMSAobGljZW5zZXNcTEdQTC0yLjEtbGlidXNiLnR4dCkKLSB3aW5wdGhyZWFkcyAoTWluR1ctdzY0IHJ1bnRpbWUpIC0gTUlULXN0eWxlIChsaWNlbnNlc1x3aW5wdGhyZWFkcy50eHQpCi0gbGlid2RpIChkcml2ZXIgc2V0dXAsIGRyaXZlclx3ZGktc2ltcGxlLmV4ZSkgLSBMR1BMLTMuMCAobGljZW5zZXNcTEdQTC0zLjAtbGlid2RpLnR4dCk7IGl0IGNhcnJpZXMKICBNaWNyb3NvZnQncyBXaW5VU0IgLyBXREYgY28taW5zdGFsbGVycyBmcm9tIHRoZSBXaW5kb3dzIERyaXZlciBLaXQgOCByZWRpc3RyaWJ1dGFibGUgY29tcG9uZW50cwotIHdlYnZpZXcgKHdpbmRvdykgLSBNSVQ7IHVzZXMgdGhlIE1pY3Jvc29mdCBFZGdlIFdlYlZpZXcyIFJ1bnRpbWUgb24gV2luZG93cywgV0tXZWJWaWV3CiAgb24gbWFjT1MKLSBsaWJqcGVnLXR1cmJvIChtYWNPUywgTGludXgpIC0gSUpHIC8gQlNELXN0eWxlCgpGaXJtd2FyZQotLS0tLS0tLQpkZXZvdXJlciBpbmNsdWRlcyBSZWFsdGVrJ3MgZmlybXdhcmUgZm9yIHRoZSBSVEw4ODIyQiBjaGlwIChoYWwvaGFsODgyMmJfZncuYyksIHdoaWNoIGlzCmJ1aWx0IGludG8gdGhlIFBsYXkgUlggcHJvZ3JhbSBhbmQgbG9hZGVkIG9udG8gdGhlIGFkYXB0ZXIuIEl0IGJlbG9uZ3MgdG8gUmVhbHRlaywgaXMgbm90IGNvdmVyZWQgYnkKdGhlIEdQTCwgYW5kIGlzIGRpc3RyaWJ1dGVkIGFzIGRldm91cmVyIGRpc3RyaWJ1dGVzIGl0LgoKWW91ciBkYXRhCi0tLS0tLS0tLQpTZXR0aW5ncywgZmVlZHMgYW5kIGFkYXB0ZXIgbmFtZXMgYXJlIGtlcHQgaW4gJUFQUERBVEElXFBsYXkgUlggKFdpbmRvd3MpLAp+L0xpYnJhcnkvQXBwbGljYXRpb24gU3VwcG9ydC9QbGF5IFJYIChtYWNPUykgb3Igfi8ubG9jYWwvc2hhcmUvcGxheS1yeCAoTGludXgpLgpVbmluc3RhbGxpbmcgbGVhdmVzIHRoZW0gaW4gcGxhY2UuCgpOb3QgYWZmaWxpYXRlZCB3aXRoIFJlYWx0ZWssIFRQLUxpbmssIEN1ZHksIEFwcGxlLCBIRFplcm8sIE9CUyBvciBGUFYgVHJhY2tzaWRlLgo=
+Play RX
+=======
+
+Play RX receives analog and HDZero 5.8 GHz FPV video with RTL8812BU USB Wi-Fi adapters used
+as software-defined radios, and serves each feed's video to the app window, to OBS, to FPV
+Trackside and (on Windows) as cameras for other programs. It can record the feeds as video
+files.
+
+Licence
+-------
+This program is free software: you can redistribute it and/or modify it under the terms
+of the GNU General Public License, version 2 (see licenses\GPL-2.0.txt), as published by
+the Free Software Foundation.
+
+It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+The complete source code of this version is on the project's GitHub page, with each
+release (playrx-source-<version>.tar.gz) and in the repository.
+
+Built with
+----------
+- kepyur (analog FPV video receiver for RTL8812BU adapters) - GPL-2.0
+- wifi-sdr (raw sample streaming from the adapter) - GPL-2.0-only
+- fpvDROID by Auburn, github.com/Auburn/fpvDROID (HDZero decoder, USB 3 recovery, antenna
+  alignment, steady fields in a weak signal; the last brought over by Uncle-Wade) - GPL-2.0
+- devourer (userspace Realtek USB driver) - GPL-2.0 (licenses\GPL-2.0.txt)
+- libusb - LGPL-2.1 (licenses\LGPL-2.1-libusb.txt)
+- winpthreads (MinGW-w64 runtime) - MIT-style (licenses\winpthreads.txt)
+- libwdi (driver setup, driver\wdi-simple.exe) - LGPL-3.0 (licenses\LGPL-3.0-libwdi.txt); it carries
+  Microsoft's WinUSB / WDF co-installers from the Windows Driver Kit 8 redistributable components
+- webview (window) - MIT; uses the Microsoft Edge WebView2 Runtime on Windows, WKWebView
+  on macOS
+- libjpeg-turbo (macOS, Linux) - IJG / BSD-style
+
+Firmware
+--------
+devourer includes Realtek's firmware for the RTL8822B chip (hal/hal8822b_fw.c), which is
+built into the Play RX program and loaded onto the adapter. It belongs to Realtek, is not covered by
+the GPL, and is distributed as devourer distributes it.
+
+Your data
+---------
+Settings, feeds and adapter names are kept in %APPDATA%\Play RX (Windows),
+~/Library/Application Support/Play RX (macOS) or ~/.local/share/play-rx (Linux).
+Uninstalling leaves them in place.
+
+Not affiliated with Realtek, TP-Link, Cudy, Apple, HDZero, OBS or FPV Trackside.

@@ -1,1 +1,91 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9IQUxSRl9IV19JTUdfODg1MkNfSF8NCiNkZWZpbmUgX0hBTFJGX0hXX0lNR184ODUyQ19IXw0KI2lmZGVmIFJGXzg4NTJDX1NVUFBPUlQNCg0KI2RlZmluZSBET05UX0NBUkVfODg1MkMJMHhmZg0KDQojZGVmaW5lIElGXzg4NTJDCTB4OA0KI2RlZmluZSBFTFNFX0lGXzg4NTJDCTB4OQ0KI2RlZmluZSBFTFNFXzg4NTJDCTB4YQ0KI2RlZmluZSBFTkRfODg1MkMJMHhiDQojZGVmaW5lIENIS184ODUyQwkweDQNCg0KI2lmIDANCiNkZWZpbmUgUkFESU9fVE9fRldfUEFHRV9TSVpFIDYNCiNkZWZpbmUgUkFESU9fVE9fRldfREFUQV9TSVpFIDUwMA0KDQojZGVmaW5lIEZXQ01EX0gyQ19SQURJT19BX0lOSVRfMCAweDANCiNkZWZpbmUgRldDTURfSDJDX1JBRElPX0FfSU5JVF8xIDB4MQ0KI2RlZmluZSBGV0NNRF9IMkNfUkFESU9fQV9JTklUXzIgMHgyDQojZGVmaW5lIEZXQ01EX0gyQ19SQURJT19BX0lOSVRfMyAweDMNCiNkZWZpbmUgRldDTURfSDJDX1JBRElPX0FfSU5JVF80IDB4NA0KI2RlZmluZSBGV0NNRF9IMkNfUkFESU9fQV9JTklUXzUgMHg1DQojZGVmaW5lIEZXQ01EX0gyQ19SQURJT19BX0lOSVRfNiAweDYNCiNkZWZpbmUgRldDTURfSDJDX1JBRElPX0FfSU5JVF83IDB4Nw0KI2RlZmluZSBGV0NNRF9IMkNfUkFESU9fQV9JTklUXzggMHg4DQojZGVmaW5lIEZXQ01EX0gyQ19SQURJT19BX0lOSVRfOSAweDkNCg0KI2RlZmluZSBGV0NNRF9IMkNfUkFESU9fQl9JTklUXzAgMHgwDQojZGVmaW5lIEZXQ01EX0gyQ19SQURJT19CX0lOSVRfMSAweDENCiNkZWZpbmUgRldDTURfSDJDX1JBRElPX0JfSU5JVF8yIDB4Mg0KI2RlZmluZSBGV0NNRF9IMkNfUkFESU9fQl9JTklUXzMgMHgzDQojZGVmaW5lIEZXQ01EX0gyQ19SQURJT19CX0lOSVRfNCAweDQNCiNkZWZpbmUgRldDTURfSDJDX1JBRElPX0JfSU5JVF81IDB4NQ0KI2RlZmluZSBGV0NNRF9IMkNfUkFESU9fQl9JTklUXzYgMHg2DQojZGVmaW5lIEZXQ01EX0gyQ19SQURJT19CX0lOSVRfNyAweDcNCiNkZWZpbmUgRldDTURfSDJDX1JBRElPX0JfSU5JVF84IDB4OA0KI2RlZmluZSBGV0NNRF9IMkNfUkFESU9fQl9JTklUXzkgMHg5DQoNCnN0cnVjdCBoYWxyZl9yYWRpb19pbmZvIHsNCgl1MzIgd3JpdGVfdGltZXNfYTsNCgl1MzIgd3JpdGVfdGltZXNfYjsNCgl1MzIgcmFkaW9fYV9wYXJhbWV0ZXJbUkFESU9fVE9fRldfUEFHRV9TSVpFXVtSQURJT19UT19GV19EQVRBX1NJWkVdOw0KCXUzMiByYWRpb19iX3BhcmFtZXRlcltSQURJT19UT19GV19QQUdFX1NJWkVdW1JBRElPX1RPX0ZXX0RBVEFfU0laRV07DQp9Ow0KDQojZW5kaWYNCnZvaWQgaGFscmZfY29uZmlnXzg4NTJjX25jdGxfcmVnKHN0cnVjdCByZl9pbmZvICpyZik7DQp2b2lkIGhhbHJmX2NvbmZpZ184ODUyY19yYWRpb19hX3JlZyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCnZvaWQgaGFscmZfY29uZmlnXzg4NTJjX3JhZGlvX2JfcmVnKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0Kdm9pZCBoYWxyZl9jb25maWdfODg1MmNfc3RvcmVfcG93ZXJfYnlfcmF0ZShzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCnZvaWQgaGFscmZfY29uZmlnXzg4NTJjX3N0b3JlX3Bvd2VyX2xpbWl0KHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0Kdm9pZCBoYWxyZl9jb25maWdfODg1MmNfc3RvcmVfcG93ZXJfbGltaXRfNmcoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSk7DQp2b2lkIGhhbHJmX2NvbmZpZ184ODUyY19zdG9yZV9wb3dlcl9saW1pdF9ydShzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCnZvaWQgaGFscmZfY29uZmlnXzg4NTJjX3N0b3JlX3Bvd2VyX2xpbWl0X3J1XzZnKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0Kdm9pZCBoYWxyZl9jb25maWdfODg1MmNfc3RvcmVfcHdyX3RyYWNrKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHkpOw0Kdm9pZCBoYWxyZl9jb25maWdfODg1MmNfc3RvcmVfeHRhbF90cmFjayhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCg0KdTMyIGhhbHJmX2dldF84ODUyY19uY3RsX3JlZ192ZXIodm9pZCk7DQp1MzIgaGFscmZfZ2V0Xzg4NTJjX3JhZGlvX3JlZ192ZXIodm9pZCk7DQoNCnZvaWQgaGFscmZfY29uZmlnXzg4NTJjX3JhZGlvX3RvX2Z3KHN0cnVjdCByZl9pbmZvICpyZik7DQoNCnZvaWQgaGFscmZfY2ZnXzg4NTJjX3JhZGlvX2Jfd19idF9zdGF0dXMoc3RydWN0IHJmX2luZm8gKnJmLCBib29sIGJ0X2Nvbm5lY3QpOw0KDQoNCiNlbmRpZg0KI2VuZGlmIC8qICBfSEFMUkZfSFdfSU1HXzg4NTJDX0hfICovDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef _HALRF_HW_IMG_8852C_H_
+#define _HALRF_HW_IMG_8852C_H_
+#ifdef RF_8852C_SUPPORT
+
+#define DONT_CARE_8852C	0xff
+
+#define IF_8852C	0x8
+#define ELSE_IF_8852C	0x9
+#define ELSE_8852C	0xa
+#define END_8852C	0xb
+#define CHK_8852C	0x4
+
+#if 0
+#define RADIO_TO_FW_PAGE_SIZE 6
+#define RADIO_TO_FW_DATA_SIZE 500
+
+#define FWCMD_H2C_RADIO_A_INIT_0 0x0
+#define FWCMD_H2C_RADIO_A_INIT_1 0x1
+#define FWCMD_H2C_RADIO_A_INIT_2 0x2
+#define FWCMD_H2C_RADIO_A_INIT_3 0x3
+#define FWCMD_H2C_RADIO_A_INIT_4 0x4
+#define FWCMD_H2C_RADIO_A_INIT_5 0x5
+#define FWCMD_H2C_RADIO_A_INIT_6 0x6
+#define FWCMD_H2C_RADIO_A_INIT_7 0x7
+#define FWCMD_H2C_RADIO_A_INIT_8 0x8
+#define FWCMD_H2C_RADIO_A_INIT_9 0x9
+
+#define FWCMD_H2C_RADIO_B_INIT_0 0x0
+#define FWCMD_H2C_RADIO_B_INIT_1 0x1
+#define FWCMD_H2C_RADIO_B_INIT_2 0x2
+#define FWCMD_H2C_RADIO_B_INIT_3 0x3
+#define FWCMD_H2C_RADIO_B_INIT_4 0x4
+#define FWCMD_H2C_RADIO_B_INIT_5 0x5
+#define FWCMD_H2C_RADIO_B_INIT_6 0x6
+#define FWCMD_H2C_RADIO_B_INIT_7 0x7
+#define FWCMD_H2C_RADIO_B_INIT_8 0x8
+#define FWCMD_H2C_RADIO_B_INIT_9 0x9
+
+struct halrf_radio_info {
+	u32 write_times_a;
+	u32 write_times_b;
+	u32 radio_a_parameter[RADIO_TO_FW_PAGE_SIZE][RADIO_TO_FW_DATA_SIZE];
+	u32 radio_b_parameter[RADIO_TO_FW_PAGE_SIZE][RADIO_TO_FW_DATA_SIZE];
+};
+
+#endif
+void halrf_config_8852c_nctl_reg(struct rf_info *rf);
+void halrf_config_8852c_radio_a_reg(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_radio_b_reg(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_store_power_by_rate(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_store_power_limit(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_store_power_limit_6g(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_store_power_limit_ru(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_store_power_limit_ru_6g(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_store_pwr_track(struct rf_info *rf, enum phl_phy_idx phy);
+void halrf_config_8852c_store_xtal_track(struct rf_info *rf, enum phl_phy_idx phy);
+
+u32 halrf_get_8852c_nctl_reg_ver(void);
+u32 halrf_get_8852c_radio_reg_ver(void);
+
+void halrf_config_8852c_radio_to_fw(struct rf_info *rf);
+
+void halrf_cfg_8852c_radio_b_w_bt_status(struct rf_info *rf, bool bt_connect);
+
+
+#endif
+#endif /*  _HALRF_HW_IMG_8852C_H_ */

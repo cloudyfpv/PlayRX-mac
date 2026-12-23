@@ -1,1 +1,314 @@
-LyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAqIENvcHlyaWdodCAyMDEzLTIwMTcgSW5yaWENCiAqDQogKiBQZXJtaXNzaW9uIGlzIGhlcmVieSBncmFudGVkLCBmcmVlIG9mIGNoYXJnZSwgdG8gYW55IHBlcnNvbiBvYnRhaW5pbmcNCiAqIGEgY29weSBvZiB0aGlzIHNvZnR3YXJlIGFuZCBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gZmlsZXMgKHRoZQ0KICogIlNvZnR3YXJlIiksIHRvIGRlYWwgaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZw0KICogd2l0aG91dCBsaW1pdGF0aW9uIHRoZSByaWdodHMgdG8gdXNlLCBjb3B5LCBtb2RpZnksIG1lcmdlLCBwdWJsaXNoLA0KICogZGlzdHJpYnV0ZSwgc3VibGljZW5zZSwgYW5kL29yIHNlbGwgY29waWVzIG9mIHRoZSBTb2Z0d2FyZSwgYW5kIHRvDQogKiBwZXJtaXQgcGVyc29ucyB0byB3aG9tIHRoZSBTb2Z0d2FyZSBpcyBmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8NCiAqIHRoZSBmb2xsb3dpbmcgY29uZGl0aW9uczoNCiAqIA0KICogVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUNCiAqIGluY2x1ZGVkIGluIGFsbCBjb3BpZXMgb3Igc3Vic3RhbnRpYWwgcG9ydGlvbnMgb2YgdGhlIFNvZnR3YXJlLg0KICoNCiAqIFRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELA0KICogRVhQUkVTUyBPUiBJTVBMSUVELCBJTkNMVURJTkcgQlVUIE5PVCBMSU1JVEVEIFRPIFRIRSBXQVJSQU5USUVTIE9GDQogKiBNRVJDSEFOVEFCSUxJVFksIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFIEFORA0KICogTk9OSU5GUklOR0VNRU5ULiBJTiBOTyBFVkVOVCBTSEFMTCBUSEUgQVVUSE9SUyBPUiBDT1BZUklHSFQgSE9MREVSUyBCRQ0KICogTElBQkxFIEZPUiBBTlkgQ0xBSU0sIERBTUFHRVMgT1IgT1RIRVIgTElBQklMSVRZLCBXSEVUSEVSIElOIEFOIEFDVElPTg0KICogT0YgQ09OVFJBQ1QsIFRPUlQgT1IgT1RIRVJXSVNFLCBBUklTSU5HIEZST00sIE9VVCBPRiBPUiBJTiBDT05ORUNUSU9ODQogKiBXSVRIIFRIRSBTT0ZUV0FSRSBPUiBUSEUgVVNFIE9SIE9USEVSIERFQUxJTkdTIElOIFRIRSBTT0ZUV0FSRS4NCiAqLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KLyoqDQogKiBAaW5ncm91cCAgICAgbGlibGMNCiAqIEB7DQogKg0KICogQGZpbGUNCiAqDQogKiBAYXV0aG9yICBDZWRyaWMgQWRqaWggPGNlZHJpYy5hZGppaEBpbnJpYS5mcj4NCiAqDQogKiBAYnJpZWYgICBMaW5lYXIgY29kaW5nIG9wZXJhdGlvbnMgKEdGKDIpLCBHRig0KSwgR0YoMTYpIGFuZCBHRigyNTYpKQ0KICovDQoNCiNpbmNsdWRlIDxzdGRpbnQuaD4NCiNpbmNsdWRlIDxzdHJpbmcuaD4NCg0KI2luY2x1ZGUgInN3aWZfZ2VuZXJhbC5oIg0KI2luY2x1ZGUgInN3aWZfbGluZWFyLWNvZGUuaCINCg0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8vI2lmZGVmIFdJVEhfR0YxNg0KLy8jaW5jbHVkZSAidGFibGUtbXVsLWdmMTYuYyINCi8vI2VuZGlmIC8qIFdJVEhfR0YxNiAqLw0KLy8NCi8vI2luY2x1ZGUgInRhYmxlLW11bC1nZjQuYyINCg0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qIFdpdGggU1dpRiBDb2RlYywgYWx3YXlzIHVzZSBHRigyNTYpIGFuZCBHRjI1Nl9NVUxfVEFCTEUgKi8NCiNkZWZpbmUgV0lUSF9HRjI1Ng0KI2RlZmluZSBXSVRIX0dGMjU2X01VTF9UQUJMRQ0KDQoNCiNpZmRlZiBXSVRIX0dGMjU2DQoNCiNpZmRlZiBXSVRIX0dGMjU2X01VTF9UQUJMRQ0KDQojaW5jbHVkZSAic3dpZl90YWJsZS1tdWwtZ2YyNTYuYyINCnN0YXRpYyBpbmxpbmUgdWludDhfdCBnZjI1Nl9tdWwodWludDhfdCBhLCB1aW50OF90IGIpDQp7IHJldHVybiBnZjI1Nl9tdWxfdGFibGVbYV1bYl07IH0NCg0Kc3RhdGljIGlubGluZSB1aW50OF90IGdmMjU2X2ludih1aW50OF90IGEpDQp7IHJldHVybiBnZjI1Nl9pbnZfdGFibGVbYV07IH0NCg0KI2Vsc2UgLyogV0lUSF9HRjI1Nl9NVUxfVEFCTEUgKi8NCg0KLy8jaW5jbHVkZSAidGFibGUtZXhwbG9nLWdmMjU2LmMiDQovLy8qIGNvbXB1dGUgYS5iIGFzIGV4cFtsb2dbYV0rbG9nW2JdXSAqLw0KLy9zdGF0aWMgaW5saW5lIHVpbnQ4X3QgZ2YyNTZfbXVsKHVpbnQ4X3QgYSwgdWludDhfdCBiKQ0KLy97DQovLyAgaWYgKCBhID09IDAgfHwgYiA9PSAwKQ0KLy8gICAgcmV0dXJuIDA7DQovLw0KLy8gIHVpbnQxNl90IGxvZ19yZXMgPSAoKHVpbnQxNl90KWdmMjU2X2xvZ190YWJsZVthXSkNCi8vICAgICsgKCh1aW50MTZfdClnZjI1Nl9sb2dfdGFibGVbYl0pOw0KLy8gIGxvZ19yZXMgPSAobG9nX3JlcyArIChsb2dfcmVzID4+IDgpKSAmIDB4ZmY7IC8qIG1vZCAyNTUgKi8NCi8vICByZXR1cm4gZ2YyNTZfZXhwX3RhYmxlW2xvZ19yZXNdOw0KLy99DQovLw0KLy9zdGF0aWMgaW5saW5lIHVpbnQ4X3QgZ2YyNTZfaW52KHVpbnQ4X3QgYSkNCi8veyByZXR1cm4gZ2YyNTZfZXhwX3RhYmxlWzI1NS1nZjI1Nl9sb2dfdGFibGVbYV1dOyB9DQoNCiNlbmRpZiAvKiBXSVRIX0dGMjU2X01VTF9UQUJMRSAqLw0KDQojZW5kaWYgLyogV0lUSF9HRjI1NiAqLw0KDQovKi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qIA0KICAgdGhlIGZ1bmN0aW9uIGFsc28gb3BlcmF0ZXMgY29ycmVjdGx5IHdoZW4gdHdvIG9mIHRoZSBwb2ludGVycyAob3IgYWxsIHRocmVlKQ0KICAgcmVzdWx0LCBkYXRhMSBvciBkYXRhMiBhcmUgZXhhY3RseSB0aGUgc2FtZS4NCiovDQp2b2lkIGxjX3ZlY3Rvcl9hZGQodWludDhfdCogZGF0YTEsIHVpbnQxNl90IHNpemUxLA0KCQkgICB1aW50OF90KiBkYXRhMiwgdWludDE2X3Qgc2l6ZTIsDQoJCSAgIHVpbnQ4X3QqIHJlc3VsdCwgdWludDE2X3QqIHJlc3VsdF9zaXplKQ0Kew0KICB1aW50MTZfdCBpOw0KICB1aW50MTZfdCBjb21tb25fc2l6ZSA9IDA7DQoNCiAgaWYgKHNpemUxIDw9IHNpemUyKSB7DQogICAgY29tbW9uX3NpemUgPSBzaXplMTsNCiAgICAqcmVzdWx0X3NpemUgPSBzaXplMjsNCiAgICBmb3IgKGkgPSBjb21tb25fc2l6ZTsgaTwqcmVzdWx0X3NpemU7IGkrKykNCiAgICAgIHJlc3VsdFtpXSA9IGRhdGEyW2ldOw0KICB9IGVsc2Ugew0KICAgIGNvbW1vbl9zaXplID0gc2l6ZTI7DQogICAgKnJlc3VsdF9zaXplID0gc2l6ZTE7DQogICAgZm9yIChpID0gY29tbW9uX3NpemU7IGk8KnJlc3VsdF9zaXplOyBpKyspDQogICAgICByZXN1bHRbaV0gPSBkYXRhMVtpXTsNCiAgfSANCg0KICBmb3IgKGk9MDsgaTxjb21tb25fc2l6ZTsgaSsrKQ0KICAgIHJlc3VsdFtpXSA9IGRhdGExW2ldIF4gZGF0YTJbaV07DQp9DQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KI2lmZGVmIFdJVEhfR0YyNTYNCi8qIHRoaXMgZnVuY3Rpb24gYWxzbyBvcGVyYXRlcyBjb3JyZWN0bHkgaWYgZGF0YSBpcyBleGFjdGx5IGVxdWFsIHRvIHJlc3VsdCAqLw0Kdm9pZCBsY192ZWN0b3JfbXVsX2dmMjU2KHVpbnQ4X3QgY29lZiwgdWludDhfdCogZGF0YSwgdWludDE2X3Qgc2l6ZSwNCgkJCSB1aW50OF90KiByZXN1bHQpDQp7IA0KICBpZiAoY29lZiA9PSAwKSB7DQogICAgbWVtc2V0KHJlc3VsdCwgMCwgc2l6ZSk7DQogICAgcmV0dXJuOw0KICB9DQoNCiAgdWludDE2X3QgaTsNCiAgZm9yIChpPTA7IGk8c2l6ZTsgaSsrKQ0KICAgIHJlc3VsdFtpXSA9IGdmMjU2X211bChjb2VmLCBkYXRhW2ldKTsNCn0NCiNlbmRpZiAvKiBXSVRIX0dGMjU2ICovDQoNCi8vI2lmZGVmIFdJVEhfR0YxNg0KLy8vKiB0aGlzIGZ1bmN0aW9uIGFsc28gb3BlcmF0ZXMgY29ycmVjdGx5IGlmIGRhdGEgaXMgZXhhY3RseSBlcXVhbCB0byByZXN1bHQgKi8NCi8vdm9pZCBsY192ZWN0b3JfbXVsX2dmMTYodWludDhfdCBjb2VmLCB1aW50OF90KiBkYXRhLCB1aW50MTZfdCBzaXplLA0KLy8JCQl1aW50OF90KiByZXN1bHQpDQovL3sNCi8vICBBU1NFUlQoIGNvZWYgPCAxNiApOw0KLy8gIHVpbnQxNl90IGk7DQovLyAgZm9yIChpPTA7IGk8c2l6ZTsgaSsrKQ0KLy8gICAgcmVzdWx0W2ldID0gZ2YxNl9tdWxfdGFibGVbY29lZl1bZGF0YVtpXV07DQovL30NCi8vI2VuZGlmIC8qIFdJVEhfR0YxNiAqLw0KDQovKiB0aGlzIGZ1bmN0aW9uIGFsc28gb3BlcmF0ZXMgY29ycmVjdGx5IGlmIGRhdGEgaXMgZXhhY3RseSBlcXVhbCB0byByZXN1bHQgKi8NCi8vdm9pZCBsY192ZWN0b3JfbXVsX2dmNCh1aW50OF90IGNvZWYsIHVpbnQ4X3QqIGRhdGEsIHVpbnQxNl90IHNpemUsDQovLwkJICAgICAgIHVpbnQ4X3QqIHJlc3VsdCkNCi8vew0KLy8gIEFTU0VSVCggY29lZiA8IDQgKTsNCi8vICB1aW50MTZfdCBpOw0KLy8gIGZvciAoaT0wOyBpPHNpemU7IGkrKykNCi8vICAgIHJlc3VsdFtpXSA9IGdmNF9tdWxfdGFibGVbY29lZl1bZGF0YVtpXV07DQovL30NCg0KLy8vKiB0aGlzIGZ1bmN0aW9uIGFsc28gb3BlcmF0ZXMgY29ycmVjdGx5IGlmIGRhdGEgaXMgZXhhY3RseSBlcXVhbCB0byByZXN1bHQgKi8NCi8vdm9pZCBsY192ZWN0b3JfbXVsX2dmMih1aW50OF90IGNvZWYsIHVpbnQ4X3QqIGRhdGEsIHVpbnQxNl90IHNpemUsDQovLwkJICAgICAgIHVpbnQ4X3QqIHJlc3VsdCkNCi8vew0KLy8gIEFTU0VSVCggY29lZiA8IDIgKTsNCi8vICBpZiAoY29lZiA9PSAwKSB7DQovLyAgICBtZW1zZXQocmVzdWx0LCAwLCBzaXplKTsNCi8vICB9IGVsc2Ugew0KLy8gICAgaWYgKGRhdGEgIT0gcmVzdWx0KQ0KLy8gICAgICBtZW1jcHkocmVzdWx0LCBkYXRhLCBzaXplKTsNCi8vICB9DQovL30NCg0KLyogdGhpcyBmdW5jdGlvbiBhbHNvIG9wZXJhdGVzIGNvcnJlY3RseSBpZiBkYXRhIGlzIGV4YWN0bHkgZXF1YWwgdG8gcmVzdWx0ICovDQp2b2lkIGxjX3ZlY3Rvcl9tdWwodWludDhfdCBjb2VmLCB1aW50OF90KiBkYXRhLCB1aW50MTZfdCBzaXplLA0KCQkgICB1aW50OF90IGxvZzJfbmJfYml0X2NvZWYsIHVpbnQ4X3QqIHJlc3VsdCkNCnsNCiAgQVNTRVJUKCBsb2cyX25iX2JpdF9jb2VmIDw9IE1BWF9MT0cyX05CX0JJVF9DT0VGICk7DQogIHN3aXRjaChsb2cyX25iX2JpdF9jb2VmKSB7DQogIGNhc2UgMDogbGNfdmVjdG9yX211bF9nZjIoY29lZiwgZGF0YSwgc2l6ZSwgcmVzdWx0KTsgYnJlYWs7DQogIGNhc2UgMTogbGNfdmVjdG9yX211bF9nZjQoY29lZiwgZGF0YSwgc2l6ZSwgcmVzdWx0KTsgYnJlYWs7DQovLyNpZmRlZiBXSVRIX0dGMTYNCi8vICBjYXNlIDI6IGxjX3ZlY3Rvcl9tdWxfZ2YxNihjb2VmLCBkYXRhLCBzaXplLCByZXN1bHQpOyBicmVhazsNCi8vI2VuZGlmIC8qIFdJVEhfR0YxNiAqLw0KI2lmZGVmIFdJVEhfR0YyNTYNCiAgY2FzZSAzOiBsY192ZWN0b3JfbXVsX2dmMjU2KGNvZWYsIGRhdGEsIHNpemUsIHJlc3VsdCk7IGJyZWFrOw0KI2VuZGlmIC8qIFdJVEhfR0YyNTYgKi8NCiAgZGVmYXVsdDogRkFUQUwoImludmFsaWQgbG9nMl9uYl9iaXRfY29lZiIpOw0KICB9DQp9DQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KdHlwZWRlZiB1aW50X2Zhc3QxNl90IHVmMTY7DQp0eXBlZGVmIHVpbnRfZmFzdDhfdCB1Zjg7DQoNCnZvaWQgbGNfdmVjdG9yX3NldCh1aW50OF90KiBkYXRhLCB1aW50MTZfdCBzaXplLCB1aW50OF90IGxvZzJfbmJfYml0X2NvZWYsDQoJCSAgIHVpbnQxNl90IGNvZWZfcG9zLCB1aW50OF90IGNvZWZfdmFsdWUpDQp7DQogIEFTU0VSVCggbG9nMl9uYl9iaXRfY29lZiA8PSBNQVhfTE9HMl9OQl9CSVRfQ09FRiApOw0KICB1ZjggbmJfYml0X2NvZWYgPSAxPDxsb2cyX25iX2JpdF9jb2VmOw0KICBBU1NFUlQoIGNvZWZfdmFsdWUgPCAoMTw8bmJfYml0X2NvZWYpICk7DQogIEFTU0VSVCggY29lZl9wb3MgPCAoc2l6ZSpCSVRTX1BFUl9CWVRFKS9uYl9iaXRfY29lZiApOw0KDQogIHVmOCBsb2cyX2NvZWZfcGVyX2J5dGUgPSBMT0cyX0JJVFNfUEVSX0JZVEUgLSBsb2cyX25iX2JpdF9jb2VmOw0KICB1ZjggY29lZl9wb3NfaW5zaWRlX2J5dGUgPSBNT0RfTE9HMihjb2VmX3BvcywgbG9nMl9jb2VmX3Blcl9ieXRlKTsNCiAgdWYxNiBieXRlX3BvcyA9IERJVl9MT0cyKGNvZWZfcG9zLCBsb2cyX2NvZWZfcGVyX2J5dGUpOw0KICB1ZjggY29lZl9tYXNrID0gTUFTSyhuYl9iaXRfY29lZik7DQogIHVmOCBiaXRfcG9zID0gTVVMX0xPRzIoY29lZl9wb3NfaW5zaWRlX2J5dGUsIGxvZzJfbmJfYml0X2NvZWYpOw0KICBBU1NFUlQoIGNvZWZfdmFsdWUgPD0gY29lZl9tYXNrICk7DQoNCiAgZGF0YVtieXRlX3Bvc10gPSAoZGF0YVtieXRlX3Bvc10gJiB+KGNvZWZfbWFzayA8PCBiaXRfcG9zKSkNCiAgICB8IChjb2VmX3ZhbHVlIDw8IGJpdF9wb3MpOw0KfQ0KDQp1aW50OF90IGxjX3ZlY3Rvcl9nZXQodWludDhfdCogZGF0YSwgdWludDE2X3Qgc2l6ZSwgdWludDhfdCBsb2cyX25iX2JpdF9jb2VmLA0KCQkgICAgICB1aW50MTZfdCBjb2VmX3BvcykNCnsNCiAgQVNTRVJUKCBsb2cyX25iX2JpdF9jb2VmIDw9IE1BWF9MT0cyX05CX0JJVF9DT0VGICk7DQogIHVmOCBuYl9iaXRfY29lZiA9IDE8PGxvZzJfbmJfYml0X2NvZWY7DQogIEFTU0VSVCggY29lZl9wb3MgPCAoc2l6ZSpCSVRTX1BFUl9CWVRFKS9uYl9iaXRfY29lZiApOw0KDQogIHVmOCBsb2cyX2NvZWZfcGVyX2J5dGUgPSBMT0cyX0JJVFNfUEVSX0JZVEUgLSBsb2cyX25iX2JpdF9jb2VmOw0KICB1ZjggY29lZl9wb3NfaW5zaWRlX2J5dGUgPSBNT0RfTE9HMihjb2VmX3BvcywgbG9nMl9jb2VmX3Blcl9ieXRlKTsNCiAgdWYxNiBieXRlX3BvcyA9IERJVl9MT0cyKGNvZWZfcG9zLCBsb2cyX2NvZWZfcGVyX2J5dGUpOw0KICB1ZjggY29lZl9tYXNrID0gTUFTSyhuYl9iaXRfY29lZik7DQogIHVmOCBiaXRfcG9zID0gTVVMX0xPRzIoY29lZl9wb3NfaW5zaWRlX2J5dGUsIGxvZzJfbmJfYml0X2NvZWYpOw0KICANCiAgdWY4IHJlc3VsdCA9IChkYXRhW2J5dGVfcG9zXSA+PiBiaXRfcG9zKSAmIGNvZWZfbWFzazsNCiAgcmV0dXJuIHJlc3VsdDsNCn0NCg0KDQp1aW50MTZfdCBsY192ZWN0b3JfZ2V0X2J5dGVfcG9zX29mX2NvZWYodWludDhfdCBsb2cyX25iX2JpdF9jb2VmLA0KCQkgICB1aW50MTZfdCBjb2VmX3BvcykNCnsNCiAgIEFTU0VSVCggbG9nMl9uYl9iaXRfY29lZiA8PSBNQVhfTE9HMl9OQl9CSVRfQ09FRiApOw0KICAgLy91ZjggbmJfYml0X2NvZWYgPSAxPDxsb2cyX25iX2JpdF9jb2VmOw0KICAgdWY4IGxvZzJfY29lZl9wZXJfYnl0ZSA9IExPRzJfQklUU19QRVJfQllURSAtIGxvZzJfbmJfYml0X2NvZWY7DQogICB1ZjE2IGJ5dGVfcG9zID0gRElWX0xPRzIoY29lZl9wb3MsIGxvZzJfY29lZl9wZXJfYnl0ZSk7DQogICByZXR1cm4gYnl0ZV9wb3M7DQp9DQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KdWludDhfdCBsY19tdWwodWludDhfdCB4LCB1aW50OF90IHksIHVpbnQ4X3QgbG9nMl9uYl9iaXRfY29lZikNCnsNCiAgQVNTRVJUKCBsb2cyX25iX2JpdF9jb2VmIDw9IE1BWF9MT0cyX05CX0JJVF9DT0VGICk7DQogIHN3aXRjaChsb2cyX25iX2JpdF9jb2VmKSB7DQogIGNhc2UgMDogQVNTRVJUKHggPCAyICYmIHkgPCAyKTsgcmV0dXJuIHgmeTsNCiAgY2FzZSAxOiBBU1NFUlQoeCA8IDQgJiYgeSA8IDQpOyByZXR1cm4gZ2Y0X211bF90YWJsZVt4XVt5XTsNCi8vI2lmZGVmIFdJVEhfR0YxNg0KLy8gIGNhc2UgMjogQVNTRVJUKHggPCAxNiAmJiB5IDwxNik7IHJldHVybiBnZjE2X211bF90YWJsZVt4XVt5XTsNCi8vI2VuZGlmIC8qIFdJVEhfR0YxNiAqLw0KI2lmZGVmIFdJVEhfR0YyNTYNCiAgY2FzZSAzOiByZXR1cm4gZ2YyNTZfbXVsKHgseSk7DQojZW5kaWYgLyogV0lUSF9HRjI1NiAqLw0KICBkZWZhdWx0OiANCiAgICBGQVRBTCgiaW52YWxpZCBsb2cyX25iX2JpdF9jb2VmIik7DQogICAgcmV0dXJuIDA7IA0KICB9DQp9DQoNCnVpbnQ4X3QgbGNfaW52KHVpbnQ4X3QgeCwgdWludDhfdCBsb2cyX25iX2JpdF9jb2VmKQ0Kew0KICBBU1NFUlQoIGxvZzJfbmJfYml0X2NvZWYgPD0gTUFYX0xPRzJfTkJfQklUX0NPRUYgKTsNCiAgUkVRVUlSRSggeCAhPSAwICk7DQogIHN3aXRjaChsb2cyX25iX2JpdF9jb2VmKSB7DQogIGNhc2UgMDogQVNTRVJUKHggPCAyKTsgcmV0dXJuIHg7DQogIGNhc2UgMTogQVNTRVJUKHggPCA0KTsgcmV0dXJuIGdmNF9pbnZfdGFibGVbeF07DQovLyNpZmRlZiBXSVRIX0dGMTYNCi8vICBjYXNlIDI6IEFTU0VSVCh4IDwgMTYpOyByZXR1cm4gZ2YxNl9pbnZfdGFibGVbeF07DQovLyNlbmRpZiAvKiBXSVRIX0dGMTYgKi8NCiNpZmRlZiBXSVRIX0dGMjU2DQogIGNhc2UgMzogcmV0dXJuIGdmMjU2X2ludih4KTsNCiNlbmRpZiAvKiBXSVRIX0dGMjU2ICovDQogIGRlZmF1bHQ6IA0KICAgIEZBVEFMKCJpbnZhbGlkIGxvZzJfbmJfYml0X2NvZWYiKTsNCiAgICByZXR1cm4gMDsNCiAgfQ0KfQ0KDQoNCi8qLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KDQp2b2lkIGNvZGVkX3BhY2tldF9jb3B5X2Zyb20oY29kZWRfcGFja2V0X3QqIGRzdCwgY29kZWRfcGFja2V0X3QqIHNyYykNCnsNCiAgICBtZW1jcHkoZHN0LCBzcmMsIHNpemVvZigqc3JjKSk7DQp9DQoNCg0KLyogcDEgcG9pbnRlciBNVVNUIGJlIGRpZmZlcmVudCBmcm9tIHAyIHBvaW50ZXIgKi8NCnN0YXRpYyB2b2lkIGNvZGVkX3BhY2tldF9kZXN0cnVjdGl2ZV9saW5lYXJfY29tYmluYXRpb24NCih1aW50OF90IGNvZWYxLCBjb2RlZF9wYWNrZXRfdCogcDFfYW5kX3Jlc3VsdCwNCiB1aW50OF90IGNvZWYyLCBjb2RlZF9wYWNrZXRfdCogcDIpDQp7DQogIEFTU0VSVChwMV9hbmRfcmVzdWx0ICE9IHAyKTsNCiAgLy9pZiAoY29lZjEgIT0gMSkgLy8gW1hYWF0gdW5jb21tZW50IGZvciBvcHQuDQogIGNvZGVkX3BhY2tldF90b19tdWwocDFfYW5kX3Jlc3VsdCwgY29lZjEpOw0KICAvL2lmIChjb2VmMiAhPSAxKSAvLyBbWFhYXSB1bmNvbW1lbnQgZm9yIG9wdC4NCiAgY29kZWRfcGFja2V0X3RvX211bChwMiwgY29lZjIpOw0KICBjb2RlZF9wYWNrZXRfdG9fYWRkKHAxX2FuZF9yZXN1bHQsIHAxX2FuZF9yZXN1bHQsIHAyKTsNCn0NCg0KDQovKiBwMSArPSBjb2VmMiB4IHAyIDsgcDEgcG9pbnRlciBtYXkgYmUgZXF1YWwgdG8gcDIgcG9pbnRlciAqLw0Kdm9pZCBzd2lmX3N5bWJvbF9hZGRfbXVsdCAoY2hhciogcDEsIHVpbnQ4X3QgY29lZjIsIGNoYXIqIHAyKQ0Kew0KICBjb2RlZF9wYWNrZXRfdCBwMl9jb3B5Ow0KICBjb2RlZF9wYWNrZXRfY29weV9mcm9tKCZwMl9jb3B5LCBwMik7DQogIGNvZGVkX3BhY2tldF9kZXN0cnVjdGl2ZV9saW5lYXJfY29tYmluYXRpb24oMSwgcDEsIGNvZWYyLCAmcDJfY29weSk7DQp9DQoNCg0KLyotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KLyoqIEB9ICovDQo=
+/*---------------------------------------------------------------------------
+ * Copyright 2013-2017 Inria
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining
+ * a copy of this software and associated documentation files (the
+ * "Software"), to deal in the Software without restriction, including
+ * without limitation the rights to use, copy, modify, merge, publish,
+ * distribute, sublicense, and/or sell copies of the Software, and to
+ * permit persons to whom the Software is furnished to do so, subject to
+ * the following conditions:
+ * 
+ * The above copyright notice and this permission notice shall be
+ * included in all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ * EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ * MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ * NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ * LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ * OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ * WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ *---------------------------------------------------------------------------*/
+
+/**
+ * @ingroup     liblc
+ * @{
+ *
+ * @file
+ *
+ * @author  Cedric Adjih <cedric.adjih@inria.fr>
+ *
+ * @brief   Linear coding operations (GF(2), GF(4), GF(16) and GF(256))
+ */
+
+#include <stdint.h>
+#include <string.h>
+
+#include "swif_general.h"
+#include "swif_linear-code.h"
+
+/*--------------------------------------------------*/
+
+//#ifdef WITH_GF16
+//#include "table-mul-gf16.c"
+//#endif /* WITH_GF16 */
+//
+//#include "table-mul-gf4.c"
+
+/*--------------------------------------------------*/
+
+/* With SWiF Codec, always use GF(256) and GF256_MUL_TABLE */
+#define WITH_GF256
+#define WITH_GF256_MUL_TABLE
+
+
+#ifdef WITH_GF256
+
+#ifdef WITH_GF256_MUL_TABLE
+
+#include "swif_table-mul-gf256.c"
+static inline uint8_t gf256_mul(uint8_t a, uint8_t b)
+{ return gf256_mul_table[a][b]; }
+
+static inline uint8_t gf256_inv(uint8_t a)
+{ return gf256_inv_table[a]; }
+
+#else /* WITH_GF256_MUL_TABLE */
+
+//#include "table-explog-gf256.c"
+///* compute a.b as exp[log[a]+log[b]] */
+//static inline uint8_t gf256_mul(uint8_t a, uint8_t b)
+//{
+//  if ( a == 0 || b == 0)
+//    return 0;
+//
+//  uint16_t log_res = ((uint16_t)gf256_log_table[a])
+//    + ((uint16_t)gf256_log_table[b]);
+//  log_res = (log_res + (log_res >> 8)) & 0xff; /* mod 255 */
+//  return gf256_exp_table[log_res];
+//}
+//
+//static inline uint8_t gf256_inv(uint8_t a)
+//{ return gf256_exp_table[255-gf256_log_table[a]]; }
+
+#endif /* WITH_GF256_MUL_TABLE */
+
+#endif /* WITH_GF256 */
+
+/*---------------------------------------------------------------------------*/
+
+/* 
+   the function also operates correctly when two of the pointers (or all three)
+   result, data1 or data2 are exactly the same.
+*/
+void lc_vector_add(uint8_t* data1, uint16_t size1,
+		   uint8_t* data2, uint16_t size2,
+		   uint8_t* result, uint16_t* result_size)
+{
+  uint16_t i;
+  uint16_t common_size = 0;
+
+  if (size1 <= size2) {
+    common_size = size1;
+    *result_size = size2;
+    for (i = common_size; i<*result_size; i++)
+      result[i] = data2[i];
+  } else {
+    common_size = size2;
+    *result_size = size1;
+    for (i = common_size; i<*result_size; i++)
+      result[i] = data1[i];
+  } 
+
+  for (i=0; i<common_size; i++)
+    result[i] = data1[i] ^ data2[i];
+}
+
+/*---------------------------------------------------------------------------*/
+
+#ifdef WITH_GF256
+/* this function also operates correctly if data is exactly equal to result */
+void lc_vector_mul_gf256(uint8_t coef, uint8_t* data, uint16_t size,
+			 uint8_t* result)
+{ 
+  if (coef == 0) {
+    memset(result, 0, size);
+    return;
+  }
+
+  uint16_t i;
+  for (i=0; i<size; i++)
+    result[i] = gf256_mul(coef, data[i]);
+}
+#endif /* WITH_GF256 */
+
+//#ifdef WITH_GF16
+///* this function also operates correctly if data is exactly equal to result */
+//void lc_vector_mul_gf16(uint8_t coef, uint8_t* data, uint16_t size,
+//			uint8_t* result)
+//{
+//  ASSERT( coef < 16 );
+//  uint16_t i;
+//  for (i=0; i<size; i++)
+//    result[i] = gf16_mul_table[coef][data[i]];
+//}
+//#endif /* WITH_GF16 */
+
+/* this function also operates correctly if data is exactly equal to result */
+//void lc_vector_mul_gf4(uint8_t coef, uint8_t* data, uint16_t size,
+//		       uint8_t* result)
+//{
+//  ASSERT( coef < 4 );
+//  uint16_t i;
+//  for (i=0; i<size; i++)
+//    result[i] = gf4_mul_table[coef][data[i]];
+//}
+
+///* this function also operates correctly if data is exactly equal to result */
+//void lc_vector_mul_gf2(uint8_t coef, uint8_t* data, uint16_t size,
+//		       uint8_t* result)
+//{
+//  ASSERT( coef < 2 );
+//  if (coef == 0) {
+//    memset(result, 0, size);
+//  } else {
+//    if (data != result)
+//      memcpy(result, data, size);
+//  }
+//}
+
+/* this function also operates correctly if data is exactly equal to result */
+void lc_vector_mul(uint8_t coef, uint8_t* data, uint16_t size,
+		   uint8_t log2_nb_bit_coef, uint8_t* result)
+{
+  ASSERT( log2_nb_bit_coef <= MAX_LOG2_NB_BIT_COEF );
+  switch(log2_nb_bit_coef) {
+  case 0: lc_vector_mul_gf2(coef, data, size, result); break;
+  case 1: lc_vector_mul_gf4(coef, data, size, result); break;
+//#ifdef WITH_GF16
+//  case 2: lc_vector_mul_gf16(coef, data, size, result); break;
+//#endif /* WITH_GF16 */
+#ifdef WITH_GF256
+  case 3: lc_vector_mul_gf256(coef, data, size, result); break;
+#endif /* WITH_GF256 */
+  default: FATAL("invalid log2_nb_bit_coef");
+  }
+}
+
+/*---------------------------------------------------------------------------*/
+
+typedef uint_fast16_t uf16;
+typedef uint_fast8_t uf8;
+
+void lc_vector_set(uint8_t* data, uint16_t size, uint8_t log2_nb_bit_coef,
+		   uint16_t coef_pos, uint8_t coef_value)
+{
+  ASSERT( log2_nb_bit_coef <= MAX_LOG2_NB_BIT_COEF );
+  uf8 nb_bit_coef = 1<<log2_nb_bit_coef;
+  ASSERT( coef_value < (1<<nb_bit_coef) );
+  ASSERT( coef_pos < (size*BITS_PER_BYTE)/nb_bit_coef );
+
+  uf8 log2_coef_per_byte = LOG2_BITS_PER_BYTE - log2_nb_bit_coef;
+  uf8 coef_pos_inside_byte = MOD_LOG2(coef_pos, log2_coef_per_byte);
+  uf16 byte_pos = DIV_LOG2(coef_pos, log2_coef_per_byte);
+  uf8 coef_mask = MASK(nb_bit_coef);
+  uf8 bit_pos = MUL_LOG2(coef_pos_inside_byte, log2_nb_bit_coef);
+  ASSERT( coef_value <= coef_mask );
+
+  data[byte_pos] = (data[byte_pos] & ~(coef_mask << bit_pos))
+    | (coef_value << bit_pos);
+}
+
+uint8_t lc_vector_get(uint8_t* data, uint16_t size, uint8_t log2_nb_bit_coef,
+		      uint16_t coef_pos)
+{
+  ASSERT( log2_nb_bit_coef <= MAX_LOG2_NB_BIT_COEF );
+  uf8 nb_bit_coef = 1<<log2_nb_bit_coef;
+  ASSERT( coef_pos < (size*BITS_PER_BYTE)/nb_bit_coef );
+
+  uf8 log2_coef_per_byte = LOG2_BITS_PER_BYTE - log2_nb_bit_coef;
+  uf8 coef_pos_inside_byte = MOD_LOG2(coef_pos, log2_coef_per_byte);
+  uf16 byte_pos = DIV_LOG2(coef_pos, log2_coef_per_byte);
+  uf8 coef_mask = MASK(nb_bit_coef);
+  uf8 bit_pos = MUL_LOG2(coef_pos_inside_byte, log2_nb_bit_coef);
+  
+  uf8 result = (data[byte_pos] >> bit_pos) & coef_mask;
+  return result;
+}
+
+
+uint16_t lc_vector_get_byte_pos_of_coef(uint8_t log2_nb_bit_coef,
+		   uint16_t coef_pos)
+{
+   ASSERT( log2_nb_bit_coef <= MAX_LOG2_NB_BIT_COEF );
+   //uf8 nb_bit_coef = 1<<log2_nb_bit_coef;
+   uf8 log2_coef_per_byte = LOG2_BITS_PER_BYTE - log2_nb_bit_coef;
+   uf16 byte_pos = DIV_LOG2(coef_pos, log2_coef_per_byte);
+   return byte_pos;
+}
+
+/*---------------------------------------------------------------------------*/
+
+uint8_t lc_mul(uint8_t x, uint8_t y, uint8_t log2_nb_bit_coef)
+{
+  ASSERT( log2_nb_bit_coef <= MAX_LOG2_NB_BIT_COEF );
+  switch(log2_nb_bit_coef) {
+  case 0: ASSERT(x < 2 && y < 2); return x&y;
+  case 1: ASSERT(x < 4 && y < 4); return gf4_mul_table[x][y];
+//#ifdef WITH_GF16
+//  case 2: ASSERT(x < 16 && y <16); return gf16_mul_table[x][y];
+//#endif /* WITH_GF16 */
+#ifdef WITH_GF256
+  case 3: return gf256_mul(x,y);
+#endif /* WITH_GF256 */
+  default: 
+    FATAL("invalid log2_nb_bit_coef");
+    return 0; 
+  }
+}
+
+uint8_t lc_inv(uint8_t x, uint8_t log2_nb_bit_coef)
+{
+  ASSERT( log2_nb_bit_coef <= MAX_LOG2_NB_BIT_COEF );
+  REQUIRE( x != 0 );
+  switch(log2_nb_bit_coef) {
+  case 0: ASSERT(x < 2); return x;
+  case 1: ASSERT(x < 4); return gf4_inv_table[x];
+//#ifdef WITH_GF16
+//  case 2: ASSERT(x < 16); return gf16_inv_table[x];
+//#endif /* WITH_GF16 */
+#ifdef WITH_GF256
+  case 3: return gf256_inv(x);
+#endif /* WITH_GF256 */
+  default: 
+    FATAL("invalid log2_nb_bit_coef");
+    return 0;
+  }
+}
+
+
+/*---------------------------------------------------------------------------*/
+
+
+void coded_packet_copy_from(coded_packet_t* dst, coded_packet_t* src)
+{
+    memcpy(dst, src, sizeof(*src));
+}
+
+
+/* p1 pointer MUST be different from p2 pointer */
+static void coded_packet_destructive_linear_combination
+(uint8_t coef1, coded_packet_t* p1_and_result,
+ uint8_t coef2, coded_packet_t* p2)
+{
+  ASSERT(p1_and_result != p2);
+  //if (coef1 != 1) // [XXX] uncomment for opt.
+  coded_packet_to_mul(p1_and_result, coef1);
+  //if (coef2 != 1) // [XXX] uncomment for opt.
+  coded_packet_to_mul(p2, coef2);
+  coded_packet_to_add(p1_and_result, p1_and_result, p2);
+}
+
+
+/* p1 += coef2 x p2 ; p1 pointer may be equal to p2 pointer */
+void swif_symbol_add_mult (char* p1, uint8_t coef2, char* p2)
+{
+  coded_packet_t p2_copy;
+  coded_packet_copy_from(&p2_copy, p2);
+  coded_packet_destructive_linear_combination(1, p1, coef2, &p2_copy);
+}
+
+
+/*---------------------------------------------------------------------------*/
+/** @} */

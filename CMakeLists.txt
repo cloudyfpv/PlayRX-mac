@@ -1,1 +1,237 @@
-Y21ha2VfbWluaW11bV9yZXF1aXJlZChWRVJTSU9OIDMuMjIpCnByb2plY3QocGxheXJ4IEMgQ1hYKQpzZXQoQ01BS0VfQ1hYX1NUQU5EQVJEIDIwKQpzZXQoQ01BS0VfQ1hYX1NUQU5EQVJEX1JFUVVJUkVEIE9OKQppZihOT1QgQ01BS0VfQlVJTERfVFlQRSkKICBzZXQoQ01BS0VfQlVJTERfVFlQRSBSZWxlYXNlKQplbmRpZigpCiMgUGxheSBSWCBidWlsZHMgb246CiMgICBXaW5kb3dzICBNU1lTMiBVQ1JUNjQgKFJFQURNRS5tZCkgICAgICAgICAgICAgICAgICAgIFBsYXlSWC5leGUsIFBsYXlSWF9zaW0uZXhlLCBQbGF5TGVhZ3VlQ2FtLmRsbAojICAgbWFjT1MgICAgQXBwbGUgc2lsaWNvbiwgSG9tZWJyZXcgKGRvY3MvSU5TVEFMTC1NQUMubWQpICJQbGF5IFJYLmFwcCIgKG1hYy9idWlsZC5zaCBkb2VzIGFsbCBvZiBpdCkKIyAgIExpbnV4ICAgIERlYmlhbiAvIFVidW50dSAvIFJhc3BiZXJyeSBQaSBPUyAoZG9jcy9JTlNUQUxMLUxJTlVYLm1kKSAgIHBsYXktcngsIGhlYWRsZXNzIChsaW51eC9pbnN0YWxsLnNoKQoKc2V0KENPTVBBVF9ESVIgJHtDTUFLRV9DVVJSRU5UX1NPVVJDRV9ESVJ9L3NyYy9wbGF0Zm9ybS9jb21wYXQpICAjIDxzeXMvcmVzb3VyY2UuaD4gZm9yIGtlcHl1cidzIHJhZGlvIG9uIFdpbmRvd3MKCiMgdGhlIHJlbGVhc2UgbnVtYmVyIHNob3duIGluIHRoZSB3aW5kb3cgdGl0bGUgYW5kIHRoZSBVSTogdGhlIFZFUlNJT04gZmlsZSAoQ01ha2UgcmUtcnVucyB3aGVuIGl0IGNoYW5nZXMpCnNldF9wcm9wZXJ0eShESVJFQ1RPUlkgQVBQRU5EIFBST1BFUlRZIENNQUtFX0NPTkZJR1VSRV9ERVBFTkRTICIke0NNQUtFX0NVUlJFTlRfU09VUkNFX0RJUn0vVkVSU0lPTiIpCmZpbGUoUkVBRCAiJHtDTUFLRV9DVVJSRU5UX1NPVVJDRV9ESVJ9L1ZFUlNJT04iIEFSWF9WRVJTSU9OKQpzdHJpbmcoU1RSSVAgIiR7QVJYX1ZFUlNJT059IiBBUlhfVkVSU0lPTikKCmlmKFdJTjMyKQogICMgS2VlcCA8d2luZG93cy5oPiAocHVsbGVkIGluIGJ5IGxpYnVzYi5oKSBmcm9tIGRlZmluaW5nIG1pbi9tYXggYW5kIG90aGVyIG5vaXNlLgogIGFkZF9jb21waWxlX2RlZmluaXRpb25zKE5PTUlOTUFYIFdJTjMyX0xFQU5fQU5EX01FQU4pCiAgIyBUaGUgcGF0Y2hlZCBsaWJ1c2IgKHNjcmlwdHMvYnVpbGQtbGlidXNiLnNoOiBXaW5VU0IgUkFXX0lPIG9uIHJlcXVlc3QpIGFoZWFkIG9mIE1TWVMyJ3MsIHNvIGRldm91cmVyJ3MKICAjIHBrZ19jaGVja19tb2R1bGVzKGxpYnVzYi0xLjApIGZpbmRzIGl0LiBXaXRob3V0IGl0IHRoZSBidWlsZCBzdGlsbCB3b3JrcywgYnV0IDQwIE1TL3MgZG9lcyBub3Qgc3RyZWFtLgogIHNldChBUlhfTElCVVNCX0RJUiAiQzovbXN5czY0L29wdC9hcngtbGlidXNiIiBDQUNIRSBQQVRIICJwYXRjaGVkIGxpYnVzYiBpbnN0YWxsIChzY3JpcHRzL2J1aWxkLWxpYnVzYi5zaCkiKQogIGlmKEVYSVNUUyAiJHtBUlhfTElCVVNCX0RJUn0vbGliL3BrZ2NvbmZpZy9saWJ1c2ItMS4wLnBjIikKICAgIHNldChFTlZ7UEtHX0NPTkZJR19QQVRIfSAiJHtBUlhfTElCVVNCX0RJUn0vbGliL3BrZ2NvbmZpZzskRU5We1BLR19DT05GSUdfUEFUSH0iKQogICAgc2V0KEFSWF9MSUJVU0JfRExMICIke0FSWF9MSUJVU0JfRElSfS9iaW4vbGlidXNiLTEuMC5kbGwiKQogICAgbWVzc2FnZShTVEFUVVMgIlBsYXkgUlg6IHBhdGNoZWQgbGlidXNiIGZyb20gJHtBUlhfTElCVVNCX0RJUn0iKQogIGVsc2UoKQogICAgZ2V0X2ZpbGVuYW1lX2NvbXBvbmVudChfbWluZ3dfYmluX2wgIiR7Q01BS0VfQ1hYX0NPTVBJTEVSfSIgRElSRUNUT1JZKQogICAgc2V0KEFSWF9MSUJVU0JfRExMICIke19taW5nd19iaW5fbH0vbGlidXNiLTEuMC5kbGwiKQogICAgbWVzc2FnZShXQVJOSU5HICJQbGF5IFJYOiBwYXRjaGVkIGxpYnVzYiBub3QgZm91bmQgKHJ1biBzY3JpcHRzL2J1aWxkLWxpYnVzYi5zaCk6IDQwIE1TL3Mgd2lsbCBub3Qgc3RyZWFtIikKICBlbmRpZigpCmVuZGlmKCkKCmlmKEFQUExFKQogIGVuYWJsZV9sYW5ndWFnZShPQkpDWFgpCiAgIyBIb21lYnJldydzIGxpYnJhcmllcyAobGlidXNiLCBqcGVnLXR1cmJvKTogQXBwbGUgc2lsaWNvbiAvb3B0L2hvbWVicmV3LCBJbnRlbCAvdXNyL2xvY2FsCiAgZm9yZWFjaChfYnJldyAvb3B0L2hvbWVicmV3IC91c3IvbG9jYWwpCiAgICBpZihFWElTVFMgJHtfYnJld30vbGliL3BrZ2NvbmZpZykKICAgICAgc2V0KEVOVntQS0dfQ09ORklHX1BBVEh9ICIke19icmV3fS9saWIvcGtnY29uZmlnOiR7X2JyZXd9L29wdC9qcGVnLXR1cmJvL2xpYi9wa2djb25maWc6JHtfYnJld30vb3B0L2xpYnVzYi9saWIvcGtnY29uZmlnOiRFTlZ7UEtHX0NPTkZJR19QQVRIfSIpCiAgICBlbmRpZigpCiAgZW5kZm9yZWFjaCgpCmVuZGlmKCkKCiMgVGhlIGFkYXB0ZXIncyBvbi1jaGlwIHByb2dyYW1zICh3aWZpLXNkcidzIHNyYy9mdy8qLlMsIE1JUFMpIGNvbWUgcHJlYnVpbHQgaW4gZncvcHJlYnVpbHQtZncsIHRocm91Z2ggZncvbWlwcy1zdHViLnNoCiMgc3RhbmRpbmcgaW4gZm9yIHRoZSBtaXBzZWwgYmludXRpbHMuIC1EQVJYX0FTU0VNQkxFX0ZXPU9OIGFzc2VtYmxlcyB0aGVtIGZyb20gc291cmNlIGluc3RlYWQgKG5lZWRzCiMgbWlwc2VsLWxpbnV4LWdudS1hcyAvIGxkIC8gb2JqY29weTsgcGFzcyBNSVBTX0FTLCBNSVBTX0xELCBNSVBTX09CSkNPUFkgaWYgdGhleSBhcmUgbm90IG9uIFBBVEgpLgpvcHRpb24oQVJYX0FTU0VNQkxFX0ZXICJhc3NlbWJsZSB0aGUgYWRhcHRlcidzIG9uLWNoaXAgcHJvZ3JhbXMgd2l0aCBtaXBzZWwgYmludXRpbHMgaW5zdGVhZCBvZiBmdy9wcmVidWlsdC1mdyIgT0ZGKQppZihOT1QgQVJYX0FTU0VNQkxFX0ZXKQogIHNldChfc3R1YiAke0NNQUtFX0NVUlJFTlRfU09VUkNFX0RJUn0vZncvbWlwcy1zdHViLnNoKQogIGlmKFdJTjMyKQogICAgZmluZF9wcm9ncmFtKEFSWF9TSCBzaCBSRVFVSVJFRCkgICMgTVNZUzIncwogICAgc2V0KF9taXBzX3N0dWIgJHtBUlhfU0h9ICR7X3N0dWJ9KQogIGVsc2UoKQogICAgZXhlY3V0ZV9wcm9jZXNzKENPTU1BTkQgY2htb2QgK3ggJHtfc3R1Yn0pCiAgICBzZXQoX21pcHNfc3R1YiAke19zdHVifSkKICBlbmRpZigpCiAgc2V0KE1JUFNfQVMgIiR7X21pcHNfc3R1Yn0iIENBQ0hFIFNUUklORyAiIiBGT1JDRSkKICBzZXQoTUlQU19MRCAiJHtfbWlwc19zdHVifSIgQ0FDSEUgU1RSSU5HICIiIEZPUkNFKQogIHNldChNSVBTX09CSkNPUFkgIiR7X21pcHNfc3R1Yn0iIENBQ0hFIFNUUklORyAiIiBGT1JDRSkKICAjIEEgYnVpbGQgZm9sZGVyIGZyb20gYmVmb3JlIGFuIG9uLWNoaXAgcHJvZ3JhbSBjaGFuZ2VkIGtlZXBzIHRoZSBvbGQgb25lIChpdHMgcnVsZSBvbmx5IGxvb2tzIGF0IHRoZSAuUyk6IG1ha2UgaXQgYWdhaW4KICBmaWxlKEdMT0IgX2Z3X2JpbnMgQ09ORklHVVJFX0RFUEVORFMgJHtDTUFLRV9DVVJSRU5UX1NPVVJDRV9ESVJ9L2Z3L3ByZWJ1aWx0LWZ3LyouYmluKQogIHNldF9wcm9wZXJ0eShESVJFQ1RPUlkgQVBQRU5EIFBST1BFUlRZIENNQUtFX0NPTkZJR1VSRV9ERVBFTkRTICR7X2Z3X2JpbnN9KQogIGZvcmVhY2goX2JpbiAke19md19iaW5zfSkKICAgIGdldF9maWxlbmFtZV9jb21wb25lbnQoX24gJHtfYmlufSBOQU1FX1dFKQogICAgc2V0KF93YXMgJHtDTUFLRV9DVVJSRU5UX0JJTkFSWV9ESVJ9L2tlcHl1ci93aWZpLXNkci9mdy8ke19ufSkKICAgIGlmKEVYSVNUUyAke193YXN9LmJpbikKICAgICAgZmlsZShTSEEyNTYgJHtfYmlufSBfbmV3X3N1bSkKICAgICAgZmlsZShTSEEyNTYgJHtfd2FzfS5iaW4gX29sZF9zdW0pCiAgICAgIGlmKE5PVCBfbmV3X3N1bSBTVFJFUVVBTCBfb2xkX3N1bSkKICAgICAgICBmaWxlKFJFTU9WRSAke193YXN9LmgpCiAgICAgICAgbWVzc2FnZShTVEFUVVMgIm9uLWNoaXAgcHJvZ3JhbSAke19ufTogY2hhbmdlZCwgbWFkZSBhZ2FpbiIpCiAgICAgIGVuZGlmKCkKICAgIGVuZGlmKCkKICBlbmRmb3JlYWNoKCkKZW5kaWYoKQoKIyBrZXB5dXIncyBuYXRpdmUgY29kZSAod2l0aCBwYXRjaGVzLyBhcHBsaWVkKTogdGhlIHZpZGVvIGRlY29kZXIgKyBzY2FubmVyIERTUCAoa2VweXVyX2RzcCkgYW5kIHdpZmktc2RyICsKIyBkZXZvdXJlciArIGxpYnVzYiAod3NkcmNvcmUpCmFkZF9zdWJkaXJlY3RvcnkodGhpcmRfcGFydHkva2VweXVyL25hdGl2ZSBrZXB5dXIpCmlmKFdJTjMyKQogIGZvcmVhY2godCBrZXB5dXJfcmFkaW8ga3Bfc2ltKQogICAgaWYoVEFSR0VUICR7dH0pCiAgICAgIHRhcmdldF9pbmNsdWRlX2RpcmVjdG9yaWVzKCR7dH0gQkVGT1JFIFBSSVZBVEUgJHtDT01QQVRfRElSfSkKICAgIGVuZGlmKCkKICBlbmRmb3JlYWNoKCkKICBmb3JlYWNoKHQga3BfbGl2ZSBrcF9zaW0pCiAgICBpZihUQVJHRVQgJHt0fSkKICAgICAgdGFyZ2V0X2NvbXBpbGVfZGVmaW5pdGlvbnMoJHt0fSBQUklWQVRFIFNJR1BJUEU9U0lHVEVSTSkKICAgIGVuZGlmKCkKICBlbmRmb3JlYWNoKCkKZW5kaWYoKQoKIyB0ZXN0IHNpZ25hbHMgZm9yIHRoZSBzaW11bGF0ZWQgYnVpbGQgKFBsYXlSWF9zaW0pOiByZWMvc2ltXyouY3MxNgphZGRfZXhlY3V0YWJsZShnZW5fdGVzdHNpZ25hbCB0b29scy9nZW5fdGVzdHNpZ25hbC5jcHApCnRhcmdldF9jb21waWxlX29wdGlvbnMoZ2VuX3Rlc3RzaWduYWwgUFJJVkFURSAtTzIgLVdhbGwpCgppZihOT1QgVEFSR0VUIHdzZHJjb3JlKQogIG1lc3NhZ2UoRkFUQUxfRVJST1IgIndzZHJjb3JlIG1pc3Npbmc6IGdpdCBzdWJtb2R1bGUgdXBkYXRlIC0taW5pdCAtLXJlY3Vyc2l2ZSwgdGhlbiBhcHBseSBwYXRjaGVzLyAoUkVBRE1FLm1kKSIpCmVuZGlmKCkKCiMgICBQbGF5UlggICAgICB0aGUgYXBwOiByZWFsIGFkYXB0ZXJzCiMgICBQbGF5Ulhfc2ltICB0aGUgc2FtZSB3aXRoIHZpcnR1YWwgYWRhcHRlcnMgYW5kIHRyYW5zbWl0dGVycyAoc3JjL3NpbSksIGZvciB0cnlpbmcgaXQgd2l0aG91dCBoYXJkd2FyZQpzZXQoU0lNX1NPVVJDRVMgc3JjL3NpbS9zaW1fcmVjZWl2ZXIuY3BwIHNyYy9zaW0vc2ltX2FkYXB0ZXJzLmNwcCkKCiMgZnVzZS5jcHAgaXMgc3VtcyBvdmVyIHNhbXBsZXM6IC1mZmFzdC1tYXRoIGxldHMgdGhlIGNvbXBpbGVyIGRvIHNldmVyYWwgYXQgb25jZQpzZXRfc291cmNlX2ZpbGVzX3Byb3BlcnRpZXMoc3JjL3JhZGlvL2Z1c2UuY3BwIFBST1BFUlRJRVMgQ09NUElMRV9PUFRJT05TICItTzM7LWZmYXN0LW1hdGgiKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIFdpbmRvd3MKaWYoV0lOMzIpCiAgc2V0KEFQUF9DT01NT04gc3JjL2FwcC9tYWluLmNwcCBzcmMvcmFkaW8vcmFkaW8uY3BwIHNyYy9yYWRpby9yYWRpb19oZHouY3BwIHNyYy9yYWRpby9oZHpfcmVwYWlyLmNwcCBzcmMvcGxhdGZvcm0vcGVyZi5jcHAgc3JjL3JhZGlvL2NvbWJpbmUuY3BwIHNyYy9yYWRpby9mdXNlLmNwcAogICAgICAgICAgICAgICAgIHNyYy9kdnIvZHZyLmNwcCBzcmMvZHZyL2gyNjRfZmlsZS5jcHAKICAgICAgICAgICAgICAgICBzcmMvZmVlZHMvZmVlZF9zZXJ2ZXIuY3BwIHNyYy90aW1pbmcvdGltaW5nLmNwcCBzcmMvcGxhdGZvcm0vd2luX2xpYnVzYl9lbnYuY3BwIHNyYy9zdHJlYW0vbGl2ZV9vdXQuY3BwCiAgICAgICAgICAgICAgICAgc3JjL3N0cmVhbS9ydG1wLmNwcCBzcmMvc3RyZWFtL2xpdmVfZW5jb2Rlcl93aW4uY3BwIHNyYy92Y2FtL3ZjYW1fd3JpdGVyLmNwcCBzcmMvbG93bGF0L2xvd2xhdF93aW4uY3BwIHNyYy9jYXB0dXJlL2NhcHR1cmVfd2luLmNwcAogICAgICAgICAgICAgICAgIHNyYy9jYXB0dXJlL25ldF9mZWVkLmNwcCkKICBzZXQoQVBQX0lOQ0xVREVTIHNyYy9jYXB0dXJlIHNyYy92Y2FtIHNyYy9sb3dsYXQgc3JjL3N0cmVhbSBzcmMvcGxhdGZvcm0gc3JjL3JhZGlvIHNyYy9mZWVkcyBzcmMvc2ltIHNyYy90aW1pbmcgc3JjL2R2cikKICAjIHRoZSB3aW5kb3c6IFdlYlZpZXcyIHRocm91Z2ggd2VidmlldyAoaGVhZGVyLW9ubHksIE1TWVMyIG1pbmd3LXc2NC11Y3J0LXg4Nl82NC13ZWJ2aWV3KQogIHNldChBUFBfTElCUyBrZXB5dXJfZHNwIGhkel9kc3Agd3NkcmNvcmUgdXNlcjMyIHNoZWxsMzIgd3MyXzMyIHdpbmRvd3Njb2RlY3Mgb2xlMzIgb2xlYXV0MzIgYWR2YXBpMzIgc2hsd2FwaSB2ZXJzaW9uIGJjcnlwdCB3aW5tbQogICAgICAgICAgICAgICBtZiBtZnBsYXQgbWZyZWFkd3JpdGUgbWZ1dWlkIHV1aWQgc3RybWlpZHMgZDNkMTEgZHhnaSBzZXR1cGFwaSBjZmdtZ3IzMiBwb3dycHJvZikKCiAgYWRkX2V4ZWN1dGFibGUoUGxheVJYIFdJTjMyICR7QVBQX0NPTU1PTn0gc3JjL3JhZGlvL2FkYXB0ZXJzLmNwcCkKICBhZGRfZXhlY3V0YWJsZShQbGF5Ulhfc2ltIFdJTjMyICR7QVBQX0NPTU1PTn0gJHtTSU1fU09VUkNFU30pCiAgdGFyZ2V0X2NvbXBpbGVfZGVmaW5pdGlvbnMoUGxheVJYX3NpbSBQUklWQVRFIEFOQUxPR1JYX1NJTSkKICBzZXRfc291cmNlX2ZpbGVzX3Byb3BlcnRpZXMoc3JjL2FwcC9tYWluLmNwcCBQUk9QRVJUSUVTIENPTVBJTEVfREVGSU5JVElPTlMgQVJYX1ZFUlNJT049IiR7QVJYX1ZFUlNJT059IikKCiAgZ2V0X2ZpbGVuYW1lX2NvbXBvbmVudChfbWluZ3dfYmluICIke0NNQUtFX0NYWF9DT01QSUxFUn0iIERJUkVDVE9SWSkKICBmb3JlYWNoKHQgUGxheVJYIFBsYXlSWF9zaW0pCiAgICB0YXJnZXRfY29tcGlsZV9kZWZpbml0aW9ucygke3R9IFBSSVZBVEUgQVJYX0VESVRJT05fUlgpCiAgICB0YXJnZXRfaW5jbHVkZV9kaXJlY3Rvcmllcygke3R9IEJFRk9SRSBQUklWQVRFICR7Q09NUEFUX0RJUn0gJHtBUFBfSU5DTFVERVN9KQogICAgdGFyZ2V0X2xpbmtfbGlicmFyaWVzKCR7dH0gUFJJVkFURSAke0FQUF9MSUJTfSkKICAgIHRhcmdldF9jb21waWxlX29wdGlvbnMoJHt0fSBQUklWQVRFIC1PMiAtV2FsbCAtV25vLWZvcm1hdCkgICMgJXp1OiBNaW5HVyBmYWxzZSBhbGFybSAoVUNSVCBoYXMgaXQpCiAgICB0YXJnZXRfbGlua19vcHRpb25zKCR7dH0gUFJJVkFURSAtc3RhdGljLWxpYmdjYyAtc3RhdGljLWxpYnN0ZGMrKykKICAgICMgdGhlIE1pbkdXIHJ1bnRpbWUgRExMcyBuZXh0IHRvIHRoZSBhcHAsIHNvIGl0IHN0YXJ0cyBvdXRzaWRlIHRoZSBNU1lTMiBzaGVsbAogICAgZm9yZWFjaChkbGwgIiR7QVJYX0xJQlVTQl9ETEx9IiAiJHtfbWluZ3dfYmlufS9saWJ3aW5wdGhyZWFkLTEuZGxsIikKICAgICAgYWRkX2N1c3RvbV9jb21tYW5kKFRBUkdFVCAke3R9IFBPU1RfQlVJTEQgQ09NTUFORCAke0NNQUtFX0NPTU1BTkR9IC1FIGNvcHlfaWZfZGlmZmVyZW50ICIke2RsbH0iICIkPFRBUkdFVF9GSUxFX0RJUjoke3R9PiIpCiAgICBlbmRmb3JlYWNoKCkKICBlbmRmb3JlYWNoKCkKCiAgIyB0aGUgdmlydHVhbCBjYW1lcmFzICgiUGxheSBSWCBQaWxvdCAxIiAuLi4pOiBhIERpcmVjdFNob3cgc291cmNlIERMTCB0aGF0IEZQViBUcmFja3NpZGUsIE9CUyBhbmQgb3RoZXJzIGxvYWQsCiAgIyBmZWQgZnJvbSB0aGUgYXBwJ3Mgc2hhcmVkIG1lbW9yeSAoc3JjL3ZjYW0vdmNhbV9zaGFyZWQuaCk7IHNlbGYtY29udGFpbmVkIChubyBNaW5HVyBydW50aW1lIERMTHMpLiBUaGUgZmlsZSBrZWVwcwogICMgaXRzIG9yaWdpbmFsIG5hbWUsIFBsYXlMZWFndWVDYW0uZGxsLCBzbyBjYW1lcmFzIHJlZ2lzdGVyZWQgYnkgZWFybGllciBpbnN0YWxscyBrZWVwIHdvcmtpbmcuCiAgYWRkX2xpYnJhcnkoUGxheUxlYWd1ZUNhbSBTSEFSRUQgc3JjL3ZjYW0vdmNhbV9maWx0ZXIuY3BwKQogIHNldF90YXJnZXRfcHJvcGVydGllcyhQbGF5TGVhZ3VlQ2FtIFBST1BFUlRJRVMgUFJFRklYICIiIE9VVFBVVF9OQU1FIFBsYXlMZWFndWVDYW0pCiAgdGFyZ2V0X2luY2x1ZGVfZGlyZWN0b3JpZXMoUGxheUxlYWd1ZUNhbSBQUklWQVRFIHNyYy92Y2FtKQogIHRhcmdldF9jb21waWxlX29wdGlvbnMoUGxheUxlYWd1ZUNhbSBQUklWQVRFIC1PMiAtV2FsbCkKICB0YXJnZXRfbGlua19saWJyYXJpZXMoUGxheUxlYWd1ZUNhbSBQUklWQVRFIG9sZTMyIG9sZWF1dDMyIHV1aWQgc3RybWlpZHMgZ2RpMzIgdXNlcjMyIGFkdmFwaTMyKQogIHRhcmdldF9saW5rX29wdGlvbnMoUGxheUxlYWd1ZUNhbSBQUklWQVRFIC1zdGF0aWMpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gbWFjT1MKZWxzZWlmKEFQUExFKQogIGZpbmRfcGFja2FnZShQa2dDb25maWcgUkVRVUlSRUQpCiAgcGtnX2NoZWNrX21vZHVsZXMoVFVSQk9KUEVHIFJFUVVJUkVEIElNUE9SVEVEX1RBUkdFVCBsaWJ0dXJib2pwZWcpCiAgc2V0KE1BQ19DT01NT04gc3JjL2FwcC9tYWluLmNwcCBzcmMvcGxhdGZvcm0vcGVyZi5jcHAgc3JjL2FwcC9tYWNfd2luZG93Lm1tIHNyYy9yYWRpby9yYWRpby5jcHAgc3JjL3JhZGlvL3JhZGlvX2hkei5jcHAgc3JjL3JhZGlvL2hkel9yZXBhaXIuY3BwIHNyYy9yYWRpby9jb21iaW5lLmNwcCBzcmMvcmFkaW8vZnVzZS5jcHAKICAgICAgICAgICAgICAgICBzcmMvZHZyL2R2ci5jcHAgc3JjL2R2ci9oMjY0X2ZpbGVfbWFjLm1tCiAgICAgICAgICAgICAgICAgc3JjL2ZlZWRzL2ZlZWRfc2VydmVyLmNwcCBzcmMvdGltaW5nL3RpbWluZy5jcHAgc3JjL3N0cmVhbS9saXZlX291dC5jcHAgc3JjL3N0cmVhbS9ydG1wLmNwcAogICAgICAgICAgICAgICAgIHNyYy9zdHJlYW0vbGl2ZV9lbmNvZGVyX21hYy5tbSBzcmMvY2FwdHVyZS9jYXB0dXJlX3N0dWIuY3BwIHNyYy9jYXB0dXJlL25ldF9mZWVkLmNwcCkKICBzZXQoTUFDX0lOQ0xVREVTIHNyYy9jYXB0dXJlIHNyYy9zdHJlYW0gc3JjL3BsYXRmb3JtIHNyYy9hcHAgc3JjL3JhZGlvIHNyYy9mZWVkcyBzcmMvc2ltIHNyYy90aW1pbmcgc3JjL2R2ciB0aGlyZF9wYXJ0eS93ZWJ2aWV3KQogIHN0cmluZyhSRUdFWCBNQVRDSCAiXlswLTldK1suXVswLTldK1suXVswLTldKyIgQVJYX1ZFUlNJT05fU0hPUlQgIiR7QVJYX1ZFUlNJT059IikKICBzZXRfc291cmNlX2ZpbGVzX3Byb3BlcnRpZXMoc3JjL2FwcC9tYWluLmNwcCBQUk9QRVJUSUVTIENPTVBJTEVfREVGSU5JVElPTlMgQVJYX1ZFUlNJT049IiR7QVJYX1ZFUlNJT059IikKICBzZXRfc291cmNlX2ZpbGVzX3Byb3BlcnRpZXMoc3JjL2FwcC9tYWNfd2luZG93Lm1tIHNyYy9kdnIvaDI2NF9maWxlX21hYy5tbSBQUk9QRVJUSUVTIENPTVBJTEVfT1BUSU9OUyAiLWZvYmpjLWFyYyIpCiAgc2V0X3NvdXJjZV9maWxlc19wcm9wZXJ0aWVzKCR7Q01BS0VfQ1VSUkVOVF9TT1VSQ0VfRElSfS9tYWMvUGxheVJYLWNuLmljbnMgUFJPUEVSVElFUyBNQUNPU1hfUEFDS0FHRV9MT0NBVElPTiAiUmVzb3VyY2VzIikKCiAgIyB0YXJnZXQgfCBhcHAgbmFtZSB8IGJ1bmRsZSBpZCBzdWZmaXggfCBzb3VyY2VzIHwgZGVmaW5pdGlvbnMKICBzZXQoX21hY19hcHBzICJQbGF5UlgtY258UGxheSBSWC1jbnxwbGF5cngtY258c3JjL3JhZGlvL2FkYXB0ZXJzLmNwcHxBUlhfRURJVElPTl9SWCIKICAgICAgICAgICAgICAgICJQbGF5Ulhfc2ltfFBsYXkgUlggU2ltfHBsYXlyeC5zaW18c3JjL3NpbS9zaW1fcmVjZWl2ZXIuY3BwLHNyYy9zaW0vc2ltX2FkYXB0ZXJzLmNwcHxBUlhfRURJVElPTl9SWCxBTkFMT0dSWF9TSU0iKQogIGZvcmVhY2goX2FwcCAke19tYWNfYXBwc30pCiAgICBzdHJpbmcoUkVQTEFDRSAifCIgIjsiIF9mICIke19hcHB9IikKICAgIGxpc3QoR0VUIF9mIDAgdCkKICAgIGxpc3QoR0VUIF9mIDEgcHJvZHVjdCkKICAgIGxpc3QoR0VUIF9mIDIgaWRzdWZmaXgpCiAgICBsaXN0KEdFVCBfZiAzIGV4dHJhKQogICAgbGlzdChHRVQgX2YgNCBkZWZzKQogICAgc3RyaW5nKFJFUExBQ0UgIiwiICI7IiBleHRyYSAiJHtleHRyYX0iKQogICAgc3RyaW5nKFJFUExBQ0UgIiwiICI7IiBkZWZzICIke2RlZnN9IikKICAgIGFkZF9leGVjdXRhYmxlKCR7dH0gTUFDT1NYX0JVTkRMRSAke01BQ19DT01NT059ICR7ZXh0cmF9ICR7Q01BS0VfQ1VSUkVOVF9TT1VSQ0VfRElSfS9tYWMvUGxheVJYLWNuLmljbnMpCiAgICB0YXJnZXRfY29tcGlsZV9kZWZpbml0aW9ucygke3R9IFBSSVZBVEUgJHtkZWZzfSkKICAgIHRhcmdldF9pbmNsdWRlX2RpcmVjdG9yaWVzKCR7dH0gQkVGT1JFIFBSSVZBVEUgJHtNQUNfSU5DTFVERVN9KQogICAgdGFyZ2V0X2xpbmtfbGlicmFyaWVzKCR7dH0gUFJJVkFURSBrZXB5dXJfZHNwIGhkel9kc3Agd3NkcmNvcmUgUGtnQ29uZmlnOjpUVVJCT0pQRUcKICAgICAgICAgICAgICAgICAgICAgICAgICAiLWZyYW1ld29yayBDb2NvYSIgIi1mcmFtZXdvcmsgV2ViS2l0IiAiLWZyYW1ld29yayBBVkZvdW5kYXRpb24iICItZnJhbWV3b3JrIENvcmVNZWRpYSIKICAgICAgICAgICAgICAgICAgICAgICAgICAiLWZyYW1ld29yayBDb3JlVmlkZW8iICItZnJhbWV3b3JrIFZpZGVvVG9vbGJveCIgIi1mcmFtZXdvcmsgRm91bmRhdGlvbiIpCiAgICB0YXJnZXRfY29tcGlsZV9vcHRpb25zKCR7dH0gUFJJVkFURSAtTzIgLVdhbGwgLVduby1mb3JtYXQpCiAgICBzZXRfdGFyZ2V0X3Byb3BlcnRpZXMoJHt0fSBQUk9QRVJUSUVTCiAgICAgIE9VVFBVVF9OQU1FICIke3Byb2R1Y3R9IgogICAgICBNQUNPU1hfQlVORExFX0lORk9fUExJU1QgJHtDTUFLRV9DVVJSRU5UX1NPVVJDRV9ESVJ9L21hYy9JbmZvLnBsaXN0LmluCiAgICAgIE1BQ09TWF9CVU5ETEVfSUNPTl9GSUxFICJQbGF5UlgtY24uaWNucyIKICAgICAgTUFDT1NYX0JVTkRMRV9CVU5ETEVfTkFNRSAiJHtwcm9kdWN0fSIKICAgICAgTUFDT1NYX0JVTkRMRV9HVUlfSURFTlRJRklFUiAiaW8uZ2l0aHViLnBsYXlyeC4ke2lkc3VmZml4fSIKICAgICAgTUFDT1NYX0JVTkRMRV9TSE9SVF9WRVJTSU9OX1NUUklORyAiJHtBUlhfVkVSU0lPTl9TSE9SVH0iICAjIG1hY09TIHdhbnRzIHgueS56IGhlcmU7IHRoZSBidWlsZCBudW1iZXIgaXMgaW4gdGhlIGJ1bmRsZSB2ZXJzaW9uCiAgICAgIE1BQ09TWF9CVU5ETEVfQlVORExFX1ZFUlNJT04gIiR7QVJYX1ZFUlNJT059IikKICAgICMgdGhlIHdlYiBVSSBpbnNpZGUgdGhlIGFwcDogQ29udGVudHMvUmVzb3VyY2VzL3dlYgogICAgYWRkX2N1c3RvbV9jb21tYW5kKFRBUkdFVCAke3R9IFBPU1RfQlVJTEQKICAgICAgQ09NTUFORCAke0NNQUtFX0NPTU1BTkR9IC1FIGNvcHlfZGlyZWN0b3J5ICR7Q01BS0VfQ1VSUkVOVF9TT1VSQ0VfRElSfS93ZWIgIiQ8VEFSR0VUX0JVTkRMRV9DT05URU5UX0RJUjoke3R9Pi9SZXNvdXJjZXMvd2ViIikKICBlbmRmb3JlYWNoKCkKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBMaW51eAplbHNlKCkKICAjIGhlYWRsZXNzOiBubyB3aW5kb3c7IHRoZSBVSSBpbiBhIGJyb3dzZXIgYXQgaHR0cDovLzx0aGlzLWNvbXB1dGVyPjo4MDkwLwogIGZpbmRfcGFja2FnZShQa2dDb25maWcgUkVRVUlSRUQpCiAgZmluZF9wYWNrYWdlKFRocmVhZHMgUkVRVUlSRUQpCiAgcGtnX2NoZWNrX21vZHVsZXMoVFVSQk9KUEVHIFJFUVVJUkVEIElNUE9SVEVEX1RBUkdFVCBsaWJ0dXJib2pwZWcpCiAgIyB0aGUgYXBwIHdpbmRvdyBvbiBhIExpbnV4IGRlc2t0b3A6IFdlYktpdEdUSyB0aHJvdWdoIHdlYnZpZXcgKGFzIFdlYlZpZXcyIC8gV0tXZWJWaWV3IG9uIFdpbmRvd3MgLyBtYWNPUykuIFdpdGhvdXQKICAjIGl0IChSYXNwYmVycnkgUGkgT1MgTGl0ZSwgYSBzZXJ2ZXIpIHRoZSBhcHAgaXMgaGVhZGxlc3Mgb25seTsgd2l0aCBpdCwgaXQgaXMgc3RpbGwgaGVhZGxlc3Mgd2l0aG91dCBhIGRpc3BsYXkuCiAgb3B0aW9uKEFSWF9MSU5VWF9XSU5ET1cgIkxpbnV4OiB0aGUgYXBwIHdpbmRvdyAobmVlZHMgV2ViS2l0R1RLOiB3ZWJraXQyZ3RrLTQuMSBvciB3ZWJraXRndGstNi4wKSIgT04pCiAgaWYoQVJYX0xJTlVYX1dJTkRPVykKICAgIHBrZ19jaGVja19tb2R1bGVzKFdFQktJVCBRVUlFVCBJTVBPUlRFRF9UQVJHRVQgZ3RrKy0zLjAgd2Via2l0Mmd0ay00LjEpCiAgICBpZihOT1QgV0VCS0lUX0ZPVU5EKQogICAgICBwa2dfY2hlY2tfbW9kdWxlcyhXRUJLSVQgUVVJRVQgSU1QT1JURURfVEFSR0VUIGd0azQgd2Via2l0Z3RrLTYuMCkKICAgIGVuZGlmKCkKICAgIGlmKFdFQktJVF9GT1VORCkKICAgICAgbWVzc2FnZShTVEFUVVMgIkxpbnV4OiB0aGUgYXBwIHdpbmRvdyAoV2ViS2l0R1RLKSIpCiAgICBlbHNlKCkKICAgICAgbWVzc2FnZShTVEFUVVMgIkxpbnV4OiBXZWJLaXRHVEsgbm90IGZvdW5kICh3ZWJraXQyZ3RrLTQuMSk6IGhlYWRsZXNzIG9ubHkiKQogICAgZW5kaWYoKQogIGVuZGlmKCkKICBzZXQoTElOVVhfQ09NTU9OIHNyYy9hcHAvbWFpbi5jcHAgc3JjL3JhZGlvL3JhZGlvLmNwcCBzcmMvcmFkaW8vcmFkaW9faGR6LmNwcCBzcmMvcmFkaW8vaGR6X3JlcGFpci5jcHAgc3JjL3BsYXRmb3JtL3BlcmYuY3BwIHNyYy9yYWRpby9jb21iaW5lLmNwcCBzcmMvcmFkaW8vZnVzZS5jcHAgc3JjL2ZlZWRzL2ZlZWRfc2VydmVyLmNwcAogICAgICAgICAgICAgICAgICAgc3JjL2R2ci9kdnIuY3BwIHNyYy9kdnIvaDI2NF9maWxlX2xpbnV4LmNwcAogICAgICAgICAgICAgICAgICAgc3JjL3RpbWluZy90aW1pbmcuY3BwIHNyYy9zdHJlYW0vbGl2ZV9vdXQuY3BwIHNyYy9jYXB0dXJlL2NhcHR1cmVfc3R1Yi5jcHAgc3JjL2NhcHR1cmUvbmV0X2ZlZWQuY3BwKQogIHNldF9zb3VyY2VfZmlsZXNfcHJvcGVydGllcyhzcmMvYXBwL21haW4uY3BwIFBST1BFUlRJRVMgQ09NUElMRV9ERUZJTklUSU9OUyBBUlhfVkVSU0lPTj0iJHtBUlhfVkVSU0lPTn0iKQogIGFkZF9leGVjdXRhYmxlKFBsYXlSWCAke0xJTlVYX0NPTU1PTn0gc3JjL3JhZGlvL2FkYXB0ZXJzLmNwcCkKICBhZGRfZXhlY3V0YWJsZShQbGF5Ulhfc2ltICR7TElOVVhfQ09NTU9OfSAke1NJTV9TT1VSQ0VTfSkKICB0YXJnZXRfY29tcGlsZV9kZWZpbml0aW9ucyhQbGF5Ulhfc2ltIFBSSVZBVEUgQU5BTE9HUlhfU0lNKQogIHNldF90YXJnZXRfcHJvcGVydGllcyhQbGF5UlggUFJPUEVSVElFUyBPVVRQVVRfTkFNRSBwbGF5LXJ4KQogIHNldF90YXJnZXRfcHJvcGVydGllcyhQbGF5Ulhfc2ltIFBST1BFUlRJRVMgT1VUUFVUX05BTUUgcGxheS1yeC1zaW0pCiAgZm9yZWFjaCh0IFBsYXlSWCBQbGF5Ulhfc2ltKQogICAgdGFyZ2V0X2NvbXBpbGVfZGVmaW5pdGlvbnMoJHt0fSBQUklWQVRFIEFSWF9FRElUSU9OX1JYKQogICAgdGFyZ2V0X2luY2x1ZGVfZGlyZWN0b3JpZXMoJHt0fSBCRUZPUkUgUFJJVkFURSBzcmMvY2FwdHVyZSBzcmMvc3RyZWFtIHNyYy9wbGF0Zm9ybSBzcmMvYXBwIHNyYy9yYWRpbyBzcmMvZmVlZHMgc3JjL3NpbSBzcmMvdGltaW5nIHNyYy9kdnIpCiAgICB0YXJnZXRfbGlua19saWJyYXJpZXMoJHt0fSBQUklWQVRFIGtlcHl1cl9kc3AgaGR6X2RzcCB3c2RyY29yZSBQa2dDb25maWc6OlRVUkJPSlBFRyBUaHJlYWRzOjpUaHJlYWRzKQogICAgaWYoV0VCS0lUX0ZPVU5EKQogICAgICB0YXJnZXRfY29tcGlsZV9kZWZpbml0aW9ucygke3R9IFBSSVZBVEUgQVJYX0xJTlVYX1dJTkRPVykKICAgICAgdGFyZ2V0X2luY2x1ZGVfZGlyZWN0b3JpZXMoJHt0fSBQUklWQVRFIHRoaXJkX3BhcnR5L3dlYnZpZXcpCiAgICAgIHRhcmdldF9saW5rX2xpYnJhcmllcygke3R9IFBSSVZBVEUgUGtnQ29uZmlnOjpXRUJLSVQpCiAgICBlbmRpZigpCiAgICB0YXJnZXRfY29tcGlsZV9vcHRpb25zKCR7dH0gUFJJVkFURSAtTzMgLVdhbGwgLVduby1mb3JtYXQpICAjIC1PMyBsaWtlIGtlcHl1cl9kc3A6IHRoZSByYWRpbyB3b3JrIGlzIENQVS1ib3VuZCBvbiBhIFBpCiAgZW5kZm9yZWFjaCgpCmVuZGlmKCkK
+cmake_minimum_required(VERSION 3.22)
+project(playrx C CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+# Play RX builds on:
+#   Windows  MSYS2 UCRT64 (README.md)                    PlayRX.exe, PlayRX_sim.exe, PlayLeagueCam.dll
+#   macOS    Apple silicon, Homebrew (docs/INSTALL-MAC.md) "Play RX.app" (mac/build.sh does all of it)
+#   Linux    Debian / Ubuntu / Raspberry Pi OS (docs/INSTALL-LINUX.md)   play-rx, headless (linux/install.sh)
+
+set(COMPAT_DIR ${CMAKE_CURRENT_SOURCE_DIR}/src/platform/compat)  # <sys/resource.h> for kepyur's radio on Windows
+
+# the release number shown in the window title and the UI: the VERSION file (CMake re-runs when it changes)
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/VERSION")
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/VERSION" ARX_VERSION)
+string(STRIP "${ARX_VERSION}" ARX_VERSION)
+
+if(WIN32)
+  # Keep <windows.h> (pulled in by libusb.h) from defining min/max and other noise.
+  add_compile_definitions(NOMINMAX WIN32_LEAN_AND_MEAN)
+  # The patched libusb (scripts/build-libusb.sh: WinUSB RAW_IO on request) ahead of MSYS2's, so devourer's
+  # pkg_check_modules(libusb-1.0) finds it. Without it the build still works, but 40 MS/s does not stream.
+  set(ARX_LIBUSB_DIR "C:/msys64/opt/arx-libusb" CACHE PATH "patched libusb install (scripts/build-libusb.sh)")
+  if(EXISTS "${ARX_LIBUSB_DIR}/lib/pkgconfig/libusb-1.0.pc")
+    set(ENV{PKG_CONFIG_PATH} "${ARX_LIBUSB_DIR}/lib/pkgconfig;$ENV{PKG_CONFIG_PATH}")
+    set(ARX_LIBUSB_DLL "${ARX_LIBUSB_DIR}/bin/libusb-1.0.dll")
+    message(STATUS "Play RX: patched libusb from ${ARX_LIBUSB_DIR}")
+  else()
+    get_filename_component(_mingw_bin_l "${CMAKE_CXX_COMPILER}" DIRECTORY)
+    set(ARX_LIBUSB_DLL "${_mingw_bin_l}/libusb-1.0.dll")
+    message(WARNING "Play RX: patched libusb not found (run scripts/build-libusb.sh): 40 MS/s will not stream")
+  endif()
+endif()
+
+if(APPLE)
+  enable_language(OBJCXX)
+  # Homebrew's libraries (libusb, jpeg-turbo): Apple silicon /opt/homebrew, Intel /usr/local
+  foreach(_brew /opt/homebrew /usr/local)
+    if(EXISTS ${_brew}/lib/pkgconfig)
+      set(ENV{PKG_CONFIG_PATH} "${_brew}/lib/pkgconfig:${_brew}/opt/jpeg-turbo/lib/pkgconfig:${_brew}/opt/libusb/lib/pkgconfig:$ENV{PKG_CONFIG_PATH}")
+    endif()
+  endforeach()
+endif()
+
+# The adapter's on-chip programs (wifi-sdr's src/fw/*.S, MIPS) come prebuilt in fw/prebuilt-fw, through fw/mips-stub.sh
+# standing in for the mipsel binutils. -DARX_ASSEMBLE_FW=ON assembles them from source instead (needs
+# mipsel-linux-gnu-as / ld / objcopy; pass MIPS_AS, MIPS_LD, MIPS_OBJCOPY if they are not on PATH).
+option(ARX_ASSEMBLE_FW "assemble the adapter's on-chip programs with mipsel binutils instead of fw/prebuilt-fw" OFF)
+if(NOT ARX_ASSEMBLE_FW)
+  set(_stub ${CMAKE_CURRENT_SOURCE_DIR}/fw/mips-stub.sh)
+  if(WIN32)
+    find_program(ARX_SH sh REQUIRED)  # MSYS2's
+    set(_mips_stub ${ARX_SH} ${_stub})
+  else()
+    execute_process(COMMAND chmod +x ${_stub})
+    set(_mips_stub ${_stub})
+  endif()
+  set(MIPS_AS "${_mips_stub}" CACHE STRING "" FORCE)
+  set(MIPS_LD "${_mips_stub}" CACHE STRING "" FORCE)
+  set(MIPS_OBJCOPY "${_mips_stub}" CACHE STRING "" FORCE)
+  # A build folder from before an on-chip program changed keeps the old one (its rule only looks at the .S): make it again
+  file(GLOB _fw_bins CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/fw/prebuilt-fw/*.bin)
+  set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${_fw_bins})
+  foreach(_bin ${_fw_bins})
+    get_filename_component(_n ${_bin} NAME_WE)
+    set(_was ${CMAKE_CURRENT_BINARY_DIR}/kepyur/wifi-sdr/fw/${_n})
+    if(EXISTS ${_was}.bin)
+      file(SHA256 ${_bin} _new_sum)
+      file(SHA256 ${_was}.bin _old_sum)
+      if(NOT _new_sum STREQUAL _old_sum)
+        file(REMOVE ${_was}.h)
+        message(STATUS "on-chip program ${_n}: changed, made again")
+      endif()
+    endif()
+  endforeach()
+endif()
+
+# kepyur's native code (with patches/ applied): the video decoder + scanner DSP (kepyur_dsp) and wifi-sdr +
+# devourer + libusb (wsdrcore)
+add_subdirectory(third_party/kepyur/native kepyur)
+if(WIN32)
+  foreach(t kepyur_radio kp_sim)
+    if(TARGET ${t})
+      target_include_directories(${t} BEFORE PRIVATE ${COMPAT_DIR})
+    endif()
+  endforeach()
+  foreach(t kp_live kp_sim)
+    if(TARGET ${t})
+      target_compile_definitions(${t} PRIVATE SIGPIPE=SIGTERM)
+    endif()
+  endforeach()
+endif()
+
+# test signals for the simulated build (PlayRX_sim): rec/sim_*.cs16
+add_executable(gen_testsignal tools/gen_testsignal.cpp)
+target_compile_options(gen_testsignal PRIVATE -O2 -Wall)
+
+if(NOT TARGET wsdrcore)
+  message(FATAL_ERROR "wsdrcore missing: git submodule update --init --recursive, then apply patches/ (README.md)")
+endif()
+
+#   PlayRX      the app: real adapters
+#   PlayRX_sim  the same with virtual adapters and transmitters (src/sim), for trying it without hardware
+set(SIM_SOURCES src/sim/sim_receiver.cpp src/sim/sim_adapters.cpp)
+
+# fuse.cpp is sums over samples: -ffast-math lets the compiler do several at once
+set_source_files_properties(src/radio/fuse.cpp PROPERTIES COMPILE_OPTIONS "-O3;-ffast-math")
+
+# ---------------------------------------------------------------------------------------------------- Windows
+if(WIN32)
+  set(APP_COMMON src/app/main.cpp src/radio/radio.cpp src/radio/radio_hdz.cpp src/radio/hdz_repair.cpp src/platform/perf.cpp src/radio/combine.cpp src/radio/fuse.cpp
+                 src/dvr/dvr.cpp src/dvr/h264_file.cpp
+                 src/feeds/feed_server.cpp src/timing/timing.cpp src/platform/win_libusb_env.cpp src/stream/live_out.cpp
+                 src/stream/rtmp.cpp src/stream/live_encoder_win.cpp src/vcam/vcam_writer.cpp src/lowlat/lowlat_win.cpp src/capture/capture_win.cpp
+                 src/capture/net_feed.cpp)
+  set(APP_INCLUDES src/capture src/vcam src/lowlat src/stream src/platform src/radio src/feeds src/sim src/timing src/dvr)
+  # the window: WebView2 through webview (header-only, MSYS2 mingw-w64-ucrt-x86_64-webview)
+  set(APP_LIBS kepyur_dsp hdz_dsp wsdrcore user32 shell32 ws2_32 windowscodecs ole32 oleaut32 advapi32 shlwapi version bcrypt winmm
+               mf mfplat mfreadwrite mfuuid uuid strmiids d3d11 dxgi setupapi cfgmgr32 powrprof)
+
+  add_executable(PlayRX WIN32 ${APP_COMMON} src/radio/adapters.cpp)
+  add_executable(PlayRX_sim WIN32 ${APP_COMMON} ${SIM_SOURCES})
+  target_compile_definitions(PlayRX_sim PRIVATE ANALOGRX_SIM)
+  set_source_files_properties(src/app/main.cpp PROPERTIES COMPILE_DEFINITIONS ARX_VERSION="${ARX_VERSION}")
+
+  get_filename_component(_mingw_bin "${CMAKE_CXX_COMPILER}" DIRECTORY)
+  foreach(t PlayRX PlayRX_sim)
+    target_compile_definitions(${t} PRIVATE ARX_EDITION_RX)
+    target_include_directories(${t} BEFORE PRIVATE ${COMPAT_DIR} ${APP_INCLUDES})
+    target_link_libraries(${t} PRIVATE ${APP_LIBS})
+    target_compile_options(${t} PRIVATE -O2 -Wall -Wno-format)  # %zu: MinGW false alarm (UCRT has it)
+    target_link_options(${t} PRIVATE -static-libgcc -static-libstdc++)
+    # the MinGW runtime DLLs next to the app, so it starts outside the MSYS2 shell
+    foreach(dll "${ARX_LIBUSB_DLL}" "${_mingw_bin}/libwinpthread-1.dll")
+      add_custom_command(TARGET ${t} POST_BUILD COMMAND ${CMAKE_COMMAND} -E copy_if_different "${dll}" "$<TARGET_FILE_DIR:${t}>")
+    endforeach()
+  endforeach()
+
+  # the virtual cameras ("Play RX Pilot 1" ...): a DirectShow source DLL that FPV Trackside, OBS and others load,
+  # fed from the app's shared memory (src/vcam/vcam_shared.h); self-contained (no MinGW runtime DLLs). The file keeps
+  # its original name, PlayLeagueCam.dll, so cameras registered by earlier installs keep working.
+  add_library(PlayLeagueCam SHARED src/vcam/vcam_filter.cpp)
+  set_target_properties(PlayLeagueCam PROPERTIES PREFIX "" OUTPUT_NAME PlayLeagueCam)
+  target_include_directories(PlayLeagueCam PRIVATE src/vcam)
+  target_compile_options(PlayLeagueCam PRIVATE -O2 -Wall)
+  target_link_libraries(PlayLeagueCam PRIVATE ole32 oleaut32 uuid strmiids gdi32 user32 advapi32)
+  target_link_options(PlayLeagueCam PRIVATE -static)
+
+# ---------------------------------------------------------------------------------------------------- macOS
+elseif(APPLE)
+  find_package(PkgConfig REQUIRED)
+  pkg_check_modules(TURBOJPEG REQUIRED IMPORTED_TARGET libturbojpeg)
+  set(MAC_COMMON src/app/main.cpp src/platform/perf.cpp src/app/mac_window.mm src/radio/radio.cpp src/radio/radio_hdz.cpp src/radio/hdz_repair.cpp src/radio/combine.cpp src/radio/fuse.cpp
+                 src/dvr/dvr.cpp src/dvr/h264_file_mac.mm
+                 src/feeds/feed_server.cpp src/timing/timing.cpp src/stream/live_out.cpp src/stream/rtmp.cpp
+                 src/stream/live_encoder_mac.mm src/capture/capture_stub.cpp src/capture/net_feed.cpp)
+  set(MAC_INCLUDES src/capture src/stream src/platform src/app src/radio src/feeds src/sim src/timing src/dvr third_party/webview)
+  string(REGEX MATCH "^[0-9]+[.][0-9]+[.][0-9]+" ARX_VERSION_SHORT "${ARX_VERSION}")
+  set_source_files_properties(src/app/main.cpp PROPERTIES COMPILE_DEFINITIONS ARX_VERSION="${ARX_VERSION}")
+  set_source_files_properties(src/app/mac_window.mm src/dvr/h264_file_mac.mm PROPERTIES COMPILE_OPTIONS "-fobjc-arc")
+  set_source_files_properties(${CMAKE_CURRENT_SOURCE_DIR}/mac/PlayRX-cn.icns PROPERTIES MACOSX_PACKAGE_LOCATION "Resources")
+
+  # target | app name | bundle id suffix | sources | definitions
+  set(_mac_apps "PlayRX-cn|Play RX-cn|playrx-cn|src/radio/adapters.cpp|ARX_EDITION_RX"
+                "PlayRX_sim|Play RX Sim|playrx.sim|src/sim/sim_receiver.cpp,src/sim/sim_adapters.cpp|ARX_EDITION_RX,ANALOGRX_SIM")
+  foreach(_app ${_mac_apps})
+    string(REPLACE "|" ";" _f "${_app}")
+    list(GET _f 0 t)
+    list(GET _f 1 product)
+    list(GET _f 2 idsuffix)
+    list(GET _f 3 extra)
+    list(GET _f 4 defs)
+    string(REPLACE "," ";" extra "${extra}")
+    string(REPLACE "," ";" defs "${defs}")
+    add_executable(${t} MACOSX_BUNDLE ${MAC_COMMON} ${extra} ${CMAKE_CURRENT_SOURCE_DIR}/mac/PlayRX-cn.icns)
+    target_compile_definitions(${t} PRIVATE ${defs})
+    target_include_directories(${t} BEFORE PRIVATE ${MAC_INCLUDES})
+    target_link_libraries(${t} PRIVATE kepyur_dsp hdz_dsp wsdrcore PkgConfig::TURBOJPEG
+                          "-framework Cocoa" "-framework WebKit" "-framework AVFoundation" "-framework CoreMedia"
+                          "-framework CoreVideo" "-framework VideoToolbox" "-framework Foundation")
+    target_compile_options(${t} PRIVATE -O2 -Wall -Wno-format)
+    set_target_properties(${t} PROPERTIES
+      OUTPUT_NAME "${product}"
+      MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_SOURCE_DIR}/mac/Info.plist.in
+      MACOSX_BUNDLE_ICON_FILE "PlayRX-cn.icns"
+      MACOSX_BUNDLE_BUNDLE_NAME "${product}"
+      MACOSX_BUNDLE_GUI_IDENTIFIER "io.github.playrx.${idsuffix}"
+      MACOSX_BUNDLE_SHORT_VERSION_STRING "${ARX_VERSION_SHORT}"  # macOS wants x.y.z here; the build number is in the bundle version
+      MACOSX_BUNDLE_BUNDLE_VERSION "${ARX_VERSION}")
+    # the web UI inside the app: Contents/Resources/web
+    add_custom_command(TARGET ${t} POST_BUILD
+      COMMAND ${CMAKE_COMMAND} -E copy_directory ${CMAKE_CURRENT_SOURCE_DIR}/web "$<TARGET_BUNDLE_CONTENT_DIR:${t}>/Resources/web")
+  endforeach()
+
+# ---------------------------------------------------------------------------------------------------- Linux
+else()
+  # headless: no window; the UI in a browser at http://<this-computer>:8090/
+  find_package(PkgConfig REQUIRED)
+  find_package(Threads REQUIRED)
+  pkg_check_modules(TURBOJPEG REQUIRED IMPORTED_TARGET libturbojpeg)
+  # the app window on a Linux desktop: WebKitGTK through webview (as WebView2 / WKWebView on Windows / macOS). Without
+  # it (Raspberry Pi OS Lite, a server) the app is headless only; with it, it is still headless without a display.
+  option(ARX_LINUX_WINDOW "Linux: the app window (needs WebKitGTK: webkit2gtk-4.1 or webkitgtk-6.0)" ON)
+  if(ARX_LINUX_WINDOW)
+    pkg_check_modules(WEBKIT QUIET IMPORTED_TARGET gtk+-3.0 webkit2gtk-4.1)
+    if(NOT WEBKIT_FOUND)
+      pkg_check_modules(WEBKIT QUIET IMPORTED_TARGET gtk4 webkitgtk-6.0)
+    endif()
+    if(WEBKIT_FOUND)
+      message(STATUS "Linux: the app window (WebKitGTK)")
+    else()
+      message(STATUS "Linux: WebKitGTK not found (webkit2gtk-4.1): headless only")
+    endif()
+  endif()
+  set(LINUX_COMMON src/app/main.cpp src/radio/radio.cpp src/radio/radio_hdz.cpp src/radio/hdz_repair.cpp src/platform/perf.cpp src/radio/combine.cpp src/radio/fuse.cpp src/feeds/feed_server.cpp
+                   src/dvr/dvr.cpp src/dvr/h264_file_linux.cpp
+                   src/timing/timing.cpp src/stream/live_out.cpp src/capture/capture_stub.cpp src/capture/net_feed.cpp)
+  set_source_files_properties(src/app/main.cpp PROPERTIES COMPILE_DEFINITIONS ARX_VERSION="${ARX_VERSION}")
+  add_executable(PlayRX ${LINUX_COMMON} src/radio/adapters.cpp)
+  add_executable(PlayRX_sim ${LINUX_COMMON} ${SIM_SOURCES})
+  target_compile_definitions(PlayRX_sim PRIVATE ANALOGRX_SIM)
+  set_target_properties(PlayRX PROPERTIES OUTPUT_NAME play-rx)
+  set_target_properties(PlayRX_sim PROPERTIES OUTPUT_NAME play-rx-sim)
+  foreach(t PlayRX PlayRX_sim)
+    target_compile_definitions(${t} PRIVATE ARX_EDITION_RX)
+    target_include_directories(${t} BEFORE PRIVATE src/capture src/stream src/platform src/app src/radio src/feeds src/sim src/timing src/dvr)
+    target_link_libraries(${t} PRIVATE kepyur_dsp hdz_dsp wsdrcore PkgConfig::TURBOJPEG Threads::Threads)
+    if(WEBKIT_FOUND)
+      target_compile_definitions(${t} PRIVATE ARX_LINUX_WINDOW)
+      target_include_directories(${t} PRIVATE third_party/webview)
+      target_link_libraries(${t} PRIVATE PkgConfig::WEBKIT)
+    endif()
+    target_compile_options(${t} PRIVATE -O3 -Wall -Wno-format)  # -O3 like kepyur_dsp: the radio work is CPU-bound on a Pi
+  endforeach()
+endif()

@@ -1,1 +1,33 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IC0gMjAyMSBSZWFsdGVrIENvcnBvcmF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0DQogKiB1bmRlciB0aGUgdGVybXMgb2YgdmVyc2lvbiAyIG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSBhcw0KICogcHVibGlzaGVkIGJ5IHRoZSBGcmVlIFNvZnR3YXJlIEZvdW5kYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGRpc3RyaWJ1dGVkIGluIHRoZSBob3BlIHRoYXQgaXQgd2lsbCBiZSB1c2VmdWwsIGJ1dCBXSVRIT1VUDQogKiBBTlkgV0FSUkFOVFk7IHdpdGhvdXQgZXZlbiB0aGUgaW1wbGllZCB3YXJyYW50eSBvZiBNRVJDSEFOVEFCSUxJVFkgb3INCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiBTZWUgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGZvcg0KICogbW9yZSBkZXRhaWxzLg0KICoNCiAqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKi8NCiNpZm5kZWYgX19IQUxCQl9CQl9XUkFQUEVSX0hfXw0KI2RlZmluZSBfX0hBTEJCX0JCX1dSQVBQRVJfSF9fDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0RlZmluZV0gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNkZWZpbmUgQU5UX0dBSU5fMlA0RyAxNAkvLyAzLjUgZGJpLCBhbnQgZ2FpbiBkaXZpZGVkIGJ5IDQNCiNkZWZpbmUgQU5UX0dBSU5fNTZHICAyMAkvLyA1IGRiaSwgYW50IGdhaW4gZGl2aWRlZCBieSA0DQoNCg0KDQpzdHJ1Y3QgYmJfaW5mbzsNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1BycHRvdHlwZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCi8vdm9pZCBoYWxiYl90bWFjX2ZvcmNlX3R4X3B3cihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHM4IHB3X3ZhbCwgdTggbl9wYXRoLCB1OCBkYndfaWR4LCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9iYl93cmFwX3RwdV9zZXRfYWxsKHN0cnVjdCBiYl9pbmZvKiBiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfYmJfd3JhcF9pbml0KHN0cnVjdCBiYl9pbmZvICpiYl8wLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9iYl93cmFwX2RiZ19iZShzdHJ1Y3QgYmJfaW5mbyAqYmIsIGNoYXIgaW5wdXRbXVsxNl0sIHUzMiAqX3VzZWQsDQoJCQkgIGNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQp2b2lkIGhhbGJiX2JiX3dyYXBfYmVfc2V0X3B3cl9yZWZfYWxsKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCi8vdm9pZCBoYWxiYl9iYl93cmFwX3NldF90eF9zcmMoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBvcHRpb24sIHM4IHB3X3ZhbCwgdTggbl9wYXRoLCB1OCBkYndfaWR4LCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KI2VuZGlmDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2019 - 2021 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef __HALBB_BB_WRAPPER_H__
+#define __HALBB_BB_WRAPPER_H__
+
+/*@--------------------------[Define] ---------------------------------------*/
+#define ANT_GAIN_2P4G 14	// 3.5 dbi, ant gain divided by 4
+#define ANT_GAIN_56G  20	// 5 dbi, ant gain divided by 4
+
+
+
+struct bb_info;
+/*@--------------------------[Prptotype]-------------------------------------*/
+//void halbb_tmac_force_tx_pwr(struct bb_info *bb, s8 pw_val, u8 n_path, u8 dbw_idx, enum phl_phy_idx phy_idx);
+void halbb_bb_wrap_tpu_set_all(struct bb_info* bb, enum phl_phy_idx phy_idx);
+void halbb_bb_wrap_init(struct bb_info *bb_0, enum phl_phy_idx phy_idx);
+void halbb_bb_wrap_dbg_be(struct bb_info *bb, char input[][16], u32 *_used,
+			  char *output, u32 *_out_len);
+void halbb_bb_wrap_be_set_pwr_ref_all(struct bb_info *bb, enum phl_phy_idx phy_idx);
+//void halbb_bb_wrap_set_tx_src(struct bb_info *bb, u8 option, s8 pw_val, u8 n_path, u8 dbw_idx, enum phl_phy_idx phy_idx);
+#endif

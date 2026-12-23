@@ -1,1 +1,61 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfODg1MkJfRldPRkxEX0FQSV9IX18NCiNkZWZpbmUgX19IQUxCQl84ODUyQl9GV09GTERfQVBJX0hfXw0KI2lmZGVmIEJCXzg4NTJCX1NVUFBPUlQNCiNpZmRlZiBIQUxCQl9DT05GSUdfUlVOX0lOX0RSVg0KI2luY2x1ZGUgIi4uL2hhbGJiX2FwaS5oIg0KI2luY2x1ZGUgIi4uL2hhbGJiX2Z3b2ZsZF9leC5oIg0KI2VuZGlmDQoNCg0KLypALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS1bRGVmaW5lXSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0qLw0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtFbnVtXS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0KDQpzdHJ1Y3QgYmJfaW5mbzsNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1BycHRvdHlwZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNpZmRlZiBIQUxCQl9GV19PRkxEX1NVUFBPUlQNCnZvaWQgaGFsYmJfZndvZmxkX2JiX3Jlc2V0Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCmJvb2wgaGFsYmJfZndjZmdfYmJfcGh5Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyIGFkZHIsIHUzMiBkYXRhLA0KCQkJICAgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQpib29sIGhhbGJiX2Z3b2ZsZF9jdHJsX2NoXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggY2VudHJhbF9jaCwgZW51bSBiYW5kX3R5cGUgYmFuZCwNCgkJCSBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KYm9vbCBoYWxiYl9md29mbGRfY3RybF9id19jaF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IHByaV9jaCwgdTggY2VudHJhbF9jaCwNCgkJCSAgICBlbnVtIGNoYW5uZWxfd2lkdGggYncsIGVudW0gYmFuZF90eXBlIGJhbmQsDQoJCQkgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfZndvZmxkX2N0cmxfY2NrX2VuXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBjY2tfZW4sDQoJCQkgICAgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQp2b2lkIGhhbGJiX2Z3b2ZsZF9zZXRfZWZ1c2VfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9md29mbGRfc2V0X2dhaW5fZXJyb3JfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLCBlbnVtIGJhbmRfdHlwZSBiYW5kX3R5cGUpOw0Kdm9pZCBoYWxiYl9md29mbGRfc2V0X3J4c2NfcnBsX2NvbXBfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLCBlbnVtIGJhbmRfdHlwZSBiYW5kX3R5cGUpOw0Kdm9pZCBoYWxiYl9md29mbGRfc2V0X3BtYWNfdHhfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBzdHJ1Y3QgaGFsYmJfcG1hY19pbmZvICp0eF9pbmZvLA0KCQkJICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KI2VuZGlmDQojZW5kaWYNCiNlbmRpZg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_8852B_FWOFLD_API_H__
+#define __HALBB_8852B_FWOFLD_API_H__
+#ifdef BB_8852B_SUPPORT
+#ifdef HALBB_CONFIG_RUN_IN_DRV
+#include "../halbb_api.h"
+#include "../halbb_fwofld_ex.h"
+#endif
+
+
+/*@--------------------------[Define] ---------------------------------------*/
+
+/*@--------------------------[Enum]------------------------------------------*/
+
+/*@--------------------------[Structure]-------------------------------------*/
+
+
+struct bb_info;
+/*@--------------------------[Prptotype]-------------------------------------*/
+#ifdef HALBB_FW_OFLD_SUPPORT
+void halbb_fwofld_bb_reset_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx);
+bool halbb_fwcfg_bb_phy_8852b(struct bb_info *bb, u32 addr, u32 data,
+			    enum phl_phy_idx phy_idx);
+bool halbb_fwofld_ctrl_ch_8852b(struct bb_info *bb, u8 central_ch, enum band_type band,
+			 enum phl_phy_idx phy_idx);
+bool halbb_fwofld_ctrl_bw_ch_8852b(struct bb_info *bb, u8 pri_ch, u8 central_ch,
+			    enum channel_width bw, enum band_type band,
+			    enum phl_phy_idx phy_idx);
+void halbb_fwofld_ctrl_cck_en_8852b(struct bb_info *bb, bool cck_en,
+			     enum phl_phy_idx phy_idx);
+void halbb_fwofld_set_efuse_8852b(struct bb_info *bb, u8 central_ch, enum phl_phy_idx phy_idx);
+void halbb_fwofld_set_gain_error_8852b(struct bb_info *bb, u8 central_ch, enum band_type band_type);
+void halbb_fwofld_set_rxsc_rpl_comp_8852b(struct bb_info *bb, u8 central_ch, enum band_type band_type);
+void halbb_fwofld_set_pmac_tx_8852b(struct bb_info *bb, struct halbb_pmac_info *tx_info,
+			     enum phl_phy_idx phy_idx);
+#endif
+#endif
+#endif

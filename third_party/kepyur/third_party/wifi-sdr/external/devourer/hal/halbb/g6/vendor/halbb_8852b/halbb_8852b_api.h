@@ -1,1 +1,270 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMQkJfODg1MkJfQVBJX0hfXw0KI2RlZmluZSBfX0hBTEJCXzg4NTJCX0FQSV9IX18NCiNpZmRlZiBCQl84ODUyQl9TVVBQT1JUDQojaWZkZWYgSEFMQkJfQ09ORklHX1JVTl9JTl9EUlYNCiNpbmNsdWRlICIuLi9oYWxiYl9hcGkuaCINCiNlbmRpZg0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtEZWZpbmVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQojZGVmaW5lIElOVkFMSURfUkZfREFUQSAweGZmZmZmZmZmDQojZGVmaW5lIEJCX1BBVEhfTUFYXzg4NTJCIDINCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0FfMkdfODg1MkIgMHg1QkINCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0FfNUdMXzg4NTJCIDB4NUJBDQojZGVmaW5lIEdBSU5fSElERV9FRlVTRV9BXzVHTV84ODUyQiAweDVCOQ0KI2RlZmluZSBHQUlOX0hJREVfRUZVU0VfQV81R0hfODg1MkIgMHg1QjgNCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0JfMkdfODg1MkIgMHg1OTANCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0JfNUdMXzg4NTJCIDB4NThGDQojZGVmaW5lIEdBSU5fSElERV9FRlVTRV9CXzVHTV84ODUyQiAweDU4RQ0KI2RlZmluZSBHQUlOX0hJREVfRUZVU0VfQl81R0hfODg1MkIgMHg1OEQNCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0FfNkdIXzBfODg1MkJQIDB4NUI3DQojZGVmaW5lIEdBSU5fSElERV9FRlVTRV9BXzZHSF8xXzg4NTJCUCAweDVCNg0KI2RlZmluZSBHQUlOX0hJREVfRUZVU0VfQV82R0hfMl84ODUyQlAgMHg1QjUNCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0FfNkdIXzNfODg1MkJQIDB4NUI0DQojZGVmaW5lIEdBSU5fSElERV9FRlVTRV9BXzZHSF80Xzg4NTJCUCAweDVCMw0KI2RlZmluZSBHQUlOX0hJREVfRUZVU0VfQV82R0hfNV84ODUyQlAgMHg1QjINCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0FfNkdIXzZfODg1MkJQIDB4NUIxDQojZGVmaW5lIEdBSU5fSElERV9FRlVTRV9BXzZHSF83Xzg4NTJCUCAweDVCMA0KI2RlZmluZSBHQUlOX0hJREVfRUZVU0VfQl82R0hfMF84ODUyQlAgMHg1OEMNCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0JfNkdIXzFfODg1MkJQIDB4NThCDQojZGVmaW5lIEdBSU5fSElERV9FRlVTRV9CXzZHSF8yXzg4NTJCUCAweDU4QQ0KI2RlZmluZSBHQUlOX0hJREVfRUZVU0VfQl82R0hfM184ODUyQlAgMHg1ODkNCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0JfNkdIXzRfODg1MkJQIDB4NTg4DQojZGVmaW5lIEdBSU5fSElERV9FRlVTRV9CXzZHSF81Xzg4NTJCUCAweDU4Nw0KI2RlZmluZSBHQUlOX0hJREVfRUZVU0VfQl82R0hfNl84ODUyQlAgMHg1ODYNCiNkZWZpbmUgR0FJTl9ISURFX0VGVVNFX0JfNkdIXzdfODg1MkJQIDB4NTg1DQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW0VudW1dLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tW1N0cnVjdHVyZV0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCnN0cnVjdCBiYl9oMmNfbHBzX2luZm9fODg1MmIgew0KCXU4IGNlbnRyYWxfY2g7DQoJdTggcHJpX2NoOw0KCXU4IGJ3Ow0KCXU4IGJhbmRfdHlwZTsNCn07DQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLVtQcnB0b3R5cGVdLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQpzdHJ1Y3QgYmJfaW5mbzsNCnU4IGhhbGJiX2V4X2NuX3JlcG9ydF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0KDQp1OCBoYWxiYl9leF9ldm1fMXNzX3JlcG9ydF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0KdTggaGFsYmJfZXhfZXZtX21heF9yZXBvcnRfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiKTsNCnU4IGhhbGJiX2V4X2V2bV9taW5fcmVwb3J0Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYik7DQoNCmJvb2wgaGFsYmJfc2V0X3B3cl91bF90Yl9vZnN0Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwNCgkJCQkgICAgczE2IHB3X29mc3QsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQpib29sIGhhbGJiX2xwc19pbmZvXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTE2IG1hY19pZCk7DQpib29sIGhhbGJiX2xwc19jbW5faW5mb184ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0Kdm9pZCBoYWxiYl9kaWdpdGFsX2Nmb19jb21wXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgczMyIGN1cnJfY2ZvKTsNCg0Kdm9pZCBoYWxiYl90eF90cmlhbmd1bGFyX3NoYXBfY2ZnXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggc2hhcGVfaWR4LA0KCQkJCQllbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl90eF9kZmlyX3NoYXBfY2NrXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggY2gsIHU4IHNoYXBlX2lkeCwNCgkJCQkgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQp2b2lkIGhhbGJiX2JiX3Jlc2V0X2FsbF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqIGJiLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KYm9vbCBoYWxiYl9zcHVyX2xvY2F0aW9uXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggY2VudHJhbF9jaCwNCgkJCSAgICAgICBlbnVtIGNoYW5uZWxfd2lkdGggYncsIGVudW0gYmFuZF90eXBlIGJhbmQsDQoJCQkgICAgICAgdTMyICppbnRmKTsNCmJvb2wgaGFsYmJfY3RybF9id19jaF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IHByaV9jaCwgdTggY2VudHJhbF9jaCwNCgkJCSAgICBlbnVtIGNoYW5uZWxfd2lkdGggYncsIGVudW0gYmFuZF90eXBlIGJhbmQsDQoJCQkgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0KYm9vbCBoYWxiYl9jdHJsX3J4X3BhdGhfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggcnhfcGF0aCk7DQoNCmJvb2wgaGFsYmJfY3RybF90eF9wYXRoX3BtYWNfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggdHhfcGF0aCk7DQpib29sIGhhbGJiX2N0cmxfdHhfcGF0aF90bWFjXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSByZl9wYXRoIHR4X3BhdGhfMXN0cyk7DQpib29sIGhhbGJiX2N0cmxfdHhfcGF0aF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcmZfcGF0aCB0eF9wYXRoKTsNCg0KI2lmZGVmIEhBTEJCX0NPTkZJR19SVU5fSU5fRFJWDQoNCnZvaWQgaGFsYmJfZ3Bpb19jdHJsX2R1bXBfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiKTsNCg0Kdm9pZCBoYWxiYl9ncGlvX3JmbV84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gYmJfcGF0aCBwYXRoLA0KCQkJICAgIGVudW0gYmJfcmZlX3NyY19zZWwgc3JjLCBib29sIGRpc190eF9nbnRfd2wsDQoJCQkgICAgYm9vbCBhY3RpdmVfdHhfb3B0LCBib29sIGFjdF9idF9lbiwgdTggcmZtX291dHB1dF92YWwpOw0KDQp2b2lkIGhhbGJiX2dwaW9fdHJzd190YWJsZV84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gYmJfcGF0aCBwYXRoLA0KCQkJCSAgIGJvb2wgcGF0aF9lbiwgYm9vbCB0cnN3X3R4LA0KCQkJCSAgIGJvb2wgdHJzd19yeCwgYm9vbCB0cnN3LCBib29sIHRyc3dfYik7DQoNCnZvaWQgaGFsYmJfZ3Bpb19zZXR0aW5nXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggZ3Bpb19pZHgsDQoJCQkgICAgICAgIGVudW0gYmJfcGF0aCBwYXRoLCBib29sIGludiwNCgkJCSAgICAgICAgZW51bSBiYl9yZmVfc3JjX3NlbCBzcmMpOw0KDQp2b2lkIGhhbGJiX2dwaW9fc2V0dGluZ19hbGxfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCByZmVfaWR4KTsNCg0Kdm9pZCBoYWxiYl9ncGlvX3NldHRpbmdfaW5pdF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0KDQp2b2lkIGhhbGJiX2JiX3Jlc2V0Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0Kdm9pZCBoYWxiYl9kZnNfZW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuKTsNCg0Kdm9pZCBoYWxiYl9hZGNfZW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuKTsNCg0KYm9vbCBoYWxiYl9hZGNfY2ZnXzg4NTJidChzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gY2hhbm5lbF93aWR0aCBidywNCgkJCSBlbnVtIHJmX3BhdGggcGF0aCk7DQoNCmJvb2wgaGFsYmJfYWRjX2NmZ184ODUyYnB0KHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBjaGFubmVsX3dpZHRoIGJ3LA0KCQkJIGVudW0gcmZfcGF0aCBwYXRoKTsNCg0Kdm9pZCBoYWxiYl90c3NpX2NvbnRfZW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuLCBlbnVtIHJmX3BhdGggcGF0aCk7DQoNCnZvaWQgaGFsYmJfYmJfcmVzZXRfZW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQp1MzIgaGFsYmJfcmVhZF9yZl9yZWdfODg1MmJfYShzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcmZfcGF0aCBwYXRoLA0KCQkJICAgICAgdTMyIHJlZ19hZGRyLCB1MzIgYml0X21hc2spOw0KDQp1MzIgaGFsYmJfcmVhZF9yZl9yZWdfODg1MmJfZChzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcmZfcGF0aCBwYXRoLA0KCQkJICAgICAgdTMyIHJlZ19hZGRyLCB1MzIgYml0X21hc2spOw0KDQp1MzIgaGFsYmJfcmVhZF9yZl9yZWdfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggcGF0aCwgdTMyIHJlZ19hZGRyLA0KCQkJICAgIHUzMiBiaXRfbWFzayk7DQoNCmJvb2wgaGFsYmJfd3JpdGVfcmZfcmVnXzg4NTJiX2Eoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggcGF0aCwNCgkJCQl1MzIgcmVnX2FkZHIsIHUzMiBiaXRfbWFzaywgdTMyIGRhdGEpOw0KDQpib29sIGhhbGJiX3dyaXRlX3JmX3JlZ184ODUyYl9kKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSByZl9wYXRoIHBhdGgsDQoJCQkJdTMyIHJlZ19hZGRyLCB1MzIgYml0X21hc2ssIHUzMiBkYXRhKTsNCg0KYm9vbCBoYWxiYl93cml0ZV9yZl9yZWdfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggcGF0aCwgdTMyIHJlZ19hZGRyLA0KCQkJICAgICAgdTMyIGJpdF9tYXNrLCB1MzIgZGF0YSk7DQoNCmJvb2wgaGFsYmJfY3RybF9id184ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IHByaV9jaCwgZW51bSBjaGFubmVsX3dpZHRoIGJ3LA0KCQkJIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCmJvb2wgaGFsYmJfY3RybF9jaF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGNlbnRyYWxfY2gsIGVudW0gYmFuZF90eXBlIGJhbmQsDQoJCQkgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0Kdm9pZCBoYWxiYl9jdHJsX2Nja19lbl84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgY2NrX2VuLA0KCQkJICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQp2b2lkIGhhbGJiX2N0cmxfdHJ4X3BhdGhfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggdHhfcGF0aCwNCgkJCSAgICAgICB1OCB0eF9uc3MsIGVudW0gcmZfcGF0aCByeF9wYXRoLCB1OCByeF9uc3MpOw0KDQp2b2lkIGhhbGJiX3Rzc2lfYmJfcmVzZXRfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiKTsNCg0KYm9vbCBoYWxiYl9jdHJsX3Njb19jY2tfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBwcmlfY2gpOw0KDQpib29sIGhhbGJiX2J3X3NldHRpbmdfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIGNoYW5uZWxfd2lkdGggYncsDQoJCQkgICAgZW51bSByZl9wYXRoIHBhdGgpOw0KDQpib29sIGhhbGJiX2NoX3NldHRpbmdfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLCBlbnVtIHJmX3BhdGggcGF0aCwNCgkJCSAgICBib29sICppc18yZ19jaCk7DQoNCnZvaWQgaGFsYmJfY3RybF9yZl9tb2RlXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgIGVudW0gcGhsX3JmX21vZGUgbW9kZSk7DQoNCnZvaWQgaGFsYmJfY3RybF9yZl9tb2RlX3J4X3BhdGhfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCAgZW51bSByZl9wYXRoIHJ4X3BhdGgpOw0KDQpib29sIGhhbGJiX2N0cmxfY2gyXzgwcDgwXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTggY2VudHJhbF9jaCk7DQoNCnZvaWQgaGFsYmJfY3RybF9yeF9jY2FfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGNjYV9lbiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0Kdm9pZCBoYWxiYl9jdHJsX29mZG1fZW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIG9mZG1fZW4sDQoJCQkgICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KYm9vbCBoYWxiYl9zZXRfdHhwd3JfZGJtXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgczE2IHBvd2VyX2RibSwNCgkJCSAgICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQp2b2lkIGhhbGJiX3Jlc2V0X2JiX2h3X2NudF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIpOw0KCQ0KczE2IGhhbGJiX2dldF90eHB3cl9kYm1fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQpzMTYgaGFsYmJfZ2V0X3R4aW5mb190eHB3cl9kYm1fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiKTsNCg0KYm9vbCBoYWxiYl9zZXRfY2NrX3R4cHdyX2lkeF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiBwb3dlcl9pZHgsDQoJCQkJICAgZW51bSByZl9wYXRoIHR4X3BhdGgpOw0KdTE2IGhhbGJiX2dldF9jY2tfdHhwd3JfaWR4Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSByZl9wYXRoIHR4X3BhdGgpOw0KDQpzMTYgaGFsYmJfZ2V0X2Nja19yZWZfZGJtXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSByZl9wYXRoIHR4X3BhdGgpOw0KDQpib29sIGhhbGJiX3NldF9vZmRtX3R4cHdyX2lkeF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHUxNiBwb3dlcl9pZHgsDQoJCQkJICAgIGVudW0gcmZfcGF0aCB0eF9wYXRoKTsNCg0KdTE2IGhhbGJiX2dldF9vZmRtX3R4cHdyX2lkeF84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGVudW0gcmZfcGF0aCB0eF9wYXRoKTsNCg0KczE2IGhhbGJiX2dldF9vZmRtX3JlZl9kYm1fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHJmX3BhdGggdHhfcGF0aCk7DQoNCnZvaWQgaGFsYmJfYmFja3VwX2luZm9fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQpib29sIGhhbGJiX2NmZ19sYmtfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGxia19lbiwgYm9vbCBpc19kZ3RfbGJrLA0KCQkJIGVudW0gcmZfcGF0aCB0eF9wYXRoLCBlbnVtIHJmX3BhdGggcnhfcGF0aCwNCgkJCSBlbnVtIGNoYW5uZWxfd2lkdGggYncsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCmJvb2wgaGFsYmJfY2ZnX2xia19jY2tfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGxia19lbiwgYm9vbCBpc19kZ3RfbGJrLA0KCQkJIGVudW0gcmZfcGF0aCB0eF9wYXRoLCBlbnVtIHJmX3BhdGggcnhfcGF0aCwNCgkJCSBlbnVtIGNoYW5uZWxfd2lkdGggYncsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCnZvaWQgaGFsYmJfcmVzdG9yZV9pbmZvXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0Kdm9pZCBoYWxiYl9jdHJsX2J0Z184ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgYnRnKTsNCg0Kdm9pZCBoYWxiYl9jdHJsX2J0Y19wcmVhZ2NfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGJ0X2VuKTsNCg0KYm9vbCBoYWxiYl9zZXRfdHhzY184ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IHR4c2MsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQoNCmJvb2wgaGFsYmJfc2V0X2Jzc19jb2xvcl84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGJzc19jb2xvciwgDQoJCQkgICAgICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0KYm9vbCBoYWxiYl9zZXRfc3RhX2lkXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTE2IHN0YV9pZCwNCgkJCSAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0KDQp2b2lkIGhhbGJiX3NldF9pZ2lfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBsbmFfaWR4LCBib29sIHRpYV9pZHgsDQoJCQl1OCByeGJiX2lkeCwgZW51bSByZl9wYXRoIHBhdGgpOw0Kdm9pZCBoYWxiYl9zZXRfdHhfcG93X3JlZl84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHMxNiBwd19kYm1fb2ZkbSwNCgkJCQkgIHMxNiBwd19kYm1fY2NrLCBzOCBvZnN0LA0KCQkJCSAgdTggYmFzZV9jd18wZGIsIHUxNiB0c3NpXzE2ZEJtX2N3LA0KCQkJCSAgdTE2ICpvZmRtX2N3LCB1MTYgKmNja19jdywNCgkJCQkgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQp2b2lkIGhhbGJiX2R1bXBfYmJfcmVnXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyICpfdXNlZCwgY2hhciAqb3V0cHV0LA0KCQkJICAgICAgIHUzMiAqX291dF9sZW4sIGJvb2wgZHVtcF8yX2J1ZmYpOw0Kdm9pZCBoYWxiYl9kYmdwb3J0X2R1bXBfYWxsXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgdTMyICpfdXNlZCwgY2hhciAqb3V0cHV0LA0KCQkJCSAgICB1MzIgKl9vdXRfbGVuKTsNCnZvaWQgaGFsYmJfcGh5c3RzX2Jya19mYWlsX3BrdF9ycHRfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuYWJsZSwNCgkJCQkJICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCg0KYm9vbCBoYWxiYl9yZl93cml0ZV9iYl9yZWdfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1MzIgYWRkciwgdTMyIG1hc2ssIHUzMiBkYXRhKTsNCg0Kdm9pZCBoYWxiYl9wcmVfYWdjX2VuXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBlbmFibGUpOw0Kdm9pZCBoYWxiYl9hZ2NfZml4X2dhaW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGVuYWJsZSwgZW51bSByZl9wYXRoIHBhdGgpOw0Kdm9pZCBoYWxiYl9hZ2NfdGlhX3Nocmlua184ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIGJvb2wgc2hyaW5rX2VuLA0KCQkJCWJvb2wgc2hyaW5rX2luaXQsIGVudW0gcmZfcGF0aCBwYXRoKTsNCnZvaWQgaGFsYmJfYWdjX3N0ZXBfZW5fODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIHByZV9wZF9hZ2NfZW4sDQoJCQkgICAgIGJvb2wgbGluZWFyX2FnY19lbiwgYm9vbCBwb3N0X3BkX2FnY19lbiwNCgkJCSAgICAgYm9vbCBubGdjX2FnY19lbiwgZW51bSByZl9wYXRoIHBhdGgpOw0Kdm9pZCBoYWxiYl9zZXRfZ2Fpbl9lcnJvcl84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGNlbnRyYWxfY2gsIGVudW0gYmFuZF90eXBlIGJhbmRfdHlwZSk7DQp2b2lkIGhhbGJiX3NldF9lZnVzZV84ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHU4IGNlbnRyYWxfY2gsIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQp2b2lkIGhhbGJiX2dldF9lZnVzZV9vZnN0X2luaXRfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfZ2V0X25vcm1hbF9lZnVzZV9pbml0Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYik7DQp2b2lkIGhhbGJiX2dldF9oaWRlX2VmdXNlX2luaXRfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiKTsNCnZvaWQgaGFsYmJfc2V0X3J4c2NfcnBsX2NvbXBfODg1MmIoc3RydWN0IGJiX2luZm8gKmJiLCB1OCBjZW50cmFsX2NoLCBlbnVtIGJhbmRfdHlwZSBiYW5kX3R5cGUpOw0Kdm9pZCBoYWxiYl9ub3JtYWxfZWZ1c2VfdmVyaWZ5Xzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgczggcnhfZ2Fpbl9vZmZzZXQsDQoJCQkJICAgICAgIGVudW0gcmZfcGF0aCByeF9wYXRoLA0KCQkJCSAgICAgICBlbnVtIHBobF9waHlfaWR4IHBoeV9pZHgpOw0Kdm9pZCBoYWxiYl9ub3JtYWxfZWZ1c2VfdmVyaWZ5X2Nja184ODUyYihzdHJ1Y3QgYmJfaW5mbyAqYmIsIHM4IHJ4X2dhaW5fb2Zmc2V0LA0KCQkJCQkgICBlbnVtIHJmX3BhdGggcnhfcGF0aCwNCgkJCQkJICAgZW51bSBwaGxfcGh5X2lkeCBwaHlfaWR4KTsNCnZvaWQgaGFsYmJfbnZhcl9zcmNfc2VsXzg4NTJiKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBpc19CRik7DQojZW5kaWYNCiNlbmRpZg0KI2VuZGlmIC8qICBfX0lOQ19QSFlETV9BUElfSF84ODUyQV9fICovDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALBB_8852B_API_H__
+#define __HALBB_8852B_API_H__
+#ifdef BB_8852B_SUPPORT
+#ifdef HALBB_CONFIG_RUN_IN_DRV
+#include "../halbb_api.h"
+#endif
+
+/*@--------------------------[Define]-------------------------------------*/
+#define INVALID_RF_DATA 0xffffffff
+#define BB_PATH_MAX_8852B 2
+#define GAIN_HIDE_EFUSE_A_2G_8852B 0x5BB
+#define GAIN_HIDE_EFUSE_A_5GL_8852B 0x5BA
+#define GAIN_HIDE_EFUSE_A_5GM_8852B 0x5B9
+#define GAIN_HIDE_EFUSE_A_5GH_8852B 0x5B8
+#define GAIN_HIDE_EFUSE_B_2G_8852B 0x590
+#define GAIN_HIDE_EFUSE_B_5GL_8852B 0x58F
+#define GAIN_HIDE_EFUSE_B_5GM_8852B 0x58E
+#define GAIN_HIDE_EFUSE_B_5GH_8852B 0x58D
+#define GAIN_HIDE_EFUSE_A_6GH_0_8852BP 0x5B7
+#define GAIN_HIDE_EFUSE_A_6GH_1_8852BP 0x5B6
+#define GAIN_HIDE_EFUSE_A_6GH_2_8852BP 0x5B5
+#define GAIN_HIDE_EFUSE_A_6GH_3_8852BP 0x5B4
+#define GAIN_HIDE_EFUSE_A_6GH_4_8852BP 0x5B3
+#define GAIN_HIDE_EFUSE_A_6GH_5_8852BP 0x5B2
+#define GAIN_HIDE_EFUSE_A_6GH_6_8852BP 0x5B1
+#define GAIN_HIDE_EFUSE_A_6GH_7_8852BP 0x5B0
+#define GAIN_HIDE_EFUSE_B_6GH_0_8852BP 0x58C
+#define GAIN_HIDE_EFUSE_B_6GH_1_8852BP 0x58B
+#define GAIN_HIDE_EFUSE_B_6GH_2_8852BP 0x58A
+#define GAIN_HIDE_EFUSE_B_6GH_3_8852BP 0x589
+#define GAIN_HIDE_EFUSE_B_6GH_4_8852BP 0x588
+#define GAIN_HIDE_EFUSE_B_6GH_5_8852BP 0x587
+#define GAIN_HIDE_EFUSE_B_6GH_6_8852BP 0x586
+#define GAIN_HIDE_EFUSE_B_6GH_7_8852BP 0x585
+
+/*@--------------------------[Enum]------------------------------------------*/
+/*@--------------------------[Structure]-------------------------------------*/
+struct bb_h2c_lps_info_8852b {
+	u8 central_ch;
+	u8 pri_ch;
+	u8 bw;
+	u8 band_type;
+};
+/*@--------------------------[Prptotype]-------------------------------------*/
+struct bb_info;
+u8 halbb_ex_cn_report_8852b(struct bb_info *bb);
+
+u8 halbb_ex_evm_1ss_report_8852b(struct bb_info *bb);
+u8 halbb_ex_evm_max_report_8852b(struct bb_info *bb);
+u8 halbb_ex_evm_min_report_8852b(struct bb_info *bb);
+
+bool halbb_set_pwr_ul_tb_ofst_8852b(struct bb_info *bb,
+				    s16 pw_ofst, enum phl_phy_idx phy_idx);
+bool halbb_lps_info_8852b(struct bb_info *bb, u16 mac_id);
+bool halbb_lps_cmn_info_8852b(struct bb_info *bb);
+void halbb_digital_cfo_comp_8852b(struct bb_info *bb, s32 curr_cfo);
+
+void halbb_tx_triangular_shap_cfg_8852b(struct bb_info *bb, u8 shape_idx,
+					enum phl_phy_idx phy_idx);
+void halbb_tx_dfir_shap_cck_8852b(struct bb_info *bb, u8 ch, u8 shape_idx,
+				  enum phl_phy_idx phy_idx);
+void halbb_bb_reset_all_8852b(struct bb_info * bb, enum phl_phy_idx phy_idx);
+bool halbb_spur_location_8852b(struct bb_info *bb, u8 central_ch,
+			       enum channel_width bw, enum band_type band,
+			       u32 *intf);
+bool halbb_ctrl_bw_ch_8852b(struct bb_info *bb, u8 pri_ch, u8 central_ch,
+			    enum channel_width bw, enum band_type band,
+			    enum phl_phy_idx phy_idx);
+
+bool halbb_ctrl_rx_path_8852b(struct bb_info *bb, enum rf_path rx_path);
+
+bool halbb_ctrl_tx_path_pmac_8852b(struct bb_info *bb, enum rf_path tx_path);
+bool halbb_ctrl_tx_path_tmac_8852b(struct bb_info *bb, enum rf_path tx_path_1sts);
+bool halbb_ctrl_tx_path_8852b(struct bb_info *bb, enum rf_path tx_path);
+
+#ifdef HALBB_CONFIG_RUN_IN_DRV
+
+void halbb_gpio_ctrl_dump_8852b(struct bb_info *bb);
+
+void halbb_gpio_rfm_8852b(struct bb_info *bb, enum bb_path path,
+			    enum bb_rfe_src_sel src, bool dis_tx_gnt_wl,
+			    bool active_tx_opt, bool act_bt_en, u8 rfm_output_val);
+
+void halbb_gpio_trsw_table_8852b(struct bb_info *bb, enum bb_path path,
+				   bool path_en, bool trsw_tx,
+				   bool trsw_rx, bool trsw, bool trsw_b);
+
+void halbb_gpio_setting_8852b(struct bb_info *bb, u8 gpio_idx,
+			        enum bb_path path, bool inv,
+			        enum bb_rfe_src_sel src);
+
+void halbb_gpio_setting_all_8852b(struct bb_info *bb, u8 rfe_idx);
+
+void halbb_gpio_setting_init_8852b(struct bb_info *bb);
+
+void halbb_bb_reset_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+void halbb_dfs_en_8852b(struct bb_info *bb, bool en);
+
+void halbb_adc_en_8852b(struct bb_info *bb, bool en);
+
+bool halbb_adc_cfg_8852bt(struct bb_info *bb, enum channel_width bw,
+			 enum rf_path path);
+
+bool halbb_adc_cfg_8852bpt(struct bb_info *bb, enum channel_width bw,
+			 enum rf_path path);
+
+void halbb_tssi_cont_en_8852b(struct bb_info *bb, bool en, enum rf_path path);
+
+void halbb_bb_reset_en_8852b(struct bb_info *bb, bool en, enum phl_phy_idx phy_idx);
+
+u32 halbb_read_rf_reg_8852b_a(struct bb_info *bb, enum rf_path path,
+			      u32 reg_addr, u32 bit_mask);
+
+u32 halbb_read_rf_reg_8852b_d(struct bb_info *bb, enum rf_path path,
+			      u32 reg_addr, u32 bit_mask);
+
+u32 halbb_read_rf_reg_8852b(struct bb_info *bb, enum rf_path path, u32 reg_addr,
+			    u32 bit_mask);
+
+bool halbb_write_rf_reg_8852b_a(struct bb_info *bb, enum rf_path path,
+				u32 reg_addr, u32 bit_mask, u32 data);
+
+bool halbb_write_rf_reg_8852b_d(struct bb_info *bb, enum rf_path path,
+				u32 reg_addr, u32 bit_mask, u32 data);
+
+bool halbb_write_rf_reg_8852b(struct bb_info *bb, enum rf_path path, u32 reg_addr,
+			      u32 bit_mask, u32 data);
+
+bool halbb_ctrl_bw_8852b(struct bb_info *bb, u8 pri_ch, enum channel_width bw,
+			 enum phl_phy_idx phy_idx);
+
+bool halbb_ctrl_ch_8852b(struct bb_info *bb, u8 central_ch, enum band_type band,
+			 enum phl_phy_idx phy_idx);
+
+void halbb_ctrl_cck_en_8852b(struct bb_info *bb, bool cck_en,
+			     enum phl_phy_idx phy_idx);
+
+void halbb_ctrl_trx_path_8852b(struct bb_info *bb, enum rf_path tx_path,
+			       u8 tx_nss, enum rf_path rx_path, u8 rx_nss);
+
+void halbb_tssi_bb_reset_8852b(struct bb_info *bb);
+
+bool halbb_ctrl_sco_cck_8852b(struct bb_info *bb, u8 pri_ch);
+
+bool halbb_bw_setting_8852b(struct bb_info *bb, enum channel_width bw,
+			    enum rf_path path);
+
+bool halbb_ch_setting_8852b(struct bb_info *bb, u8 central_ch, enum rf_path path,
+			    bool *is_2g_ch);
+
+void halbb_ctrl_rf_mode_8852b(struct bb_info *bb,  enum phl_rf_mode mode);
+
+void halbb_ctrl_rf_mode_rx_path_8852b(struct bb_info *bb,  enum rf_path rx_path);
+
+bool halbb_ctrl_ch2_80p80_8852b(struct bb_info *bb, u8 central_ch);
+
+void halbb_ctrl_rx_cca_8852b(struct bb_info *bb, bool cca_en, enum phl_phy_idx phy_idx);
+
+void halbb_ctrl_ofdm_en_8852b(struct bb_info *bb, bool ofdm_en,
+			      enum phl_phy_idx phy_idx);
+bool halbb_set_txpwr_dbm_8852b(struct bb_info *bb, s16 power_dbm,
+			       enum phl_phy_idx phy_idx);
+
+void halbb_reset_bb_hw_cnt_8852b(struct bb_info *bb);
+	
+s16 halbb_get_txpwr_dbm_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+s16 halbb_get_txinfo_txpwr_dbm_8852b(struct bb_info *bb);
+
+bool halbb_set_cck_txpwr_idx_8852b(struct bb_info *bb, u16 power_idx,
+				   enum rf_path tx_path);
+u16 halbb_get_cck_txpwr_idx_8852b(struct bb_info *bb, enum rf_path tx_path);
+
+s16 halbb_get_cck_ref_dbm_8852b(struct bb_info *bb, enum rf_path tx_path);
+
+bool halbb_set_ofdm_txpwr_idx_8852b(struct bb_info *bb, u16 power_idx,
+				    enum rf_path tx_path);
+
+u16 halbb_get_ofdm_txpwr_idx_8852b(struct bb_info *bb, enum rf_path tx_path);
+
+s16 halbb_get_ofdm_ref_dbm_8852b(struct bb_info *bb, enum rf_path tx_path);
+
+void halbb_backup_info_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+bool halbb_cfg_lbk_8852b(struct bb_info *bb, bool lbk_en, bool is_dgt_lbk,
+			 enum rf_path tx_path, enum rf_path rx_path,
+			 enum channel_width bw, enum phl_phy_idx phy_idx);
+
+bool halbb_cfg_lbk_cck_8852b(struct bb_info *bb, bool lbk_en, bool is_dgt_lbk,
+			 enum rf_path tx_path, enum rf_path rx_path,
+			 enum channel_width bw, enum phl_phy_idx phy_idx);
+
+void halbb_restore_info_8852b(struct bb_info *bb, enum phl_phy_idx phy_idx);
+
+void halbb_ctrl_btg_8852b(struct bb_info *bb, bool btg);
+
+void halbb_ctrl_btc_preagc_8852b(struct bb_info *bb, bool bt_en);
+
+bool halbb_set_txsc_8852b(struct bb_info *bb, u8 txsc, enum phl_phy_idx phy_idx);
+
+bool halbb_set_bss_color_8852b(struct bb_info *bb, u8 bss_color, 
+			       enum phl_phy_idx phy_idx);
+
+bool halbb_set_sta_id_8852b(struct bb_info *bb, u16 sta_id,
+			    enum phl_phy_idx phy_idx);
+
+void halbb_set_igi_8852b(struct bb_info *bb, u8 lna_idx, bool tia_idx,
+			u8 rxbb_idx, enum rf_path path);
+void halbb_set_tx_pow_ref_8852b(struct bb_info *bb, s16 pw_dbm_ofdm,
+				  s16 pw_dbm_cck, s8 ofst,
+				  u8 base_cw_0db, u16 tssi_16dBm_cw,
+				  u16 *ofdm_cw, u16 *cck_cw,
+				  enum phl_phy_idx phy_idx);
+void halbb_dump_bb_reg_8852b(struct bb_info *bb, u32 *_used, char *output,
+			       u32 *_out_len, bool dump_2_buff);
+void halbb_dbgport_dump_all_8852b(struct bb_info *bb, u32 *_used, char *output,
+				    u32 *_out_len);
+void halbb_physts_brk_fail_pkt_rpt_8852b(struct bb_info *bb, bool enable,
+					   enum phl_phy_idx phy_idx);
+
+bool halbb_rf_write_bb_reg_8852b(struct bb_info *bb, u32 addr, u32 mask, u32 data);
+
+void halbb_pre_agc_en_8852b(struct bb_info *bb, bool enable);
+void halbb_agc_fix_gain_8852b(struct bb_info *bb, bool enable, enum rf_path path);
+void halbb_agc_tia_shrink_8852b(struct bb_info *bb, bool shrink_en,
+				bool shrink_init, enum rf_path path);
+void halbb_agc_step_en_8852b(struct bb_info *bb, bool pre_pd_agc_en,
+			     bool linear_agc_en, bool post_pd_agc_en,
+			     bool nlgc_agc_en, enum rf_path path);
+void halbb_set_gain_error_8852b(struct bb_info *bb, u8 central_ch, enum band_type band_type);
+void halbb_set_efuse_8852b(struct bb_info *bb, u8 central_ch, enum phl_phy_idx phy_idx);
+void halbb_get_efuse_ofst_init_8852b(struct bb_info *bb);
+void halbb_get_normal_efuse_init_8852b(struct bb_info *bb);
+void halbb_get_hide_efuse_init_8852b(struct bb_info *bb);
+void halbb_set_rxsc_rpl_comp_8852b(struct bb_info *bb, u8 central_ch, enum band_type band_type);
+void halbb_normal_efuse_verify_8852b(struct bb_info *bb, s8 rx_gain_offset,
+				       enum rf_path rx_path,
+				       enum phl_phy_idx phy_idx);
+void halbb_normal_efuse_verify_cck_8852b(struct bb_info *bb, s8 rx_gain_offset,
+					   enum rf_path rx_path,
+					   enum phl_phy_idx phy_idx);
+void halbb_nvar_src_sel_8852b(struct bb_info *bb, bool is_BF);
+#endif
+#endif
+#endif /*  __INC_PHYDM_API_H_8852A__ */

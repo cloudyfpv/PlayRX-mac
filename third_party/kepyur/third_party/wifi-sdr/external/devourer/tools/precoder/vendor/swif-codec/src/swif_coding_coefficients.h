@@ -1,1 +1,41 @@
-LyoqDQogKiBTV2lGIENvZGVjOiBhbiBvcGVuLXNvdXJjZSBzbGlkaW5nIHdpbmRvdyBGRUMgY29kZWMgaW4gQw0KICogaHR0cHM6Ly9naXRodWIuY29tL2lydGYtbndjcmcvc3dpZi1jb2RlYw0KICovDQoNCg0KLyoqDQogKiBDb2RpbmcgY29lZmZpY2llbnRzIGdlbmVyYXRvciBjb21pbmcgZnJvbSBSTEMgRkVDIFNjaGVtZSBJbnRlcm5ldC1EcmFmdDoNCiAqIGh0dHBzOi8vZGF0YXRyYWNrZXIuaWV0Zi5vcmcvZG9jL2RyYWZ0LWlldGYtdHN2d2ctcmxjLWZlYy1zY2hlbWUvDQogKi8NCg0KLyoNCiAqIEZpbGxzIGluIHRoZSB0YWJsZSBvZiBjb2RpbmcgY29lZmZpY2llbnRzIChvZiB0aGUgcmlnaHQgc2l6ZSkNCiAqIHByb3ZpZGVkIHdpdGggdGhlIGFwcHJvcHJpYXRlIG51bWJlciBvZiBjb2RpbmcgY29lZmZpY2llbnRzIHRvDQogKiB1c2UgZm9yIHRoZSByZXBhaXIgc3ltYm9sIGtleSBwcm92aWRlZC4NCiAqDQogKiAoaW4pIHJlcGFpcl9rZXkgICAga2V5IGFzc29jaWF0ZWQgdG8gdGhpcyByZXBhaXIgc3ltYm9sLiBUaGlzDQogKiAgICAgICAgICAgICAgICAgICAgcGFyYW1ldGVyIGlzIGlnbm9yZWQgKHVzZWxlc3MpIGlmIG09MSBhbmQgZHQ9MTUNCiAqIChpbi9vdXQpIGNjX3RhYltdICBwb2ludGVyIHRvIGEgdGFibGUgb2YgdGhlIHJpZ2h0IHNpemUgdG8gc3RvcmUNCiAqICAgICAgICAgICAgICAgICAgICBjb2RpbmcgY29lZmZpY2llbnRzLiBBbGwgY29lZmZpY2llbnRzIGFyZQ0KICogICAgICAgICAgICAgICAgICAgIHN0b3JlZCBhcyBieXRlcywgcmVnYXJkbGVzcyBvZiB0aGUgbSBwYXJhbWV0ZXIsDQogKiAgICAgICAgICAgICAgICAgICAgdXBvbiByZXR1cm4gb2YgdGhpcyBmdW5jdGlvbi4NCiAqIChpbikgY2NfbmIgICAgICAgICBudW1iZXIgb2YgZW50cmllcyBpbiB0aGUgdGFibGUuIFRoaXMgdmFsdWUgaXMNCiAqICAgICAgICAgICAgICAgICAgICBlcXVhbCB0byB0aGUgY3VycmVudCBlbmNvZGluZyB3aW5kb3cgc2l6ZS4NCiAqIChpbikgZHQgICAgICAgICAgICBpbnRlZ2VyIGJldHdlZW4gMCBhbmQgMTUgKGluY2x1c2l2ZSkgdGhhdA0KICogICAgICAgICAgICAgICAgICAgIGNvbnRyb2xzIHRoZSBkZW5zaXR5LiBXaXRoIHZhbHVlIDE1LCBhbGwNCiAqICAgICAgICAgICAgICAgICAgICBjb2VmZmljaWVudHMgYXJlIGd1YXJhbnRlZWQgdG8gYmUgbm9uIHplcm8NCiAqICAgICAgICAgICAgICAgICAgICAoaS5lLiBlcXVhbCB0byAxIHdpdGggR0YoMikgYW5kIGVxdWFsIHRvIGENCiAqICAgICAgICAgICAgICAgICAgICB2YWx1ZSBpbiB7MSwuLi4gMjU1fSB3aXRoIEdGKDJeXjgpKSwgb3RoZXJ3aXNlDQogKiAgICAgICAgICAgICAgICAgICAgYSBmcmFjdGlvbiBvZiB0aGVtIHdpbGwgYmUgMC4NCiAqIChpbikgbSAgICAgICAgICAgICBGaW5pdGUgRmllbGQgR0YoMl5ebSkgcGFyYW1ldGVyLiBJbiB0aGlzDQogKiAgICAgICAgICAgICAgICAgICAgZG9jdW1lbnQgb25seSB2YWx1ZXMgMSBhbmQgOCBhcmUgY29uc2lkZXJlZC4NCiAqIChvdXQpICAgICAgICAgICAgICByZXR1cm5zIDAgaW4gY2FzZSBvZiBzdWNjZXNzLCBhbiBlcnJvciBjb2RlDQogKiAgICAgICAgICAgICAgICAgICAgZGlmZmVyZW50IHRoYW4gMCBvdGhlcndpc2UuDQogKi8NCmludCBzd2lmX3JsY19nZW5lcmF0ZV9jb2RpbmdfY29lZmZpY2llbnRzICh1aW50MTZfdCAgcmVwYWlyX2tleSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50OF90ICAgY2NfdGFiW10sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdWludDE2X3QgIGNjX25iLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpbnQ4X3QgICBkdCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50OF90ICAgbSk7DQoNCg==
+/**
+ * SWiF Codec: an open-source sliding window FEC codec in C
+ * https://github.com/irtf-nwcrg/swif-codec
+ */
+
+
+/**
+ * Coding coefficients generator coming from RLC FEC Scheme Internet-Draft:
+ * https://datatracker.ietf.org/doc/draft-ietf-tsvwg-rlc-fec-scheme/
+ */
+
+/*
+ * Fills in the table of coding coefficients (of the right size)
+ * provided with the appropriate number of coding coefficients to
+ * use for the repair symbol key provided.
+ *
+ * (in) repair_key    key associated to this repair symbol. This
+ *                    parameter is ignored (useless) if m=1 and dt=15
+ * (in/out) cc_tab[]  pointer to a table of the right size to store
+ *                    coding coefficients. All coefficients are
+ *                    stored as bytes, regardless of the m parameter,
+ *                    upon return of this function.
+ * (in) cc_nb         number of entries in the table. This value is
+ *                    equal to the current encoding window size.
+ * (in) dt            integer between 0 and 15 (inclusive) that
+ *                    controls the density. With value 15, all
+ *                    coefficients are guaranteed to be non zero
+ *                    (i.e. equal to 1 with GF(2) and equal to a
+ *                    value in {1,... 255} with GF(2^^8)), otherwise
+ *                    a fraction of them will be 0.
+ * (in) m             Finite Field GF(2^^m) parameter. In this
+ *                    document only values 1 and 8 are considered.
+ * (out)              returns 0 in case of success, an error code
+ *                    different than 0 otherwise.
+ */
+int swif_rlc_generate_coding_coefficients (uint16_t  repair_key,
+                                           uint8_t   cc_tab[],
+                                           uint16_t  cc_nb,
+                                           uint8_t   dt,
+                                           uint8_t   m);
+

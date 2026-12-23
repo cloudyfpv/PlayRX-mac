@@ -1,1 +1,58 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAyMCAgUmVhbHRlayBDb3Jwb3JhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZnJlZSBzb2Z0d2FyZTsgeW91IGNhbiByZWRpc3RyaWJ1dGUgaXQgYW5kL29yIG1vZGlmeSBpdA0KICogdW5kZXIgdGhlIHRlcm1zIG9mIHZlcnNpb24gMiBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgYXMNCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLCBidXQgV0lUSE9VVA0KICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yDQogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRS4gIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICogVGhlIGZ1bGwgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgaXMgaW5jbHVkZWQgaW4gdGhpcyBkaXN0cmlidXRpb24gaW4gdGhlDQogKiBmaWxlIGNhbGxlZCBMSUNFTlNFLg0KICoNCiAqIENvbnRhY3QgSW5mb3JtYXRpb246DQogKiB3bGFuZmFlIDx3bGFuZmFlQHJlYWx0ZWsuY29tPg0KICogUmVhbHRlayBDb3Jwb3JhdGlvbiwgTm8uIDIsIElubm92YXRpb24gUm9hZCBJSSwgSHNpbmNodSBTY2llbmNlIFBhcmssDQogKiBIc2luY2h1IDMwMCwgVGFpd2FuLg0KICoNCiAqIExhcnJ5IEZpbmdlciA8TGFycnkuRmluZ2VyQGx3ZmluZ2VyLm5ldD4NCiAqDQogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovDQojaWZuZGVmIF9fSEFMUkZfODg1MkJfQVBJX0hfXw0KI2RlZmluZSBfX0hBTFJGXzg4NTJCX0FQSV9IX18NCiNpZmRlZiBSRl84ODUyQl9TVVBQT1JUDQoNCnU4IGhhbHJmX2dldF90aGVybWFsXzg4NTJiKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSByZl9wYXRoIHJmX3BhdGgpOw0KDQp1MzIgaGFscmZfbWFjX2dldF9wd3JfcmVnXzg4NTJiKHN0cnVjdCByZl9pbmZvICpyZiwgZW51bSBwaGxfcGh5X2lkeCBwaHksDQoJdTMyIGFkZHIsIHUzMiBtYXNrKTsNCg0KdTMyIGhhbHJmX21hY19zZXRfcHdyX3JlZ184ODUyYihzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5LA0KCXUzMiBhZGRyLCB1MzIgbWFzaywgdTMyIHZhbCk7DQoNCnZvaWQgaGFscmZfd2xhbl90eF9wb3dlcl9jb250cm9sXzg4NTJiKHN0cnVjdCByZl9pbmZvICpyZiwNCgllbnVtIHBobF9waHlfaWR4IHBoeSwgZW51bSBwaGxfcHdyX2N0cmwgcHdyX2N0cmxfaWR4LA0KCXUzMiB0eF9wb3dlcl92YWwsIGJvb2wgZW5hYmxlKTsNCg0KYm9vbCBoYWxyZl93bF90eF9wb3dlcl9jb250cm9sXzg4NTJiKHN0cnVjdCByZl9pbmZvICpyZiwgdTMyIHR4X3Bvd2VyX3ZhbCk7DQojaWZkZWYgSEFMUkZfVEhFUk1BTF9QUk9URUNUX1NVUFBPUlQNCnM4IGhhbHJmX2dldF90aGVyX3Byb3RlY3RlZF90aHJlc2hvbGRfODg1MmIoc3RydWN0IHJmX2luZm8gKnJmKTsNCiNlbmRpZg0KczggaGFscmZfeHRhbF90cmFja2luZ19vZmZzZXRfODg1MmIoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSk7DQoNCnZvaWQgaGFscmZfcmZlX2FudF9udW1fY2hrXzg4NTJiKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCnZvaWQgaGFscmZfdHhja19mb3JjZV84ODUyYihzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcmZfcGF0aCBwYXRoLCBib29sIGZvcmNlLCBlbnVtIGRhY19jayBjayk7DQoNCnZvaWQgaGFscmZfcnhja19mb3JjZV84ODUyYihzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcmZfcGF0aCBwYXRoLCBib29sIGZvcmNlLCBlbnVtIGFkY19jayBjayk7DQoNCnZvaWQgaGFscmZfc2lfcmVzZXRfODg1MmIoc3RydWN0IHJmX2luZm8gKnJmKTsNCiNpZmRlZiBIQUxSRl9NQ0NfREJDQw0KYm9vbCBoYWxyZl9jaGxrX3JlbG9hZF9jaGVja184ODUyYihzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5KTsNCiNlbmRpZg0KI2VuZGlmDQojZW5kaWYgLyogIF9fSU5DX1BIWURNX0FQSV9IXzg4NTJCX18gKi8NCg==
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2020  Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+#ifndef __HALRF_8852B_API_H__
+#define __HALRF_8852B_API_H__
+#ifdef RF_8852B_SUPPORT
+
+u8 halrf_get_thermal_8852b(struct rf_info *rf, enum rf_path rf_path);
+
+u32 halrf_mac_get_pwr_reg_8852b(struct rf_info *rf, enum phl_phy_idx phy,
+	u32 addr, u32 mask);
+
+u32 halrf_mac_set_pwr_reg_8852b(struct rf_info *rf, enum phl_phy_idx phy,
+	u32 addr, u32 mask, u32 val);
+
+void halrf_wlan_tx_power_control_8852b(struct rf_info *rf,
+	enum phl_phy_idx phy, enum phl_pwr_ctrl pwr_ctrl_idx,
+	u32 tx_power_val, bool enable);
+
+bool halrf_wl_tx_power_control_8852b(struct rf_info *rf, u32 tx_power_val);
+#ifdef HALRF_THERMAL_PROTECT_SUPPORT
+s8 halrf_get_ther_protected_threshold_8852b(struct rf_info *rf);
+#endif
+s8 halrf_xtal_tracking_offset_8852b(struct rf_info *rf, enum phl_phy_idx phy);
+
+void halrf_rfe_ant_num_chk_8852b(struct rf_info *rf);
+
+void halrf_txck_force_8852b(struct rf_info *rf, enum rf_path path, bool force, enum dac_ck ck);
+
+void halrf_rxck_force_8852b(struct rf_info *rf, enum rf_path path, bool force, enum adc_ck ck);
+
+void halrf_si_reset_8852b(struct rf_info *rf);
+#ifdef HALRF_MCC_DBCC
+bool halrf_chlk_reload_check_8852b(struct rf_info *rf, enum phl_phy_idx phy);
+#endif
+#endif
+#endif /*  __INC_PHYDM_API_H_8852B__ */

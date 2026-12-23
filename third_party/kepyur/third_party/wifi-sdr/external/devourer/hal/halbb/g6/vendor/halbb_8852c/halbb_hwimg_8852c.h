@@ -1,1 +1,50 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDA3IC0gMjAxNyBSZWFsdGVrIENvcnBvcmF0aW9uLg0KICoNCiAqIFRoaXMgcHJvZ3JhbSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0DQogKiB1bmRlciB0aGUgdGVybXMgb2YgdmVyc2lvbiAyIG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSBhcw0KICogcHVibGlzaGVkIGJ5IHRoZSBGcmVlIFNvZnR3YXJlIEZvdW5kYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGRpc3RyaWJ1dGVkIGluIHRoZSBob3BlIHRoYXQgaXQgd2lsbCBiZSB1c2VmdWwsIGJ1dCBXSVRIT1VUDQogKiBBTlkgV0FSUkFOVFk7IHdpdGhvdXQgZXZlbiB0aGUgaW1wbGllZCB3YXJyYW50eSBvZiBNRVJDSEFOVEFCSUxJVFkgb3INCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiBTZWUgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGZvcg0KICogbW9yZSBkZXRhaWxzLg0KICoNCiAqIFRoZSBmdWxsIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGlzIGluY2x1ZGVkIGluIHRoaXMgZGlzdHJpYnV0aW9uIGluIHRoZQ0KICogZmlsZSBjYWxsZWQgTElDRU5TRS4NCiAqDQogKiBDb250YWN0IEluZm9ybWF0aW9uOg0KICogd2xhbmZhZSA8d2xhbmZhZUByZWFsdGVrLmNvbT4NCiAqIFJlYWx0ZWsgQ29ycG9yYXRpb24sIE5vLiAyLCBJbm5vdmF0aW9uIFJvYWQgSUksIEhzaW5jaHUgU2NpZW5jZSBQYXJrLA0KICogSHNpbmNodSAzMDAsIFRhaXdhbi4NCiAqDQogKiBMYXJyeSBGaW5nZXIgPExhcnJ5LkZpbmdlckBsd2Zpbmdlci5uZXQ+DQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KDQojaWZuZGVmIF9IQUxCQl9IV19JTUdfODg1MkNfSF8NCiNkZWZpbmUgX0hBTEJCX0hXX0lNR184ODUyQ19IXw0KDQoNCg0KLyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICogICAgICAgICAgICAgICAgICAgICAgICAgICBwaHlfcmVnLlRYVA0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKi8NCiNkZWZpbmUgRE9OVF9DQVJFXzg4NTJDCTB4ZmYNCg0KI2RlZmluZSBJRl84ODUyQwkweDgNCiNkZWZpbmUgRUxTRV9JRl84ODUyQwkweDkNCiNkZWZpbmUgRUxTRV84ODUyQwkweGENCiNkZWZpbmUgRU5EXzg4NTJDCTB4Yg0KI2RlZmluZSBDSEtfODg1MkMJMHg0DQoNCmJvb2wgaGFsYmJfY2ZnX2JiY3JfYXhfODg1MmMoc3RydWN0IGJiX2luZm8gKmJiLCBib29sIGlzX2Zvcm1fZm9sZGVyLA0KCQkJICB1MzIgZm9sZGVyX2xlbiwgdTMyICpmb2xkZXJfYXJyYXksDQoJCQkgIGVudW0gcGhsX3BoeV9pZHggcGh5X2lkeCk7DQpib29sIGhhbGJiX2NmZ19iYl9nYWluX2F4Xzg4NTJjKHN0cnVjdCBiYl9pbmZvICpiYiwgYm9vbCBpc19mb3JtX2ZvbGRlciwNCgkJCQkgIHUzMiBmb2xkZXJfbGVuLCB1MzIgKmZvbGRlcl9hcnJheSk7DQp1MzIgaGFsYmJfZ2V0Xzg4NTJjX3BoeV9yZWdfdmVyKHZvaWQpOw0KDQojZW5kaWYgLyogZW5kIG9mIEhXSU1HX1NVUFBPUlQqLw0KDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2007 - 2017 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ * The full GNU General Public License is included in this distribution in the
+ * file called LICENSE.
+ *
+ * Contact Information:
+ * wlanfae <wlanfae@realtek.com>
+ * Realtek Corporation, No. 2, Innovation Road II, Hsinchu Science Park,
+ * Hsinchu 300, Taiwan.
+ *
+ * Larry Finger <Larry.Finger@lwfinger.net>
+ *
+ *****************************************************************************/
+
+#ifndef _HALBB_HW_IMG_8852C_H_
+#define _HALBB_HW_IMG_8852C_H_
+
+
+
+/******************************************************************************
+ *                           phy_reg.TXT
+ ******************************************************************************/
+#define DONT_CARE_8852C	0xff
+
+#define IF_8852C	0x8
+#define ELSE_IF_8852C	0x9
+#define ELSE_8852C	0xa
+#define END_8852C	0xb
+#define CHK_8852C	0x4
+
+bool halbb_cfg_bbcr_ax_8852c(struct bb_info *bb, bool is_form_folder,
+			  u32 folder_len, u32 *folder_array,
+			  enum phl_phy_idx phy_idx);
+bool halbb_cfg_bb_gain_ax_8852c(struct bb_info *bb, bool is_form_folder,
+				  u32 folder_len, u32 *folder_array);
+u32 halbb_get_8852c_phy_reg_ver(void);
+
+#endif /* end of HWIMG_SUPPORT*/
+

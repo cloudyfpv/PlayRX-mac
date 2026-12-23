@@ -1,1 +1,119 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfX0hBTFJGX0RQS19IX18NCiNkZWZpbmUgX19IQUxSRl9EUEtfSF9fDQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tRGVmaW5lIFBhcmFtZXRlcnMtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCiNkZWZpbmUgQVZHX1RIRVJNQUxfTlVNX0RQSyA4DQojZGVmaW5lIFRIRVJNQUxfRFBLX0FWR19OVU0gMQ0KI2RlZmluZSBEUEtfQktVUF9OVU0gMg0KDQplbnVtIGRwa19pZCB7DQoJTEJLX1JYSVFLCT0gMHgwNiwNCglTWU5DCQk9IDB4MTAsDQoJTURQS19JREwJPSAweDExLA0KCU1EUEtfTVBBCT0gMHgxMiwNCglHQUlOX0xPU1MJPSAweDEzLA0KCUdBSU5fQ0FMCT0gMHgxNCwNCglEUEtfUlhBR0MJPSAweDE1LA0KCUtJUF9QUkVTRVQJPSAweDE2LA0KCUtJUF9SRVNUT1JFCT0gMHgxNywNCglEUEtfVFhBR0MJPSAweDE5LA0KCURfS0lQX1BSRVNFVAk9IDB4MjgsDQoJRF9UWEFHQwkJPSAweDI5LA0KCURfUlhBR0MJCT0gMHgyYSwNCglEX1NZTkMJCT0gMHgyYiwNCglEX0dBSU5fTE9TUwk9IDB4MmMsDQoJRF9NRFBLX0lETAk9IDB4MmQsDQoJRF9NRFBLX0xETAk9IDB4MmUsDQoJRF9HQUlOX05PUk0JPSAweDJmLA0KCURfS0lQX1RIRVJNQUwJPSAweDMwLA0KCURfS0lQX1JFU1RPUkUJPSAweDMxDQp9Ow0KDQpzdHJ1Y3QgZHBrX2JrdXBfcGFyYSB7DQoJZW51bSBiYW5kX3R5cGUJYmFuZDsJCS8qIDIuNEcsNUcsNkcqLw0KCWVudW0gY2hhbm5lbF93aWR0aAlidzsNCgl1OAljaDsNCgl1OAlwYXRoX29rOw0KCXU4CXR4YWdjX2RwazsJCS8qdHhhZ2NAZHBrIHdpdGggcGF0aCovCQ0KCXU4CXRoZXJfZHBrOwkJLyp0aGVybWFsQGRwayB3aXRoIHBhdGgqLwkNCgkvL3U4CXRya19pZHhfZHBrOwkJLyp0cmFja19pZHhAZHBrIHdpdGggcGF0aCovCQ0KCS8vdTgJdGhlcl90c3NpOwkJLyp0aGVybWFsQHRzc2kgd2l0aCBwYXRoKi8NCgl1OAlnczsNCgl1MTYJcHdzZjsNCn07DQoNCi8qQC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLUVuZCBEZWZpbmUgUGFyYW1ldGVycy0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQoNCnN0cnVjdCBoYWxyZl9kcGtfaW5mbyB7DQoNCglib29sCWlzX2Rwa19lbmFibGU7DQoJYm9vbAlpc19kcGtfdHJhY2tfZW47DQoJYm9vbAlpc19kcGtfcmVsb2FkX2VuOw0KCWJvb2wJaXNfZHBrX3B3cl91bmxtdDsNCglib29sCWlzX2xpbWl0ZWRfdHhhZ2NbS1BBVEhdOw0KCXU4CWRwa19nc1syXTsJCQkvKlBIWSovDQoJdTgJdGhlcl9hdmdbS1BBVEhdW0FWR19USEVSTUFMX05VTV9EUEtdOwkvKnBhdGgqLw0KCXU4CXByZV9wd3NmW0tQQVRIXTsNCgl1OAl0aGVyX2F2Z19pZHg7DQoJdTMyCWRwa19jYWxfY250Ow0KCXUzMglkcGtfb2tfY250Ow0KCXUzMglkcGtfcmVsb2FkX2NudDsNCgl1MTYJZGNfaVtLUEFUSF1bRFBLX0JLVVBfTlVNXTsJCS8qcGF0aCovDQoJdTE2CWRjX3FbS1BBVEhdW0RQS19CS1VQX05VTV07CQkvKnBhdGgqLw0KCXU4CWNvcnJfdmFsW0tQQVRIXVtEUEtfQktVUF9OVU1dOwkJLypwYXRoKi8NCgl1OAljb3JyX2lkeFtLUEFUSF1bRFBLX0JLVVBfTlVNXTsJCS8qcGF0aCovDQoJdTgJY3VyX2lkeFtLUEFUSF07CQkJCS8qcGF0aCovDQoJdTgJY3VyX2tfc2V0Ow0KCXUzMglkcGtfdGltZTsNCgl1OAltYXhfZHBrX3R4YWdjW0tQQVRIXTsNCgl1OAlvdl9mbGFnW0tQQVRIXTsJCQkJLypwYXRoKi8NCgl1MzIJZHBrX3N5bmNbS1BBVEhdOwkJCS8qcGF0aCovDQoJdTgJcnhiYl9vdltLUEFUSF07CQkJCS8qcGF0aCovDQoJdTMyCXJla19jbnRbS1BBVEhdWzJdOwkJCS8qcGF0aC9pc19maXJzdCovDQoJdTMyCXJjX210eFtLUEFUSF1bNDM0XVsyXTsJCQkvKnBhdGgvYWRkci9ycHQqLw0KCXUzMglyeF9zcmFtW0tQQVRIXVs1MTJdOwkJCS8qcGF0aC9hZGRyL3JwdCovDQoJdTMyCWRwa19kY2lxW0tQQVRIXTsNCgl1MzIJZHBrX3Bhc1tLUEFUSF1bMzJdOw0KCXUzMglkcGtfY29lZltLUEFUSF1bMl1bMjhdOwkJLypwYXRoL2lzX2ZpcnN0L2FkZHIqLw0KCXMxNglkcGtfY29lZl9pWzJdWzIwXTsJCQkvKmlzX2ZpcnN0L2FkZHIqLw0KCXMxNglkcGtfY29lZl9xWzJdWzIwXTsJCQkvKmlzX2ZpcnN0L2FkZHIqLw0KCXU4CWNfY2hrW0tQQVRIXTsNCgl1OAlyZWtfY2hrW0tQQVRIXVsyXVs1XTsJCQkvKnBhdGgvaXNfZmlyc3QvcmVrX2NudCovDQoJdTMyCWRwa19yeGlxY1tLUEFUSF07CQkJLypwYXRoKi8NCgl1OAlkcGtfb3JkZXJbS1BBVEhdOwkJCS8qcGF0aCovDQoJdTgJbGltaXRlZF90eGFnY1tLUEFUSF07CQkJLypwYXRoKi8NCiNpZiAwDQoJdTgJb3ZfcGFbS1BBVEhdOwkJCQkvKnBhdGgqLw0KCXUzMglkcGtfcHdyW0tQQVRIXTsNCgl1MzIJZHBrX2ZyYWNbS1BBVEhdWzldOw0KCXUzMglkcGtfc3luY19jZmdbS1BBVEhdOwkJCS8qcGF0aCovDQoJdTMyCXRwZ19zZXR0aW5nW0tQQVRIXTsJCQkvKnBhdGgqLw0KCXUzMgltZHBrX2ZpbHRlcl9zZXRbS1BBVEhdOwkJCS8qcGF0aCovDQoJdTMyCWRwa19zeW5jMVtLUEFUSF07CQkJLypwYXRoKi8NCgl1MzIJZHBrX2RjaXExW0tQQVRIXTsNCgl1MzIJZHBrX3B3cjFbS1BBVEhdOw0KCXUzMglkcGtfc3luY19jZmcxW0tQQVRIXTsJCQkvKnBhdGgqLw0KCXUzMglkcGtfZnJhYzFbS1BBVEhdWzldOw0KCXUzMgl0cGdfc2V0dGluZzFbS1BBVEhdOwkJCS8qcGF0aCovDQoJdTMyCW1kcGtfZmlsdGVyX3NldDFbS1BBVEhdOwkJLypwYXRoKi8NCiNlbmRpZg0KDQoJc3RydWN0IGRwa19ia3VwX3BhcmEgYnBbS1BBVEhdW0RQS19CS1VQX05VTV07CS8qcGF0aC9pbmRleCovDQp9Ow0KDQojZW5kaWYgLypfX0hBTFJGX0RQS19IX18qLw0KDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef __HALRF_DPK_H__
+#define __HALRF_DPK_H__
+
+/*@--------------------------Define Parameters-------------------------------*/
+#define AVG_THERMAL_NUM_DPK 8
+#define THERMAL_DPK_AVG_NUM 1
+#define DPK_BKUP_NUM 2
+
+enum dpk_id {
+	LBK_RXIQK	= 0x06,
+	SYNC		= 0x10,
+	MDPK_IDL	= 0x11,
+	MDPK_MPA	= 0x12,
+	GAIN_LOSS	= 0x13,
+	GAIN_CAL	= 0x14,
+	DPK_RXAGC	= 0x15,
+	KIP_PRESET	= 0x16,
+	KIP_RESTORE	= 0x17,
+	DPK_TXAGC	= 0x19,
+	D_KIP_PRESET	= 0x28,
+	D_TXAGC		= 0x29,
+	D_RXAGC		= 0x2a,
+	D_SYNC		= 0x2b,
+	D_GAIN_LOSS	= 0x2c,
+	D_MDPK_IDL	= 0x2d,
+	D_MDPK_LDL	= 0x2e,
+	D_GAIN_NORM	= 0x2f,
+	D_KIP_THERMAL	= 0x30,
+	D_KIP_RESTORE	= 0x31
+};
+
+struct dpk_bkup_para {
+	enum band_type	band;		/* 2.4G,5G,6G*/
+	enum channel_width	bw;
+	u8	ch;
+	u8	path_ok;
+	u8	txagc_dpk;		/*txagc@dpk with path*/	
+	u8	ther_dpk;		/*thermal@dpk with path*/	
+	//u8	trk_idx_dpk;		/*track_idx@dpk with path*/	
+	//u8	ther_tssi;		/*thermal@tssi with path*/
+	u8	gs;
+	u16	pwsf;
+};
+
+/*@---------------------------End Define Parameters---------------------------*/
+
+struct halrf_dpk_info {
+
+	bool	is_dpk_enable;
+	bool	is_dpk_track_en;
+	bool	is_dpk_reload_en;
+	bool	is_dpk_pwr_unlmt;
+	bool	is_limited_txagc[KPATH];
+	u8	dpk_gs[2];			/*PHY*/
+	u8	ther_avg[KPATH][AVG_THERMAL_NUM_DPK];	/*path*/
+	u8	pre_pwsf[KPATH];
+	u8	ther_avg_idx;
+	u32	dpk_cal_cnt;
+	u32	dpk_ok_cnt;
+	u32	dpk_reload_cnt;
+	u16	dc_i[KPATH][DPK_BKUP_NUM];		/*path*/
+	u16	dc_q[KPATH][DPK_BKUP_NUM];		/*path*/
+	u8	corr_val[KPATH][DPK_BKUP_NUM];		/*path*/
+	u8	corr_idx[KPATH][DPK_BKUP_NUM];		/*path*/
+	u8	cur_idx[KPATH];				/*path*/
+	u8	cur_k_set;
+	u32	dpk_time;
+	u8	max_dpk_txagc[KPATH];
+	u8	ov_flag[KPATH];				/*path*/
+	u32	dpk_sync[KPATH];			/*path*/
+	u8	rxbb_ov[KPATH];				/*path*/
+	u32	rek_cnt[KPATH][2];			/*path/is_first*/
+	u32	rc_mtx[KPATH][434][2];			/*path/addr/rpt*/
+	u32	rx_sram[KPATH][512];			/*path/addr/rpt*/
+	u32	dpk_dciq[KPATH];
+	u32	dpk_pas[KPATH][32];
+	u32	dpk_coef[KPATH][2][28];		/*path/is_first/addr*/
+	s16	dpk_coef_i[2][20];			/*is_first/addr*/
+	s16	dpk_coef_q[2][20];			/*is_first/addr*/
+	u8	c_chk[KPATH];
+	u8	rek_chk[KPATH][2][5];			/*path/is_first/rek_cnt*/
+	u32	dpk_rxiqc[KPATH];			/*path*/
+	u8	dpk_order[KPATH];			/*path*/
+	u8	limited_txagc[KPATH];			/*path*/
+#if 0
+	u8	ov_pa[KPATH];				/*path*/
+	u32	dpk_pwr[KPATH];
+	u32	dpk_frac[KPATH][9];
+	u32	dpk_sync_cfg[KPATH];			/*path*/
+	u32	tpg_setting[KPATH];			/*path*/
+	u32	mdpk_filter_set[KPATH];			/*path*/
+	u32	dpk_sync1[KPATH];			/*path*/
+	u32	dpk_dciq1[KPATH];
+	u32	dpk_pwr1[KPATH];
+	u32	dpk_sync_cfg1[KPATH];			/*path*/
+	u32	dpk_frac1[KPATH][9];
+	u32	tpg_setting1[KPATH];			/*path*/
+	u32	mdpk_filter_set1[KPATH];		/*path*/
+#endif
+
+	struct dpk_bkup_para bp[KPATH][DPK_BKUP_NUM];	/*path/index*/
+};
+
+#endif /*__HALRF_DPK_H__*/
+

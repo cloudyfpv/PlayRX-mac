@@ -1,1 +1,160 @@
-IyEgL2Jpbi9zaAojIHRlc3QtZHJpdmVyIC0gYmFzaWMgdGVzdHN1aXRlIGRyaXZlciBzY3JpcHQuCgpzY3JpcHR2ZXJzaW9uPTIwMjUtMDYtMTguMjE7ICMgVVRDCgojIENvcHlyaWdodCAoQykgMjAxMS0yMDI1IEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwgSW5jLgojCiMgVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkKIyBpdCB1bmRlciB0aGUgdGVybXMgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzIHB1Ymxpc2hlZCBieQojIHRoZSBGcmVlIFNvZnR3YXJlIEZvdW5kYXRpb247IGVpdGhlciB2ZXJzaW9uIDIsIG9yIChhdCB5b3VyIG9wdGlvbikKIyBhbnkgbGF0ZXIgdmVyc2lvbi4KIwojIFRoaXMgcHJvZ3JhbSBpcyBkaXN0cmlidXRlZCBpbiB0aGUgaG9wZSB0aGF0IGl0IHdpbGwgYmUgdXNlZnVsLAojIGJ1dCBXSVRIT1VUIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mCiMgTUVSQ0hBTlRBQklMSVRZIG9yIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiAgU2VlIHRoZQojIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGZvciBtb3JlIGRldGFpbHMuCiMKIyBZb3Ugc2hvdWxkIGhhdmUgcmVjZWl2ZWQgYSBjb3B5IG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZQojIGFsb25nIHdpdGggdGhpcyBwcm9ncmFtLiAgSWYgbm90LCBzZWUgPGh0dHBzOi8vd3d3LmdudS5vcmcvbGljZW5zZXMvPi4KCiMgQXMgYSBzcGVjaWFsIGV4Y2VwdGlvbiB0byB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UsIGlmIHlvdQojIGRpc3RyaWJ1dGUgdGhpcyBmaWxlIGFzIHBhcnQgb2YgYSBwcm9ncmFtIHRoYXQgY29udGFpbnMgYQojIGNvbmZpZ3VyYXRpb24gc2NyaXB0IGdlbmVyYXRlZCBieSBBdXRvY29uZiwgeW91IG1heSBpbmNsdWRlIGl0IHVuZGVyCiMgdGhlIHNhbWUgZGlzdHJpYnV0aW9uIHRlcm1zIHRoYXQgeW91IHVzZSBmb3IgdGhlIHJlc3Qgb2YgdGhhdCBwcm9ncmFtLgoKIyBUaGlzIGZpbGUgaXMgbWFpbnRhaW5lZCBpbiBBdXRvbWFrZSwgcGxlYXNlIHJlcG9ydAojIGJ1Z3MgdG8gPGJ1Zy1hdXRvbWFrZUBnbnUub3JnPiBvciBzZW5kIHBhdGNoZXMgdG8KIyA8YXV0b21ha2UtcGF0Y2hlc0BnbnUub3JnPi4KCiMgTWFrZSB1bmNvbmRpdGlvbmFsIGV4cGFuc2lvbiBvZiB1bmRlZmluZWQgdmFyaWFibGVzIGFuIGVycm9yLiAgVGhpcwojIGhlbHBzIGEgbG90IGluIHByZXZlbnRpbmcgdHlwby1yZWxhdGVkIGJ1Z3MuCnNldCAtdQoKdXNhZ2VfZXJyb3IgKCkKewogIGVjaG8gIiQwOiAkKiIgPiYyCiAgcHJpbnRfdXNhZ2UgPiYyCiAgZXhpdCAyCn0KCnByaW50X3VzYWdlICgpCnsKICBjYXQgPDxFTkQKVXNhZ2U6CiAgdGVzdC1kcml2ZXIgLS10ZXN0LW5hbWUgTkFNRSAtLWxvZy1maWxlIFBBVEggLS10cnMtZmlsZSBQQVRICiAgICAgICAgICAgICAgWy0tZXhwZWN0LWZhaWx1cmUge3llc3xub31dIFstLWNvbG9yLXRlc3RzIHt5ZXN8bm99XQogICAgICAgICAgICAgIFstLWNvbGxlY3Qtc2tpcHBlZC1sb2dzIHt5ZXN8bm99XQogICAgICAgICAgICAgIFstLWVuYWJsZS1oYXJkLWVycm9ycyB7eWVzfG5vfV0gWy0tXQogICAgICAgICAgICAgIFRFU1QtU0NSSVBUIFtURVNULVNDUklQVC1BUkdVTUVOVFNdCgpUaGUgJy0tdGVzdC1uYW1lJywgJy0tbG9nLWZpbGUnIGFuZCAnLS10cnMtZmlsZScgb3B0aW9ucyBhcmUgbWFuZGF0b3J5LgpTZWUgdGhlIEdOVSBBdXRvbWFrZSBkb2N1bWVudGF0aW9uIGZvciBpbmZvcm1hdGlvbi4KClJlcG9ydCBidWdzIHRvIDxidWctYXV0b21ha2VAZ251Lm9yZz4uCkdOVSBBdXRvbWFrZSBob21lIHBhZ2U6IDxodHRwczovL3d3dy5nbnUub3JnL3NvZnR3YXJlL2F1dG9tYWtlLz4uCkdlbmVyYWwgaGVscCB1c2luZyBHTlUgc29mdHdhcmU6IDxodHRwczovL3d3dy5nbnUub3JnL2dldGhlbHAvPi4KRU5ECn0KCnRlc3RfbmFtZT0gIyBVc2VkIGZvciByZXBvcnRpbmcuCmxvZ19maWxlPSAgIyBXaGVyZSB0byBzYXZlIHRoZSBvdXRwdXQgb2YgdGhlIHRlc3Qgc2NyaXB0Lgp0cnNfZmlsZT0gICMgV2hlcmUgdG8gc2F2ZSB0aGUgbWV0YWRhdGEgb2YgdGhlIHRlc3QgcnVuLgpleHBlY3RfZmFpbHVyZT1ubwpjb2xvcl90ZXN0cz1ubwpjb2xsZWN0X3NraXBwZWRfbG9ncz15ZXMKZW5hYmxlX2hhcmRfZXJyb3JzPXllcwp3aGlsZSB0ZXN0ICQjIC1ndCAwOyBkbwogIGNhc2UgJDEgaW4KICAtLWhlbHApIHByaW50X3VzYWdlOyBleGl0ICQ/OzsKICAtLXZlcnNpb24pIGVjaG8gInRlc3QtZHJpdmVyIChHTlUgQXV0b21ha2UpICRzY3JpcHR2ZXJzaW9uIjsgZXhpdCAkPzs7CiAgLS10ZXN0LW5hbWUpIHRlc3RfbmFtZT0kMjsgc2hpZnQ7OwogIC0tbG9nLWZpbGUpIGxvZ19maWxlPSQyOyBzaGlmdDs7CiAgLS10cnMtZmlsZSkgdHJzX2ZpbGU9JDI7IHNoaWZ0OzsKICAtLWNvbG9yLXRlc3RzKSBjb2xvcl90ZXN0cz0kMjsgc2hpZnQ7OwogIC0tY29sbGVjdC1za2lwcGVkLWxvZ3MpIGNvbGxlY3Rfc2tpcHBlZF9sb2dzPSQyOyBzaGlmdDs7CiAgLS1leHBlY3QtZmFpbHVyZSkgZXhwZWN0X2ZhaWx1cmU9JDI7IHNoaWZ0OzsKICAtLWVuYWJsZS1oYXJkLWVycm9ycykgZW5hYmxlX2hhcmRfZXJyb3JzPSQyOyBzaGlmdDs7CiAgLS0pIHNoaWZ0OyBicmVhazs7CiAgLSopIHVzYWdlX2Vycm9yICJpbnZhbGlkIG9wdGlvbjogJyQxJyI7OwogICAqKSBicmVhazs7CiAgZXNhYwogIHNoaWZ0CmRvbmUKCm1pc3Npbmdfb3B0cz0KdGVzdCB4IiR0ZXN0X25hbWUiID0geCAmJiBtaXNzaW5nX29wdHM9IiRtaXNzaW5nX29wdHMgLS10ZXN0LW5hbWUiCnRlc3QgeCIkbG9nX2ZpbGUiICA9IHggJiYgbWlzc2luZ19vcHRzPSIkbWlzc2luZ19vcHRzIC0tbG9nLWZpbGUiCnRlc3QgeCIkdHJzX2ZpbGUiICA9IHggJiYgbWlzc2luZ19vcHRzPSIkbWlzc2luZ19vcHRzIC0tdHJzLWZpbGUiCmlmIHRlc3QgeCIkbWlzc2luZ19vcHRzIiAhPSB4OyB0aGVuCiAgdXNhZ2VfZXJyb3IgInRoZSBmb2xsb3dpbmcgbWFuZGF0b3J5IG9wdGlvbnMgYXJlIG1pc3Npbmc6JG1pc3Npbmdfb3B0cyIKZmkKCmlmIHRlc3QgJCMgLWVxIDA7IHRoZW4KICB1c2FnZV9lcnJvciAibWlzc2luZyBhcmd1bWVudCIKZmkKCmlmIHRlc3QgJGNvbG9yX3Rlc3RzID0geWVzOyB0aGVuCiAgIyBLZWVwIHRoaXMgaW4gc3luYyB3aXRoICdsaWIvYW0vY2hlY2suYW06JChhbV9fdHR5X2NvbG9ycyknLgogIHJlZD0nG1swOzMxbScgIyBSZWQuCiAgZ3JuPScbWzA7MzJtJyAjIEdyZWVuLgogIGxnbj0nG1sxOzMybScgIyBMaWdodCBncmVlbi4KICBibHU9JxtbMTszNG0nICMgQmx1ZS4KICBtZ249JxtbMDszNW0nICMgTWFnZW50YS4KICBzdGQ9JxtbbScgICAgICMgTm8gY29sb3IuCmVsc2UKICByZWQ9IGdybj0gbGduPSBibHU9IG1nbj0gc3RkPQpmaQoKZG9fZXhpdD0ncm0gLWYgJGxvZ19maWxlICR0cnNfZmlsZTsgKGV4aXQgJHN0KTsgZXhpdCAkc3QnCnRyYXAgInN0PTEyOTsgJGRvX2V4aXQiIDEKdHJhcCAic3Q9MTMwOyAkZG9fZXhpdCIgMgp0cmFwICJzdD0xNDE7ICRkb19leGl0IiAxMwp0cmFwICJzdD0xNDM7ICRkb19leGl0IiAxNQoKIyBUZXN0IHNjcmlwdCBpcyBydW4gaGVyZS4gV2UgY3JlYXRlIHRoZSBmaWxlIGZpcnN0LCB0aGVuIGFwcGVuZCB0byBpdCwKIyB0byBhbWVsaW9yYXRlIHRlc3RzIHRoZW1zZWx2ZXMgYWxzbyB3cml0aW5nIHRvIHRoZSBsb2cgZmlsZS4gT3VyIHRlc3RzCiMgZG9uJ3QsIGJ1dCBvdGhlcnMgY2FuIChhdXRvbWFrZSBidWcjMzU3NjIpLgo6ID4iJGxvZ19maWxlIgoiJEAiID4+IiRsb2dfZmlsZSIgMj4mMQplc3RhdHVzPSQ/CgppZiB0ZXN0ICRlbmFibGVfaGFyZF9lcnJvcnMgPSBubyAmJiB0ZXN0ICRlc3RhdHVzIC1lcSA5OTsgdGhlbgogIHR3ZWFrZWRfZXN0YXR1cz0xCmVsc2UKICB0d2Vha2VkX2VzdGF0dXM9JGVzdGF0dXMKZmkKCmNhc2UgJHR3ZWFrZWRfZXN0YXR1czokZXhwZWN0X2ZhaWx1cmUgaW4KICAwOnllcykgY29sPSRyZWQgcmVzPVhQQVNTIHJlY2hlY2s9eWVzIGdjb3B5PXllczs7CiAgMDoqKSAgIGNvbD0kZ3JuIHJlcz1QQVNTICByZWNoZWNrPW5vICBnY29weT1ubzs7CiAgNzc6KikgIGNvbD0kYmx1IHJlcz1TS0lQICByZWNoZWNrPW5vICBnY29weT0kY29sbGVjdF9za2lwcGVkX2xvZ3M7OwogIDk5OiopICBjb2w9JG1nbiByZXM9RVJST1IgcmVjaGVjaz15ZXMgZ2NvcHk9eWVzOzsKICAqOnllcykgY29sPSRsZ24gcmVzPVhGQUlMIHJlY2hlY2s9bm8gIGdjb3B5PXllczs7CiAgKjoqKSAgIGNvbD0kcmVkIHJlcz1GQUlMICByZWNoZWNrPXllcyBnY29weT15ZXM7Owplc2FjCgojIFJlcG9ydCB0aGUgdGVzdCBvdXRjb21lIGFuZCBleGl0IHN0YXR1cyBpbiB0aGUgbG9ncywgc28gdGhhdCBvbmUgY2FuCiMga25vdyB3aGV0aGVyIHRoZSB0ZXN0IHBhc3NlZCBvciBmYWlsZWQgc2ltcGx5IGJ5IGxvb2tpbmcgYXQgdGhlICcubG9nJwojIGZpbGUsIHdpdGhvdXQgdGhlIG5lZWQgb2YgYWxzbyBwZWFraW5nIGludG8gdGhlIGNvcnJlc3BvbmRpbmcgJy50cnMnCiMgZmlsZSAoYXV0b21ha2UgYnVnIzExODE0KS4KZWNobyAiJHJlcyAkdGVzdF9uYW1lIChleGl0IHN0YXR1czogJGVzdGF0dXMpIiA+PiIkbG9nX2ZpbGUiCgojIFJlcG9ydCBvdXRjb21lIHRvIGNvbnNvbGUuCmVjaG8gIiR7Y29sfSR7cmVzfSR7c3RkfTogJHRlc3RfbmFtZSIKCiMgUmVnaXN0ZXIgdGhlIHRlc3QgcmVzdWx0LCBhbmQgb3RoZXIgcmVsZXZhbnQgbWV0YWRhdGEuCmVjaG8gIjp0ZXN0LXJlc3VsdDogJHJlcyIgPiAkdHJzX2ZpbGUKZWNobyAiOmdsb2JhbC10ZXN0LXJlc3VsdDogJHJlcyIgPj4gJHRyc19maWxlCmVjaG8gIjpyZWNoZWNrOiAkcmVjaGVjayIgPj4gJHRyc19maWxlCmVjaG8gIjpjb3B5LWluLWdsb2JhbC1sb2c6ICRnY29weSIgPj4gJHRyc19maWxlCgojIExvY2FsIFZhcmlhYmxlczoKIyBtb2RlOiBzaGVsbC1zY3JpcHQKIyBzaC1pbmRlbnRhdGlvbjogMgojIGV2YWw6IChhZGQtaG9vayAnYmVmb3JlLXNhdmUtaG9vayAndGltZS1zdGFtcCBuaWwgdCkKIyB0aW1lLXN0YW1wLXN0YXJ0OiAic2NyaXB0dmVyc2lvbj0iCiMgdGltZS1zdGFtcC1mb3JtYXQ6ICIlWS0lMDJtLSUwMmQuJTAySCIKIyB0aW1lLXN0YW1wLXRpbWUtem9uZTogIlVUQzAiCiMgdGltZS1zdGFtcC1lbmQ6ICI7ICMgVVRDIgojIEVuZDoK
+#! /bin/sh
+# test-driver - basic testsuite driver script.
+
+scriptversion=2025-06-18.21; # UTC
+
+# Copyright (C) 2011-2025 Free Software Foundation, Inc.
+#
+# This program is free software; you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation; either version 2, or (at your option)
+# any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+# As a special exception to the GNU General Public License, if you
+# distribute this file as part of a program that contains a
+# configuration script generated by Autoconf, you may include it under
+# the same distribution terms that you use for the rest of that program.
+
+# This file is maintained in Automake, please report
+# bugs to <bug-automake@gnu.org> or send patches to
+# <automake-patches@gnu.org>.
+
+# Make unconditional expansion of undefined variables an error.  This
+# helps a lot in preventing typo-related bugs.
+set -u
+
+usage_error ()
+{
+  echo "$0: $*" >&2
+  print_usage >&2
+  exit 2
+}
+
+print_usage ()
+{
+  cat <<END
+Usage:
+  test-driver --test-name NAME --log-file PATH --trs-file PATH
+              [--expect-failure {yes|no}] [--color-tests {yes|no}]
+              [--collect-skipped-logs {yes|no}]
+              [--enable-hard-errors {yes|no}] [--]
+              TEST-SCRIPT [TEST-SCRIPT-ARGUMENTS]
+
+The '--test-name', '--log-file' and '--trs-file' options are mandatory.
+See the GNU Automake documentation for information.
+
+Report bugs to <bug-automake@gnu.org>.
+GNU Automake home page: <https://www.gnu.org/software/automake/>.
+General help using GNU software: <https://www.gnu.org/gethelp/>.
+END
+}
+
+test_name= # Used for reporting.
+log_file=  # Where to save the output of the test script.
+trs_file=  # Where to save the metadata of the test run.
+expect_failure=no
+color_tests=no
+collect_skipped_logs=yes
+enable_hard_errors=yes
+while test $# -gt 0; do
+  case $1 in
+  --help) print_usage; exit $?;;
+  --version) echo "test-driver (GNU Automake) $scriptversion"; exit $?;;
+  --test-name) test_name=$2; shift;;
+  --log-file) log_file=$2; shift;;
+  --trs-file) trs_file=$2; shift;;
+  --color-tests) color_tests=$2; shift;;
+  --collect-skipped-logs) collect_skipped_logs=$2; shift;;
+  --expect-failure) expect_failure=$2; shift;;
+  --enable-hard-errors) enable_hard_errors=$2; shift;;
+  --) shift; break;;
+  -*) usage_error "invalid option: '$1'";;
+   *) break;;
+  esac
+  shift
+done
+
+missing_opts=
+test x"$test_name" = x && missing_opts="$missing_opts --test-name"
+test x"$log_file"  = x && missing_opts="$missing_opts --log-file"
+test x"$trs_file"  = x && missing_opts="$missing_opts --trs-file"
+if test x"$missing_opts" != x; then
+  usage_error "the following mandatory options are missing:$missing_opts"
+fi
+
+if test $# -eq 0; then
+  usage_error "missing argument"
+fi
+
+if test $color_tests = yes; then
+  # Keep this in sync with 'lib/am/check.am:$(am__tty_colors)'.
+  red='[0;31m' # Red.
+  grn='[0;32m' # Green.
+  lgn='[1;32m' # Light green.
+  blu='[1;34m' # Blue.
+  mgn='[0;35m' # Magenta.
+  std='[m'     # No color.
+else
+  red= grn= lgn= blu= mgn= std=
+fi
+
+do_exit='rm -f $log_file $trs_file; (exit $st); exit $st'
+trap "st=129; $do_exit" 1
+trap "st=130; $do_exit" 2
+trap "st=141; $do_exit" 13
+trap "st=143; $do_exit" 15
+
+# Test script is run here. We create the file first, then append to it,
+# to ameliorate tests themselves also writing to the log file. Our tests
+# don't, but others can (automake bug#35762).
+: >"$log_file"
+"$@" >>"$log_file" 2>&1
+estatus=$?
+
+if test $enable_hard_errors = no && test $estatus -eq 99; then
+  tweaked_estatus=1
+else
+  tweaked_estatus=$estatus
+fi
+
+case $tweaked_estatus:$expect_failure in
+  0:yes) col=$red res=XPASS recheck=yes gcopy=yes;;
+  0:*)   col=$grn res=PASS  recheck=no  gcopy=no;;
+  77:*)  col=$blu res=SKIP  recheck=no  gcopy=$collect_skipped_logs;;
+  99:*)  col=$mgn res=ERROR recheck=yes gcopy=yes;;
+  *:yes) col=$lgn res=XFAIL recheck=no  gcopy=yes;;
+  *:*)   col=$red res=FAIL  recheck=yes gcopy=yes;;
+esac
+
+# Report the test outcome and exit status in the logs, so that one can
+# know whether the test passed or failed simply by looking at the '.log'
+# file, without the need of also peaking into the corresponding '.trs'
+# file (automake bug#11814).
+echo "$res $test_name (exit status: $estatus)" >>"$log_file"
+
+# Report outcome to console.
+echo "${col}${res}${std}: $test_name"
+
+# Register the test result, and other relevant metadata.
+echo ":test-result: $res" > $trs_file
+echo ":global-test-result: $res" >> $trs_file
+echo ":recheck: $recheck" >> $trs_file
+echo ":copy-in-global-log: $gcopy" >> $trs_file
+
+# Local Variables:
+# mode: shell-script
+# sh-indentation: 2
+# eval: (add-hook 'before-save-hook 'time-stamp nil t)
+# time-stamp-start: "scriptversion="
+# time-stamp-format: "%Y-%02m-%02d.%02H"
+# time-stamp-time-zone: "UTC0"
+# time-stamp-end: "; # UTC"
+# End:

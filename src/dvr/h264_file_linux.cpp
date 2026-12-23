@@ -1,1 +1,134 @@
-Ly8gSDI2NEZpbGUgb24gTGludXggKGEgUmFzcGJlcnJ5IFBpKTogZmZtcGVnIGVuY29kZXMuIE9uIGEgUGkgNCB0aGUgaGFyZHdhcmUgSC4yNjQgZW5jb2RlciAoaDI2NF92NGwybTJtLCB0aGUKLy8gVmlkZW9Db3JlJ3MpLCBzbyByZWNvcmRpbmcgY29zdHMgbGl0dGxlIENQVTsgZWxzZXdoZXJlIChvciBhIFBpIDUsIHdoaWNoIGhhcyBub25lKSBsaWJ4MjY0IGF0IGl0cyBmYXN0ZXN0Ci8vIHByZXNldC4gRnJhZ21lbnRlZCBNUDQgbGlrZSBXaW5kb3dzIC8gbWFjT1M6IHdoYXQgd2FzIHdyaXR0ZW4gc3Vydml2ZXMgYSBjcmFzaCBhbmQgcGxheXMgd2hpbGUgaXQgZ3Jvd3MuCi8vIFBpY3R1cmVzIGdvIGluIGFzIEJHUlggb24gZmZtcGVnJ3Mgc3RkaW4gYXQgYSBjb25zdGFudCBmcmFtZSByYXRlOiBhIHBpY3R1cmUgaXMgcmVwZWF0ZWQgdG8gZmlsbCBhIGdhcCBhbmQKLy8gZHJvcHBlZCB3aGVuIGl0IGNvbWVzIGVhcmx5LCBzbyB0aGUgZmlsZSdzIHRpbWUgc3RheXMgaW4gc3RlcCB3aXRoIHRoZSByYWNlIGNsb2NrIChSZXBsYXkgbGluZXMgdXAgYnkgdGltZSkuCiNpbmNsdWRlICJoMjY0X2ZpbGUuaCIKCiNpbmNsdWRlIDxzaWduYWwuaD4KI2luY2x1ZGUgPHVuaXN0ZC5oPgoKI2luY2x1ZGUgPGNlcnJubz4KI2luY2x1ZGUgPGNtYXRoPgojaW5jbHVkZSA8Y3N0ZGlvPgojaW5jbHVkZSA8Y3N0cmluZz4KI2luY2x1ZGUgPGZpbGVzeXN0ZW0+CiNpbmNsdWRlIDxtdXRleD4KI2luY2x1ZGUgPHZlY3Rvcj4KCiNpbmNsdWRlICJsb2cuaCIKI2luY2x1ZGUgImNoaWxkX3Byb2Nlc3MuaCIKCm5hbWVzcGFjZSBhcnggewoKc3RydWN0IEgyNjRGaWxlOjpJbXBsIHsKICBDaGlsZCBmZjsKICBkb3VibGUgZnBzID0gNTkuOTQ7CiAgaW50NjRfdCBuZXh0ID0gMDsgIC8vIHRoZSBmcmFtZSBudW1iZXIgZmZtcGVnIGV4cGVjdHMgbmV4dAogIHN0ZDo6dmVjdG9yPHVpbnQ4X3Q+IGxhc3Q7Cn07CgpuYW1lc3BhY2UgewpzdGQ6Om9uY2VfZmxhZyBnX3Byb2JlOwpzdGQ6OnN0cmluZyBnX2VuY29kZXI7ICAvLyAiaDI2NF92NGwybTJtIiwgImxpYngyNjQiIG9yICIiIChubyBmZm1wZWcpCgp2b2lkIHByb2JlKCkgewogIGNvbnN0IHN0ZDo6c3RyaW5nIGVuYyA9IHJ1bl9jYXB0dXJlKHsiZmZtcGVnIiwgIi1oaWRlX2Jhbm5lciIsICItZW5jb2RlcnMifSk7CiAgaWYgKGVuYy5lbXB0eSgpKSB7CiAgICBLUF9MT0dXKCJkdnI6IGZmbXBlZyBub3QgZm91bmQgKHN1ZG8gYXB0IGluc3RhbGwgZmZtcGVnKTogbm8gcmVjb3JkaW5nIik7CiAgICByZXR1cm47CiAgfQogIGNvbnN0IGJvb2wgaHcgPSBlbmMuZmluZCgiaDI2NF92NGwybTJtIikgIT0gc3RkOjpzdHJpbmc6Om5wb3MgJiYgc3RkOjpmaWxlc3lzdGVtOjpleGlzdHMoIi9kZXYvdmlkZW8xMSIpOwogIGlmIChodykgZ19lbmNvZGVyID0gImgyNjRfdjRsMm0ybSI7CiAgZWxzZSBpZiAoZW5jLmZpbmQoImxpYngyNjQiKSAhPSBzdGQ6OnN0cmluZzo6bnBvcykgZ19lbmNvZGVyID0gImxpYngyNjQiOwogIEtQX0xPR0koImR2cjogZmZtcGVnIHdpdGggJXMiLCBnX2VuY29kZXIuZW1wdHkoKSA/ICJubyBILjI2NCBlbmNvZGVyIiA6IGdfZW5jb2RlciA9PSAibGlieDI2NCIgPyAibGlieDI2NCAoc29mdHdhcmUpIiA6ICJ0aGUgaGFyZHdhcmUgSC4yNjQgZW5jb2RlciIpOwp9Cgpib29sIHdyaXRlX2FsbChpbnQgZmQsIGNvbnN0IHVpbnQ4X3QgKnAsIHNpemVfdCBuKSB7CiAgd2hpbGUgKG4gPiAwKSB7CiAgICBjb25zdCBzc2l6ZV90IGsgPSA6OndyaXRlKGZkLCBwLCBuKTsKICAgIGlmIChrIDwgMCAmJiBlcnJubyA9PSBFSU5UUikgY29udGludWU7CiAgICBpZiAoayA8PSAwKSByZXR1cm4gZmFsc2U7CiAgICBwICs9IGs7CiAgICBuIC09IHN0YXRpY19jYXN0PHNpemVfdD4oayk7CiAgfQogIHJldHVybiB0cnVlOwp9Cn0gIC8vIG5hbWVzcGFjZQoKYm9vbCBIMjY0RmlsZTo6c3RhcnR1cCgpIHsKICBzaWduYWwoU0lHUElQRSwgU0lHX0lHTik7ICAvLyBmZm1wZWcgZW5kaW5nIGVhcmx5IG11c3Qgbm90IGVuZCB0aGUgYXBwCiAgc3RkOjpjYWxsX29uY2UoZ19wcm9iZSwgcHJvYmUpOwogIHJldHVybiAhZ19lbmNvZGVyLmVtcHR5KCk7Cn0Kdm9pZCBIMjY0RmlsZTo6c2h1dGRvd24oKSB7fQoKSDI2NEZpbGU6On5IMjY0RmlsZSgpIHsgY2xvc2UoKTsgfQoKYm9vbCBIMjY0RmlsZTo6b3Blbihjb25zdCBzdGQ6OndzdHJpbmcgJnBhdGgsIGNvbnN0IEZvcm1hdCAmZikgewogIGNsb3NlKCk7CiAgX2YgPSBmOwogIF9sYXN0X3QgPSAtMTsKICBfZnJhbWVzID0gMDsKICBfZXJyLmNsZWFyKCk7CiAgc3RkOjpjYWxsX29uY2UoZ19wcm9iZSwgcHJvYmUpOwogIGlmIChnX2VuY29kZXIuZW1wdHkoKSkgewogICAgX2VyciA9ICJubyBILjI2NCBlbmNvZGVyOiBpbnN0YWxsIGZmbXBlZyAoc3VkbyBhcHQgaW5zdGFsbCBmZm1wZWcpIjsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgY29uc3Qgc3RkOjpzdHJpbmcgb3V0ID0gc3RkOjpmaWxlc3lzdGVtOjpwYXRoKHBhdGgpLnN0cmluZygpOwogIGNvbnN0IHN0ZDo6c3RyaW5nIHNpemUgPSBzdGQ6OnRvX3N0cmluZyhmLndpZHRoKSArICJ4IiArIHN0ZDo6dG9fc3RyaW5nKGYuaGVpZ2h0KTsKICBjb25zdCBzdGQ6OnN0cmluZyByYXRlID0gc3RkOjp0b19zdHJpbmcoZi5mcHNfbnVtKSArICIvIiArIHN0ZDo6dG9fc3RyaW5nKGYuZnBzX2Rlbik7CiAgY29uc3QgZG91YmxlIGZwcyA9IHN0YXRpY19jYXN0PGRvdWJsZT4oZi5mcHNfbnVtKSAvIGYuZnBzX2RlbjsKICBjb25zdCBzdGQ6OnN0cmluZyBnb3AgPSBzdGQ6OnRvX3N0cmluZyhzdGF0aWNfY2FzdDxpbnQ+KGZwcyAqIDIgKyAwLjUpKTsgIC8vIGEga2V5IGZyYW1lIGV2ZXJ5IDIgcyAoc2NydWJiaW5nKQogIHN0ZDo6dmVjdG9yPHN0ZDo6c3RyaW5nPiBhID0geyJmZm1wZWciLCAiLWhpZGVfYmFubmVyIiwgIi1sb2dsZXZlbCIsICJlcnJvciIsICIteSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIi1mIiwgInJhd3ZpZGVvIiwgIi1waXhfZm10IiwgImJncjAiLCAiLXMiLCBzaXplLCAiLWZyYW1lcmF0ZSIsIHJhdGUsICItaSIsICJwaXBlOjAiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICItdmYiLCAic2V0c2FyPSIgKyBzdGQ6OnRvX3N0cmluZyhmLnBhcl9udW0pICsgIi8iICsgc3RkOjp0b19zdHJpbmcoZi5wYXJfZGVuKSArICIsZm9ybWF0PXl1djQyMHAiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICItYzp2IiwgZ19lbmNvZGVyLCAiLWI6diIsIHN0ZDo6dG9fc3RyaW5nKGYuYml0cmF0ZSksICItZyIsIGdvcH07CiAgaWYgKGdfZW5jb2RlciA9PSAibGlieDI2NCIpIGEuaW5zZXJ0KGEuZW5kKCksIHsiLXByZXNldCIsICJ1bHRyYWZhc3QiLCAiLXR1bmUiLCAiemVyb2xhdGVuY3kiLCAiLWJmIiwgIjAifSk7CiAgYS5pbnNlcnQoYS5lbmQoKSwgeyItbW92ZmxhZ3MiLCAiK2ZyYWdfa2V5ZnJhbWUrZW1wdHlfbW9vditkZWZhdWx0X2Jhc2VfbW9vZiIsICItZnJhZ19kdXJhdGlvbiIsICIyMDAwMDAwIiwgIi1mIiwgIm1wNCIsIG91dH0pOwogIENoaWxkIGMgPSBzcGF3bihhLCB0cnVlKTsKICBpZiAoYy5waWQgPD0gMCkgewogICAgX2VyciA9ICJjb3VsZCBub3Qgc3RhcnQgZmZtcGVnIjsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgX20gPSBuZXcgSW1wbDsKICBfbS0+ZmYgPSBjOwogIF9tLT5mcHMgPSBmcHM7CiAgcmV0dXJuIHRydWU7Cn0KCmJvb2wgSDI2NEZpbGU6OndyaXRlKGNvbnN0IHVpbnQ4X3QgKmJncngsIGludDY0X3QgdF8xMDBucykgewogIGlmICghX20pIHJldHVybiBmYWxzZTsKICBpZiAodF8xMDBucyA8PSBfbGFzdF90KSByZXR1cm4gdHJ1ZTsKICBjb25zdCBzaXplX3QgYnl0ZXMgPSBzdGF0aWNfY2FzdDxzaXplX3Q+KF9mLndpZHRoKSAqIF9mLmhlaWdodCAqIDQ7CiAgY29uc3QgaW50NjRfdCBpZHggPSBzdGQ6Omxscm91bmQoc3RhdGljX2Nhc3Q8ZG91YmxlPih0XzEwMG5zKSAqIF9tLT5mcHMgLyAxZTcpOwogIGlmIChpZHggPCBfbS0+bmV4dCkgcmV0dXJuIHRydWU7ICAvLyBlYXJseTogdGhlIGZyYW1lIGZvciB0aGlzIHNsb3Qgb2YgdGltZSBpcyBhbHJlYWR5IHdyaXR0ZW4KICAvLyBhIGdhcDogcmVwZWF0IHRoZSBwcmV2aW91cyBwaWN0dXJlIHVudGlsIHRoaXMgb25lJ3Mgc2xvdCAoYSBsb25nIGdhcCBpcyBub3QgZmlsbGVkOiB0aGUgZmlsZSBqdXN0IGp1bXBzKQogIGludDY0X3QgcmVwZWF0ID0gaWR4IC0gX20tPm5leHQ7CiAgaWYgKHJlcGVhdCA+IHN0YXRpY19jYXN0PGludDY0X3Q+KF9tLT5mcHMgKiAyKSB8fCBfbS0+bGFzdC5lbXB0eSgpKSByZXBlYXQgPSAwOwogIGZvciAoaW50NjRfdCBpID0gMDsgaSA8IHJlcGVhdDsgaSsrKQogICAgaWYgKCF3cml0ZV9hbGwoX20tPmZmLnN0ZGluX2ZkLCBfbS0+bGFzdC5kYXRhKCksIGJ5dGVzKSkgewogICAgICBfZXJyID0gImZmbXBlZyBzdG9wcGVkIjsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogIGlmICghd3JpdGVfYWxsKF9tLT5mZi5zdGRpbl9mZCwgYmdyeCwgYnl0ZXMpKSB7CiAgICBfZXJyID0gImZmbXBlZyBzdG9wcGVkIjsKICAgIHJldHVybiBmYWxzZTsKICB9CiAgX20tPmxhc3QuYXNzaWduKGJncngsIGJncnggKyBieXRlcyk7CiAgX20tPm5leHQgPSBpZHggKyAxOwogIF9sYXN0X3QgPSB0XzEwMG5zOwogIF9mcmFtZXMrKzsKICByZXR1cm4gdHJ1ZTsKfQoKdm9pZCBIMjY0RmlsZTo6Y2xvc2UoKSB7CiAgaWYgKCFfbSkgcmV0dXJuOwogIGlmIChfbS0+ZmYuc3RkaW5fZmQgPj0gMCkgOjpjbG9zZShfbS0+ZmYuc3RkaW5fZmQpOyAgLy8gZW5kIG9mIGlucHV0OiBmZm1wZWcgZmluaXNoZXMgdGhlIGZpbGUKICByZWFwKF9tLT5mZi5waWQsIDEwMDAwKTsKICBkZWxldGUgX207CiAgX20gPSBudWxscHRyOwp9Cgp9ICAvLyBuYW1lc3BhY2UgYXJ4Cg==
+// H264File on Linux (a Raspberry Pi): ffmpeg encodes. On a Pi 4 the hardware H.264 encoder (h264_v4l2m2m, the
+// VideoCore's), so recording costs little CPU; elsewhere (or a Pi 5, which has none) libx264 at its fastest
+// preset. Fragmented MP4 like Windows / macOS: what was written survives a crash and plays while it grows.
+// Pictures go in as BGRX on ffmpeg's stdin at a constant frame rate: a picture is repeated to fill a gap and
+// dropped when it comes early, so the file's time stays in step with the race clock (Replay lines up by time).
+#include "h264_file.h"
+
+#include <signal.h>
+#include <unistd.h>
+
+#include <cerrno>
+#include <cmath>
+#include <cstdio>
+#include <cstring>
+#include <filesystem>
+#include <mutex>
+#include <vector>
+
+#include "log.h"
+#include "child_process.h"
+
+namespace arx {
+
+struct H264File::Impl {
+  Child ff;
+  double fps = 59.94;
+  int64_t next = 0;  // the frame number ffmpeg expects next
+  std::vector<uint8_t> last;
+};
+
+namespace {
+std::once_flag g_probe;
+std::string g_encoder;  // "h264_v4l2m2m", "libx264" or "" (no ffmpeg)
+
+void probe() {
+  const std::string enc = run_capture({"ffmpeg", "-hide_banner", "-encoders"});
+  if (enc.empty()) {
+    KP_LOGW("dvr: ffmpeg not found (sudo apt install ffmpeg): no recording");
+    return;
+  }
+  const bool hw = enc.find("h264_v4l2m2m") != std::string::npos && std::filesystem::exists("/dev/video11");
+  if (hw) g_encoder = "h264_v4l2m2m";
+  else if (enc.find("libx264") != std::string::npos) g_encoder = "libx264";
+  KP_LOGI("dvr: ffmpeg with %s", g_encoder.empty() ? "no H.264 encoder" : g_encoder == "libx264" ? "libx264 (software)" : "the hardware H.264 encoder");
+}
+
+bool write_all(int fd, const uint8_t *p, size_t n) {
+  while (n > 0) {
+    const ssize_t k = ::write(fd, p, n);
+    if (k < 0 && errno == EINTR) continue;
+    if (k <= 0) return false;
+    p += k;
+    n -= static_cast<size_t>(k);
+  }
+  return true;
+}
+}  // namespace
+
+bool H264File::startup() {
+  signal(SIGPIPE, SIG_IGN);  // ffmpeg ending early must not end the app
+  std::call_once(g_probe, probe);
+  return !g_encoder.empty();
+}
+void H264File::shutdown() {}
+
+H264File::~H264File() { close(); }
+
+bool H264File::open(const std::wstring &path, const Format &f) {
+  close();
+  _f = f;
+  _last_t = -1;
+  _frames = 0;
+  _err.clear();
+  std::call_once(g_probe, probe);
+  if (g_encoder.empty()) {
+    _err = "no H.264 encoder: install ffmpeg (sudo apt install ffmpeg)";
+    return false;
+  }
+  const std::string out = std::filesystem::path(path).string();
+  const std::string size = std::to_string(f.width) + "x" + std::to_string(f.height);
+  const std::string rate = std::to_string(f.fps_num) + "/" + std::to_string(f.fps_den);
+  const double fps = static_cast<double>(f.fps_num) / f.fps_den;
+  const std::string gop = std::to_string(static_cast<int>(fps * 2 + 0.5));  // a key frame every 2 s (scrubbing)
+  std::vector<std::string> a = {"ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                                "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", size, "-framerate", rate, "-i", "pipe:0",
+                                "-vf", "setsar=" + std::to_string(f.par_num) + "/" + std::to_string(f.par_den) + ",format=yuv420p",
+                                "-c:v", g_encoder, "-b:v", std::to_string(f.bitrate), "-g", gop};
+  if (g_encoder == "libx264") a.insert(a.end(), {"-preset", "ultrafast", "-tune", "zerolatency", "-bf", "0"});
+  a.insert(a.end(), {"-movflags", "+frag_keyframe+empty_moov+default_base_moof", "-frag_duration", "2000000", "-f", "mp4", out});
+  Child c = spawn(a, true);
+  if (c.pid <= 0) {
+    _err = "could not start ffmpeg";
+    return false;
+  }
+  _m = new Impl;
+  _m->ff = c;
+  _m->fps = fps;
+  return true;
+}
+
+bool H264File::write(const uint8_t *bgrx, int64_t t_100ns) {
+  if (!_m) return false;
+  if (t_100ns <= _last_t) return true;
+  const size_t bytes = static_cast<size_t>(_f.width) * _f.height * 4;
+  const int64_t idx = std::llround(static_cast<double>(t_100ns) * _m->fps / 1e7);
+  if (idx < _m->next) return true;  // early: the frame for this slot of time is already written
+  // a gap: repeat the previous picture until this one's slot (a long gap is not filled: the file just jumps)
+  int64_t repeat = idx - _m->next;
+  if (repeat > static_cast<int64_t>(_m->fps * 2) || _m->last.empty()) repeat = 0;
+  for (int64_t i = 0; i < repeat; i++)
+    if (!write_all(_m->ff.stdin_fd, _m->last.data(), bytes)) {
+      _err = "ffmpeg stopped";
+      return false;
+    }
+  if (!write_all(_m->ff.stdin_fd, bgrx, bytes)) {
+    _err = "ffmpeg stopped";
+    return false;
+  }
+  _m->last.assign(bgrx, bgrx + bytes);
+  _m->next = idx + 1;
+  _last_t = t_100ns;
+  _frames++;
+  return true;
+}
+
+void H264File::close() {
+  if (!_m) return;
+  if (_m->ff.stdin_fd >= 0) ::close(_m->ff.stdin_fd);  // end of input: ffmpeg finishes the file
+  reap(_m->ff.pid, 10000);
+  delete _m;
+  _m = nullptr;
+}
+
+}  // namespace arx

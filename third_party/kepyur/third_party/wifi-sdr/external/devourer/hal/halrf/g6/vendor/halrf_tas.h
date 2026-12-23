@@ -1,1 +1,156 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfVEFTX0hfDQojZGVmaW5lIF9IQUxSRl9UQVNfSF8NCg0KI2lmZGVmIFBITF9QTEFURk9STV9XSU5ET1dTDQojaWZkZWYgSEFMUkZfVEFTX1NVUFBPUlQNCg0KI2RlZmluZSBUQVNfVkVSIDB4Mg0KDQojZGVmaW5lIEhBTFJGX1RBU19NVl9BVkdfV0lORE9XIDE4MCAvKiB3YXRjaGRvZyBwZXJpb2QgaXMgMnMsIHRhcmdldCB3aW5kb3cgaXMgMzYwIHNlYywgMzYwLzIgPSAxODAgKi8NCiNkZWZpbmUgSEFMUkZfVEFTX01WX0FWR19UWF9SQVRJT19XSU5ET1cgNiAvKiB3YXRjaGRvZyBwZXJpb2QgaXMgMnMsIHRhcmdldCB3aW5kb3cgaXMgMTIgc2VjLCAxMi8yID0gNiAqLw0KI2RlZmluZSBIQUxSRl9UQVNfUEFVU0VfRkNDX1RJTUUgNTAgLyogd2F0Y2hkb2cgcGVyaW9kIGlzIDJzLCB0YXJnZXQgd2luZG93IGlzIDEwMCBzZWMsIDEwMC8yID0gNTAsIFRBUyBwYXVzZSA1MCB0aW1lZXMsIHJlc2V0IFRYIEFWRyBwb3dlciAqLw0KI2RlZmluZSBIQUxSRl9UQVNfUEFVU0VfSUNfVElNRSBIQUxSRl9UQVNfTVZfQVZHX1dJTkRPVyAvKiB3YXRjaGRvZyBwZXJpb2QgaXMgMnMsIHRhcmdldCB3aW5kb3cgaXMgMzYwIHNlYywgMzYwLzIgPSAxODAsIFRBUyBwYXVzZSAxODAgdGltZWVzLCByZXNldCBUWCBBVkcgcG93ZXIgKi8NCiNkZWZpbmUgSEFMUkZfVEFTX1dBVENIRE9HX1RJTUUgMg0KI2RlZmluZSBIQUxSRl9UQVNfREVGX1BXUiA4MCAvKiAyMCBkQm0sIHVuaXQ6IDAuMjUgZEJtIChtdWx0aXBseSBieSA0KSAqLw0KI2RlZmluZSBIQUxSRl9UQVNfREVGX1JBVElPIDgwIC8qIGRlZmF1bHQgdHggcmF0aW8gODAlICovDQojZGVmaW5lIEhBTFJGX1RBU19EUFJfT05fVEggMjQgLyogNiBkQm0sIHVuaXQ6IDAuMjUgZEJtIChtdWx0aXBseSBieSA0KSAqLw0KI2RlZmluZSBIQUxSRl9UQVNfRFBSX09GRl9USCAxNiAvKiA0IGRCbSwgdW5pdDogMC4yNSBkQm0gKG11bHRpcGx5IGJ5IDQpICovDQojZGVmaW5lIEhBTFJGX1RBU19TQVJfTE1UX0dBUCA0IC8qIDEgZEJtLCB1bml0OiAwLjI1IGRCbSAobXVsdGlwbHkgYnkgNCkgKi8NCiNkZWZpbmUgSEFMUkZfVEFTX0RQUl9HQVAgNCAvKiAxIGRCbSwgdW5pdDogMC4yNSBkQm0gKG11bHRpcGx5IGJ5IDQpICovDQojZGVmaW5lIEhBTFJGX1RBU19ERUxUQSA4IC8qIDIgZEJtLCB1bml0OiAwLjI1IGRCbSAobXVsdGlwbHkgYnkgNCkgKi8NCiNkZWZpbmUgSEFMUkZfVEFTX1VOREVGIDB4RkYNCiNkZWZpbmUgSEFMUkZfVEFTX01BWF9USCAweDdGDQogDQplbnVtIGhhbHJmX3Rhc19zdGF0ZSB7DQoJSEFMUkZfVEFTX1NUQVRFX0RQUl9PTiA9IDAsDQoJSEFMUkZfVEFTX1NUQVRFX0RQUl9PRkYgPSAxLA0KCUhBTFJGX1RBU19TVEFURV9TVEFUSUNfU0FSID0gMiwNCn07DQogDQplbnVtIGhhbHJmX3Rhc19wX2lkeCB7DQoJSEFMUkZfUEFUVEVSTl8xID0gMCwNCglIQUxSRl9QQVRURVJOXzIgPSAxLA0KCUhBTFJGX1BBVFRFUk5fMyA9IDIsDQoJSEFMUkZfUEFUVEVSTl80ID0gMywNCglIQUxSRl9QQVRURVJOXzUgPSA0LA0KCUhBTFJGX1BBVFRFUk5fNiA9IDUsDQoJSEFMUkZfUEFUVEVSTl83ID0gNiwNCglIQUxSRl9QQVRURVJOXzggPSA3LA0KfTsNCg0KZW51bSBoYWxyZl90YXNfdGVzdF9pdGVtIHsNCglIQUxSRl9UQVNfU0VUX1BXUl9CWV9SQVRFX1RPX0RFRkFVTFQgPSAwLA0KCUhBTFJGX1RBU19TRVRfUFdSX0JZX1JBVEVfTl9EQk0sDQoJSEFMUkZfVEFTX1NFVF9QV1JfQllfUkFURV9IQUxGX1NBUl9MSU1JVCwNCglIQUxSRl9UQVNfU0VUX1BXUl9CWV9SQVRFX1NBUl9MSU1JVF9BREQ0LA0KfTsNCg0Kc3RydWN0IGhhbHJmX3Rhc19md19pbmZvIHsNCiAgICB1MzIgdGFzX2N1cl9pZHg7DQogICAgczE2IHRhc190eHB3cl9oaXNbMjBdOw0KfTsNCiANCnN0cnVjdCBoYWxyZl90YXNfaW5mbyB7DQoJdTMyIHRhc19tdl9hdmc7DQoJczE2IHR4cHdyX2hpc1tIQUxSRl9UQVNfTVZfQVZHX1dJTkRPV107DQoJczE2IHR4X3JhdGlvX2hpc1tIQUxSRl9UQVNfTVZfQVZHX1RYX1JBVElPX1dJTkRPV107DQoJczE2IGxhc3RfdHhwd3I7DQoJZG91YmxlIHR4cHdyX3JfaGlzW0hBTFJGX1RBU19NVl9BVkdfV0lORE9XXTsgLyogdHhwd3IgeCByYXRpbyAqLw0KCXMxNiBjdXJfdHhwd3JfYXZnOw0KCXU4IGN1cl90eF9yYXRpb19hdmc7DQoJdTggY3VyX3JhdGlvOw0KCXU4IGN1cl9zdGF0ZTsNCgl1OCBsYXN0X3N0YXRlOw0KCXU4IGN1cl9pZHg7DQoJdTggY3VyX3JhZGlvX2lkeDsNCgl1MzIgYXZnX3B3cl9zdGFydF9pZHg7DQoJdTMyIGF2Z19wd3JfZW5kX2lkeDsNCglzOCBkcHJfb25fdGg7DQoJczggZHByX29mZl90aDsNCgl1OCBkcHJfZ2FwOw0KCXU4IHRhc19kZWx0YTsNCgl1OCB0YXNfZGVsdGFfc2hvd19jbGk7DQoJczggdGFzX29mZl9kZWx0YV9wd3I7DQoJdTggdGFzX2RlbHRhX3RtcDsNCglzOCB0YXNfb2ZmX2RlbHRhX3B3cl90bXA7DQoJdTggdGFzX2VuOw0KCXU4IHRhc19wYXVzZTsNCgl1MzIgdGFzX3BhdXNlX3RpbWU7DQoJdTggdGFzX3BfaWR4Ow0KCXU4IHRhc19jYXNlX2lkOw0KCXN0cnVjdCBydHdfcGhsX2V4dF9wd3JfbG10X2luZm8gc2FyX2xtdDsNCglzdHJ1Y3QgaGFscmZfdGFzX2Z3X2luZm8gdGFzX2Z3X2luZm87DQoJZW51bSBoYWxyZl90YXNfdGVzdF9pdGVtIHRhc190ZXN0X2l0ZW07DQoJYm9vbCB0eF9yYXRpb19saW1pdF9lbjsNCglib29sIHRhc19leHRfcHdyX2xtdF9lbl90bXA7DQoJYm9vbCB0YXNfZXh0X3B3cl9sbXRfZW5fY2hlY2s7DQoJdTMyIHRhc19wd3Jfb3Zlcl9zYXJfbG10Ow0KCWJvb2wgdGFzX3B3cl9vdmVyX3Nhcl9sbXRfY2hlY2s7DQoJYm9vbCB0YXNfcHdyX2J5X3JhdGVfY3RybDsNCglzMzIgdGFzX3B3cl9ieV9yYXRlX2N0cmxfdmFsdWU7CQkvKiB1bml0OiAwLjI1IGRCbSAobXVsdGlwbHkgYnkgNCkgKi8NCgl1OCBsYXN0X2NoYW5uZWw7DQoJdTggbGFzdF9iYW5kOw0KfTsNCg0Kdm9pZCBoYWxyZl90YXNfZ2V0X3RoKHN0cnVjdCByZl9pbmZvICpyZiwgczE2ICpkcHJfb25fdGgsIHMxNiAqZHByX29mZl90aCwgczE2ICpzYXJfb3JnX2xtdCk7DQoNCnZvaWQgaGFscmZfdGFzX3dhdGNoZG9nKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCnZvaWQgaGFscmZfdGFzX3Bvd2Vyc2F2aW5nX3dhdGNoZG9nKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCnZvaWQgaGFscmZfdGFzX2VuYWJsZShzdHJ1Y3QgcmZfaW5mbyAqcmYsIGNoYXIgaW5wdXRbXVsxNl0sIHUzMiAqX3VzZWQsDQoJCQkJY2hhciAqb3V0cHV0LCB1MzIgKl9vdXRfbGVuKTsNCnZvaWQgaGFscmZfdGFzX2Nhc2VfaWQoc3RydWN0IHJmX2luZm8gKnJmLCBjaGFyIGlucHV0W11bMTZdLCB1MzIgKl91c2VkLA0KCQkJCWNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQp2b2lkIGhhbHJmX3Rhc19pbmZvX2R1bXAoc3RydWN0IHJmX2luZm8gKnJmLCBjaGFyIGlucHV0W11bMTZdLCB1MzIgKl91c2VkLA0KCQkJCWNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQp2b2lkIGhhbHJmX3Rhc190eF9yYXRpb19sbXRfZW4oc3RydWN0IHJmX2luZm8gKnJmLCBjaGFyIGlucHV0W11bMTZdLCB1MzIgKl91c2VkLA0KCQkJCWNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQoNCnZvaWQgaGFscmZfdGFzX2NvbmZpZyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGNoYXIgaW5wdXRbXVsxNl0sIHUzMiAqX3VzZWQsDQoJCQkJY2hhciAqb3V0cHV0LCB1MzIgKl9vdXRfbGVuKTsNCg0Kdm9pZCBoYWxyZl90YXNfc2V0X3Bvd2VyX2J5X3JhdGVfbl9kYm0oc3RydWN0IHJmX2luZm8gKnJmLCBjaGFyIGlucHV0W11bMTZdLCB1MzIgKl91c2VkLA0KCQkJCQljaGFyICpvdXRwdXQsIHUzMiAqX291dF9sZW4pOw0KDQp2b2lkIGhhbHJmX3Rhc19zZXRfcG93ZXJfYnlfcmF0ZV9oYWxmX3Nhcl9saW1pdChzdHJ1Y3QgcmZfaW5mbyAqcmYsIGNoYXIgaW5wdXRbXVsxNl0sIHUzMiAqX3VzZWQsDQoJCQkJCQljaGFyICpvdXRwdXQsIHUzMiAqX291dF9sZW4pOw0KDQp2b2lkIGhhbHJmX3Rhc19zZXRfcG93ZXJfYnlfcmF0ZV9zYXJfbGltaXRfYWRkXzRkYihzdHJ1Y3QgcmZfaW5mbyAqcmYsIGNoYXIgaW5wdXRbXVsxNl0sIHUzMiAqX3VzZWQsDQoJCQkJCQljaGFyICpvdXRwdXQsIHUzMiAqX291dF9sZW4pOw0KDQp2b2lkIGhhbHJmX3Rhc19zZXRfcG93ZXJfYnlfcmF0ZV90b19kZWZhdWx0KHN0cnVjdCByZl9pbmZvICpyZiwgY2hhciBpbnB1dFtdWzE2XSwgdTMyICpfdXNlZCwNCgkJCQkJCWNoYXIgKm91dHB1dCwgdTMyICpfb3V0X2xlbik7DQoNCiNkZWZpbmUgaGFscmZfaXNfdGFzX2VuKHJmKSAocmYtPnRhc19pbmZvLnRhc19lbiAmIEJJVDApDQojZGVmaW5lIGhhbHJmX2dldF90YXNfZGVsdGEocmYpIChyZi0+dGFzX2luZm8udGFzX2RlbHRhKQ0KDQoNCiNlbmRpZiAvKkhBTFJGX1RBU19TVVBQT1JUKi8NCiNlbmRpZgkvKlBITF9QTEFURk9STV9XSU5ET1dTKi8NCg0Kdm9pZCBoYWxyZl90YXNfc2V0X29mdF90b196ZXJvX3NjYW5fc3RhcnQoc3RydWN0IHJmX2luZm8gKnJmKTsNCg0Kdm9pZCBoYWxyZl90YXNfc2V0X29mdF9zY2FuX2VuZChzdHJ1Y3QgcmZfaW5mbyAqcmYpOw0KDQp2b2lkIGhhbHJmX3Rhc191cGRhdGVfZHByX3RoKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCnM4IGhhbHJmX3Rhc19nZXRfdGVzdF9pdGVtX3Bvd2VyKHN0cnVjdCByZl9pbmZvICpyZik7DQoNCnZvaWQgaGFscmZfdGFzX3BhdXNlKHN0cnVjdCByZl9pbmZvICpyZiwgYm9vbCBpc19zdG9wKTsNCg0KI2VuZGlmCS8qX0hBTFJGX1RBU19IXyovDQo=
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_TAS_H_
+#define _HALRF_TAS_H_
+
+#ifdef PHL_PLATFORM_WINDOWS
+#ifdef HALRF_TAS_SUPPORT
+
+#define TAS_VER 0x2
+
+#define HALRF_TAS_MV_AVG_WINDOW 180 /* watchdog period is 2s, target window is 360 sec, 360/2 = 180 */
+#define HALRF_TAS_MV_AVG_TX_RATIO_WINDOW 6 /* watchdog period is 2s, target window is 12 sec, 12/2 = 6 */
+#define HALRF_TAS_PAUSE_FCC_TIME 50 /* watchdog period is 2s, target window is 100 sec, 100/2 = 50, TAS pause 50 timees, reset TX AVG power */
+#define HALRF_TAS_PAUSE_IC_TIME HALRF_TAS_MV_AVG_WINDOW /* watchdog period is 2s, target window is 360 sec, 360/2 = 180, TAS pause 180 timees, reset TX AVG power */
+#define HALRF_TAS_WATCHDOG_TIME 2
+#define HALRF_TAS_DEF_PWR 80 /* 20 dBm, unit: 0.25 dBm (multiply by 4) */
+#define HALRF_TAS_DEF_RATIO 80 /* default tx ratio 80% */
+#define HALRF_TAS_DPR_ON_TH 24 /* 6 dBm, unit: 0.25 dBm (multiply by 4) */
+#define HALRF_TAS_DPR_OFF_TH 16 /* 4 dBm, unit: 0.25 dBm (multiply by 4) */
+#define HALRF_TAS_SAR_LMT_GAP 4 /* 1 dBm, unit: 0.25 dBm (multiply by 4) */
+#define HALRF_TAS_DPR_GAP 4 /* 1 dBm, unit: 0.25 dBm (multiply by 4) */
+#define HALRF_TAS_DELTA 8 /* 2 dBm, unit: 0.25 dBm (multiply by 4) */
+#define HALRF_TAS_UNDEF 0xFF
+#define HALRF_TAS_MAX_TH 0x7F
+ 
+enum halrf_tas_state {
+	HALRF_TAS_STATE_DPR_ON = 0,
+	HALRF_TAS_STATE_DPR_OFF = 1,
+	HALRF_TAS_STATE_STATIC_SAR = 2,
+};
+ 
+enum halrf_tas_p_idx {
+	HALRF_PATTERN_1 = 0,
+	HALRF_PATTERN_2 = 1,
+	HALRF_PATTERN_3 = 2,
+	HALRF_PATTERN_4 = 3,
+	HALRF_PATTERN_5 = 4,
+	HALRF_PATTERN_6 = 5,
+	HALRF_PATTERN_7 = 6,
+	HALRF_PATTERN_8 = 7,
+};
+
+enum halrf_tas_test_item {
+	HALRF_TAS_SET_PWR_BY_RATE_TO_DEFAULT = 0,
+	HALRF_TAS_SET_PWR_BY_RATE_N_DBM,
+	HALRF_TAS_SET_PWR_BY_RATE_HALF_SAR_LIMIT,
+	HALRF_TAS_SET_PWR_BY_RATE_SAR_LIMIT_ADD4,
+};
+
+struct halrf_tas_fw_info {
+    u32 tas_cur_idx;
+    s16 tas_txpwr_his[20];
+};
+ 
+struct halrf_tas_info {
+	u32 tas_mv_avg;
+	s16 txpwr_his[HALRF_TAS_MV_AVG_WINDOW];
+	s16 tx_ratio_his[HALRF_TAS_MV_AVG_TX_RATIO_WINDOW];
+	s16 last_txpwr;
+	double txpwr_r_his[HALRF_TAS_MV_AVG_WINDOW]; /* txpwr x ratio */
+	s16 cur_txpwr_avg;
+	u8 cur_tx_ratio_avg;
+	u8 cur_ratio;
+	u8 cur_state;
+	u8 last_state;
+	u8 cur_idx;
+	u8 cur_radio_idx;
+	u32 avg_pwr_start_idx;
+	u32 avg_pwr_end_idx;
+	s8 dpr_on_th;
+	s8 dpr_off_th;
+	u8 dpr_gap;
+	u8 tas_delta;
+	u8 tas_delta_show_cli;
+	s8 tas_off_delta_pwr;
+	u8 tas_delta_tmp;
+	s8 tas_off_delta_pwr_tmp;
+	u8 tas_en;
+	u8 tas_pause;
+	u32 tas_pause_time;
+	u8 tas_p_idx;
+	u8 tas_case_id;
+	struct rtw_phl_ext_pwr_lmt_info sar_lmt;
+	struct halrf_tas_fw_info tas_fw_info;
+	enum halrf_tas_test_item tas_test_item;
+	bool tx_ratio_limit_en;
+	bool tas_ext_pwr_lmt_en_tmp;
+	bool tas_ext_pwr_lmt_en_check;
+	u32 tas_pwr_over_sar_lmt;
+	bool tas_pwr_over_sar_lmt_check;
+	bool tas_pwr_by_rate_ctrl;
+	s32 tas_pwr_by_rate_ctrl_value;		/* unit: 0.25 dBm (multiply by 4) */
+	u8 last_channel;
+	u8 last_band;
+};
+
+void halrf_tas_get_th(struct rf_info *rf, s16 *dpr_on_th, s16 *dpr_off_th, s16 *sar_org_lmt);
+
+void halrf_tas_watchdog(struct rf_info *rf);
+
+void halrf_tas_powersaving_watchdog(struct rf_info *rf);
+
+void halrf_tas_enable(struct rf_info *rf, char input[][16], u32 *_used,
+				char *output, u32 *_out_len);
+void halrf_tas_case_id(struct rf_info *rf, char input[][16], u32 *_used,
+				char *output, u32 *_out_len);
+void halrf_tas_info_dump(struct rf_info *rf, char input[][16], u32 *_used,
+				char *output, u32 *_out_len);
+void halrf_tas_tx_ratio_lmt_en(struct rf_info *rf, char input[][16], u32 *_used,
+				char *output, u32 *_out_len);
+
+void halrf_tas_config(struct rf_info *rf, char input[][16], u32 *_used,
+				char *output, u32 *_out_len);
+
+void halrf_tas_set_power_by_rate_n_dbm(struct rf_info *rf, char input[][16], u32 *_used,
+					char *output, u32 *_out_len);
+
+void halrf_tas_set_power_by_rate_half_sar_limit(struct rf_info *rf, char input[][16], u32 *_used,
+						char *output, u32 *_out_len);
+
+void halrf_tas_set_power_by_rate_sar_limit_add_4db(struct rf_info *rf, char input[][16], u32 *_used,
+						char *output, u32 *_out_len);
+
+void halrf_tas_set_power_by_rate_to_default(struct rf_info *rf, char input[][16], u32 *_used,
+						char *output, u32 *_out_len);
+
+#define halrf_is_tas_en(rf) (rf->tas_info.tas_en & BIT0)
+#define halrf_get_tas_delta(rf) (rf->tas_info.tas_delta)
+
+
+#endif /*HALRF_TAS_SUPPORT*/
+#endif	/*PHL_PLATFORM_WINDOWS*/
+
+void halrf_tas_set_oft_to_zero_scan_start(struct rf_info *rf);
+
+void halrf_tas_set_oft_scan_end(struct rf_info *rf);
+
+void halrf_tas_update_dpr_th(struct rf_info *rf);
+
+s8 halrf_tas_get_test_item_power(struct rf_info *rf);
+
+void halrf_tas_pause(struct rf_info *rf, bool is_stop);
+
+#endif	/*_HALRF_TAS_H_*/

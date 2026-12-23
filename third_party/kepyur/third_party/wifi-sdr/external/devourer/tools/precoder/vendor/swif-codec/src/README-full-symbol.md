@@ -1,1 +1,33 @@
-DQojIyAiRnVsbCBzeW1ib2wiIGFuZCAiRnVsbCBzeW1ib2wgc2V0Ig0KDQpUaGUgY29uY2VwdCBvZiAiZnVsbCBzeW1ib2wiIGlzIGEgc3ltYm9sICBhc3NvY2lhdGVkIHdpdGggdGhlIGNvZWZmaWNpZW50cw0Kb2YgdGhlIHNvdXJjZSBzeW1ib2xzIChlLmcuIGVuY29kaW5nIHZlY3RvciksIHRoYXQgc3BlY2lmaWVzIHRoZSBsaW5lYXINCmNvbWJpbmF0aW9uIGNvcnJlc3BvbmRpbmcgdG8gdGhlIHN5bWJvbC4NCg0KU3ltYm9scyBjYW4gYmUgYWRkZWQsIGNvbWJpbmVkLCBldGMuIFRoZXkgYXJlIG1vc3RseSB1c2VkIGluIHdpdGgNCmEgImZ1bGwgc3ltYm9sIHNldCIgdGhhdCBwZXJmb3JtcyBHYXVzc2lhbiBFbGltaW5hdGlvbi4NCg0KIyMgU3RhdHVzDQoNCiAgKiBJbnRlcmZhY2UgaGFzIGJlZW4gZGVmaW5lZCBmb3IgImZ1bGwgc3ltYm9sIg0KICAqIFB5dGhvbiB3cmFwcGVycyBhcmUgYmVpbmcgaW1wbGVtZW50ZWQgdG8gdGVzdCAoZm9yIHRlc3RpbmcpDQogICogSW5pdGlhbCBpbXBsZW1lbnRhdGlvbiB3aWxsIGJlIGJhc2VkIG9uIGxpYmxjIChqdXN0IHRvIGdldCBpdCB3b3JrKQ0KDQojIyBJbnRlcmZhY2UNCg0KICAqIFRoZSBpbnRlcmZhY2UgaXMgcmVhbGl6ZWQgYXMgYW4gaW50ZXJuYWwgQVBJIGZvciBzd2lmLCBpbnRlbmRlZCBmb3IgdGhlDQpkZWNvZGVyLiBJdCBpcyBkZWZpbmVkIGluICBgc3dpZl9mdWxsX3N5bWJvbC5oYA0KICAqIFRoZSBzdGVwLTEgYWRhcHRhdGlvbiwgdXNpbmcgbGlibGMsIGlzIGluIGBzd2lmX2Z1bGxfc3ltYm9sX2xjLmNgDQoNCiMjIENvbXBpbGF0aW9uDQoNCiAgKiBJbiBvcmRlciB0byBhY3R1YWxseSBjb21waWxlIHdpdGggbGlibGMgeW91IG5lZWQgdG86DQogICAgICAqIGNoZWNrb3V0IGBsaWJsY2AgaW4gdGhlIHJvb3Qgb2Ygc3dpZi1jb2RlYw0KICAgICAgKHNob3J0Y3V0OiBgY2Qgd3JhcHBlci9weXRob24gJiYgbWFrZSBlbnN1cmUtbGlibGNgKQ0KICAgICAgKiBhY3R1YWxseSBjb21waWxlIHRoZSBsaWJsYyBhZGFwdGVycywgYnkgaW5jbHVkaW5nIE1ha2VmaWxlLmxpYmxjIGluIHRoZSBNYWtlZmlsZQ0KICAgICAgKHNob3J0Y3V0OiBgbG4gLXMgTWFrZWZpbGUubGlibGMgTWFrZWZpbGUubG9jYWxgKQ0KDQogICogVGhlIHRlc3QgaXMgaW46DQogICAgYGNkIHdyYXBwZXIvcHl0aG9uICYmIG1ha2UgJiYgcHl0aG9uIHRlc3Rfc3dpZi5weWANCg0K
+
+## "Full symbol" and "Full symbol set"
+
+The concept of "full symbol" is a symbol  associated with the coefficients
+of the source symbols (e.g. encoding vector), that specifies the linear
+combination corresponding to the symbol.
+
+Symbols can be added, combined, etc. They are mostly used in with
+a "full symbol set" that performs Gaussian Elimination.
+
+## Status
+
+  * Interface has been defined for "full symbol"
+  * Python wrappers are being implemented to test (for testing)
+  * Initial implementation will be based on liblc (just to get it work)
+
+## Interface
+
+  * The interface is realized as an internal API for swif, intended for the
+decoder. It is defined in  `swif_full_symbol.h`
+  * The step-1 adaptation, using liblc, is in `swif_full_symbol_lc.c`
+
+## Compilation
+
+  * In order to actually compile with liblc you need to:
+      * checkout `liblc` in the root of swif-codec
+      (shortcut: `cd wrapper/python && make ensure-liblc`)
+      * actually compile the liblc adapters, by including Makefile.liblc in the Makefile
+      (shortcut: `ln -s Makefile.liblc Makefile.local`)
+
+  * The test is in:
+    `cd wrapper/python && make && python test_swif.py`
+

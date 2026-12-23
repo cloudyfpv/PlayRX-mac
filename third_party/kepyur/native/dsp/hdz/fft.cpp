@@ -1,1 +1,98 @@
-I2luY2x1ZGUgImZmdC5oIg0KDQojaW5jbHVkZSA8Y21hdGg+DQoNCiNpbmNsdWRlICJ2ZWMuaCINCg0KbmFtZXNwYWNlIGhkeiB7DQoNCm5hbWVzcGFjZSB7DQoNCmNvbnN0ZXhwciBpbnQgTiA9IDEwMjQ7DQoNCi8vIFR3aWRkbGVzIG9mIHRoZSByYWRpeC00IHBhc3NlcyBvZiBsZW5ndGggbiA9IDEwMjQsIDI1NiwgNjQsIDE2ICh0aGUgbGFzdCwgbiA9IDQsIGhhcyBub25lKTogd15wLCB3XjJwLCB3XjNwIGZvcg0KLy8gcCA8IG4gLyA0LCB3ID0gZXhwKC0yIHBpIGkgLyBuKSwgb25lIHBhc3MgYWZ0ZXIgdGhlIG90aGVyOyByZWFsIGFuZCBpbWFnaW5hcnkgcGFydHMgYXBhcnQsIGFzIHRoZSBkYXRhLg0Kc3RydWN0IFR3aWRkbGVzIHsNCiAgZmxvYXQgclszXVsyNTYgKyA2NCArIDE2ICsgNF0sIGlbM11bMjU2ICsgNjQgKyAxNiArIDRdOw0KICBUd2lkZGxlcygpIHsNCiAgICBpbnQgYXQgPSAwOw0KICAgIGZvciAoaW50IG4gPSBOOyBuID49IDE2OyBuIC89IDQpDQogICAgICBmb3IgKGludCBwID0gMDsgcCA8IG4gLyA0OyBwKyssIGF0KyspDQogICAgICAgIGZvciAoaW50IGsgPSAwOyBrIDwgMzsgaysrKSByW2tdW2F0XSA9IGZsb2F0KHN0ZDo6Y29zKC0yICogTV9QSSAqIChrICsgMSkgKiBwIC8gbikpLCBpW2tdW2F0XSA9IGZsb2F0KHN0ZDo6c2luKC0yICogTV9QSSAqIChrICsgMSkgKiBwIC8gbikpOw0KICB9DQp9Ow0KY29uc3QgVHdpZGRsZXMgVFc7DQoNCi8vIE9uZSByYWRpeC00IFN0b2NraGFtIHBhc3MgKGRlY2ltYXRpb24gaW4gZnJlcXVlbmN5LCBzZWxmLXNvcnRpbmcpOiBuIHBvaW50cyBhdCBzdHJpZGUgcyA+PSA0LCB4IC0+IHk7IHR3OiB3aGVyZQ0KLy8gdGhlIHBhc3MncyB0d2lkZGxlcyBzdGFydC4gT24gc3BsaXQgYXJyYXlzLCBmb3VyIHEgYXQgYSB0aW1lIGJ5IHRoZSB2ZWN0b3IgdHlwZTogYXMgcGxhaW4gZmxvYXQgbG9vcHMgdGhlIE5ESydzDQovLyBDbGFuZyBsZWZ0IHRoZSBzdHJpZGUtNCBwYXNzIHNjYWxhciBmb3IgYXJtNjQgKGl0IHVucm9sbHMgdGhlIGxvb3Agb2YgNCBmaXJzdCkuDQp0ZW1wbGF0ZSA8aW50IG4sIGludCBzPg0KaW5saW5lIHZvaWQgcGFzcyhjb25zdCBmbG9hdCAqX19yZXN0cmljdCB4ciwgY29uc3QgZmxvYXQgKl9fcmVzdHJpY3QgeGksIGZsb2F0ICpfX3Jlc3RyaWN0IHlyLCBmbG9hdCAqX19yZXN0cmljdCB5aSwgaW50IHR3KSB7DQogIGNvbnN0ZXhwciBpbnQgbSA9IG4gLyA0Ow0KICBmb3IgKGludCBwID0gMDsgcCA8IG07IHArKykgew0KICAgIGNvbnN0IGZsb2F0IHcxciA9IFRXLnJbMF1bdHcgKyBwXSwgdzFpID0gVFcuaVswXVt0dyArIHBdLCB3MnIgPSBUVy5yWzFdW3R3ICsgcF0sIHcyaSA9IFRXLmlbMV1bdHcgKyBwXTsNCiAgICBjb25zdCBmbG9hdCB3M3IgPSBUVy5yWzJdW3R3ICsgcF0sIHczaSA9IFRXLmlbMl1bdHcgKyBwXTsNCiAgICBmb3IgKGludCBxID0gMDsgcSA8IHM7IHEgKz0gNCkgew0KICAgICAgY29uc3QgaW50IGkgPSBxICsgcyAqIHAsIG8gPSBxICsgNCAqIHMgKiBwOw0KICAgICAgY29uc3QgZjQgYXIgPSBsb2FkNCh4ciArIGkpLCBhaSA9IGxvYWQ0KHhpICsgaSksIGJyID0gbG9hZDQoeHIgKyBpICsgcyAqIG0pLCBiaSA9IGxvYWQ0KHhpICsgaSArIHMgKiBtKTsNCiAgICAgIGNvbnN0IGY0IGNyID0gbG9hZDQoeHIgKyBpICsgMiAqIHMgKiBtKSwgY2kgPSBsb2FkNCh4aSArIGkgKyAyICogcyAqIG0pLCBkciA9IGxvYWQ0KHhyICsgaSArIDMgKiBzICogbSksIGRpID0gbG9hZDQoeGkgKyBpICsgMyAqIHMgKiBtKTsNCiAgICAgIGNvbnN0IGY0IGFwY3IgPSBhciArIGNyLCBhcGNpID0gYWkgKyBjaSwgYW1jciA9IGFyIC0gY3IsIGFtY2kgPSBhaSAtIGNpOw0KICAgICAgY29uc3QgZjQgYnBkciA9IGJyICsgZHIsIGJwZGkgPSBiaSArIGRpLCBibWRyID0gYnIgLSBkciwgYm1kaSA9IGJpIC0gZGk7DQogICAgICAvLyBhICsgYyArIGIgKyBkOyAgdzEgKGEgLSBjIC0gaSAoYiAtIGQpKTsgIHcyIChhICsgYyAtIGIgLSBkKTsgIHczIChhIC0gYyArIGkgKGIgLSBkKSkNCiAgICAgIGNvbnN0IGY0IHQxciA9IGFtY3IgKyBibWRpLCB0MWkgPSBhbWNpIC0gYm1kciwgdDJyID0gYXBjciAtIGJwZHIsIHQyaSA9IGFwY2kgLSBicGRpLCB0M3IgPSBhbWNyIC0gYm1kaSwgdDNpID0gYW1jaSArIGJtZHI7DQogICAgICBzdG9yZTQoeXIgKyBvLCBhcGNyICsgYnBkciksIHN0b3JlNCh5aSArIG8sIGFwY2kgKyBicGRpKTsNCiAgICAgIGlmIChuID09IDQpIHsgIC8vIHRoZSBsYXN0IHBhc3M6IGV2ZXJ5IHR3aWRkbGUgaXMgMQ0KICAgICAgICBzdG9yZTQoeXIgKyBvICsgcywgdDFyKSwgc3RvcmU0KHlpICsgbyArIHMsIHQxaSksIHN0b3JlNCh5ciArIG8gKyAyICogcywgdDJyKSwgc3RvcmU0KHlpICsgbyArIDIgKiBzLCB0MmkpOw0KICAgICAgICBzdG9yZTQoeXIgKyBvICsgMyAqIHMsIHQzciksIHN0b3JlNCh5aSArIG8gKyAzICogcywgdDNpKTsNCiAgICAgIH0gZWxzZSB7DQogICAgICAgIHN0b3JlNCh5ciArIG8gKyBzLCB3MXIgKiB0MXIgLSB3MWkgKiB0MWkpLCBzdG9yZTQoeWkgKyBvICsgcywgdzFyICogdDFpICsgdzFpICogdDFyKTsNCiAgICAgICAgc3RvcmU0KHlyICsgbyArIDIgKiBzLCB3MnIgKiB0MnIgLSB3MmkgKiB0MmkpLCBzdG9yZTQoeWkgKyBvICsgMiAqIHMsIHcyciAqIHQyaSArIHcyaSAqIHQycik7DQogICAgICAgIHN0b3JlNCh5ciArIG8gKyAzICogcywgdzNyICogdDNyIC0gdzNpICogdDNpKSwgc3RvcmU0KHlpICsgbyArIDMgKiBzLCB3M3IgKiB0M2kgKyB3M2kgKiB0M3IpOw0KICAgICAgfQ0KICAgIH0NCiAgfQ0KfQ0KDQovLyBUaGUgZmlyc3QgcGFzcyAobiA9IDEwMjQsIHN0cmlkZSAxKSwgZm91ciBwIGF0IGEgdGltZSBieSBoYW5kOiBpdHMgZm91ciBvdXRwdXRzIHBlciBwIGludGVybGVhdmUgKHlbNCBwIC4uIDQgcCArIDNdKSwNCi8vIHdoaWNoIG5vIGNvbXBpbGVyIHZlY3RvcmlzZXMgcmVsaWFibHkuDQovLyBGb3VyIHZlY3RvcnMgb2Ygb3V0cHV0cywgZWxlbWVudCBqIG9mIGVhY2ggZm9yIHAgKyBqLCB0cmFuc3Bvc2VkIGludG8gZm91ciBzdHJhaWdodCBzdG9yZXMuDQppbmxpbmUgdm9pZCBwYXNzX2ZpcnN0KGNvbnN0IGZsb2F0ICpfX3Jlc3RyaWN0IHhyLCBjb25zdCBmbG9hdCAqX19yZXN0cmljdCB4aSwgZmxvYXQgKl9fcmVzdHJpY3QgeXIsIGZsb2F0ICpfX3Jlc3RyaWN0IHlpKSB7DQogIGNvbnN0ZXhwciBpbnQgbSA9IE4gLyA0Ow0KICBjb25zdCBhdXRvIHB1dCA9IFtdKGZsb2F0ICp5LCBmNCBvMCwgZjQgbzEsIGY0IG8yLCBmNCBvMykgew0KICAgIGNvbnN0IGY0IHQwID0gX19idWlsdGluX3NodWZmbGV2ZWN0b3IobzAsIG8xLCAwLCA0LCAxLCA1KSwgdDEgPSBfX2J1aWx0aW5fc2h1ZmZsZXZlY3RvcihvMiwgbzMsIDAsIDQsIDEsIDUpOw0KICAgIGNvbnN0IGY0IHQyID0gX19idWlsdGluX3NodWZmbGV2ZWN0b3IobzAsIG8xLCAyLCA2LCAzLCA3KSwgdDMgPSBfX2J1aWx0aW5fc2h1ZmZsZXZlY3RvcihvMiwgbzMsIDIsIDYsIDMsIDcpOw0KICAgIHN0b3JlNCh5LCBfX2J1aWx0aW5fc2h1ZmZsZXZlY3Rvcih0MCwgdDEsIDAsIDEsIDQsIDUpKSwgc3RvcmU0KHkgKyA0LCBfX2J1aWx0aW5fc2h1ZmZsZXZlY3Rvcih0MCwgdDEsIDIsIDMsIDYsIDcpKTsNCiAgICBzdG9yZTQoeSArIDgsIF9fYnVpbHRpbl9zaHVmZmxldmVjdG9yKHQyLCB0MywgMCwgMSwgNCwgNSkpLCBzdG9yZTQoeSArIDEyLCBfX2J1aWx0aW5fc2h1ZmZsZXZlY3Rvcih0MiwgdDMsIDIsIDMsIDYsIDcpKTsNCiAgfTsNCiAgZm9yIChpbnQgcCA9IDA7IHAgPCBtOyBwICs9IDQpIHsNCiAgICBjb25zdCBmNCBhciA9IGxvYWQ0KHhyICsgcCksIGFpID0gbG9hZDQoeGkgKyBwKSwgYnIgPSBsb2FkNCh4ciArIHAgKyBtKSwgYmkgPSBsb2FkNCh4aSArIHAgKyBtKTsNCiAgICBjb25zdCBmNCBjciA9IGxvYWQ0KHhyICsgcCArIDIgKiBtKSwgY2kgPSBsb2FkNCh4aSArIHAgKyAyICogbSksIGRyID0gbG9hZDQoeHIgKyBwICsgMyAqIG0pLCBkaSA9IGxvYWQ0KHhpICsgcCArIDMgKiBtKTsNCiAgICBjb25zdCBmNCB3MXIgPSBsb2FkNCgmVFcuclswXVtwXSksIHcxaSA9IGxvYWQ0KCZUVy5pWzBdW3BdKSwgdzJyID0gbG9hZDQoJlRXLnJbMV1bcF0pLCB3MmkgPSBsb2FkNCgmVFcuaVsxXVtwXSk7DQogICAgY29uc3QgZjQgdzNyID0gbG9hZDQoJlRXLnJbMl1bcF0pLCB3M2kgPSBsb2FkNCgmVFcuaVsyXVtwXSk7DQogICAgY29uc3QgZjQgYXBjciA9IGFyICsgY3IsIGFwY2kgPSBhaSArIGNpLCBhbWNyID0gYXIgLSBjciwgYW1jaSA9IGFpIC0gY2k7DQogICAgY29uc3QgZjQgYnBkciA9IGJyICsgZHIsIGJwZGkgPSBiaSArIGRpLCBibWRyID0gYnIgLSBkciwgYm1kaSA9IGJpIC0gZGk7DQogICAgY29uc3QgZjQgdDFyID0gYW1jciArIGJtZGksIHQxaSA9IGFtY2kgLSBibWRyLCB0MnIgPSBhcGNyIC0gYnBkciwgdDJpID0gYXBjaSAtIGJwZGksIHQzciA9IGFtY3IgLSBibWRpLCB0M2kgPSBhbWNpICsgYm1kcjsNCiAgICBwdXQoeXIgKyA0ICogcCwgYXBjciArIGJwZHIsIHcxciAqIHQxciAtIHcxaSAqIHQxaSwgdzJyICogdDJyIC0gdzJpICogdDJpLCB3M3IgKiB0M3IgLSB3M2kgKiB0M2kpOw0KICAgIHB1dCh5aSArIDQgKiBwLCBhcGNpICsgYnBkaSwgdzFyICogdDFpICsgdzFpICogdDFyLCB3MnIgKiB0MmkgKyB3MmkgKiB0MnIsIHczciAqIHQzaSArIHczaSAqIHQzcik7DQogIH0NCn0NCg0KfSAgLy8gbmFtZXNwYWNlDQoNCi8vIDEwMjQgPSA0XjU6IGZpdmUgcmFkaXgtNCBwYXNzZXMsIGFsdGVybmF0aW5nIGJldHdlZW4gdGhlIHR3byBwYWlycyBvZiBhcnJheXM7IHRoZSBmaWZ0aCBsYW5kcyBpbiAodHIsIHRpKS4NCnZvaWQgZmZ0MTAyNChmbG9hdCAqcmUsIGZsb2F0ICppbSwgZmxvYXQgKnRyLCBmbG9hdCAqdGkpIHsNCiAgcGFzc19maXJzdChyZSwgaW0sIHRyLCB0aSk7DQogIHBhc3M8MjU2LCA0Pih0ciwgdGksIHJlLCBpbSwgMjU2KTsNCiAgcGFzczw2NCwgMTY+KHJlLCBpbSwgdHIsIHRpLCAyNTYgKyA2NCk7DQogIHBhc3M8MTYsIDY0Pih0ciwgdGksIHJlLCBpbSwgMjU2ICsgNjQgKyAxNik7DQogIHBhc3M8NCwgMjU2PihyZSwgaW0sIHRyLCB0aSwgMCk7DQp9DQoNCnZvaWQgZmZ0MTAyNChzdGQ6OmNvbXBsZXg8ZmxvYXQ+ICp4KSB7DQogIGZsb2F0IHJlW05dLCBpbVtOXSwgdHJbTl0sIHRpW05dOw0KICBmb3IgKGludCBpID0gMDsgaSA8IE47IGkrKykgcmVbaV0gPSB4W2ldLnJlYWwoKSwgaW1baV0gPSB4W2ldLmltYWcoKTsNCiAgZmZ0MTAyNChyZSwgaW0sIHRyLCB0aSk7DQogIGZvciAoaW50IGkgPSAwOyBpIDwgTjsgaSsrKSB4W2ldID0ge3RyW2ldLCB0aVtpXX07DQp9DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+#include "fft.h"
+
+#include <cmath>
+
+#include "vec.h"
+
+namespace hdz {
+
+namespace {
+
+constexpr int N = 1024;
+
+// Twiddles of the radix-4 passes of length n = 1024, 256, 64, 16 (the last, n = 4, has none): w^p, w^2p, w^3p for
+// p < n / 4, w = exp(-2 pi i / n), one pass after the other; real and imaginary parts apart, as the data.
+struct Twiddles {
+  float r[3][256 + 64 + 16 + 4], i[3][256 + 64 + 16 + 4];
+  Twiddles() {
+    int at = 0;
+    for (int n = N; n >= 16; n /= 4)
+      for (int p = 0; p < n / 4; p++, at++)
+        for (int k = 0; k < 3; k++) r[k][at] = float(std::cos(-2 * M_PI * (k + 1) * p / n)), i[k][at] = float(std::sin(-2 * M_PI * (k + 1) * p / n));
+  }
+};
+const Twiddles TW;
+
+// One radix-4 Stockham pass (decimation in frequency, self-sorting): n points at stride s >= 4, x -> y; tw: where
+// the pass's twiddles start. On split arrays, four q at a time by the vector type: as plain float loops the NDK's
+// Clang left the stride-4 pass scalar for arm64 (it unrolls the loop of 4 first).
+template <int n, int s>
+inline void pass(const float *__restrict xr, const float *__restrict xi, float *__restrict yr, float *__restrict yi, int tw) {
+  constexpr int m = n / 4;
+  for (int p = 0; p < m; p++) {
+    const float w1r = TW.r[0][tw + p], w1i = TW.i[0][tw + p], w2r = TW.r[1][tw + p], w2i = TW.i[1][tw + p];
+    const float w3r = TW.r[2][tw + p], w3i = TW.i[2][tw + p];
+    for (int q = 0; q < s; q += 4) {
+      const int i = q + s * p, o = q + 4 * s * p;
+      const f4 ar = load4(xr + i), ai = load4(xi + i), br = load4(xr + i + s * m), bi = load4(xi + i + s * m);
+      const f4 cr = load4(xr + i + 2 * s * m), ci = load4(xi + i + 2 * s * m), dr = load4(xr + i + 3 * s * m), di = load4(xi + i + 3 * s * m);
+      const f4 apcr = ar + cr, apci = ai + ci, amcr = ar - cr, amci = ai - ci;
+      const f4 bpdr = br + dr, bpdi = bi + di, bmdr = br - dr, bmdi = bi - di;
+      // a + c + b + d;  w1 (a - c - i (b - d));  w2 (a + c - b - d);  w3 (a - c + i (b - d))
+      const f4 t1r = amcr + bmdi, t1i = amci - bmdr, t2r = apcr - bpdr, t2i = apci - bpdi, t3r = amcr - bmdi, t3i = amci + bmdr;
+      store4(yr + o, apcr + bpdr), store4(yi + o, apci + bpdi);
+      if (n == 4) {  // the last pass: every twiddle is 1
+        store4(yr + o + s, t1r), store4(yi + o + s, t1i), store4(yr + o + 2 * s, t2r), store4(yi + o + 2 * s, t2i);
+        store4(yr + o + 3 * s, t3r), store4(yi + o + 3 * s, t3i);
+      } else {
+        store4(yr + o + s, w1r * t1r - w1i * t1i), store4(yi + o + s, w1r * t1i + w1i * t1r);
+        store4(yr + o + 2 * s, w2r * t2r - w2i * t2i), store4(yi + o + 2 * s, w2r * t2i + w2i * t2r);
+        store4(yr + o + 3 * s, w3r * t3r - w3i * t3i), store4(yi + o + 3 * s, w3r * t3i + w3i * t3r);
+      }
+    }
+  }
+}
+
+// The first pass (n = 1024, stride 1), four p at a time by hand: its four outputs per p interleave (y[4 p .. 4 p + 3]),
+// which no compiler vectorises reliably.
+// Four vectors of outputs, element j of each for p + j, transposed into four straight stores.
+inline void pass_first(const float *__restrict xr, const float *__restrict xi, float *__restrict yr, float *__restrict yi) {
+  constexpr int m = N / 4;
+  const auto put = [](float *y, f4 o0, f4 o1, f4 o2, f4 o3) {
+    const f4 t0 = __builtin_shufflevector(o0, o1, 0, 4, 1, 5), t1 = __builtin_shufflevector(o2, o3, 0, 4, 1, 5);
+    const f4 t2 = __builtin_shufflevector(o0, o1, 2, 6, 3, 7), t3 = __builtin_shufflevector(o2, o3, 2, 6, 3, 7);
+    store4(y, __builtin_shufflevector(t0, t1, 0, 1, 4, 5)), store4(y + 4, __builtin_shufflevector(t0, t1, 2, 3, 6, 7));
+    store4(y + 8, __builtin_shufflevector(t2, t3, 0, 1, 4, 5)), store4(y + 12, __builtin_shufflevector(t2, t3, 2, 3, 6, 7));
+  };
+  for (int p = 0; p < m; p += 4) {
+    const f4 ar = load4(xr + p), ai = load4(xi + p), br = load4(xr + p + m), bi = load4(xi + p + m);
+    const f4 cr = load4(xr + p + 2 * m), ci = load4(xi + p + 2 * m), dr = load4(xr + p + 3 * m), di = load4(xi + p + 3 * m);
+    const f4 w1r = load4(&TW.r[0][p]), w1i = load4(&TW.i[0][p]), w2r = load4(&TW.r[1][p]), w2i = load4(&TW.i[1][p]);
+    const f4 w3r = load4(&TW.r[2][p]), w3i = load4(&TW.i[2][p]);
+    const f4 apcr = ar + cr, apci = ai + ci, amcr = ar - cr, amci = ai - ci;
+    const f4 bpdr = br + dr, bpdi = bi + di, bmdr = br - dr, bmdi = bi - di;
+    const f4 t1r = amcr + bmdi, t1i = amci - bmdr, t2r = apcr - bpdr, t2i = apci - bpdi, t3r = amcr - bmdi, t3i = amci + bmdr;
+    put(yr + 4 * p, apcr + bpdr, w1r * t1r - w1i * t1i, w2r * t2r - w2i * t2i, w3r * t3r - w3i * t3i);
+    put(yi + 4 * p, apci + bpdi, w1r * t1i + w1i * t1r, w2r * t2i + w2i * t2r, w3r * t3i + w3i * t3r);
+  }
+}
+
+}  // namespace
+
+// 1024 = 4^5: five radix-4 passes, alternating between the two pairs of arrays; the fifth lands in (tr, ti).
+void fft1024(float *re, float *im, float *tr, float *ti) {
+  pass_first(re, im, tr, ti);
+  pass<256, 4>(tr, ti, re, im, 256);
+  pass<64, 16>(re, im, tr, ti, 256 + 64);
+  pass<16, 64>(tr, ti, re, im, 256 + 64 + 16);
+  pass<4, 256>(re, im, tr, ti, 0);
+}
+
+void fft1024(std::complex<float> *x) {
+  float re[N], im[N], tr[N], ti[N];
+  for (int i = 0; i < N; i++) re[i] = x[i].real(), im[i] = x[i].imag();
+  fft1024(re, im, tr, ti);
+  for (int i = 0; i < N; i++) x[i] = {tr[i], ti[i]};
+}
+
+}  // namespace hdz

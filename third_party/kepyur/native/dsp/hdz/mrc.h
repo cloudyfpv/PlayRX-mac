@@ -1,1 +1,73 @@
-Ly8gVHdvIGFudGVubmFzIGNvbWJpbmVkIGNhcnJpZXIgYnkgY2FycmllciAoRnJvbnRFbmQ6OmVxdWFsaXplX3N5bWJvbCB3aXRoIHR3byBhbnRlbm5hcyk6IGVhY2ggZXF1YWxpemVkIGJ5IGl0cyBvd24NCi8vIGNoYW5uZWwsIHRoZW4gdGhlIHR3byBhdmVyYWdlZCwgZWFjaCB3ZWlnaHRlZCBieSBpdHMgc2lnbmFsIG92ZXIgaXRzIG5vaXNlIHRoZXJlICh8aHxeMiAvIG5vaXNlOiBtYXhpbWFsLXJhdGlvDQovLyBjb21iaW5pbmcpLiBFaXRoZXIgY2hhbm5lbCBjb21lcyBmcm9tIHNxdWFyZWQgcGlsb3RzLCBzbyBpdHMgc2lnbiBpcyBpdHMgb3duOiB0aGUgc2Vjb25kIGFudGVubmEncyBzaWduIGFnYWluc3QgdGhlDQovLyBmaXJzdCwgcGVyIGJhbmQgaGFsZiwgaXMgdGhlIG9uZSB0aGF0IG1ha2VzIHRoZSB0d28gZXF1YWxpemVkIGhhbHZlcyBhZ3JlZSAodGhlIGRhdGEgaXMgdGhlIHNhbWUgaW4gYm90aCkuDQovLw0KLy8gVGhlIHdlaWdodHMgYXJlIHdvcmtlZCBvdXQgd2l0aCB0aGUgZ2FpbnMsIG9uY2UgcGVyIHBpbG90IGN5Y2xlLCBhbmQga2VwdCBpbiB0aGVtICh3ZWlnaCk6IGVhY2ggYW50ZW5uYSdzIGdhaW4gdGltZXMNCi8vIGl0cyB3ZWlnaHQncyBzaGFyZSBxIC8gKHEwICsgcTEpLCBxID0gfGh8XjIgLyBub2lzZS4gQSBzeW1ib2wgaXMgdGhlbiB0d28gbXVsdGlwbGllcyBhbmQgYSBzdW0gcGVyIGNhcnJpZXINCi8vIChzeW1ib2wpLiBUaGUgbm9pc2UgaXMgYSBydW5uaW5nIG1lYW4gb2YgNjQgc3ltYm9scyBhbmQgdGhlIGdhaW5zIGFyZSBhIGN5Y2xlJ3MgYW55d2F5LCBzbyBhIGN5Y2xlJ3Mgd2VpZ2h0cyBhcmUgYXMNCi8vIGdvb2QgYXMgYSBzeW1ib2wncyBvd24gKHRoZSBzYW1lIFBTTlIgYWdhaW5zdCBhIGtub3duIHBpY3R1cmUpLCBmb3IgYSBkaXZpZGUgcGVyIGNhcnJpZXIgbGVzcy4NCiNwcmFnbWEgb25jZQ0KI2luY2x1ZGUgPGFsZ29yaXRobT4NCg0KbmFtZXNwYWNlIGhkeiB7DQoNCi8vIChCb3RoIGZ1bmN0aW9ucyBhcmUgRnJvbnRFbmQ6OmVxdWFsaXplX3N5bWJvbCdzIG93biBjb2RlLCBpbmxpbmVkIHRoZXJlIGFzIGl0IHdhcyB3cml0dGVuIHRoZXJlLikNCnN0cnVjdCBNcmMgew0KICBzdGF0aWMgY29uc3RleHByIGludCBOID0gODk2OyAgLy8gdGhlIGdhaW5zJyBjYXJyaWVycyAoY2hhbm5lbF9nYWluKTogdGhlIGJhbmQncyA4ODksIDggcGVyIGNvbWIgZ2FwIGFuZCB0aGUgbGFzdCBhbG9uZQ0KDQogIC8vIFRoZSB3ZWlnaHRzIGZyb20gdGhlIGdhaW5zIGp1c3Qgd29ya2VkIG91dCAoYW50ZW5uYSB4J3MgZzogZ3JbeF0sIGdpW3hdOyBpdHMgfGh8XjI6IGEyW3hdKSBhbmQgZWFjaCBhbnRlbm5hJ3MNCiAgLy8gbm9pc2UgKGl0cyBwb3dlciBvbiB0aGUgZW1wdHkgY2FycmllcnMsIGEgcnVubmluZyBtZWFuKQ0KICBbW2dudTo6YWx3YXlzX2lubGluZV1dIHZvaWQgd2VpZ2goY29uc3QgZmxvYXQgKmNvbnN0IGdyWzJdLCBjb25zdCBmbG9hdCAqY29uc3QgZ2lbMl0sIGNvbnN0IGZsb2F0ICpjb25zdCBhMlsyXSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IGZsb2F0IG5vaXNlWzJdKSB7DQogICAgLy8gYW4gYW50ZW5uYSB3aXRob3V0IG5vaXNlIChhIGRlYWQgaW5wdXQ6IGFsbCB6ZXJvcykgaGFzIG5vIHNpZ25hbCBlaXRoZXIgYW5kIGl0cyB3ZWlnaHQgaXMgMCB4IGEgbGFyZ2UgbnVtYmVyDQogICAgY29uc3QgZmxvYXQgbjAgPSBub2lzZVswXSwgbjEgPSBub2lzZVsxXSwgYmlnID0gMWU5ZiAvIChzdGQ6Om1heChuMCwgbjEpICsgMWUtMzBmKTsNCiAgICBjb25zdCBmbG9hdCB3MCA9IG4wID4gMCA/IHN0ZDo6bWluKDEgLyBuMCwgYmlnKSA6IGJpZywgdzEgPSBuMSA+IDAgPyBzdGQ6Om1pbigxIC8gbjEsIGJpZykgOiBiaWc7DQogICAgd1swXSA9IHcwLCB3WzFdID0gdzE7DQogICAgZm9yIChpbnQgaiA9IDA7IGogPCBOOyBqKyspIHsNCiAgICAgIGNvbnN0IGZsb2F0IHEwID0gYTJbMF1bal0gKiB3MCwgcTEgPSBhMlsxXVtqXSAqIHcxLCBpbnYgPSAxIC8gKHEwICsgcTEgKyAxZS0zMGYpOw0KICAgICAgY29uc3QgZmxvYXQgazAgPSBxMCAqIGludiwgazEgPSBxMSAqIGludjsNCiAgICAgIGdfcmVbMF1bal0gPSBnclswXVtqXSAqIGswLCBnX2ltWzBdW2pdID0gZ2lbMF1bal0gKiBrMDsNCiAgICAgIGdfcmVbMV1bal0gPSBnclsxXVtqXSAqIGsxLCBnX2ltWzFdW2pdID0gZ2lbMV1bal0gKiBrMTsNCiAgICAgIHN1bTJbal0gPSAocTAgKyBxMSkgKiAocTAgKyBxMSk7DQogICAgfQ0KICB9DQoNCiAgLy8gT25lIHN5bWJvbDogdGhlIGFudGVubmFzJyBjYXJyaWVycyB4MCBhbmQgeDEgKG5iIG9mIHRoZW0sIHJlYWwgYW5kIGltYWdpbmFyeSBwYXJ0cyBpbiB0dXJuOyB0aGUgYmFuZCdzIGhhbHZlcw0KICAvLyBbMCwgbWlkKSBhbmQgW21pZCwgbmIpKSBjb21iaW5lZCBpbnRvIG8sIGFuZCBhZ3JlZSwgZWFjaCBoYWxmJ3Mgc2lnbiBvZiB0aGUgc2Vjb25kIGFudGVubmEgYWdhaW5zdCB0aGUgZmlyc3QuDQogIC8vIFJldHVybnMgdGhlIHN1bSBvZiB0aGUgY29tYmluZWQgY2FycmllcnMnIHBvd2VyLCBlYWNoIHRpbWVzIHNmICh0aGUgc2NhbGUncyBjYXJyaWVyczogMSwgdGhlIG90aGVycyAwKS4NCiAgW1tnbnU6OmFsd2F5c19pbmxpbmVdXSBmbG9hdCBzeW1ib2woY29uc3QgZmxvYXQgKngwLCBjb25zdCBmbG9hdCAqeDEsIGNvbnN0IGZsb2F0ICpzZiwgaW50IG1pZCwgaW50IG5iLCBmbG9hdCAqbywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmxvYXQgYWdyZWVbMl0pIGNvbnN0IHsNCiAgICAvLyBlYWNoIGFudGVubmEncyBzaGFyZSBvZiBldmVyeSBjYXJyaWVyLCB0aGVuIHRoZWlyIGFncmVlbWVudCBwZXIgaGFsZjogdGhlIHN1bSBvdmVyIGl0cyBjYXJyaWVycyBvZiB6MCBjb25qKHoxKQ0KICAgIC8vIHEwIHExICh6OiB0aGUgYW50ZW5uYSdzIGNhcnJpZXIgZXF1YWxpemVkOyBoZXJlIGFzIHRoZSB0d28gc2hhcmVzJyBwcm9kdWN0IHRpbWVzIHRoZSB3ZWlnaHRzJyBzdW0gc3F1YXJlZCkNCiAgICBmbG9hdCB5MHJbTl0sIHkwaVtOXSwgeTFyW05dLCB5MWlbTl07DQogICAgY29uc3QgZmxvYXQgKmNvbnN0IHAwciA9IGdfcmVbMF0sICpjb25zdCBwMGkgPSBnX2ltWzBdLCAqY29uc3QgcDFyID0gZ19yZVsxXSwgKmNvbnN0IHAxaSA9IGdfaW1bMV07DQogICAgY29uc3QgZmxvYXQgKmNvbnN0IHMyID0gc3VtMjsNCiAgICBmb3IgKGludCBoYWxmID0gMDsgaGFsZiA8IDI7IGhhbGYrKykgew0KICAgICAgZmxvYXQgYyA9IDA7DQogICAgICBmb3IgKGludCBqID0gaGFsZiA/IG1pZCA6IDA7IGogPCAoaGFsZiA/IG5iIDogbWlkKTsgaisrKSB7DQogICAgICAgIGNvbnN0IGZsb2F0IGFyID0geDBbMiAqIGpdLCBhaSA9IHgwWzIgKiBqICsgMV0sIGJyID0geDFbMiAqIGpdLCBiaSA9IHgxWzIgKiBqICsgMV07DQogICAgICAgIHkwcltqXSA9IGFyICogcDByW2pdIC0gYWkgKiBwMGlbal0sIHkwaVtqXSA9IGFyICogcDBpW2pdICsgYWkgKiBwMHJbal07DQogICAgICAgIHkxcltqXSA9IGJyICogcDFyW2pdIC0gYmkgKiBwMWlbal0sIHkxaVtqXSA9IGJyICogcDFpW2pdICsgYmkgKiBwMXJbal07DQogICAgICAgIGMgKz0gKHkwcltqXSAqIHkxcltqXSArIHkwaVtqXSAqIHkxaVtqXSkgKiBzMltqXTsNCiAgICAgIH0NCiAgICAgIGFncmVlW2hhbGZdID0gYyA8IDAgPyAtMS4wZiA6IDEuMGY7DQogICAgfQ0KICAgIGZsb2F0IHB3ID0gMDsNCiAgICBmb3IgKGludCBoYWxmID0gMDsgaGFsZiA8IDI7IGhhbGYrKykgew0KICAgICAgY29uc3QgZmxvYXQgc2cgPSBhZ3JlZVtoYWxmXTsNCiAgICAgIGZvciAoaW50IGogPSBoYWxmID8gbWlkIDogMDsgaiA8IChoYWxmID8gbmIgOiBtaWQpOyBqKyspIHsNCiAgICAgICAgY29uc3QgZmxvYXQgcmUgPSB5MHJbal0gKyBzZyAqIHkxcltqXSwgaW0gPSB5MGlbal0gKyBzZyAqIHkxaVtqXTsNCiAgICAgICAgb1syICogal0gPSByZSwgb1syICogaiArIDFdID0gaW07DQogICAgICAgIHB3ICs9IHNmW2pdICogKHJlICogcmUgKyBpbSAqIGltKTsNCiAgICAgIH0NCiAgICB9DQogICAgcmV0dXJuIHB3Ow0KICB9DQoNCiAgZmxvYXQgZ19yZVsyXVtOXSwgZ19pbVsyXVtOXTsgIC8vIGVhY2ggYW50ZW5uYSdzIGdhaW4gdGltZXMgaXRzIHNoYXJlIG9mIHRoZSB3ZWlnaHRzLCBxIC8gKHEwICsgcTEpDQogIGZsb2F0IHN1bTJbTl07ICAgICAgICAgICAgICAgICAvLyB0aGUgdHdvIHdlaWdodHMnIHN1bSwgc3F1YXJlZA0KICBmbG9hdCB3WzJdOyAgICAgICAgICAgICAgICAgICAgLy8gMSAvIG5vaXNlIG9mIGVhY2ggYW50ZW5uYSwgYXMgaXQgd2FzIHRoZW4NCn07DQoNCn0gIC8vIG5hbWVzcGFjZSBoZHoNCg==
+// Two antennas combined carrier by carrier (FrontEnd::equalize_symbol with two antennas): each equalized by its own
+// channel, then the two averaged, each weighted by its signal over its noise there (|h|^2 / noise: maximal-ratio
+// combining). Either channel comes from squared pilots, so its sign is its own: the second antenna's sign against the
+// first, per band half, is the one that makes the two equalized halves agree (the data is the same in both).
+//
+// The weights are worked out with the gains, once per pilot cycle, and kept in them (weigh): each antenna's gain times
+// its weight's share q / (q0 + q1), q = |h|^2 / noise. A symbol is then two multiplies and a sum per carrier
+// (symbol). The noise is a running mean of 64 symbols and the gains are a cycle's anyway, so a cycle's weights are as
+// good as a symbol's own (the same PSNR against a known picture), for a divide per carrier less.
+#pragma once
+#include <algorithm>
+
+namespace hdz {
+
+// (Both functions are FrontEnd::equalize_symbol's own code, inlined there as it was written there.)
+struct Mrc {
+  static constexpr int N = 896;  // the gains' carriers (channel_gain): the band's 889, 8 per comb gap and the last alone
+
+  // The weights from the gains just worked out (antenna x's g: gr[x], gi[x]; its |h|^2: a2[x]) and each antenna's
+  // noise (its power on the empty carriers, a running mean)
+  [[gnu::always_inline]] void weigh(const float *const gr[2], const float *const gi[2], const float *const a2[2],
+                                    const float noise[2]) {
+    // an antenna without noise (a dead input: all zeros) has no signal either and its weight is 0 x a large number
+    const float n0 = noise[0], n1 = noise[1], big = 1e9f / (std::max(n0, n1) + 1e-30f);
+    const float w0 = n0 > 0 ? std::min(1 / n0, big) : big, w1 = n1 > 0 ? std::min(1 / n1, big) : big;
+    w[0] = w0, w[1] = w1;
+    for (int j = 0; j < N; j++) {
+      const float q0 = a2[0][j] * w0, q1 = a2[1][j] * w1, inv = 1 / (q0 + q1 + 1e-30f);
+      const float k0 = q0 * inv, k1 = q1 * inv;
+      g_re[0][j] = gr[0][j] * k0, g_im[0][j] = gi[0][j] * k0;
+      g_re[1][j] = gr[1][j] * k1, g_im[1][j] = gi[1][j] * k1;
+      sum2[j] = (q0 + q1) * (q0 + q1);
+    }
+  }
+
+  // One symbol: the antennas' carriers x0 and x1 (nb of them, real and imaginary parts in turn; the band's halves
+  // [0, mid) and [mid, nb)) combined into o, and agree, each half's sign of the second antenna against the first.
+  // Returns the sum of the combined carriers' power, each times sf (the scale's carriers: 1, the others 0).
+  [[gnu::always_inline]] float symbol(const float *x0, const float *x1, const float *sf, int mid, int nb, float *o,
+                                      float agree[2]) const {
+    // each antenna's share of every carrier, then their agreement per half: the sum over its carriers of z0 conj(z1)
+    // q0 q1 (z: the antenna's carrier equalized; here as the two shares' product times the weights' sum squared)
+    float y0r[N], y0i[N], y1r[N], y1i[N];
+    const float *const p0r = g_re[0], *const p0i = g_im[0], *const p1r = g_re[1], *const p1i = g_im[1];
+    const float *const s2 = sum2;
+    for (int half = 0; half < 2; half++) {
+      float c = 0;
+      for (int j = half ? mid : 0; j < (half ? nb : mid); j++) {
+        const float ar = x0[2 * j], ai = x0[2 * j + 1], br = x1[2 * j], bi = x1[2 * j + 1];
+        y0r[j] = ar * p0r[j] - ai * p0i[j], y0i[j] = ar * p0i[j] + ai * p0r[j];
+        y1r[j] = br * p1r[j] - bi * p1i[j], y1i[j] = br * p1i[j] + bi * p1r[j];
+        c += (y0r[j] * y1r[j] + y0i[j] * y1i[j]) * s2[j];
+      }
+      agree[half] = c < 0 ? -1.0f : 1.0f;
+    }
+    float pw = 0;
+    for (int half = 0; half < 2; half++) {
+      const float sg = agree[half];
+      for (int j = half ? mid : 0; j < (half ? nb : mid); j++) {
+        const float re = y0r[j] + sg * y1r[j], im = y0i[j] + sg * y1i[j];
+        o[2 * j] = re, o[2 * j + 1] = im;
+        pw += sf[j] * (re * re + im * im);
+      }
+    }
+    return pw;
+  }
+
+  float g_re[2][N], g_im[2][N];  // each antenna's gain times its share of the weights, q / (q0 + q1)
+  float sum2[N];                 // the two weights' sum, squared
+  float w[2];                    // 1 / noise of each antenna, as it was then
+};
+
+}  // namespace hdz

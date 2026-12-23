@@ -1,1 +1,46 @@
-Ly8gQ29uc3RhbnRzIG9mIHRoZSBIRFplcm8gcGljdHVyZSBmb3JtYXQsIGdlbmVyYXRlZCBmcm9tIHNwaWtlL3RodW1iLnB5IGFuZCBzcGlrZS9vZmRtLnB5IChzcGlrZS9nZW5fdGFibGVzLnB5KS4NCiNwcmFnbWEgb25jZQ0KI2luY2x1ZGUgPGFycmF5Pg0KI2luY2x1ZGUgPGNzdGRpbnQ+DQoNCm5hbWVzcGFjZSBoZHogew0KDQpzdHJ1Y3QgTHcgeyBpbnQ4X3QgTCwgdzsgfTsgIC8vIGJpdHMgb2YgdGhlIGJyaWdodG5lc3MgLyBtZWFuIG51bWJlciBhbmQgb2YgZWFjaCBsZXZlbC0xIHZhbHVlDQpzdHJ1Y3QgQWIgeyBpbnQ4X3QgYSwgYjsgfTsgIC8vIGZpZWxkIEM6IHdpZHRocyBvZiBncm91cCBDJ3MgZmlyc3QgdHdvIGFuZCBsYXN0IHR3byBtYWduaXR1ZGVzDQpzdHJ1Y3QgVlUgeyB1aW50OF90IHYsIHU7IH07IC8vIHppZ3phZyBpbmRleCAtPiAocm93LCBjb2x1bW4pIGZyZXF1ZW5jeQ0KDQovLyBFdmVyeSBjb2RlIGlzIGluIHRoZW0uIFRoZSBzcGlrZSBsZWZ0IGVpZ2h0IHVucmVhZCwgMi40ICUgb2YgYSByZWFsIFZUWCdzIGx1bWEgYmxvY2tzOiB0aG9zZSBvZiBMVU1BX1RBQiB3ZXJlDQovLyBkcmF3biBmbGF0IGdyZXksIHRob3NlIG9mIENGSUVMRCBsb3N0IHRoZWlyIGNvZWZmaWNpZW50cyBmcm9tIDggb24uIEZvdW5kIGFnYWluc3QgYSBnb2dnbGVzJyBEVlIgKDIwMjYtMTItMTAsDQovLyBkb2NzL2RldmVsb3BtZW50Lm1kICJIRFplcm8gYmxvY2sgZm9ybWF0Iik6IHRoZSBuZXh0IGdyb3VwJ3Mgc2lnbiBiaXRzIGFyZSB0aGUgRFZSJ3MgYXQgb25lIGxlbmd0aCBvZiB0aGUgZmllbGQgb25seS4NCi8vIExVTUFfVEFCIDUxIHRvIDU0IGFyZSB7MCwgNH0sIHsxLCA0fSwgezEsIDV9LCB7MSwgNn0sIGFmdGVyIDQ5IGFuZCA1MCdzIHswLCAyfSwgezAsIDN9OyBDRklFTEQgNCwgOCwgMTAgYW5kIDEyDQovLyBhcmUgezAsIDN9LCB7MCwgNH0sIHsxLCA0fSwgezIsIDR9LCBlYWNoIHRoZSBwYWlyIGFmdGVyIGl0IHR1cm5lZCByb3VuZC4NCmV4dGVybiBjb25zdCBzdGQ6OmFycmF5PEx3LCA2ND4gTFVNQV9UQUI7DQpleHRlcm4gY29uc3Qgc3RkOjphcnJheTxBYiwgMTY+IENGSUVMRDsNCi8vIChoZXJlLCBub3QgaW4gdGFibGVzLmNwcDogYSBjb25zdGFudCB0aGUgY29tcGlsZXIgc2Vlcywgc28gdGhhdCB0aGUgaW52ZXJzZSBEQ1QncyBzdW1zIGFyZSB3cml0dGVuIG91dCBvdmVyIGl0LA0KLy8gYmxvY2tzLmNwcCBpZGN0LiBzcGlrZS9nZW5fdGFibGVzLnB5IHdyaXRlcyBpdCBpbnRvIHRhYmxlcy5jcHA6IGZyb20gYSB0YWJsZXMuY3BwIG1hZGUgYW5ldyBpdCBpcyB0byBiZSB0YWtlbiBvdXQuKQ0KaW5saW5lIGNvbnN0ZXhwciBzdGQ6OmFycmF5PFZVLCA2ND4gWklHWkFHID0ge3sNCiAgICB7MCwgMH0sIHswLCAxfSwgezEsIDB9LCB7MiwgMH0sIHsxLCAxfSwgezAsIDJ9LCB7MCwgM30sIHsxLCAyfSwNCiAgICB7MiwgMX0sIHszLCAwfSwgezQsIDB9LCB7MywgMX0sIHsyLCAyfSwgezEsIDN9LCB7MCwgNH0sIHswLCA1fSwNCiAgICB7MSwgNH0sIHsyLCAzfSwgezMsIDJ9LCB7NCwgMX0sIHs1LCAwfSwgezYsIDB9LCB7NSwgMX0sIHs0LCAyfSwNCiAgICB7MywgM30sIHsyLCA0fSwgezEsIDV9LCB7MCwgNn0sIHswLCA3fSwgezEsIDZ9LCB7MiwgNX0sIHszLCA0fSwNCiAgICB7NCwgM30sIHs1LCAyfSwgezYsIDF9LCB7NywgMH0sIHs3LCAxfSwgezYsIDJ9LCB7NSwgM30sIHs0LCA0fSwNCiAgICB7MywgNX0sIHsyLCA2fSwgezEsIDd9LCB7MiwgN30sIHszLCA2fSwgezQsIDV9LCB7NSwgNH0sIHs2LCAzfSwNCiAgICB7NywgMn0sIHs3LCAzfSwgezYsIDR9LCB7NSwgNX0sIHs0LCA2fSwgezMsIDd9LCB7NCwgN30sIHs1LCA2fSwNCiAgICB7NiwgNX0sIHs3LCA0fSwgezcsIDV9LCB7NiwgNn0sIHs1LCA3fSwgezYsIDd9LCB7NywgNn0sIHs3LCA3fSwNCn19Ow0KDQovLyBPRkRNIChzcGlrZS9vZmRtLnB5KTogRkZUIGJpbiBqIG9mIGEgc3ltYm9sIGFmdGVyIGZmdHNoaWZ0IGNhcnJpZXMgY2FycmllciBLID0gaiAtIDUxMyAoaiA9IEsgKyA1MTMpLg0KY29uc3RleHByIGludCBOID0gMTAyNCwgQ1AgPSAzMiwgVCA9IE4gKyBDUDsgIC8vIChhIGZyYW1lJ3MgbGVuZ3RoIGlzIGl0cyBtb2RlJ3M6IG1vZGUuaCkNCmV4dGVybiBjb25zdCBzdGQ6OmFycmF5PGludDE2X3QsIDI0PiBQSUxPVFM7ICAgICAgICAvLyBjb250aW51YWwgcGlsb3RzLCBjYXJyaWVyIG51bWJlcnMNCmV4dGVybiBjb25zdCBzdGQ6OmFycmF5PGludDhfdCwgMjQ+IFBJTE9UX1NJR05TOyAgICAvLyB0aGVpciBtZWFzdXJlZCBzaWducw0KZXh0ZXJuIGNvbnN0IHVpbnQ4X3QgWE9SX1BBVFRFUk5bNF1bTl07ICAgICAgICAgICAgIC8vIDE2UUFNIHBvaW50IDAuLjE1IHBlciBwaWxvdCBwaGFzZSBhbmQgYmluIChvZmRtLksgb3JkZXIpDQpleHRlcm4gY29uc3QgdWludDhfdCBEQVRBX0NFTExbNF1bTl07ICAgICAgICAgICAgICAgLy8gMSA9IHBpY3R1cmUgY2VsbCAob2ZkbS5EQVRBX0NFTExTKSwgcGVyIHBpbG90IHBoYXNlIGFuZCBiaW4NCg0KLy8gVGhlIGRhdGEgbGluayAoc3Bpa2Uvb3NkLnB5KTogdGhlIDggaWRsZSBibG9ja3MgYXMgc2VudCAoMTYgYnl0ZXMgZWFjaCwgbXNiIGZpcnN0OyBwbGFjZSAwIGhhcyB0aGUgb2RkIHN5bmMgd29yZCksDQovLyBhbmQgd2hlcmUgZWFjaCBkYXRhIGJpdCBvZiBhIGJsb2NrJ3MgMTUgYnl0ZXMgc2l0cyBpbiBpdHMgMTIwIHBheWxvYWQgYml0cyAoYm90aCBtc2IgZmlyc3QpLg0KZXh0ZXJuIGNvbnN0IHVpbnQ4X3QgRExfSURMRVs4XVsxNl07DQpleHRlcm4gY29uc3QgdWludDhfdCBETF9QRVJNWzEyMF07DQoNCmNvbnN0ZXhwciBpbnQzMl90IERDX1NURVAgPSAxMjgsIENEQ19TVEVQID0gMzI7ICAvLyB0aGUgbWVhbnMnIHN0ZXBzICh0aGUgb3RoZXIgdmFsdWVzJzogYmxvY2tzLmNwcCkNCg0KfSAgLy8gbmFtZXNwYWNlIGhkeg0K
+// Constants of the HDZero picture format, generated from spike/thumb.py and spike/ofdm.py (spike/gen_tables.py).
+#pragma once
+#include <array>
+#include <cstdint>
+
+namespace hdz {
+
+struct Lw { int8_t L, w; };  // bits of the brightness / mean number and of each level-1 value
+struct Ab { int8_t a, b; };  // field C: widths of group C's first two and last two magnitudes
+struct VU { uint8_t v, u; }; // zigzag index -> (row, column) frequency
+
+// Every code is in them. The spike left eight unread, 2.4 % of a real VTX's luma blocks: those of LUMA_TAB were
+// drawn flat grey, those of CFIELD lost their coefficients from 8 on. Found against a goggles' DVR (2026-12-10,
+// docs/development.md "HDZero block format"): the next group's sign bits are the DVR's at one length of the field only.
+// LUMA_TAB 51 to 54 are {0, 4}, {1, 4}, {1, 5}, {1, 6}, after 49 and 50's {0, 2}, {0, 3}; CFIELD 4, 8, 10 and 12
+// are {0, 3}, {0, 4}, {1, 4}, {2, 4}, each the pair after it turned round.
+extern const std::array<Lw, 64> LUMA_TAB;
+extern const std::array<Ab, 16> CFIELD;
+// (here, not in tables.cpp: a constant the compiler sees, so that the inverse DCT's sums are written out over it,
+// blocks.cpp idct. spike/gen_tables.py writes it into tables.cpp: from a tables.cpp made anew it is to be taken out.)
+inline constexpr std::array<VU, 64> ZIGZAG = {{
+    {0, 0}, {0, 1}, {1, 0}, {2, 0}, {1, 1}, {0, 2}, {0, 3}, {1, 2},
+    {2, 1}, {3, 0}, {4, 0}, {3, 1}, {2, 2}, {1, 3}, {0, 4}, {0, 5},
+    {1, 4}, {2, 3}, {3, 2}, {4, 1}, {5, 0}, {6, 0}, {5, 1}, {4, 2},
+    {3, 3}, {2, 4}, {1, 5}, {0, 6}, {0, 7}, {1, 6}, {2, 5}, {3, 4},
+    {4, 3}, {5, 2}, {6, 1}, {7, 0}, {7, 1}, {6, 2}, {5, 3}, {4, 4},
+    {3, 5}, {2, 6}, {1, 7}, {2, 7}, {3, 6}, {4, 5}, {5, 4}, {6, 3},
+    {7, 2}, {7, 3}, {6, 4}, {5, 5}, {4, 6}, {3, 7}, {4, 7}, {5, 6},
+    {6, 5}, {7, 4}, {7, 5}, {6, 6}, {5, 7}, {6, 7}, {7, 6}, {7, 7},
+}};
+
+// OFDM (spike/ofdm.py): FFT bin j of a symbol after fftshift carries carrier K = j - 513 (j = K + 513).
+constexpr int N = 1024, CP = 32, T = N + CP;  // (a frame's length is its mode's: mode.h)
+extern const std::array<int16_t, 24> PILOTS;        // continual pilots, carrier numbers
+extern const std::array<int8_t, 24> PILOT_SIGNS;    // their measured signs
+extern const uint8_t XOR_PATTERN[4][N];             // 16QAM point 0..15 per pilot phase and bin (ofdm.K order)
+extern const uint8_t DATA_CELL[4][N];               // 1 = picture cell (ofdm.DATA_CELLS), per pilot phase and bin
+
+// The data link (spike/osd.py): the 8 idle blocks as sent (16 bytes each, msb first; place 0 has the odd sync word),
+// and where each data bit of a block's 15 bytes sits in its 120 payload bits (both msb first).
+extern const uint8_t DL_IDLE[8][16];
+extern const uint8_t DL_PERM[120];
+
+constexpr int32_t DC_STEP = 128, CDC_STEP = 32;  // the means' steps (the other values': blocks.cpp)
+
+}  // namespace hdz

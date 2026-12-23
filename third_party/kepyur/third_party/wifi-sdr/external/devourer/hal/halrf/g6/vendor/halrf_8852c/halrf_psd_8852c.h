@@ -1,1 +1,45 @@
-LyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKg0KICoNCiAqIENvcHlyaWdodChjKSAyMDE5IFJlYWx0ZWsgQ29ycG9yYXRpb24uDQogKg0KICogVGhpcyBwcm9ncmFtIGlzIGZyZWUgc29mdHdhcmU7IHlvdSBjYW4gcmVkaXN0cmlidXRlIGl0IGFuZC9vciBtb2RpZnkgaXQNCiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB2ZXJzaW9uIDIgb2YgdGhlIEdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIGFzDQogKiBwdWJsaXNoZWQgYnkgdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbi4NCiAqDQogKiBUaGlzIHByb2dyYW0gaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQNCiAqIEFOWSBXQVJSQU5UWTsgd2l0aG91dCBldmVuIHRoZSBpbXBsaWVkIHdhcnJhbnR5IG9mIE1FUkNIQU5UQUJJTElUWSBvcg0KICogRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UuIFNlZSB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgZm9yDQogKiBtb3JlIGRldGFpbHMuDQogKg0KICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqLw0KI2lmbmRlZiBfSEFMUkZfUFNEX1RTU0lfODg1MkNfSF8NCiNkZWZpbmUgX0hBTFJGX1BTRF9UU1NJXzg4NTJDX0hfDQoNCiNpZmRlZiBSRl84ODUyQ19TVVBQT1JUDQojaWZkZWYgSEFMUkZfUFNEX1NVUFBPUlQNCg0KI2RlZmluZSBQU0RfVkVSXzg4NTJDIDB4MQ0KI2RlZmluZSBQU0RfQkFDS1VQX05VTV84ODUyQyAzNg0KDQojZGVmaW5lIFBTRF9SRl9QQVRIX01BWF84ODUyQyAyDQojZGVmaW5lIFBTRF9SRl9SRUdfTlVNXzg4NTJDIDUNCg0KDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLURlZmluZSBQYXJhbWV0ZXJzLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSovDQovKkAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLUVuZCBEZWZpbmUgUGFyYW1ldGVycy0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKi8NCg0Kdm9pZCBoYWxyZl9wc2RfaW5pdF84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5LA0KCQkJdTggcGF0aCwgdTggaXFfcGF0aCwgdTMyIGF2ZywgdTMyIGZmdCk7DQoJCQkNCnZvaWQgaGFscmZfcHNkX3Jlc3RvcmVfODg1MmMoc3RydWN0IHJmX2luZm8gKnJmLCBlbnVtIHBobF9waHlfaWR4IHBoeSk7CQ0KCQkJDQp1MzIgaGFscmZfcHNkX2dldF9wb2ludF9kYXRhXzg4NTJjKHN0cnVjdCByZl9pbmZvICpyZiwNCgkJCWVudW0gcGhsX3BoeV9pZHggcGh5LCBzMzIgcG9pbnQpOw0KCQkJDQp2b2lkIGhhbHJmX3BzZF9xdWVyeV84ODUyYyhzdHJ1Y3QgcmZfaW5mbyAqcmYsIGVudW0gcGhsX3BoeV9pZHggcGh5LA0KCQkJdTMyIHBvaW50LCB1MzIgc3RhcnRfcG9pbnQsIHUzMiBzdG9wX3BvaW50LCB1MzIgKm91dGJ1Zik7DQoNCiNlbmRpZgkvKkhBTFJGX1BTRF9TVVBQT1JUKi8NCiNlbmRpZgkvKlJGXzg4NTJDX1NVUFBPUlQqLw0KI2VuZGlmCS8qX0hBTFJGX1BTRF9UU1NJXzg4NTJDX0hfKi8NCg0K
+/******************************************************************************
+ *
+ * Copyright(c) 2019 Realtek Corporation.
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of version 2 of the GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ *****************************************************************************/
+#ifndef _HALRF_PSD_TSSI_8852C_H_
+#define _HALRF_PSD_TSSI_8852C_H_
+
+#ifdef RF_8852C_SUPPORT
+#ifdef HALRF_PSD_SUPPORT
+
+#define PSD_VER_8852C 0x1
+#define PSD_BACKUP_NUM_8852C 36
+
+#define PSD_RF_PATH_MAX_8852C 2
+#define PSD_RF_REG_NUM_8852C 5
+
+
+/*@--------------------------Define Parameters-------------------------------*/
+/*@-----------------------End Define Parameters-----------------------*/
+
+void halrf_psd_init_8852c(struct rf_info *rf, enum phl_phy_idx phy,
+			u8 path, u8 iq_path, u32 avg, u32 fft);
+			
+void halrf_psd_restore_8852c(struct rf_info *rf, enum phl_phy_idx phy);	
+			
+u32 halrf_psd_get_point_data_8852c(struct rf_info *rf,
+			enum phl_phy_idx phy, s32 point);
+			
+void halrf_psd_query_8852c(struct rf_info *rf, enum phl_phy_idx phy,
+			u32 point, u32 start_point, u32 stop_point, u32 *outbuf);
+
+#endif	/*HALRF_PSD_SUPPORT*/
+#endif	/*RF_8852C_SUPPORT*/
+#endif	/*_HALRF_PSD_TSSI_8852C_H_*/
+
