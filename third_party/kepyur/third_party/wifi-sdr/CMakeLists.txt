@@ -65,6 +65,9 @@ add_library(wsdrcore STATIC src/rtlreg.cpp src/session.cpp src/la88xx.cpp src/cp
             src/stream88xx.cpp src/cpu8822c.cpp src/stream_cu.cpp src/receiver.cpp src/usbmode.cpp)
 target_include_directories(wsdrcore PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/src ${DEVOURER_DIR}/examples/common
                            ${WSDR_FW_OUT})
+if(APPLE)
+  target_include_directories(wsdrcore PRIVATE ${CMAKE_SOURCE_DIR}/src/radio)
+endif()
 target_link_libraries(wsdrcore PUBLIC devourer)
 add_dependencies(wsdrcore wsdr_fw)
 target_compile_options(wsdrcore PRIVATE -Wall -Wextra)

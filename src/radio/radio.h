@@ -242,6 +242,10 @@ private:
   std::vector<cf> _iq, _iqb;
   // two-antenna video
   std::atomic<bool> _combine{false}, _fusion{false};
+  // MT7921AU: the path_b the stream was last asked for (it captures both receive chains only when
+  // divided/fused/fpvDROID needs B; the RTL adapters stream both paths regardless)
+  std::atomic<bool> _path_b_sent{false};
+  void apply_path_b();
   std::atomic<bool> _hd{false}, _osd{false};
   bool _combine_was = false;  // DSP thread: what the last bank did (reset the combiner on a change)
   arx::Combiner _comb;

@@ -9,6 +9,7 @@
 #include <sstream>
 #include <stdexcept>
 
+#include "adapters.h"
 #include "log.h"
 #include "receiver.h"
 #include "spectrum.h"
@@ -105,8 +106,18 @@ void Radio::open(int bus, const std::string &port) {
   s.rate_sel = 1;  // 40 MS/s
   s.wide = true;
   s.agc = true;
-  KP_LOGI("radio: opening adapter %s", bus < 0 ? "(first found)" : (std::to_string(bus) + "-" + port).c_str());
-  rx->open(wsdr::kPid8812bu, s, bus, port, -1);
+  s.path_b = _combine.load() || _fpvd.load();  // MT7921AU: capture A + B when the antenna modes need both
+  uint16_t pid = wsdr::kPid8812bu;
+#ifdef ARX_MT7921
+  for (const auto &a : arx::list_adapters()) {
+    if (a.mt7921 && (bus < 0 || (a.bus == bus && (port.empty() || a.port == port)))) {
+      pid = a.pid == 0x6211 ? wsdr::kPidMt7961 : wsdr::kPidMt7921;
+      break;
+    }
+  }
+#endif
+  KP_LOGI("radio: opening adapter %s (pid %04X)", bus < 0 ? "(first found)" : (std::to_string(bus) + "-" + port).c_str(), pid);
+  rx->open(pid, s, bus, port, -1);
   const auto caps = rx->caps();
   KP_LOGI("radio: %s, USB %s, fastest continuous rate %.1f MS/s", caps.chip.c_str(), caps.superspeed ? "3" : "2",
           wsdr::Receiver::rate_of(caps.min_rate_sel) / 1e6);
@@ -130,6 +141,7 @@ void Radio::open(int bus, const std::string &port) {
   _dropped = 0;
   _reopen_req = false;
   _stop = false;
+  _path_b_sent = s.path_b;
   _rx = std::move(rx);
   _fdab.new_adapter();
   _comb.forget();  // (no DSP thread yet) another adapter may be here now: its antennas' time offset is its own
@@ -244,6 +256,9 @@ void Radio::tune(double hz, int rate_sel, bool watching, bool hdz) {
     if (_gain_db >= 0) s.gain_db = _gain_db;
     if (hdz) s.agc = false, s.gain_db = _hgain;  // HDZero: its own gain (the chip's AGC steps upset its equalizer)
   }
+  // MT7921AU: capture the second receive chain only when an antenna mode (diversity/fusion/fpvDROID) uses it
+  s.path_b = _combine.load() || _fpvd.load();
+  _path_b_sent = s.path_b;
   _rx->set(s);
   std::lock_guard<std::mutex> l(_m);
   _req_hz = hz;
@@ -304,6 +319,29 @@ void Radio::set_gain(double db) {
 void Radio::set_combine(bool on, bool fusion) {
   _fusion = fusion;
   _combine = on;
+  apply_path_b();
+}
+
+// MT7921AU: the stream captures chain 1 (B) only while an antenna mode needs both paths. Switching
+// the receive chain is an idle-only BirriaSDR operation, so it restarts the stream once (the decoder
+// finds the picture again within a few lines). RTL adapters already stream both paths and ignore it.
+void Radio::apply_path_b() {
+  wsdr::Receiver *rx = _rx.get();
+  if (!rx || !rx->is_open()) return;
+  const bool want = _combine.load() || _fpvd.load();
+  if (want == _path_b_sent.load()) return;
+  wsdr::RxSettings s = rx->settings();
+  if (s.path_b == want) {
+    _path_b_sent = want;
+    return;
+  }
+  s.path_b = want;
+  _path_b_sent = want;
+  try {
+    rx->set(s);
+  } catch (const std::exception &e) {
+    KP_LOGW("radio: switching antenna path B %s failed: %s", want ? "on" : "off", e.what());
+  }
 }
 
 namespace {
@@ -337,6 +375,7 @@ DecoderStats fpvd_stats(const arx::FpvdStats &f) {
 void Radio::set_fpvd(bool on, const arx::FpvdOpts &o) {
   _fpvd_opts = fpvd_bits(o);
   _fpvd = on;
+  apply_path_b();
 }
 
 void Radio::record(double seconds, const std::string &prefix) {

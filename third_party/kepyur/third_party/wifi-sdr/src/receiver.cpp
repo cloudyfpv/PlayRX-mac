@@ -10,6 +10,9 @@
 #include "ChannelFreq.h"
 #include "stream88xx.h"
 #include "stream_cu.h"
+#ifdef ARX_MT7921
+#include "mt7921_backend.h"
+#endif
 
 namespace wsdr {
 
@@ -83,6 +86,24 @@ void Receiver::set_state(RxState s, const std::string &err) {
 
 void Receiver::open(uint16_t pid, const RxSettings &initial, int bus, const std::string &port, int sys_fd) {
   close();
+#ifdef ARX_MT7921
+  if (arx::is_mt7921_pid(pid)) {
+    auto mt = std::make_unique<arx::Mt7921Stream>(_log);
+    mt->open(pid, initial, bus, port);
+    _caps = mt->caps();
+    _mt = std::move(mt);
+    _open = true;
+    std::lock_guard<std::mutex> l(_m);
+    _set = initial;
+    _set.rate_sel = std::clamp(_set.rate_sel, _caps.min_rate_sel, 5);
+    _st = {};
+    _st.state = RxState::Closed;
+    _st.centre_hz = _set.centre > 0 ? _set.centre : _set.freq;
+    _st.fs = rate_of(_set.rate_sel);
+    _st.width = 40;
+    return;
+  }
+#endif
   if (initial.rate_sel < 0 || initial.rate_sel > 5)
     throw std::invalid_argument("rate_sel must be 0..5");
   {
@@ -140,6 +161,17 @@ void Receiver::open(uint16_t pid, const RxSettings &initial, int bus, const std:
 }
 
 void Receiver::close() {
+#ifdef ARX_MT7921
+  if (_mt) {
+    _mt->close();
+    _mt.reset();
+    _open = false;
+    std::lock_guard<std::mutex> l(_m);
+    _st = {};
+    _st.state = RxState::Closed;
+    return;
+  }
+#endif
   stop();
   _open = false;
   _s.reset();
@@ -148,6 +180,12 @@ void Receiver::close() {
 }
 
 void Receiver::start(BankSink sink) {
+#ifdef ARX_MT7921
+  if (_mt) {
+    _mt->start(std::move(sink));
+    return;
+  }
+#endif
   if (!_s)
     throw std::logic_error("Receiver::start before open");
   if (_worker.joinable()) {
@@ -169,6 +207,12 @@ void Receiver::start(BankSink sink) {
 }
 
 void Receiver::stop() {
+#ifdef ARX_MT7921
+  if (_mt) {
+    _mt->stop();
+    return;
+  }
+#endif
   _active = false;
   _restart = true;
   if (_worker.joinable())
@@ -179,6 +223,15 @@ void Receiver::stop() {
 }
 
 void Receiver::set(const RxSettings &s) {
+#ifdef ARX_MT7921
+  if (_mt) {
+    _mt->set(s);
+    std::lock_guard<std::mutex> l(_m);
+    _set = s;
+    _set.rate_sel = std::clamp(_set.rate_sel, _caps.min_rate_sel, 2);
+    return;
+  }
+#endif
   {
     std::lock_guard<std::mutex> l(_m);
     RxSettings n = s;
@@ -203,6 +256,12 @@ void Receiver::set(const RxSettings &s) {
 
 // Play RX (Uncle-Wade): the channel tuned afresh and the stream restarted, for an RX path gone deaf
 void Receiver::reprogram() {
+#ifdef ARX_MT7921
+  if (_mt) {
+    _mt->reprogram();
+    return;
+  }
+#endif
   _retune = true;
   _restart = true;
 }
@@ -213,6 +272,9 @@ RxSettings Receiver::settings() const {
 }
 
 RxStatus Receiver::status() const {
+#ifdef ARX_MT7921
+  if (_mt) return _mt->status();
+#endif
   std::lock_guard<std::mutex> l(_m);
   RxStatus s = _st;
   s.settling = _cfg != _st.cfg && _st.state != RxState::Closed;

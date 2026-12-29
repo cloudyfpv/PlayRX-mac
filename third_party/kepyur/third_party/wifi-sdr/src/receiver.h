@@ -27,21 +27,30 @@
 #include "logger.h"
 #include "session.h"
 
+#ifdef ARX_MT7921
+namespace arx { class Mt7921Stream; }
+#endif
+
 namespace wsdr {
 
 constexpr uint16_t kPid8812bu = 0xb812;
 constexpr uint16_t kPid8812cu = 0xc812;
 constexpr uint16_t kPid8812eu = 0xa81a; // RTL8812EU (RTL8822E): runs the 8822C code unchanged (notes/cu-custom-code.md)
+constexpr uint16_t kPidMt7921 = 0x7961; // MediaTek MT7961 / MT7921AU (BirriaSDR backend)
+constexpr uint16_t kPidMt7961 = 0x6211; // COMFAST MT7961 / MT7972 (MT7921AU)
 // The Jaguar3 adapters (8822C, 8822E): the 8822C LA dialect, loader, streamer and gain map throughout.
 inline bool jaguar3_pid(uint16_t pid) { return pid == kPid8812cu || pid == kPid8812eu; }
-// The adapter (kPid8812bu / kPid8812cu / kPid8812eu) a USB id is, 0 if none of ours: Realtek's own ids,
-// and boards that carry one of the chips under their maker's id (devourer tells the chip by register).
+// The adapter (kPid8812bu / kPid8812cu / kPid8812eu / kPidMt7921 / kPidMt7961) a USB id is,
+// 0 if none of ours: Realtek's own ids, and boards that carry one of the chips under their maker's id.
 inline uint16_t model_pid(uint16_t vid, uint16_t pid) {
   if (vid == 0x0bda)
     return pid == kPid8812bu || jaguar3_pid(pid) ? pid : 0;
   // TP-Link Archer T4U v3, Archer T3U, Archer T3U Plus, Archer T5U Plus (RTL8812BU)
   if (vid == 0x2357 && (pid == 0x0115 || pid == 0x012d || pid == 0x0138 || pid == 0x0116))
     return kPid8812bu;
+  // MT7921AU (MT7961 / MT7972): generic MediaTek ID and the qualified COMFAST board
+  if (vid == 0x0e8d && pid == kPidMt7921) return kPidMt7921;
+  if (vid == 0x3574 && pid == kPidMt7961) return kPidMt7961;
   return 0;
 }
 
@@ -60,6 +69,9 @@ struct RxSettings {
   bool agc = false;     // true: chip AGC; false: fixed gain (OFDM CCA off, IGI pinned)
   double gain_db = 30;
   bool allow_gapped = false; // rate_sel below min_rate_sel streams gapped (see BankMeta::gapped)
+  // MT7921AU: capture both receive chains (A + B) for diversity/fusion/fpvDROID. The
+  // 8812BU/CU always stream both paths and ignore this.
+  bool path_b = false;
 };
 
 struct RxCaps {
@@ -190,6 +202,9 @@ private:
 
   Logger_t _log;
   std::unique_ptr<Session> _s;
+#ifdef ARX_MT7921
+  std::unique_ptr<arx::Mt7921Stream> _mt;
+#endif
   RxCaps _caps;
   mutable std::mutex _m; // settings, status strings
   RxSettings _set;

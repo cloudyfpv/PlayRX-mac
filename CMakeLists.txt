@@ -36,6 +36,7 @@ endif()
 
 if(APPLE)
   enable_language(OBJCXX)
+  add_compile_definitions(ARX_MT7921)
   # Homebrew's libraries (libusb, jpeg-turbo): Apple silicon /opt/homebrew, Intel /usr/local
   foreach(_brew /opt/homebrew /usr/local)
     if(EXISTS ${_brew}/lib/pkgconfig)
@@ -157,7 +158,23 @@ elseif(APPLE)
   execute_process(COMMAND xcrun --show-sdk-path OUTPUT_VARIABLE ARX_MAC_SDK OUTPUT_STRIP_TRAILING_WHITESPACE)
   include_directories(SYSTEM "${ARX_MAC_SDK}/usr/include/c++/v1")
   set(CMAKE_OBJCXX_FLAGS "${CMAKE_OBJCXX_FLAGS} -std=gnu++20")
+  # MT7921AU SDR backend (BirriaSDR, MIT): firmware load + 40 MS/s IQ capture over libusb.
+  pkg_check_modules(LIBUSB REQUIRED IMPORTED_TARGET libusb-1.0)
+  add_library(birriasdr STATIC
+              third_party/birriasdr/src/device.c third_party/birriasdr/src/io.c third_party/birriasdr/src/usb.c
+              third_party/birriasdr/src/usb_stream.c third_party/birriasdr/src/stream.c third_party/birriasdr/src/decimate.c
+              third_party/birriasdr/src/chips/mt7921_boot.c third_party/birriasdr/src/chips/mt7921_rf.c
+              third_party/birriasdr/src/chips/mt7921_tune.c third_party/birriasdr/src/chips/mt7921_gain.c
+              third_party/birriasdr/src/chips/mt7921_capture.c third_party/birriasdr/src/chips/mt7921_filter.c
+              third_party/birriasdr/src/chips/mt7921_detect.c third_party/birriasdr/src/chips/mt7921_chain.c
+              third_party/birriasdr/src/chips/mt7921_frame.c third_party/birriasdr/src/chips/mt7925.c)
+  target_include_directories(birriasdr PUBLIC third_party/birriasdr/include
+                             PRIVATE third_party/birriasdr/src PkgConfig::LIBUSB)
+  target_compile_options(birriasdr PRIVATE -std=c11 -O3 -D_POSIX_C_SOURCE=200809L -D_DARWIN_C_SOURCE
+                                           -Wno-unused-parameter -Wno-deprecated-declarations)
+  target_link_libraries(birriasdr PUBLIC PkgConfig::LIBUSB)
   set(MAC_COMMON src/app/main.cpp src/platform/perf.cpp src/app/mac_window.mm src/radio/radio.cpp src/radio/radio_hdz.cpp src/radio/analyse.cpp src/radio/hdz_repair.cpp src/radio/combine.cpp src/radio/fuse.cpp
+                 src/radio/mt7921_backend.cpp src/radio/mt7921_agc.cpp
                  src/dvr/dvr.cpp src/dvr/h264_file_mac.mm
                  src/feeds/feed_server.cpp src/timing/timing.cpp src/stream/live_out.cpp src/stream/rtmp.cpp
                  src/stream/live_encoder_mac.mm src/capture/capture_stub.cpp src/capture/net_feed.cpp)
@@ -182,7 +199,7 @@ elseif(APPLE)
     add_executable(${t} MACOSX_BUNDLE ${MAC_COMMON} ${extra} ${CMAKE_CURRENT_SOURCE_DIR}/mac/PlayRX-cn.icns)
     target_compile_definitions(${t} PRIVATE ${defs})
     target_include_directories(${t} BEFORE PRIVATE ${MAC_INCLUDES})
-    target_link_libraries(${t} PRIVATE kepyur_dsp hdz_dsp fpvd wsdrcore PkgConfig::TURBOJPEG
+    target_link_libraries(${t} PRIVATE kepyur_dsp hdz_dsp fpvd wsdrcore birriasdr PkgConfig::TURBOJPEG
                           "-framework Cocoa" "-framework WebKit" "-framework AVFoundation" "-framework CoreMedia"
                           "-framework CoreVideo" "-framework VideoToolbox" "-framework Foundation")
     target_compile_options(${t} PRIVATE -O2 -Wall -Wno-format)

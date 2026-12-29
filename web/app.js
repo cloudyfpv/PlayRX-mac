@@ -6,6 +6,30 @@ import {showDriverSteps, simpleSteps, driverFiles, copyText} from './driver.js';
 
 // ---------------------------------------------------------------- shared state
 const S = {state: null, race: null, channels: [], settings: {bands: ['R']}};
+
+// 网卡通讯异常提示卡：实时画面的中央与「引导设置」同步使用同一套排版
+const WARN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>';
+function rxWarnHtml(text) {
+  const raw = String(text || '').trim();
+  const chip = (raw.match(/\b(MT7921AU|RTL8812BU)\b/) || [])[1] || '';
+  let body = raw, action = '';
+  const cut = body.match(/[：:；;]\s*(请.+)$/);
+  if (cut) { body = body.slice(0, cut.index); action = cut[1]; }
+  if (!action) {
+    const paren = raw.match(/（([^）]*请[^）]*)）/);
+    if (paren) action = paren[1];
+  }
+  body = body.replace(/^(MT7921AU|RTL8812BU)\s*/, '').replace(/\s*：.*$/, '');
+  const lines = body.split(/\s*[；;]\s*/).map(x => x.replace(/\s*（[^）]*）$/, '').trim()).filter(Boolean);
+  const title = chip ? `${chip} 通讯异常` : '网卡通讯异常';
+  return `<div class="rx-warn">`
+    + `<div class="rx-warn-h">${WARN_ICON}<b>${esc(title)}</b></div>`
+    + (lines.length || action
+      ? `<div class="rx-warn-b">${lines.map(x => `<div class="rx-warn-p">${esc(x)}</div>`).join('')}`
+        + (action ? `<div class="rx-warn-act">${esc(action)}</div>` : '') + '</div>'
+      : '')
+    + '</div>';
+}
 const BANDS = [
   {value: 'R', label: 'Raceband（竞速频段）', hint: 'R1–R8'},
   {value: 'F', label: 'Fatshark / ImmersionRC', hint: 'F1–F8'},
@@ -523,7 +547,13 @@ $('#live-sub', el).textContent = slots.length ? `${slots.length} 路画面` : ''
       // not locked, but pictures still arriving (a weak or breaking-up signal): don't cover them with "NO SIGNAL"
       const pics = performance.now() - Number(t.querySelector('canvas').dataset.at || -1e9) < 1500;
       const weak = s.state === 'no_signal' && pics;
-      t.querySelector('.tile-msg').textContent = weak ? '' : msg;
+      // The MT7921AU replug hint matters most while the adapter is being opened
+      // again: that is exactly when the user has to unplug it.
+      const warn = s.error && (s.state === 'no_signal' || s.state === 'error' || s.state === 'reconnecting') ? s.error : '';
+      const msgEl = t.querySelector('.tile-msg');
+      msgEl.classList.toggle('tile-msg-warn', !!warn && !weak);
+      if (warn && !weak) msgEl.innerHTML = rxWarnHtml(warn);
+      else msgEl.textContent = weak ? '' : msg;
       const r = raceOf(s.slot);
       const llPill = S.state?.lowlat?.slot === s.slot ? ' <span class="pill pill-accent plain" title="同时在低延迟窗口中显示">低延迟</span>' : '';
       const still = weak && S.settings.show_static, foot = s.state === 'locked' ? `<span class="pill pill-good">${s.fps} fps</span>${llPill}` : still ? '<span class="pill pill-warn">无信号</span>' : weak ? '<span class="pill pill-warn" title="接收机未锁定该画面：请靠近图传或检查频道">信号弱</span>' : '';
@@ -765,7 +795,8 @@ views.adapters = (el, sub) => {
         <button class="btn btn-sm btn-primary" id="scan">扫描频段</button></div>
         <div class="card-b flush"><table class="table"><thead><tr><th>频道</th><th class="r">MHz</th><th>制式</th><th class="r">信噪比</th><th></th></tr></thead><tbody id="found"></tbody></table></div></div>
     </div><div class="card"><div class="card-h"><h3>网卡设置说明</h3></div><div class="card-b hint" style="line-height:1.7">
-      <b style="color:var(--text)">仅支持 RTL8812BU 芯片</b>（如 TP-Link Archer T4U v3）。请插入 <b style="color:var(--text)">USB 3</b> 端口，每个 USB 控制器最多接两块。<br><br>
+      <b style="color:var(--text)">支持 RTL8812BU 与 MT7921AU 芯片</b>（如 TP-Link Archer T4U v3、COMFAST MT7961 / MT7921AU）。请插入 <b style="color:var(--text)">USB 3</b> 端口，每个 USB 控制器最多接两块。<br><br>
+      MT7921AU 需为 BirriaSDR 已认证的板卡（0E8D:7961 / 3574:6211），在 macOS 上需 USB 3 直连且系统内核 Wi-Fi 驱动未占用该接口；它无需 RTL8812BU 的 USB 3 切换与 WinUSB 驱动步骤。<br><br>
       每块网卡都需要 <b style="color:var(--text)">WinUSB</b> 驱动。插上网卡后，从开始菜单运行 <b style="color:var(--text)">${esc(S.state?.product || 'Play RX-cn')} - Set up adapters</b>，它会列出找到的网卡并在改动驱动前询问；然后拔下再插回网卡并点击「重新扫描 USB」。（也可手动操作：Zadig → Options → List All Devices，选中网卡，选 WinUSB，点 Replace Driver。）<br><br>
       ${driverHelp ? `<b style="color:var(--text)">网卡不工作？</b> 本页底部按现象提供了分步排查指南。<br><br>` : ''}
       天线 1（A 路）提供画面；开启分集接收（设置 → 接收机）后天线 2（B 路）会一起合并。<br><br>
@@ -1497,14 +1528,16 @@ views.setup = (el, arg) => {
         : '<span class="faint">未发现模拟视频。请确认穿越机已通电、装上天线且未处于 pit 模式？</span>') : '';
       const fb = $('#su-found', el);
       if (fb.dataset.h !== f) fb.dataset.h = f, fb.innerHTML = f;
+      const warnCard = !!s && !sc.running && s.error && (s.state === 'no_signal' || s.state === 'error' || s.state === 'reconnecting');
       const tip = !s || sc.running ? '' : s.state === 'locked' ? '<b class="ok-t">这样可行。</b>已经出图了。'
-        : s.state === 'no_signal' ? `<b>还没有画面？</b>请检查穿越机是否工作在 <b>${esc(s.channel)}</b>（${Math.round(s.mhz)} MHz）、未处于 pit 模式，且模拟/HDZero 制式与图传一致。${s.system === 'hdzero' ? 'HDZero 可能需要几秒才会出图。' : ''}`
+        : s.state === 'no_signal' ? warnCard ? rxWarnHtml(s.error) : `<b>还没有画面？</b>请检查穿越机是否工作在 <b>${esc(s.channel)}</b>（${Math.round(s.mhz)} MHz）、未处于 pit 模式，且模拟/HDZero 制式与图传一致。${s.system === 'hdzero' ? 'HDZero 可能需要几秒才会出图。' : ''}`
         : s.state === 'opening' ? '正在启动网卡：首次启动需要几秒钟。'
-        : s.state === 'reconnecting' ? '网卡短暂掉线，正在重新连接。'
+        : s.state === 'reconnecting' ? warnCard ? rxWarnHtml(s.error) : '网卡短暂掉线，正在重新连接。'
         : s.state === 'no_adapter' ? '没有可用的网卡接收该频点，请返回第 1 步。'
-        : s.state === 'error' ? `网卡无法启动${s.error ? '：' + esc(s.error) : ''}。请拔下再插回，然后重新执行第 1 步。`
+        : s.state === 'error' ? warnCard ? rxWarnHtml(s.error) : '网卡无法启动。请拔下再插回，然后重新执行第 1 步。'
         : '';
       const tb = $('#su-tip', el);
+      tb.classList.toggle('su-tip-warn', warnCard);
       if (tb.dataset.h !== tip) tb.dataset.h = tip, tb.innerHTML = tip;
     },
   }, {

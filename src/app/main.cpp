@@ -1666,7 +1666,7 @@ void refresh_adapters() {
     std::set<std::string> asked_ids;  // asked to switch, speed known: not back until listed at USB 3
     for (const auto &a : now_list) {
       // speed unknown (Apple silicon): ask anyway; the switch checks the chip's own mode and leaves USB 3 alone
-      if ((a.superspeed && a.speed_known) || tried.count(a.id())) continue;
+      if (a.mt7921 || (a.superspeed && a.speed_known) || tried.count(a.id())) continue;
       if (std::any_of(problems.begin(), problems.end(), [&](const arx::DriverProblem &p) { return p.port == a.port; })) continue;
       tried.insert(a.id());
       std::string detail;
@@ -1726,6 +1726,10 @@ void start_open(Rx &rx, const arx::AdapterInfo &a, kp::FrameSink sink, int which
   rx.adapter = a.id();
   rx.error.clear();
   rx.opening = true;
+  // Apply the antenna mode and sample rate before open(): MT7921AU then selects both receive
+  // chains (A + B) during bring-up instead of restarting the stream once to switch chains.
+  set_antennas(*rx.radio);
+  rx.radio->set_watch_rate(g_settings.msps == 40 ? 1 : 2);
   const int bus = a.bus;
   const std::string port = a.port;
   rx.opener = std::thread([&rx, bus, port, which] {
@@ -2113,6 +2117,10 @@ void poll_status() {
     if (!s) continue;
     if (s->rx.radio && !s->rx.opening) {
       s->rx.status = s->rx.radio->status_json();
+      // MT7921AU: surface a stalled USB capture / stranded RAM firmware as an
+      // actionable replug hint on the tile instead of a silent "no signal".
+      if (jstr(s->rx.status, "chip").find("MT7921AU") != std::string::npos)
+        s->rx.error = jstr(s->rx.status, "rx_error");
       s->rx.radio->set_hd(g_settings.hd);  // HD picture (a radio can move between slots: set every tick)
       s->rx.radio->set_sharp_osd(g_settings.sharp_osd);
       s->rx.radio->set_hdz_clean(g_settings.hdz_clean);

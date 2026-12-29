@@ -36,6 +36,10 @@ Built with
 - webview (window) - MIT; uses the Microsoft Edge WebView2 Runtime on Windows, WKWebView
   on macOS
 - libjpeg-turbo (macOS, Linux) - IJG / BSD-style
+- BirriaSDR by Luigi C. (MT7921AU / MT7925 userspace SDR driver, third_party/birriasdr; macOS) - MIT.
+  Modified for this build: the USB aggregation code that both receive chains need is applied on
+  every platform instead of Windows only (third_party/birriasdr/src/chips/mt7921_boot.c).
+- SkyTune FPV's MT7921AU slow envelope AGC (src/radio/mt7921_agc.*, macOS) - GPL-2.0-only
 
 Firmware
 --------
