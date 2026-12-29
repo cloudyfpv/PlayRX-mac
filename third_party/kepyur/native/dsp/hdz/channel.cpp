@@ -1,27 +1,15 @@
 #include "channel.h"
 
-#include <algorithm>
 #include <cmath>
-#include <cstring>
+
+#include "resample.h"
 
 namespace hdz {
 
 namespace {
 
-// The comb carrier with a neighbour each side (1..110) within 1.5 carriers of the adapter's DC at carrier dc, or -1.
-// The 8812BU's DC canceller leaves a notch at the samples' 0 Hz (kDcCornerHz: one pole, 3 dB down at 28 kHz MEASURED
-// at 0 dB of gain): a comb carrier one carrier from it (16.6 kHz in the narrow band, 26.4 in the wide) is turned by up
-// to 70 degrees, two carriers off it is not harmed (before the filter was taken out: the synthetic notch of 40 kHz,
-// the DC at every carrier from 101 to 133 and -131 to -99 in the narrow band and 61 to 101 in the wide, each antenna
-// setting: with a comb carrier one off the DC 0.89 to 0.98 of the frames' cells right on average, on it 0.94 to 0.99,
-// two or more off 0.99; filled, 0.99 at every place). The DC is where the tuning and the carrier loop put it
-// (status()'s carrier: on the owner's 540p60 recording at 114.9, where the given offset alone says 119.5); a carrier
-// either way only changes which is filled. (The band's end carriers are never that near: the tuning puts the DC within
-// 2.5 MHz of the channel's centre.)
-int dc_comb(float dc) {
-  const int n = int(std::lround((dc + 444) / 8));  // the comb carriers are -444 + 8 n
-  return n > 0 && n < 111 && std::abs(float(-444 + 8 * n) - dc) <= 1.5f ? n : -1;
-}
+constexpr int NC = 112;      // the comb's carriers, -444 + 8 n
+constexpr int kCentre = 55;  // the one in the band's empty centre (carrier -4), which carries nothing
 
 // Carriers either side of the DC its filter is taken out of (AdapterDc::undo), pilots and gains alike. Farther out the
 // filter turns a carrier by under q / 64, about 1.5 degrees at the measured corner in the narrow band (1.7 carriers;
@@ -29,137 +17,130 @@ int dc_comb(float dc) {
 // channel estimate has it, as it has the channel.
 constexpr float kReach = 64;
 
-struct Turn {  // exp(i t)
-  float r = 1, i = 0;  // (no turn)
+// The comb carrier within 1.5 carriers of the adapter's DC at carrier dc, or -1. The filter has taken most of it
+// (AdapterDc), and what is left of it is turned by up to 90 degrees.
+int dc_comb(float dc) {
+  const int n = int(std::lround((dc + 444) / 8));
+  return n >= 0 && n < NC && std::abs(float(-444 + 8 * n) - dc) <= 1.5f ? n : -1;
+}
+
+// The channel between the pilots, and the pilots' noise out of it: each carrier from the kTaps comb carriers around
+// it, by the weights that leave the least squared error for a channel whose echoes lie anywhere within kDelay samples
+// of its mean delay (which is taken out first), with noise of kNoise of its power on each pilot. Going straight from
+// one comb carrier to the next instead keeps all of each pilot's noise and cuts the corner of every notch.
+struct Fit {
+  static constexpr int kTaps = 8, kBefore = 3;  // comb carriers a carrier is taken from; those of them before its gap's
+  static constexpr double kDelay = 16;          // (the prefix has 32)
+  static constexpr double kNoise = 0.03;
+  // [the gap's place among the comb carriers it is taken from (the band's ends have fewer on one side)]
+  // [comb carrier][carrier of the gap]
+  float w[kTaps][kTaps][8];
+
+  Fit() {
+    // how alike the channel is `d` comb carriers apart: the mean of exp(i 2 pi 8 d t / 1024) over |t| <= kDelay
+    const auto alike = [](double d) {
+      const double x = 2 * M_PI * 8 * kDelay / 1024 * d;
+      return x == 0 ? 1.0 : std::sin(x) / x;
+    };
+    for (int at = 0; at < kTaps; at++)
+      for (int c = 0; c < 8; c++) {
+        double m[kTaps][kTaps + 1];  // (the pilots' covariance | their covariance with the carrier), solved in place
+        for (int i = 0; i < kTaps; i++) {
+          for (int j = 0; j < kTaps; j++) m[i][j] = alike(i - j) + (i == j ? kNoise : 0);
+          m[i][kTaps] = alike(i - at - c / 8.0);
+        }
+        for (int i = 0; i < kTaps; i++)
+          for (int r = 0; r < kTaps; r++) {
+            const double f = r == i ? 0 : m[r][i] / m[i][i];  // (positive definite: no pivoting)
+            for (int j = i; j <= kTaps; j++) m[r][j] -= f * m[i][j];
+          }
+        double sum = 0;
+        for (int i = 0; i < kTaps; i++) sum += m[i][kTaps] /= m[i][i];
+        // (to a sum of 1: a channel of one path keeps its size, by which the cells' levels are told)
+        for (int i = 0; i < kTaps; i++) w[at][i][c] = float(m[i][kTaps] / sum);
+      }
+  }
 };
-
-// The channel's turn from one comb carrier to the next, over the band: the rotations' turns squared (their roots'
-// signs drop out) summed, and its half angle (|t| < pi / 2). It is mostly the FFT window's place in the prefix
-// (MEASURED, degrees a gap: -45 on the synthetic transmitter's 540p60; -52 and -59 on the two antennas of the owner's
-// 540p60 recording, -42 and -54 on a 540p90 one).
-Turn mean_turn(const float *ur, const float *ui) {
-  float sr = 0, si = 0;
-  for (int n = 0; n < 111; n++) {
-    const float ar = ur[n + 1] * ur[n] + ui[n + 1] * ui[n], ai = ui[n + 1] * ur[n] - ur[n + 1] * ui[n];
-    sr += ar * ar - ai * ai, si += 2 * ar * ai;
-  }
-  const float m = std::sqrt(sr * sr + si * si), c = m > 0 ? sr / m : 1.0f;
-  return {std::sqrt(std::max(0.0f, (1 + c) / 2)), std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), si)};
-}
-
-// Comb carrier n (dc_comb's) taken from its two neighbours: the DC canceller's notch turns the channel there by up to
-// 90 degrees against them (and takes most of its power on the carrier itself), so unwrap took the root on the far
-// side there now and then, and every carrier from there to the band's centre was equalized upside down (the continual
-// pilots' vote per band half then turns the larger part right). Its rotation is the mean of its neighbours' each
-// turned one gap towards it by the mean turn t (the far one's root: the one within pi / 2 of the near one turned by two
-// gaps), its amplitude theirs.
-void fill_from_neighbours(int n, Turn t, float *amp, float *ur, float *ui) {
-  const int a = n - 1, b = n + 1;
-  const float tr = t.r, ti = t.i, t2r = tr * tr - ti * ti, t2i = 2 * tr * ti;
-  const float s = ur[b] * (ur[a] * t2r - ui[a] * t2i) + ui[b] * (ur[a] * t2i + ui[a] * t2r) < 0 ? -1.0f : 1.0f;
-  const float rr = ur[a] * tr - ui[a] * ti + s * (ur[b] * tr + ui[b] * ti);
-  const float ri = ur[a] * ti + ui[a] * tr + s * (ui[b] * tr - ur[b] * ti);
-  const float m = std::sqrt(rr * rr + ri * ri);
-  if (m > 0) ur[n] = rr / m, ui[n] = ri / m;
-  amp[n] = (amp[a] + amp[b]) / 2;
-}
-
-// The rotations unwrapped over the comb carriers (np.unwrap of their angles): of each carrier's two roots, the one
-// within pi / 2 of the last one turned on by t (no turn: of the last one itself, kepyur's; called with Turn{}, the
-// compiler takes the turn's products out). A root on the far side of the last one (as that was found) flips this one
-// and the rest.
-void unwrap(float *ur, float *ui, Turn t) {
-  float pr = ur[0], pi = ui[0], sign = 1;
-  for (int n = 1; n < 112; n++) {
-    const float d = (ur[n] * pr + ui[n] * pi) * t.r + (ui[n] * pr - ur[n] * pi) * t.i;
-    pr = ur[n], pi = ui[n];
-    sign = d < 0 ? -sign : sign;
-    ur[n] *= sign, ui[n] *= sign;
-  }
-}
+const Fit FIT;
 
 }  // namespace
 
-void channel_gain(const float *h2r, const float *h2i, const float *cnt, AdapterDc dc, Band band, float *amp, float *ur,
-                  float *ui, float *g_re, float *g_im, float *a2) {
-  // the DC filter taken out of the pilots first (h2 times (1 / H)^2: they are squared), so that what is interpolated
-  // between them is the channel without it, smooth where the filter is not (a comb carrier within 1.5 carriers of the
-  // DC is filled from its neighbours below all the same: the filter has taken most of it)
-  float nr[112], ni[112];
-  for (int n = 0; n < 112; n++) {
-    const float c = float(-444 + 8 * n), r = std::abs(c - dc.at) <= kReach ? dc.undo(c) : 0.0f;
-    nr[n] = 1 - r * r, ni[n] = 2 * r;
-  }
-  // channel per comb carrier from the scattered pilots (z^2: their sign is unknown), interpolated over carriers:
-  // amplitude sqrt |h2| and rotation exp(i a / 2), a = arg h2 unwrapped over the carriers (np.unwrap), without
-  // atan2: the rotation is a square root of h2 / |h2|, and unwrapping keeps neighbouring angles within pi, so
-  // neighbouring rotations within pi / 2 of each other: of the two roots, the one nearer the last
-  // (everything per comb carrier is a plain float loop over all 112, so it vectorises)
-  for (int n = 0; n < 112; n++) {
-    const float sr = cnt[n] > 0 ? h2r[n] / cnt[n] : 1.0f, si = cnt[n] > 0 ? h2i[n] / cnt[n] : 0.0f;
-    const float hr = sr * nr[n] - si * ni[n], hi = sr * ni[n] + si * nr[n];
-    const float m = std::sqrt(hr * hr + hi * hi), c = m > 0 ? hr / m : 1.0f;
-    amp[n] = std::sqrt(m);
-    ur[n] = std::sqrt(std::max(0.0f, (1 + c) / 2)), ui[n] = std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), hi);  // the half angle
-  }
-  // The comb carrier next to the adapter's DC is taken from its neighbours. And in the narrow band the rotations are
-  // unwrapped along the channel's mean turn, not against no turn: with the channel turning by -45 to -60 degrees a
-  // gap (MEASURED: -52 and -59 on the owner's 540p60 recording's antennas), unwrapping against no turn had 30 to 45
-  // degrees on one side before it took the wrong root, and noise took it (MEASURED on that recording with noise added
-  // to 8 dB, 8 seeds, Combine: 57 frames of 472 went static from a row down with the comb carrier by the DC filled
-  // and the unwrapping against no turn, none with this). (Not yet in the wide band: there it moved 17 of 37 recorded
-  // cases, most for the better but not all.)
-  const int fill = dc_comb(dc.at);
-  const bool along = band == Band::Narrow;
-  const Turn turn = along || fill >= 0 ? mean_turn(ur, ui) : Turn{};
-  if (fill >= 0) fill_from_neighbours(fill, turn, amp, ur, ui);
-  amp[112] = amp[111];
-  if (along) unwrap(ur, ui, turn);
-  else unwrap(ur, ui, Turn{});
-  // linear in between comb carriers (np.interp), amplitude and angle: carrier i of a gap of 8 is multiplied by
-  // exp(-i rot) x step^i / amplitude
-  // step = exp(-i (rot[n + 1] - rot[n]) / 8): the 8th root of the turn to the next comb carrier (within pi / 2, so
-  // three half angles)
-  float sr[112], si[112];
-  for (int n = 0; n < 111; n++) sr[n] = ur[n + 1] * ur[n] + ui[n + 1] * ui[n], si[n] = ui[n + 1] * ur[n] - ur[n + 1] * ui[n];
-  sr[111] = 1, si[111] = 0;
-  for (int k = 0; k < 3; k++)
-    for (int n = 0; n < 112; n++) {
-      const float c = sr[n];
-      sr[n] = std::sqrt(std::max(0.0f, (1 + c) / 2)), si[n] = std::copysign(std::sqrt(std::max(0.0f, (1 - c) / 2)), si[n]);
+void channel_gain(std::span<const PilotSymbol> symbols, AdapterDc dc, Channel &out) {
+  // the pilots summed, by quarter of the comb: a symbol has one quarter's
+  float sum_re[4][NC / 4] = {}, sum_im[4][NC / 4] = {};
+  int count[4] = {};
+  for (const PilotSymbol &s : symbols) {
+    for (int i = 0; i < NC / 4; i++) {
+      const std::complex<float> p = s.band[8 * (s.ph + 4 * i)];
+      sum_re[s.ph][i] += p.real(), sum_im[s.ph][i] += p.imag();
     }
-  // the gains of carriers 0-3 and 4-7 of every gap (the second four are the first times step^4), four at a time
-  // over the gaps, then laid out along the band
-  float lo_r[448], lo_i[448], hi_r[448], hi_i[448];
-  for (int n = 0; n < 112; n++) {
-    const float da = (amp[n + 1] - amp[n]) / 8, s1r = sr[n], s1i = -si[n];
-    const float s2r = s1r * s1r - s1i * s1i, s2i = 2 * s1r * s1i, s4r = s2r * s2r - s2i * s2i, s4i = 2 * s2r * s2i;
-    float pr = ur[n], pi = -ui[n];
-    for (int i = 0; i < 4; i++) {
-      const float qr = pr * s4r - pi * s4i, qi = pr * s4i + pi * s4r;
-      const float inv = 1.0f / (amp[n] + da * float(i) + 1e-30f), inv4 = 1.0f / (amp[n] + da * float(i + 4) + 1e-30f);
-      lo_r[4 * n + i] = pr * inv, lo_i[4 * n + i] = pi * inv, hi_r[4 * n + i] = qr * inv4, hi_i[4 * n + i] = qi * inv4;
-      const float t = pr * s1r - pi * s1i;
-      pi = pr * s1i + pi * s1r, pr = t;
+    count[s.ph]++;
+  }
+  if (!((count[0] || count[2]) && (count[1] || count[3]))) {  // no two comb carriers next to each other
+    std::fill(std::begin(out.a2), std::end(out.a2), 0.0f), out.power = 0;
+    return;
+  }
+  // the channel on the comb: the pilots' means, their signs and the DC filter taken off them, so that what lies between
+  // them is smooth where the filter is not
+  float re[NC], im[NC];
+  for (int n = 0; n < NC; n++) {
+    const float c = float(-444 + 8 * n), u = std::abs(c - dc.at) <= kReach ? dc.undo(c) : 0.0f;
+    const float k = count[n % 4] ? kPilotSign[size_t(8 * n)] / float(count[n % 4]) : 0.0f;
+    const float r = sum_re[n % 4][n / 4] * k, i = sum_im[n % 4][n / 4] * k;
+    re[n] = r - i * u, im[n] = i + r * u;
+  }
+  // its mean turn from one comb carrier to the next, its mean delay against the FFT's window, taken out
+  float tr = 0, ti = 0;
+  for (int n = 1; n < NC; n++) tr += re[n] * re[n - 1] + im[n] * im[n - 1], ti += im[n] * re[n - 1] - re[n] * im[n - 1];
+  float turn_re[Channel::N], turn_im[Channel::N];
+  ramp(turn_re, turn_im, Channel::N, 0, std::atan2(ti, tr) / 8);
+  for (int n = 0; n < NC; n++) {
+    const float cr = turn_re[8 * n], ci = turn_im[8 * n], r = re[n] * cr + im[n] * ci, i = im[n] * cr - re[n] * ci;
+    re[n] = r, im[n] = i;
+  }
+  // the comb carriers that say nothing, on the line between those either side of them that do: the empty centre's, the
+  // one at the DC, and those whose symbols were not received
+  const int at_dc = dc_comb(dc.at);
+  const auto silent = [&](int n) { return n == kCentre || n == at_dc || !count[n % 4]; };
+  for (int n = 0, last = -1; n < NC; n++) {  // last: the one before that said something
+    if (!silent(n)) {
+      last = n;
+      continue;
     }
+    int next = n + 1;
+    while (next < NC && silent(next)) next++;
+    const int a = last >= 0 ? last : next, b = next < NC ? next : last;
+    const float f = a == b ? 0.0f : float(n - a) / float(b - a);
+    re[n] = re[a] + (re[b] - re[a]) * f, im[n] = im[a] + (im[b] - im[a]) * f;
   }
-  for (int n = 0; n < 112; n++) {
-    std::memcpy(&g_re[8 * n], &lo_r[4 * n], 4 * sizeof(float)), std::memcpy(&g_re[8 * n + 4], &hi_r[4 * n], 4 * sizeof(float));
-    std::memcpy(&g_im[8 * n], &lo_i[4 * n], 4 * sizeof(float)), std::memcpy(&g_im[8 * n + 4], &hi_i[4 * n], 4 * sizeof(float));
+
+  // every carrier from the comb carriers around it, the mean delay put back, and its gain
+  float power = 0;
+  for (int n = 0; n < NC; n++) {
+    const int first = std::clamp(n - Fit::kBefore, 0, NC - Fit::kTaps);
+    const auto &w = FIT.w[n - first];
+    const float *const hr = &re[first], *const hi = &im[first];
+    float *const g_re = &out.g_re[8 * n], *const g_im = &out.g_im[8 * n], *const a2 = &out.a2[8 * n];
+    const float *const pr = &turn_re[8 * n], *const pi = &turn_im[8 * n];
+    for (int c = 0; c < 8; c++) {
+      const float r = w[0][c] * hr[0] + w[1][c] * hr[1] + w[2][c] * hr[2] + w[3][c] * hr[3] +
+                      w[4][c] * hr[4] + w[5][c] * hr[5] + w[6][c] * hr[6] + w[7][c] * hr[7];
+      const float i = w[0][c] * hi[0] + w[1][c] * hi[1] + w[2][c] * hi[2] + w[3][c] * hi[3] +
+                      w[4][c] * hi[4] + w[5][c] * hi[5] + w[6][c] * hi[6] + w[7][c] * hi[7];
+      const float size2 = r * r + i * i, k = kPilotSize / (size2 + 1e-30f);
+      g_re[c] = (r * pr[c] - i * pi[c]) * k, g_im[c] = -(r * pi[c] + i * pr[c]) * k, a2[c] = size2;
+    }
+    power += a2[0];
   }
-  // and the DC filter taken out of the gains of the carriers within kReach of the DC: times 1 / H
+  out.power = power / NC;
+  // the DC filter taken out of the carriers within kReach of the DC: times 1 / H
   if (dc.q > 0) {
-    const int j0 = std::max(0, int(std::ceil(dc.at + 444 - kReach))), j1 = std::min(895, int(dc.at + 444 + kReach));
+    const int j0 = std::max(0, int(std::ceil(dc.at + 444 - kReach))), j1 = std::min(Channel::N - 1, int(dc.at + 444 + kReach));
     for (int j = j0; j <= j1; j++) {
-      const float r = dc.undo(float(j - 444)), gr = g_re[j], gi = g_im[j];
-      g_re[j] = gr - gi * r, g_im[j] = gi + gr * r;
+      const float u = dc.undo(float(j - 444)), gr = out.g_re[j], gi = out.g_im[j];
+      out.g_re[j] = gr - gi * u, out.g_im[j] = gi + gr * u;
     }
   }
-  if (a2)
-    for (int n = 0; n < 112; n++) {
-      const float da = (amp[n + 1] - amp[n]) / 8;
-      for (int i = 0; i < 8; i++) a2[8 * n + i] = (amp[n] + da * float(i)) * (amp[n] + da * float(i));
-    }
 }
 
 }  // namespace hdz

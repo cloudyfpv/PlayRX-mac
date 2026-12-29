@@ -31,8 +31,7 @@ inline constexpr std::array<VU, 64> ZIGZAG = {{
 
 // OFDM (spike/ofdm.py): FFT bin j of a symbol after fftshift carries carrier K = j - 513 (j = K + 513).
 constexpr int N = 1024, CP = 32, T = N + CP;  // (a frame's length is its mode's: mode.h)
-extern const std::array<int16_t, 24> PILOTS;        // continual pilots, carrier numbers
-extern const std::array<int8_t, 24> PILOT_SIGNS;    // their measured signs
+extern const std::array<int16_t, 24> PILOTS;        // continual pilots, carrier numbers (their signs: channel.h)
 extern const uint8_t XOR_PATTERN[4][N];             // 16QAM point 0..15 per pilot phase and bin (ofdm.K order)
 extern const uint8_t DATA_CELL[4][N];               // 1 = picture cell (ofdm.DATA_CELLS), per pilot phase and bin
 

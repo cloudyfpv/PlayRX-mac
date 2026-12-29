@@ -59,7 +59,7 @@ git clone --recursive https://github.com/scerstt/PlayRX.git
 cd PlayRX
 (cd third_party/kepyur && git apply ../../patches/kepyur-00*.patch)
 (cd third_party/kepyur/third_party/wifi-sdr && git fetch -q origin && git checkout -q 9433c1f && git apply ../../../../patches/wifi-sdr-000*.patch)
-(cd third_party/kepyur/third_party/wifi-sdr/external/devourer && git apply ../../../../../../patches/devourer-0001-windows-usb.patch)
+(cd third_party/kepyur/third_party/wifi-sdr/external/devourer && git apply ../../../../../../patches/devourer-000*.patch)
 (cd third_party/kepyur/third_party/libusb && git apply ../../../../patches/libusb-0001-winusb-raw-io.patch)
 ```
 
@@ -179,7 +179,7 @@ kepyur. Use **`playrx-source-<version>.tar.gz`** from the release, or `git clone
 ### No adapter listed
 1. Is it on the USB bus?
    ```bash
-   lsusb | grep -iE "0bda:b812|2357:(0115|012d|0138)"
+   lsusb | grep -iE "0bda:b812|2357:(0115|0116|012d|0138)"
    ```
    Nothing: cable, hub or port, or it is not an RTL8812BU (an RTL8812AU shows `0bda:8812` and doesn't work).
 2. Has a Wi-Fi driver taken it?

@@ -1,0 +1,336 @@
+diff --git a/src/receiver.cpp b/src/receiver.cpp
+index 926caa7..dc837ae 100644
+--- a/src/receiver.cpp
++++ b/src/receiver.cpp
+@@ -201,6 +201,12 @@ void Receiver::set(const RxSettings &s) {
+   _restart = true;
+ }
+ 
++// Play RX (Uncle-Wade): the channel tuned afresh and the stream restarted, for an RX path gone deaf
++void Receiver::reprogram() {
++  _retune = true;
++  _restart = true;
++}
++
+ RxSettings Receiver::settings() const {
+   std::lock_guard<std::mutex> l(_m);
+   return _set;
+@@ -254,7 +260,7 @@ void Receiver::worker() {
+     const double fs = rate_of(cur.rate_sel);
+     const double centre = centre_of(ch, width);
+     try {
+-      if (ch != _hw_channel || width != _hw_width) {
++      if (_retune.exchange(false) || ch != _hw_channel || width != _hw_width) {
+         _s->tune(ch, width);
+         _hw_channel = ch;
+         _hw_width = width;
+diff --git a/src/receiver.h b/src/receiver.h
+index 54bf00a..8fc1a12 100644
+--- a/src/receiver.h
++++ b/src/receiver.h
+@@ -159,6 +159,10 @@ public:
+   // of gain_db alone on an 8812BU that streams continuously at fixed gain: the stream applies it while it runs,
+   // about 6 banks later (1.2 ms at 40 MS/s).
+   void set(const RxSettings &s);
++  // Play RX (Uncle-Wade): the radio set up again with the settings it has: the channel tuned afresh (the RF synth made
++  // to re-latch, Session::tune) and the stream restarted. For an RX path that has gone deaf while streaming, which a
++  // stream restart alone leaves as it is.
++  void reprogram();
+   RxSettings settings() const;
+   RxStatus status() const;
+ 
+@@ -194,6 +198,7 @@ private:
+   int _hw_channel = 0, _hw_width = 20;
+   BankSink _sink;
+   std::atomic<bool> _active{false}, _restart{false}, _open{false};
++  std::atomic<bool> _retune{false}; // reprogram(): tune at the next start even if the channel is the same
+   // Play League live gain: the stream run for these settings follows _live_igi (StreamCfg::live_igi)
+   bool live_gain(const RxSettings &x) const { return !_caps.cu && !x.agc && x.rate_sel >= _caps.min_rate_sel; }
+   std::atomic<int> _live_igi{0}; // IGI of _set.gain_db, for the running stream
+diff --git a/src/rtlreg.cpp b/src/rtlreg.cpp
+index c798c64..98e0091 100644
+--- a/src/rtlreg.cpp
++++ b/src/rtlreg.cpp
+@@ -30,7 +30,7 @@ uint32_t Reg::rd(uint16_t a, int len) {
+   int r = libusb_control_transfer(_h, 0xC0, kReq, a, 0, b, static_cast<uint16_t>(len), kTimeoutMs);
+   _xfers++;
+   if (r != len)
+-    throw UsbError("read " + hex32(a) + " failed: " + libusb_error_name(r));
++    throw UsbError("read " + hex32(a) + " failed: " + libusb_error_name(r), r < 0 ? r : 0);
+   uint32_t v = 0;
+   std::memcpy(&v, b, static_cast<size_t>(len));
+   return v;
+@@ -42,7 +42,7 @@ void Reg::wr(uint16_t a, uint32_t v, int len) {
+   int r = libusb_control_transfer(_h, 0x40, kReq, a, 0, b, static_cast<uint16_t>(len), kTimeoutMs);
+   _xfers++;
+   if (r != len)
+-    throw UsbError("write " + hex32(a) + " failed: " + libusb_error_name(r));
++    throw UsbError("write " + hex32(a) + " failed: " + libusb_error_name(r), r < 0 ? r : 0);
+ }
+ 
+ void Reg::block_read(uint16_t a, void *buf, size_t n) {
+@@ -52,7 +52,7 @@ void Reg::block_read(uint16_t a, void *buf, size_t n) {
+                                   static_cast<uint16_t>(n), kTimeoutMs);
+   _xfers++;
+   if (r != static_cast<int>(n))
+-    throw UsbError("block read " + hex32(a) + " failed: " + libusb_error_name(r));
++    throw UsbError("block read " + hex32(a) + " failed: " + libusb_error_name(r), r < 0 ? r : 0);
+ }
+ 
+ void Reg::block_write(uint16_t a, const void *buf, size_t n) {
+@@ -63,7 +63,7 @@ void Reg::block_write(uint16_t a, const void *buf, size_t n) {
+                                   static_cast<uint16_t>(n), kTimeoutMs);
+   _xfers++;
+   if (r != static_cast<int>(n))
+-    throw UsbError("block write " + hex32(a) + " failed: " + libusb_error_name(r));
++    throw UsbError("block write " + hex32(a) + " failed: " + libusb_error_name(r), r < 0 ? r : 0);
+ }
+ 
+ void Reg::sram_read(uint32_t ocp, void *buf, size_t n) {
+diff --git a/src/rtlreg.h b/src/rtlreg.h
+index 2a61e0c..ee48658 100644
+--- a/src/rtlreg.h
++++ b/src/rtlreg.h
+@@ -21,7 +21,10 @@
+ namespace wsdr {
+ 
+ struct UsbError : std::runtime_error {
+-  using std::runtime_error::runtime_error;
++  // Play RX (wifi-sdr-0016, after snokvist/wifi-sdr 0664576): the libusb error (LIBUSB_ERROR_*), 0 if none applies
++  // (a short transfer, a stuck DDMA)
++  explicit UsbError(const std::string &what, int code = 0) : std::runtime_error(what), code(code) {}
++  int code;
+ };
+ 
+ class Reg {
+diff --git a/src/stream88xx.cpp b/src/stream88xx.cpp
+index 20f9a6d..5f2c7cf 100644
+--- a/src/stream88xx.cpp
++++ b/src/stream88xx.cpp
+@@ -6,6 +6,7 @@
+ #include <cstdio>
+ #include <cstdlib>
+ #include <cstring>
++#include <deque>
+ #include <optional>
+ #include <string>
+ #include <stdexcept>
+@@ -35,6 +36,10 @@ constexpr uint8_t kSentinel[8] = {0xE1, 0xF1, 0x47, 0x5E, 0xA5, 0xA5, 0xA5, 0xA5
+ 
+ constexpr unsigned kStartRetries = 2;
+ constexpr uint32_t kStartGraceBanks = 4; // AnalogRX: late banks tolerated (dropped) at the start of a run
++// Play RX (wifi-sdr-0013, after snokvist/wifi-sdr f4baead): mid-run a bank is dropped, not the run ended, as long as
++// no more than a kDropShare-th of the banks of the last kDropWindowS (64 banks at least) are then dropped
++constexpr uint32_t kDropShare = 4;
++constexpr double kDropWindowS = 0.5;
+ 
+ // fpvDROID: the slack in a bank's deadlines (adc_back5 in run()), in fifths of a us. kPartMargin5: for a packet taken
+ // unevenly. kBankSend5: how long a whole bank takes to go out at USB 3, part 0's start to the trailer (a Pixel 8 Pro
+@@ -156,6 +161,13 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+   uint8_t data_desc[24], trl_desc[24];
+   desc(data_desc, kChunk);
+   desc(trl_desc, kTrailerPayload);
++  // Play RX (Uncle-Wade): a trailer is a trailer with bit 7 of its descriptor's byte 2 set too: the chip sets it on one
++  // that comes a part early (an 8812BU on Windows: a8.00.80.80 .. 10). Compared byte for byte it was a framing fault,
++  // a restart, instead of the one short bank it is.
++  const auto is_trl = [&](const uint8_t *p) {
++    return p[0] == trl_desc[0] && p[1] == trl_desc[1] && (p[2] & 0x7F) == trl_desc[2] &&
++           std::memcmp(p + 3, trl_desc + 3, 9) == 0;
++  };
+   std::vector<uint8_t> bank(kBankBytes);
+   constexpr int kFull = 16384, kCut = 15360; // fpvDROID: a whole transfer; a packet short of its end (see below)
+   std::vector<uint8_t> mend(2 * kFull);
+@@ -204,8 +216,12 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+           live_ph -= 2;
+         }
+       }
+-    } catch (const UsbError &) {
+-      if (++live_fails > 16)
++    } catch (const UsbError &e) {
++      // Play RX (wifi-sdr-0016, after snokvist/wifi-sdr 9e101ae / 0664576): only a transfer the chip refused
++      // (LIBUSB_ERROR_PIPE: about once in 4-6 minutes on some hosts, while bulk-IN goes on) is tried again. Anything
++      // else, a timeout above all, ends the run as a fault: each try of a timed-out transfer blocked the stream for
++      // the 1 s control timeout, so 16 of them held the picture for ~16 s.
++      if (e.code != LIBUSB_ERROR_PIPE || ++live_fails > 16)
+         throw;
+       if (_c.gain_retries)
+         ++*_c.gain_retries;
+@@ -293,15 +309,23 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+     // bank. The bank is overrun either way - its trailer ends late ("deadline"), or the ADC overwrote a part's
+     // CPU-written descriptor before it shipped ("framing", right length, wrong descriptor) - and the stream
+     // carries on in step (the trailer's seq still checks), so drop just that bank, as at the start of a run.
+-    // Banks are timestamped on arrival, so a dropped one leaves no time shift. A burst (more than 4 drops within
+-    // 64 banks) still ends the run: that is not an occasional pause.
+-    uint32_t drop_burst = 0, last_drop = 0;
++    // Banks are timestamped on arrival, so a dropped one leaves no time shift.
++    // Play RX (wifi-sdr-0013, after snokvist/wifi-sdr f4baead): the run ends only when a drop would make more than a
++    // quarter of the banks of the last 0.5 s dropped (kDropShare, kDropWindowS; 2441 banks at 40 MS/s). Was: more
++    // than 4 drops within 64 banks (13 ms at 40 MS/s), which one Windows pause of a few ms tripped: on an 8812BU on
++    // Windows 8 restarts in a session (Play RX 0.9.5.0, 2026-12-09), each a ~55 ms hole. Upstream measured 0 restarts
++    // through host stalls of 12-30 ms at 40 MS/s and 23-50 ms at 20 MS/s with its rule.
++    const uint32_t drop_window = std::max<uint32_t>(64, static_cast<uint32_t>(kDropWindowS * 1e6 / period_us()));
++    std::deque<uint32_t> recent_drops; // the banks dropped within the window, oldest first
++    const auto drop_window_from = [&](uint32_t s) {
++      while (!recent_drops.empty() && s - recent_drops.front() >= drop_window)
++        recent_drops.pop_front();
++    };
+     const auto mid_drop = [&](uint32_t s, const std::string &why) {
+-      if (s - last_drop > 64)
+-        drop_burst = 0;
+-      last_drop = s;
+-      if (++drop_burst > 4)
++      drop_window_from(s);
++      if ((recent_drops.size() + 1) * kDropShare > drop_window)
+         return false;
++      recent_drops.push_back(s);
+       st.mid_drops++;
+       if (st.mid_drops <= 4 || st.mid_drops % 50 == 0)
+         std::fprintf(stderr, "stream: bank %u %s, dropped (%u this run)\n", s, why.c_str(), st.mid_drops);
+@@ -340,6 +364,7 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+       int b = _c.gapped ? 0 : static_cast<int>(seq & 1);
+       int part = 0;
+       bool late_skip = false;
++      bool lost_trailer = false; // Play RX (wifi-sdr-0014): this bank's trailer was lost; skipping to the next one
+       unsigned strays_here = 0; // fpvDROID: strays skipped while this bank was read
+       BankInfo bi;
+       bi.seq = seq;
+@@ -393,7 +418,7 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+         // AnalogRX: the late start (above) overruns the next bank too; the chip then sends that bank's trailer
+         // early, one 16 KiB part short. Within the first banks of a run, drop the incomplete bank and go on.
+         // Play League: mid-run the same overrun is dropped too (see mid_drop), once per bank.
+-        if (part < 4 && static_cast<size_t>(d.len) == 24 + kTrailerPayload && std::memcmp(d.data, trl_desc, 12) == 0 &&
++        if (part < 4 && static_cast<size_t>(d.len) == 24 + kTrailerPayload && is_trl(d.data) &&
+             (seq < kStartGraceBanks || late_skip || mid_drop(seq, "short (" + std::to_string(part) + " of 4 parts)"))) {
+           if (seq < kStartGraceBanks && st.start_late_skips++ < 4)
+             std::fprintf(stderr, "stream: bank %u short (%d of 4 parts) at the start of the run, dropped\n", seq, part);
+@@ -414,6 +439,23 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+         //    start. The bank cannot be completed and is dropped; the packet at K is the next one, whole. Cut so, a
+         //    bank's last data packet has the trailer straight after it instead, in one 15552-byte transfer.
+         // Before, only K = 8192 was put right, and each of the others cost a new start (2 to 10 a minute).
++        // Play RX (wifi-sdr-0014, after snokvist/wifi-sdr 3ef114e): a data part where the trailer belongs. An overrun
++        // lost the trailer (and maybe more), and which bank and part this is cannot be told, so data parts are skipped
++        // up to the next trailer, and every bank up to that trailer's is dropped, that one too (its parts may be
++        // another bank's; at the seq jump below). Was: a framing fault, a restart. Upstream, one trailer lost in 500
++        // at 40 MS/s: 60 restarts in 15 s before, 0 after, two banks dropped per loss.
++        if (part == 4 && d.len == static_cast<int>(24 + kChunk)) {
++          if (!lost_trailer) {
++            if (!(seq < kStartGraceBanks || late_skip || mid_drop(seq, "its trailer lost (a data part where it belongs)")))
++              throw std::runtime_error("framing: bank " + std::to_string(seq) + " part 4: a data part where the "
++                                       "trailer belongs, " + hex12(d.data));
++            lost_trailer = true;
++            late_skip = true;
++          }
++          stray(seq, part, d.data, d.len, strays_here); // (more than kMaxStrays in one bank still end the run)
++          rd.release();
++          continue;
++        }
+         bool trailer = part == 4;
+         const uint8_t *pkt = d.data;
+         int len = d.len;
+@@ -445,7 +487,7 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+           pkt = mend.data() + k;
+           len = static_cast<int>(24 + kChunk);
+         } else if (part == 3 && d.len == kCut + static_cast<int>(24 + kTrailerPayload) &&
+-                   std::memcmp(d.data, data_desc, 12) == 0 && std::memcmp(d.data + kCut, trl_desc, 12) == 0) {
++                   std::memcmp(d.data, data_desc, 12) == 0 && is_trl(d.data + kCut)) {
+           if (!drop_cut(seq, part, late_skip))
+             throw std::runtime_error("framing: bank " + std::to_string(seq) + " part 3 cut short");
+           late_skip = true;
+@@ -456,7 +498,7 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+         }
+         const uint8_t *want = trailer ? trl_desc : data_desc;
+         const size_t want_len = 24 + (trailer ? kTrailerPayload : kChunk);
+-        if (static_cast<size_t>(len) != want_len || std::memcmp(pkt, want, 12) != 0) {
++        if (static_cast<size_t>(len) != want_len || (trailer ? !is_trl(pkt) : std::memcmp(pkt, want, 12) != 0)) {
+           // Play League: a data part of the right length whose descriptor the ADC overwrote (an overrun, see
+           // mid_drop): keep reading the bank's parts so the stream stays in step, then drop the bank.
+           const bool overrun = !trailer && static_cast<size_t>(len) == want_len && seq >= kStartGraceBanks &&
+@@ -474,22 +516,43 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+           std::memcpy(&ts, pkt + 24 + kPrefix, sizeof ts);
+           if (ts.seq != seq) {
+             // fpvDROID: the onboard program skipped banks it was too late for, and counts them in the trailer: this is
+-            // the bank after them. Dropped banks to the caller, but not a burst: the stream is in step and on time
+-            // again, so the burst count starts afresh too (the pause that made the chip late has usually cost a
+-            // few short banks already, and the next marginal one would end the run).
+-            const uint32_t jump = ts.seq - seq;
+-            if (ts.skipped - st.skipped != jump || jump > 100000)
++            // the bank after them. Dropped banks to the caller; the stream is in step and on time again.
++            // Play RX (wifi-sdr-0013): they count towards the drop share, as upstream's do, but do not end the run
++            // here (the next overrun decides): a host too slow for the rate for a quarter of the time still restarts.
++            const uint32_t jump = ts.seq - seq, chip = ts.skipped - st.skipped;
++            // Play RX (wifi-sdr-0014): after a lost trailer the packets read since may be several banks': the jump
++            // need not be the chip's skips alone, as long as it stays inside the drop window. A jump back is huge
++            // here (unsigned) and still ends the run.
++            const bool resync = lost_trailer && chip <= jump && jump <= drop_window;
++            if (!resync && (chip != jump || jump > 100000))
+               throw std::runtime_error("trailer seq " + std::to_string(ts.seq) + " != " + std::to_string(seq));
+-            drop_burst = 0;
+-            for (uint32_t i = 0; i < jump; i++) {
+-              st.mid_drops++;
+-              if (_c.on_drop)
+-                _c.on_drop(seq + i < kStartGraceBanks);
++            if (resync) {
++              // (the bank in hand went through mid_drop when its trailer was found lost; the trailer's bank is
++              // dropped by late_skip, below)
++              for (uint32_t i = seq + 1; i != ts.seq + 1; i++)
++                if (!(i < kStartGraceBanks || mid_drop(i, "lost with a trailer")))
++                  throw std::runtime_error("trailer seq " + std::to_string(ts.seq) + " != " + std::to_string(seq) +
++                                           ": too many banks dropped");
++              for (uint32_t i = 0; i < jump; i++)
++                if (_c.on_drop)
++                  _c.on_drop(seq + i < kStartGraceBanks);
++            } else {
++              drop_window_from(ts.seq);
++              for (uint32_t i = seq; i != ts.seq && recent_drops.size() * kDropShare <= drop_window; i++)
++                recent_drops.push_back(i);
++              for (uint32_t i = 0; i < jump; i++) {
++                st.mid_drops++;
++                if (_c.on_drop)
++                  _c.on_drop(seq + i < kStartGraceBanks);
++              }
+             }
+-            st.skipped += jump;
+-            if (st.skipped <= 8 || st.skipped % 500 < jump)
++            st.skipped += chip;
++            if (chip && (st.skipped <= 8 || st.skipped % 500 < chip))
+               std::fprintf(stderr, "stream: bank %u: the chip skipped %u bank(s) it was too late for (%u this run)\n",
+-                           ts.seq, jump, st.skipped);
++                           ts.seq, chip, st.skipped);
++            if (resync)
++              std::fprintf(stderr, "stream: bank %u: in step again after a lost trailer (%u bank(s) dropped)\n",
++                           ts.seq, jump + 1);
+             seq = ts.seq;
+             bi.seq = seq;
+             b = _c.gapped ? 0 : static_cast<int>(seq & 1);
+@@ -514,7 +577,18 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+           // first byte: that dropped every bank of a host whose banks take a little longer to go out (an LG G7+ at
+           // 40 MS/s), though each of their parts was read out ahead of the ADC.
+           std::string late_why;
+-          for (int k = 0; k < 4 && late_why.empty(); k++) {
++          // Play RX (Uncle-Wade): the parts' own stamps count only when they are times of this bank, in order from its
++          // start to its end. An onboard program that does not write them (an old prebuilt one) would otherwise have
++          // every bank late once the clock had gone far enough past what was lying there (~7 minutes).
++          bool parts_ok = true;
++          uint32_t part_prev = ts.start5;
++          for (int k = 0; k < 3 && parts_ok; k++) {
++            parts_ok = static_cast<int32_t>(ts.taken5[k] - part_prev) >= 0 && static_cast<int32_t>(ts.end5 - ts.taken5[k]) >= 0;
++            part_prev = ts.taken5[k];
++          }
++          if (!parts_ok && st.parts_off++ == 0)
++            std::fprintf(stderr, "stream: bank %u: the parts' stamps are no times of the bank: judged by its start and end\n", seq);
++          for (int k = 0; k < (parts_ok ? 4 : 1) && late_why.empty(); k++) {
+             const int32_t at5 = static_cast<int32_t>((k == 0 ? ts.start5 : ts.taken5[k - 1]) - ts.target5);
+             if (at5 > adc_back5(chunk_off(k) - 24) - kPartMargin5)
+               late_why = "part " + std::to_string(k) + " started " + std::to_string(at5 / 5) + " us after due";
+diff --git a/src/stream88xx.h b/src/stream88xx.h
+index 550579c..232c688 100644
+--- a/src/stream88xx.h
++++ b/src/stream88xx.h
+@@ -72,6 +72,7 @@ struct StreamStats {
+   unsigned start_retries = 0; // starts repeated because the first packet never came (issue #2)
+   unsigned start_late_skips = 0; // AnalogRX: late banks dropped at the start of a run (behind a USB hub)
+   unsigned mid_drops = 0;        // Play League: banks dropped mid-run (shipped late / overrun) instead of a restart
++  unsigned parts_off = 0;        // Play RX: banks whose parts' stamps were no times of the bank
+   double late_max_us = 0, ship_max_us = 0, end_max_us = 0;
+   double wall_s = 0;
+   std::string error;       // empty unless the stream stopped on a fault

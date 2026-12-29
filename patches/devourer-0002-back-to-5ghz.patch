@@ -1,0 +1,15 @@
+diff --git a/src/jaguar2/HalJaguar2.cpp b/src/jaguar2/HalJaguar2.cpp
+index 9a287a1..428fd05 100644
+--- a/src/jaguar2/HalJaguar2.cpp
++++ b/src/jaguar2/HalJaguar2.cpp
+@@ -1064,6 +1064,10 @@ void HalJaguar2::set_channel_bw(uint8_t channel, uint8_t bw, uint8_t rfe_type,
+    * matches the vendor's per-band value. */
+   if (g2)
+     rf18 &= 0x00060cffu;
++  else
++    /* Play League: back from 2.4G the line above has left them clear, and 5G RX
++     * stays 10-20 dB deaf (measured on an 8812BU). */
++    rf18 |= (1u << 16) | (1u << 8);
+ 
+   /* 5/10 MHz: the RF synth only re-latches its internal channel state on an
+    * RF18 VALUE EDGE — a same-value rewrite does nothing, and after the

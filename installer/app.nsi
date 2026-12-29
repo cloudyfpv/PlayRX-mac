@@ -34,9 +34,9 @@ VIAddVersionKey "LegalCopyright" "GPL-2.0"
 
 !define MUI_ABORTWARNING
 !ifdef DRIVER
-  !define DRIVER_TEXT "They need the WinUSB driver, which setup can install for the adapters plugged in now; you can run it again later from the Start menu (${PRODUCT} - Set up adapters)."
+  !define DRIVER_TEXT "They need the WinUSB driver, which setup can install for the adapters plugged in now (it lists them and asks first); you can run it again later from the Start menu (${PRODUCT} - Set up adapters)."
 !else
-  !define DRIVER_TEXT "Each needs the WinUSB driver, set once per adapter with Zadig (zadig.akeo.ie): Options > List All Devices, pick the adapter, WinUSB, Replace Driver."
+  !define DRIVER_TEXT "Each needs the WinUSB driver, set once per adapter (see the README)."
 !endif
 !define MUI_WELCOMEPAGE_TEXT "This installs ${PRODUCT} ${VERSION}.$\r$\n$\r$\nUSB adapters: RTL8812BU Wi-Fi adapters (for example TP-Link Archer T4U v3, Cudy AC1300). ${DRIVER_TEXT}$\r$\n$\r$\nClose ${PRODUCT} if it is running, then click Next."
 !define MUI_FINISHPAGE_RUN "$INSTDIR\${EXE}"
@@ -104,13 +104,32 @@ SectionEnd
 
 !ifdef DRIVER
 Section "Set up the USB adapters now (WinUSB driver)" SecDriver
-  ; libwdi's wdi-simple: WinUSB for every RTL8812BU adapter plugged in now (needs admin: setup has it)
+  ; libwdi's wdi-simple: WinUSB for every RTL8812BU adapter plugged in now (needs admin: setup has it).
+  ; First what is there: it is shown and asked about, and a laptop's own Wi-Fi is never changed without a clear yes.
+  DetailPrint "Looking for adapters..."
+  nsExec::ExecToStack '"$SYSDIR\cmd.exe" /c ""$INSTDIR\driver\setup-adapters.cmd" /list"'
+  Pop $0
+  Pop $1
+  StrCpy $2 ""
+  ${If} $0 == 0
+    MessageBox MB_YESNO|MB_ICONQUESTION "These adapters are plugged in:$\r$\n$\r$\n$1$\r$\nSet them up as video receivers? They stop working as Wi-Fi adapters. Nothing else on this PC is changed." /SD IDYES IDNO driver_skip
+  ${ElseIf} $0 == 3
+    MessageBox MB_YESNO|MB_ICONEXCLAMATION|MB_DEFBUTTON2 "One of these looks like this PC's own Wi-Fi:$\r$\n$\r$\n$1$\r$\nSetting it up would take that Wi-Fi away. Set them up anyway? If you are not sure, choose No." /SD IDNO IDNO driver_skip
+    StrCpy $2 " /builtin"
+  ${ElseIf} $0 == 1
+    MessageBox MB_ICONINFORMATION "No adapter was found. Plug them in later and run Start menu > ${PRODUCT} - Set up adapters." /SD IDOK
+    Goto driver_skip
+  ${Else}
+    MessageBox MB_ICONINFORMATION "Setup could not check the adapters, so it has left them alone. Run Start menu > ${PRODUCT} - Set up adapters afterwards." /SD IDOK
+    Goto driver_skip
+  ${EndIf}
   DetailPrint "Installing the WinUSB driver for the adapters plugged in..."
-  nsExec::ExecToLog '"$SYSDIR\cmd.exe" /c ""$INSTDIR\driver\setup-adapters.cmd" /quiet"'
+  nsExec::ExecToLog '"$SYSDIR\cmd.exe" /c ""$INSTDIR\driver\setup-adapters.cmd" /quiet$2"'
   Pop $0
   ${If} $0 != 0
-    MessageBox MB_ICONINFORMATION "No adapter was set up (none plugged in?). Plug them in and run Start menu > ${PRODUCT} - Set up adapters." /SD IDOK
+    MessageBox MB_ICONINFORMATION "No adapter was set up. Unplug them, plug them back in and run Start menu > ${PRODUCT} - Set up adapters." /SD IDOK
   ${EndIf}
+  driver_skip:
 SectionEnd
 !endif
 

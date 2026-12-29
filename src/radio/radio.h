@@ -18,7 +18,9 @@
 #include <thread>
 #include <vector>
 
+#include "analyse.h"
 #include "combine.h"
+#include "fpvd.h"
 #include "hdz.h"
 #include "snow.h"
 #include "spectrum.h"
@@ -76,6 +78,8 @@ public:
   static constexpr int kMaxTimed = 4;
   static constexpr double kMaxTimedSpanHz = 64e6;
   void time_channels(const std::vector<double> &hz);
+  // The signal analyser: sweep the bands `an` asks for, a capture of each step to it, until the next mode change.
+  void analyse(std::shared_ptr<arx::Analyser> an);
   // Debug: the rate watch uses (1 = 40 MS/s, the default; 2 = 20 MS/s); takes effect on the next watch().
   void set_watch_rate(int rate_sel);
   // Debug: gain for the next tune: < 0 = the chip's AGC, else fixed gain in dB (CCA off, IGI pinned).
@@ -87,6 +91,9 @@ public:
   // AnalogRX: two-antenna video: true = paths A and B combined before demodulation (combine.h), false = A only.
   // fusion: through a short filter per path (fuse.h) instead of one weight. Takes effect at once (no retune).
   void set_combine(bool on, bool fusion = false);
+  // Analog by fpvDROID's decoder and its own way of combining both antennas (fpvd.h), in place of set_combine()'s and
+  // kepyur's decoder. Takes effect at once: a new decoder, which finds the picture again within a few frames.
+  void set_fpvd(bool on, const arx::FpvdOpts &o);
   // HD picture (steady picture, channel filter) and Sharp OSD (clean colour at sharp edges, still weave); any thread
   void set_hd(bool on) { _hd = on; }
   bool hd() const { return _hd; }
@@ -131,7 +138,7 @@ public:
 
 private:
   std::string _tag = "radio";
-  enum class Mode { Idle, Scan, Watch, Timing };
+  enum class Mode { Idle, Scan, Watch, Timing, Analyse };
   Kind _watch_kind = Kind::Analog;  // under _m
   Kind _live_kind = Kind::Analog;   // DSP thread: what the watch in hand decodes
   struct Bank {
@@ -142,6 +149,13 @@ private:
     double t_s;  // arrival (steady clock, s)
   };
   void measure(const Bank &b);  // levels + spectrum (DSP thread, watch mode)
+  // A receiver gone deaf (DSP thread, about every ms, both video systems): what moves on each antenna path, in dBFS.
+  void deaf_watch(float moving_a_db, float moving_b_db);
+  int64_t _flat_since = 0, _reprogram_ms = 0;
+  int _heard = 0, _flat_tries = 0;
+  bool _fe_renew = false;  // a fresh decoder for the stream after a reprogram (the old one tried to lock on nothing)
+  std::atomic<uint64_t> _reprograms{0};
+  std::atomic<bool> _reopen_req{false};  // the app opens the adapter again (status_json: rx_state "error")
   void dsp_loop();
   void decode_loop();
   void on_bank(const uint8_t *b, size_t n, uint64_t seq, uint32_t gen, double fs, double centre, double shift);
@@ -150,6 +164,8 @@ private:
   void record_bank(const Bank &b);
   void handle_scan(Bank &b);
   void handle_timing(Bank &b);
+  void handle_analyse(Bank &b);
+  void analyse_tune();
   void scan_step_done();
   void unpack(const Bank &b, std::vector<cf> &out);
   void unpack_b(const Bank &b, std::vector<cf> &out);  // path B
@@ -196,6 +212,8 @@ private:
   // decode thread: watch mode runs demod on the DSP thread and the video decoder here (two cores)
   struct DBlock {
     std::shared_ptr<FrontEnd> fe;
+    std::shared_ptr<arx::FpvdEngine> fd;  // ... or fpvDROID's decoder, and its block (d, bad: empty)
+    arx::FpvdEngine::BlockPtr fb;
     std::vector<float> d;
     std::vector<uint8_t> bad;  // sparkle repair marks (empty when it is off)
     double t_s = 0;            // when its bank arrived from USB (steady clock, s)
@@ -213,6 +231,12 @@ private:
   // DSP-thread state
   uint64_t _epoch_seen = ~0ull;
   std::shared_ptr<FrontEnd> _fe;
+  std::shared_ptr<arx::FpvdEngine> _fd;  // fpvDROID's decoder in place of it (one of the two at a time)
+  arx::FpvdAntennas _fdab;
+  std::atomic<bool> _fpvd{false};
+  std::atomic<unsigned> _fpvd_opts{~0u};  // fpvd_bits()
+  void new_fpvd(const Bank &b);
+  void queue_block(DBlock blk);
   uint32_t _fe_gen = ~0u;
   double _fe_fs = 0, _fe_shift = 0;
   std::vector<cf> _iq, _iqb;
@@ -252,6 +276,7 @@ private:
   std::mutex _lm;
   std::deque<Level> _levels;
   double _lv_acc_a = 0, _lv_acc_b = 0, _lv_t = 0;
+  int64_t _lv_dc[4] = {};  // sums of I and Q, path A then B
   size_t _lv_n = 0;
   int _lv_banks = 0;
   std::vector<float> _sp_win;
@@ -271,6 +296,15 @@ private:
   int _tl_n = 0;
   std::vector<float> _tl_win;
   std::vector<cf> _tl_fa, _tl_fb;
+
+  // signal analyser (the request under _m; the rest DSP thread)
+  std::shared_ptr<arx::Analyser> _an_req, _an;
+  arx::Analyser::Step _an_step;
+  double _an_hz = 0;
+  int _an_settle = 0;
+  uint64_t _an_seq = 0;
+  std::chrono::steady_clock::time_point _an_t0, _an_t1;  // this step: asked for, first bank of it
+  int _an_again = 0;                                     // times it was started again
 
   // ---- HDZero (radio_hdz.cpp): DSP thread (unpack, gain, resampler) -> front-end thread (sync, FFT) ->
   // equalizer thread (equalizer, data link, block decode, colour; whole frames to _frames). The two threads start

@@ -128,8 +128,10 @@ void Radio::open(int bus, const std::string &port) {
   _banks = 0;
   _bytes = 0;
   _dropped = 0;
+  _reopen_req = false;
   _stop = false;
   _rx = std::move(rx);
+  _fdab.new_adapter();
   _comb.forget();  // (no DSP thread yet) another adapter may be here now: its antennas' time offset is its own
   _ddropped = 0;
   _dsp = std::thread([this] { dsp_loop(); });
@@ -153,6 +155,7 @@ void Radio::close() {
   }
   stop_hdz();
   _fe.reset();
+  _fd.reset();
   if (_rx) {
     _rx->close();
     _rx.reset();
@@ -261,6 +264,14 @@ void Radio::time_channels(const std::vector<double> &hz) {
   _mode_epoch++;
 }
 
+void Radio::analyse(std::shared_ptr<arx::Analyser> an) {
+  std::lock_guard<std::mutex> l(_m);
+  if (_mode == Mode::Analyse && _an_req == an) return;  // already at it
+  _an_req = std::move(an);
+  _mode = Mode::Analyse;
+  _mode_epoch++;
+}
+
 void Radio::watch(double hz, Kind kind) {
   std::lock_guard<std::mutex> l(_m);
   _watch_hz = hz;
@@ -293,6 +304,39 @@ void Radio::set_gain(double db) {
 void Radio::set_combine(bool on, bool fusion) {
   _fusion = fusion;
   _combine = on;
+}
+
+namespace {
+unsigned fpvd_bits(const arx::FpvdOpts &o) {
+  return o.comb | o.smooth << 1 | o.recover << 2 | o.noise << 3 | o.hold << 4 | o.levels << 5;
+}
+arx::FpvdOpts fpvd_opts(unsigned b) {
+  arx::FpvdOpts o;
+  o.comb = b & 1, o.smooth = b & 2, o.recover = b & 4, o.noise = b & 8, o.hold = b & 16, o.levels = b & 32;
+  return o;
+}
+// fpvDROID's decoder's state as ours tells it: what the status, the log and the static (snow.h) go by
+DecoderStats fpvd_stats(const arx::FpvdStats &f) {
+  DecoderStats s;
+  s.acquiring = f.acquiring;
+  s.sign = f.sign, s.tip = f.tip, s.blank = f.blank;
+  s.lines = f.lines, s.lines_locked = f.lines_locked, s.fields = f.fields, s.frames = f.frames;
+  s.vfree = f.fields_coasted;
+  s.acquisitions = f.acquisitions, s.losses = f.losses, s.rephases = f.rephases;
+  s.lines_kept = f.rows_held;
+  s.line_us = f.line_us;
+  // a weak signal's lines held by their fold: in place, though few find their own sync. Not while nothing is there.
+  s.lock_recent = f.holding ? (f.coasting ? 0.f : std::max(f.lock_recent, 0.6f)) : f.lock_recent;
+  s.colour = f.colour, s.burst_err = f.burst_err;
+  s.wide = f.wide;
+  s.std_name = f.pal ? "PAL" : "NTSC";
+  return s;
+}
+}  // namespace
+
+void Radio::set_fpvd(bool on, const arx::FpvdOpts &o) {
+  _fpvd_opts = fpvd_bits(o);
+  _fpvd = on;
 }
 
 void Radio::record(double seconds, const std::string &prefix) {
@@ -361,9 +405,11 @@ void Radio::dsp_loop() {
     if (fresh) {
       // a mode change: set the radio up for it (a new watch builds a new decoder)
       _fe.reset();
+      _fd.reset();
       _fe_gen = ~0u;
       reset_hdz();
       _live_kind = Kind::Analog;
+      _heard = _flat_tries = 0, _flat_since = 0, _fe_renew = false;
       _lv_comp_db = _lv_comp_next = 0;
       _lv_comp_delay = 0;
       if (mode == Mode::Watch) {
@@ -402,6 +448,15 @@ void Radio::dsp_loop() {
         _settle = -1;
         KP_LOGI("radio: scan, %zu steps", _plan.size());
         tune(_plan[0], 1);
+      } else if (mode == Mode::Analyse) {
+        {
+          std::lock_guard<std::mutex> l(_m);
+          _an = _an_req;
+          _vstats = DecoderStats{};  // no video in this mode
+          _fps = 0;
+        }
+        KP_LOGI("radio: signal analyser");
+        if (_an) analyse_tune();
       } else if (mode == Mode::Timing) {
         {
           std::lock_guard<std::mutex> l(_m);
@@ -433,6 +488,7 @@ void Radio::dsp_loop() {
       break;
     case Mode::Scan: handle_scan(b); break;
     case Mode::Timing: handle_timing(b); break;
+    case Mode::Analyse: handle_analyse(b); break;
     case Mode::Idle: break;
     }
     {
@@ -467,6 +523,28 @@ void Radio::dsp_loop() {
   }
 }
 
+// fpvDROID's decoder for this stream
+void Radio::new_fpvd(const Bank &b) {
+  arx::FpvdEngine::LineSink lines;
+  if (_lines) lines = [this](const arx::FpvdLine &l) {
+    if (_snow.shown() || !_static_lines.load(std::memory_order_relaxed))
+      _lines({l.data, l.width, l.row, l.field, l.active, l.pal ? &kPal : &kNtsc, _dec_t});
+  };
+  _fd = std::make_shared<arx::FpvdEngine>(b.fs, b.shift_hz, [this](const arx::FpvdPicture &p) {
+    const Frame f{p.data, p.width, p.height, p.pal ? &kPal : &kNtsc};
+    if (_snow.picture()) _frames(f);
+    else if (_statics) _statics(f, true);
+  }, std::move(lines), [this] {
+    set_thread_tag(_tag.c_str());
+    run_thread_hook("pictures");
+  });
+#ifdef ANALOGRX_SIM
+  _fdab.set_repair(false);  // (its signal never went through the chip: nothing to undo)
+#endif
+  _fdab.reset(b.fs, b.shift_hz);
+  KP_LOGI("radio: analog by fpvDROID's decoder, both antennas");
+}
+
 void Radio::handle_watch(Bank &b) {
   lowlat_thread();  // the DSP thread
   double req;
@@ -480,7 +558,12 @@ void Radio::handle_watch(Bank &b) {
   // decoder is told, so it doesn't draw on across the hole as if the samples were continuous (which shifts the picture)
   bool gap = false;
   uint64_t lost = 0;  // samples at the decoder's rate, 0: not known
-  if (!_fe || b.fs != _fe_fs || b.shift_hz != _fe_shift) {
+  const bool fpvd = _fpvd.load();
+  if (!(fpvd ? _fd != nullptr : _fe != nullptr) || b.fs != _fe_fs || b.shift_hz != _fe_shift || (_fe_renew && b.gen != _fe_gen)) {
+    _fe_renew = false;
+    _fe.reset(), _fd.reset();
+    if (fpvd) new_fpvd(b);
+    else {
     DecoderOpts o;  // AnalogRX low latency: every line to _lines
     if (_lines) o.lines = [this](const Line &l) {  // stamped with when its samples came in from USB
       Line c = l;
@@ -491,6 +574,7 @@ void Radio::handle_watch(Bank &b) {
       if (_snow.picture()) _frames(f);
       else if (_statics) _statics(f, true);
     }, o);
+    }
     _fe_fs = b.fs;
     _fe_shift = b.shift_hz;
   } else if (b.gen != _fe_gen) {
@@ -502,45 +586,69 @@ void Radio::handle_watch(Bank &b) {
   } else if (b.seq != _dsp_last_seq + 1) {
     gap = true;
     if (b.seq > _dsp_last_seq)
-      lost = static_cast<uint64_t>(static_cast<double>((b.seq - _dsp_last_seq - 1) * (b.data.size() / 8)) * _fe->fs_demod() / b.fs);
+      lost = static_cast<uint64_t>(static_cast<double>((b.seq - _dsp_last_seq - 1) * (b.data.size() / 8)) * (fpvd ? _fd->fs_demod() : _fe->fs_demod()) / b.fs);
   }
   _dsp_last_seq = b.seq;
   _fe_gen = b.gen;
-  {  // HD (steady picture, channel filter) and Sharp OSD (clean colour at sharp edges, still weave)
+  if (_fe) {  // HD (steady picture, channel filter) and Sharp OSD (clean colour at sharp edges, still weave)
     PictureOpts po;
     po.denoise = po.channel_filter = _hd.load();
     po.edge_colour = po.still_weave = _osd.load();
     _fe->set_picture(po);
   }
   unpack(b, _iq);
-  const bool comb = _combine.load();
+  const bool comb = !fpvd && _combine.load();
   unpack_b(b, _iqb);  // always: cheap
   measure(b);
   record_bank(b);  // both paths as they came in
   if (comb != _combine_was || b.fs != _comb_fs) {
     _comb.reset(b.fs);
-    if (comb != _combine_was) KP_LOGI("radio: video antennas %s", comb ? "A + B combined" : "A only");
+    if (comb != _combine_was && !fpvd) KP_LOGI("radio: video antennas %s", comb ? "A + B combined" : "A only");
     _combine_was = comb;
     _comb_fs = b.fs;
   } else if (b.seq != _comb_seq + 1 || b.gen != _comb_gen) {
     _comb.cut();
+    _fdab.cut();
   }
   _comb_seq = b.seq;
   _comb_gen = b.gen;
   _comb.set_fusion(_fusion.load());
   if (comb) _comb.process(_iq.data(), _iqb.data(), std::min(_iq.size(), _iqb.size()));
+  if (fpvd) {
+    double gain;
+    {
+      std::lock_guard<std::mutex> l(_m);
+      gain = _gain_db;
+    }
+    flush_denormals();
+    _fdab.process(_iq.data(), _iqb.data(), std::min(_iq.size(), _iqb.size()), gain);
+  }
   const int64_t tnow = now_ms();
   if (tnow - _comb_t0_ms >= 1000) {
     _comb_t0_ms = tnow;
     ComboStatus cs;
-    cs.on = comb;
+    cs.on = comb || fpvd;
     if (comb) cs.s = _comb.take_stats();
-    if (comb && cs.s.lag_measured && (cs.s.lag != _comb_lag || !_comb_lag_said)) {
+    if (fpvd) {
+      const auto s = _fdab.take_stats();
+      cs.s.snr_a_db = s.snr_a_db, cs.s.snr_b_db = s.snr_b_db, cs.s.snr_c_db = s.snr_c_db, cs.s.b_share = s.b_share;
+      cs.s.a_fade = s.a_fade, cs.s.rescued = s.rescued, cs.s.coherence = s.coherence, cs.s.lag = s.lag, cs.s.lag_measured = s.lag_measured;
+    }
+    if (cs.on && cs.s.lag_measured && (cs.s.lag != _comb_lag || !_comb_lag_said)) {
       _comb_lag = cs.s.lag, _comb_lag_said = true;
       KP_LOGI("radio: antenna B is %+d samples ahead of A at %.0f MS/s%s", _comb_lag, b.fs / 1e6, _comb_lag ? ": lined up" : "");
     }
     std::lock_guard<std::mutex> l(_m);
     _comb_status = cs;
+  }
+  if (fpvd) {
+    _fd->set(fpvd_opts(_fpvd_opts.load()));
+    DBlock blk;
+    blk.fd = _fd;
+    blk.fb = _fd->demod(_iq.data(), _iq.size(), gap, lost);
+    blk.t_s = b.t_s;
+    queue_block(std::move(blk));
+    return;
   }
   std::vector<float> d;
   {
@@ -552,17 +660,27 @@ void Radio::handle_watch(Bank &b) {
   }
   std::vector<uint8_t> bad;
   _fe->demod(_iq.data(), _iq.size(), d, &bad);
+  DBlock blk;
+  blk.fe = _fe, blk.d = std::move(d), blk.bad = std::move(bad), blk.t_s = b.t_s, blk.gap = gap, blk.lost = lost;
+  queue_block(std::move(blk));
+}
+
+// A block to the decode thread; what waits too long is dropped, and the block after it told
+void Radio::queue_block(DBlock blk) {
   {
     std::lock_guard<std::mutex> l(_dqm);
     // ~26 ms behind (low latency: over 8 ms since the oldest arrived): drop the oldest (the decoder re-phases)
     const double tq = std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count();
-    DBlock blk{_fe, std::move(d), std::move(bad), b.t_s, gap, lost};
     while (!_dq.empty() && (_dq.size() >= 128 || (_lowlat && tq - _dq.front().t_s > 0.008))) {
       DBlock &old = _dq.front(), &next = _dq.size() > 1 ? _dq[1] : blk;  // the block after it carries the gap
-      const bool known = (!old.gap || old.lost) && (!next.gap || next.lost);
-      next.lost = known ? next.lost + old.lost + old.d.size() : 0;
-      next.gap = true;
-      _dpool.push_back(std::move(old.d));
+      if (old.fd) {
+        if (next.fd == old.fd) old.fd->drop(std::move(old.fb), *next.fb);
+      } else {
+        const bool known = (!old.gap || old.lost) && (!next.gap || next.lost);
+        next.lost = known ? next.lost + old.lost + old.d.size() : 0;
+        next.gap = true;
+        _dpool.push_back(std::move(old.d));
+      }
       _dq.pop_front();
       _ddropped++;
     }
@@ -578,6 +696,7 @@ void Radio::measure(const Bank &b) {
   const size_t ns = b.data.size() / 8;
   const uint8_t *p = b.data.data();
   double pa = 0, pb = 0;
+  int64_t dc[4] = {};
   for (size_t i = 0; i < ns; i++) {
     uint64_t w;
     std::memcpy(&w, p + 8 * i, 8);
@@ -587,7 +706,9 @@ void Radio::measure(const Bank &b) {
     const int bq = static_cast<int>(static_cast<int64_t>(w << 16) >> 52);
     pa += ai * ai + aq * aq;
     pb += bi * bi + bq * bq;
+    dc[0] += ai, dc[1] += aq, dc[2] += bi, dc[3] += bq;
   }
+  for (int k = 0; k < 4; k++) _lv_dc[k] += dc[k];
   // HDZero: the gain moves with the signal; the levels stay on the gate gain's scale (a change lands ~6 banks on)
   if (_lv_comp_delay > 0 && --_lv_comp_delay == 0) _lv_comp_db = _lv_comp_next;
   if (_lv_n == 0) _lv_t = b.t_s;
@@ -598,6 +719,12 @@ void Radio::measure(const Bank &b) {
     constexpr double fs2 = 2048.0 * 2048.0;  // 12-bit full scale
     auto db = [](double pw) { return static_cast<float>(10 * std::log10(pw / fs2 + 1e-12)); };
     const Level lv{_lv_t, db(_lv_acc_a / _lv_n) + _lv_comp_db, db(_lv_acc_b / _lv_n) + _lv_comp_db};
+    const auto still = [&](int k) {  // the level that does not move: the chip's own DC
+      const double i = static_cast<double>(_lv_dc[k]) / _lv_n, q = static_cast<double>(_lv_dc[k + 1]) / _lv_n;
+      return i * i + q * q;
+    };
+    deaf_watch(db(std::max(0.0, _lv_acc_a / _lv_n - still(0))), db(std::max(0.0, _lv_acc_b / _lv_n - still(2))));
+    std::fill(std::begin(_lv_dc), std::end(_lv_dc), 0);
     std::lock_guard<std::mutex> l(_lm);
     _levels.push_back(lv);
     while (_levels.size() > 30000) _levels.pop_front();
@@ -635,6 +762,69 @@ void Radio::measure(const Bank &b) {
     _spectrum.db = std::move(db);
     _spectrum.seq++;
   }
+}
+
+// A receiver gone deaf. Seen in flight by Uncle-Wade on an 8812BU: the picture black at once with no static, both
+// antennas together, for 35-45 s and through stream restarts, the adapter streaming all along. wifi-sdr has measured
+// the same (Session::tune): the chip's synth has to latch its channel again, which only a tuning does. The watch and
+// the reprogramming are after Uncle-Wade's fork of Play RX (GPL-2.0); how deaf is told is our own.
+//
+// A receiver that works always has its own noise, and that grows with the gain. Measured on an 8812BU (2026-12-23,
+// 5658 and 5880 MHz, 20 and 40 MS/s, fixed gain 0 / 10 / 20 / 30 / 45 dB), what moves on the quieter path was -63 / -56 /
+// -47 / -41 / -25 dBFS. The limit runs 8 dB or more under that, so no transmitter (static) is never deaf. (A limit
+// that asks for a set distance below the chip's DC, as in the fork, calls that adapter deaf at gain 0.) And only a radio
+// that has been heard since its watch began can go deaf: an adapter quieter than the one measured is left alone.
+//  - both paths under the limit for 60 ms: the radio reprogrammed (a hole of ~78 ms), again 300 ms later
+//  - still deaf after two: the adapter opened again (~2 s), at most every 10 s, 20 s, 40 s, then a minute
+namespace {
+std::atomic<int> g_deaf_reopens{0};  // in a row, of any radio (a radio opened again is a new Radio)
+std::atomic<int64_t> g_deaf_reopen_ms{0};
+}
+
+void Radio::deaf_watch(float a_db, float b_db) {
+  constexpr int64_t kFlatMs = 60, kRetryMs = 300;
+  constexpr int kTries = 2, kHeard = 200;  // kHeard: ~0.2 s
+#ifdef ANALOGRX_SIM
+  const float limit = -75;  // the simulator's noise does not follow the gain
+#else
+  double gain;
+  {
+    std::lock_guard<std::mutex> l(_m);
+    gain = _live_kind == Kind::Hdz ? _hgain : _gain_db;
+  }
+  if (gain < 0) gain = 20;  // the chip's own gain control: not known, and high when there is little to hear
+  const float limit = static_cast<float>(-76 + 0.9 * gain);
+#endif
+  if (_reopen_req) return;
+  if (a_db > limit || b_db > limit) {
+    _flat_since = 0;
+    if (_heard < kHeard) _heard++;
+    if (_flat_tries && now_ms() - _reprogram_ms > 1000) {
+      KP_LOGI("radio: hearing again after reprogramming (%d)", _flat_tries);
+      _flat_tries = 0;
+    }
+    if (g_deaf_reopens && now_ms() - g_deaf_reopen_ms > 120000) g_deaf_reopens = 0;
+    return;
+  }
+  if (_heard < kHeard) return;
+  const int64_t t = now_ms();
+  if (!_flat_since) _flat_since = t;
+  if (t - _flat_since < kFlatMs || (_flat_tries && t - _reprogram_ms < kRetryMs)) return;
+  if (_flat_tries < kTries) {
+    _flat_tries++;
+    _reprogram_ms = t;
+    _reprograms++;
+    _fe_renew = true;
+    KP_LOGW("radio: gone deaf (moving A %.1f B %.1f dBFS, under %.1f): reprogramming it (%d)", a_db, b_db, limit, _flat_tries);
+    if (_rx) _rx->reprogram();
+    return;
+  }
+  const int n = g_deaf_reopens;
+  if (n && t - g_deaf_reopen_ms < std::min<int64_t>(10000LL << std::min(n - 1, 3), 60000)) return;
+  g_deaf_reopens = n + 1;
+  g_deaf_reopen_ms = t;
+  KP_LOGW("radio: still deaf after reprogramming: the adapter is opened again");
+  _reopen_req = true;
 }
 
 std::vector<Radio::Level> Radio::levels_since(double after_s) {
@@ -754,6 +944,86 @@ void Radio::handle_timing(Bank &b) {
   _tl_n = 0;
 }
 
+// The next step of the sweep: 40 MS/s at one fixed gain (the chip's own gain control would put every step on another scale)
+void Radio::analyse_tune() {
+  wsdr::RxSettings s = _rx->settings();
+  s.freq = _an_hz = _an->next_centre();
+  s.centre = 0;
+  s.rate_sel = 1;
+  s.wide = true;
+  s.allow_gapped = false;
+  s.agc = false;
+  s.gain_db = arx::Analyser::kGainDb;
+  _an_step.gain_db = s.gain_db;
+  _an_step.overload = false;
+  _an_step.a.clear();
+  _an_step.b.clear();
+  _an_settle = kSettleBanks;
+  _an_t0 = std::chrono::steady_clock::now(), _an_t1 = {};
+  _an_again = 0;
+  _rx->set(s);
+  std::lock_guard<std::mutex> l(_m);
+  _req_hz = s.freq;
+  _req_rate = s.rate_sel;
+}
+
+void Radio::handle_analyse(Bank &b) {
+  if (!_an || std::fabs(b.centre_hz + b.shift_hz - _an_hz) > 1e3 || b.fs != kFs) return;  // still the step before
+  auto &st = _an_step;
+  const bool cut = b.seq != _an_seq + 1;
+  const int64_t gap = static_cast<int64_t>(b.seq) - static_cast<int64_t>(_an_seq) - 1;
+  _an_seq = b.seq;
+  if (_an_t1.time_since_epoch().count() == 0) _an_t1 = std::chrono::steady_clock::now();
+  if (_an_settle > 0) {
+    _an_settle--;
+    return;
+  }
+  // a few banks lost (USB): carry on over the gap; more than that and this step starts again from here
+  const bool bridge = cut && gap > 0 && gap <= 8 && !st.a.empty();
+  if (!st.a.empty() && cut && !bridge) st.a.clear(), st.b.clear(), _an_again++;
+  const size_t ja = st.a.size(), jb = st.b.size();
+  if (st.a.empty()) {
+    st.a.reserve(arx::Analyser::kCapture);
+    st.b.reserve(arx::Analyser::kCaptureB);
+    st.centre_hz = b.centre_hz;
+  }
+  const size_t ns = b.data.size() / 8;
+  const uint8_t *p = b.data.data();
+  int clipped = 0;
+  for (size_t i = 0; i < ns; i++) {
+    uint64_t w;
+    std::memcpy(&w, p + 8 * i, 8);
+    const int ai = wsdr::la_i(w), aq = wsdr::la_q(w);
+    clipped += std::abs(ai) >= 2040 || std::abs(aq) >= 2040;
+    if (st.a.size() < arx::Analyser::kCapture) st.a.emplace_back(static_cast<int16_t>(ai), static_cast<int16_t>(aq));
+    if (st.b.size() < arx::Analyser::kCaptureB)
+      st.b.emplace_back(static_cast<int16_t>(static_cast<int64_t>(w << 28) >> 52), static_cast<int16_t>(static_cast<int64_t>(w << 16) >> 52));
+  }
+  if (bridge) arx::Analyser::join(st.a, ja), arx::Analyser::join(st.b, jb);
+  if (clipped > static_cast<int>(ns / 100)) {  // more than the adapter can take: this step at a lower gain
+    if (st.gain_db > 1) {
+      st.gain_db = std::max(0.0, st.gain_db - 10);
+      wsdr::RxSettings s = _rx->settings();
+      s.gain_db = st.gain_db;
+      _rx->set(s);
+      st.a.clear(), st.b.clear();
+      _an_settle = kSettleBanks;
+      return;
+    }
+    st.overload = true;
+  }
+  if (st.a.size() < arx::Analyser::kCapture) return;
+  const auto now = std::chrono::steady_clock::now();
+  using msd = std::chrono::duration<double, std::milli>;
+  KP_LOGD("analyser: %.0f MHz, tuned in %.0f ms, heard in %.0f ms (started again %d), gain %.0f dB", st.centre_hz / 1e6, msd(_an_t1 - _an_t0).count(), msd(now - _an_t1).count(), _an_again, st.gain_db);
+  arx::Analyser::Step done = std::move(st);
+  st = {};
+  analyse_tune();  // the chip moves on while this step is worked out
+  _an->add(done);
+  done.a.clear(), done.b.clear();
+  st.a.swap(done.a), st.b.swap(done.b);  // the buffers, for the next step
+}
+
 Radio::Spectrum Radio::spectrum() {
   std::lock_guard<std::mutex> l(_lm);
   return _spectrum;
@@ -827,6 +1097,7 @@ void Radio::decode_loop() {
   set_thread_tag(_tag.c_str());  // the decoder's own threads (decode 2, pictures) carry it
   arx::perf::name_thread(_tag + " decode");
   std::shared_ptr<FrontEnd> cur;
+  std::shared_ptr<arx::FpvdEngine> fd;  // one or the other
   double busy = 0;
   int64_t t0 = now_ms();
   while (!_stop) {
@@ -840,19 +1111,30 @@ void Radio::decode_loop() {
     }
     lowlat_thread();
     const auto ta = std::chrono::steady_clock::now();
-    if (blk.fe != cur) {
-      cur = blk.fe;
+    if (blk.fe != cur || blk.fd != fd) {
+      cur = blk.fe, fd = blk.fd;
       _frames_at_last = 0;
       _fps_t0_ms = now_ms();
     }
     // whole pictures built on a thread of their own: low latency, and two-core decoding (a third core for them)
-    cur->set_async_frames(_lowlat.load(std::memory_order_relaxed) || kp::two_core_decode_on());
+    const bool async = _lowlat.load(std::memory_order_relaxed) || kp::two_core_decode_on();
+    const bool statics = _static.load(std::memory_order_relaxed) && _statics;
     _dec_t = blk.t_s;
-    if (blk.gap) cur->gap(blk.lost);
-    cur->decode(blk.d.data(), blk.d.size(), blk.bad.size() == blk.d.size() ? blk.bad.data() : nullptr);
-    if (_static.load(std::memory_order_relaxed) && _statics) {
-      _snow.update(cur->stats(), blk.d.size(), cur->fs_demod());
-      _snow.feed(blk.d.data(), blk.d.size(), cur->fs_demod(), blk.t_s, [this](const Frame &f) { _statics(f, false); },
+    if (fd) {
+      flush_denormals();
+      fd->set_async(async);
+      if (statics) blk.d = arx::FpvdEngine::samples(*blk.fb);  // (the static is drawn from them below)
+      fd->decode(std::move(blk.fb));
+    } else {
+      cur->set_async_frames(async);
+      if (blk.gap) cur->gap(blk.lost);
+      cur->decode(blk.d.data(), blk.d.size(), blk.bad.size() == blk.d.size() ? blk.bad.data() : nullptr);
+    }
+    const auto stats = [&] { return fd ? fpvd_stats(fd->stats()) : cur->stats(); };
+    if (statics) {
+      const double fs = fd ? fd->fs_demod() : cur->fs_demod();
+      _snow.update(stats(), blk.d.size(), fs);
+      _snow.feed(blk.d.data(), blk.d.size(), fs, blk.t_s, [this](const Frame &f) { _statics(f, false); },
                  _static_lines.load(std::memory_order_relaxed) ? &_lines : nullptr);
     } else {
       _snow.reset();
@@ -864,7 +1146,7 @@ void Radio::decode_loop() {
     }
     const int64_t t = now_ms();
     if (t - _fps_t0_ms >= 1000) {
-      const auto s = cur->stats();
+      const auto s = stats();
       std::lock_guard<std::mutex> l(_m);
       _vstats = s;
       _fps = static_cast<float>((s.frames - _frames_at_last) * 1000.0 / (t - _fps_t0_ms));
@@ -1001,14 +1283,14 @@ std::string Radio::status_json() {
   wsdr::RxStatus rs;
   if (_rx) rs = _rx->status();
   std::lock_guard<std::mutex> l(_m);
-  static const char *modes[] = {"idle", "scan", "watch", "test", "timing"};
+  static const char *modes[] = {"idle", "scan", "watch", "timing", "analyse"};
   o << "{\"open\":" << (_open ? "true" : "false") << ",\"usb3\":" << (_superspeed ? "true" : "false")
-    << ",\"chip\":" << jstr(_chip) << ",\"rx_state\":" << jstr(wsdr::rx_state_name(rs.state))
-    << ",\"rx_error\":" << jstr(rs.error) << ",\"last_fault\":" << jstr(rs.last_fault)
+    << ",\"chip\":" << jstr(_chip) << ",\"rx_state\":" << jstr(_reopen_req ? "error" : wsdr::rx_state_name(rs.state))
+    << ",\"rx_error\":" << jstr(_reopen_req ? "the receiver went deaf" : rs.error) << ",\"last_fault\":" << jstr(rs.last_fault)
     << ",\"mode\":\"" << modes[static_cast<int>(_mode)] << "\",\"freq_hz\":" << _req_hz
     << ",\"watch_hz\":" << _watch_hz << ",\"fs\":" << rs.fs << ",\"banks\":" << _banks.load() << ",\"bytes\":" << _bytes.load()
     << ",\"dropped\":" << _dropped.load() << ",\"decode_dropped\":" << _ddropped.load()
-    << ",\"restarts\":" << rs.restarts << ",\"rx_banks\":" << rs.banks << ",\"unwedged\":" << rs.unwedged
+    << ",\"restarts\":" << rs.restarts << ",\"reprograms\":" << _reprograms.load() << ",\"rx_banks\":" << rs.banks << ",\"unwedged\":" << rs.unwedged << ",\"port_resets\":" << rs.port_resets
     << ",\"mid_drops\":" << rs.mid_drops << ",\"start_drops\":" << rs.start_late_skips
     << ",\"start_retries\":" << rs.start_retries << ",\"gapped\":" << (rs.gapped ? "true" : "false") << ",\"dsp_load\":" << _load << ",\"decode_load\":" << _dload;
   if (_mode == Mode::Scan) o << ",\"scan_step\":" << _step << ",\"scan_steps\":" << _plan.size();

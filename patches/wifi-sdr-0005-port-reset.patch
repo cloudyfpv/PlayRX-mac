@@ -1,0 +1,286 @@
+diff --git a/src/receiver.cpp b/src/receiver.cpp
+index dc837ae..b1a0ac8 100644
+--- a/src/receiver.cpp
++++ b/src/receiver.cpp
+@@ -262,15 +262,22 @@ void Receiver::worker() {
+     try {
+       if (_retune.exchange(false) || ch != _hw_channel || width != _hw_width) {
+         _s->tune(ch, width);
++        // fpvDROID: devourer does not say when a register write is lost, nor that one waited a reset out
++        if (_s->port_reset())
++          throw std::runtime_error("the USB port was reset as it tuned");
+         _hw_channel = ch;
+         _hw_width = width;
+       }
+     } catch (const std::exception &e) {
+       _hw_channel = 0; // devourer may have half-programmed the new channel: tune again next time
+-      if (!_s->reg().alive()) {
++      if (!_s->link_back(std::string("retune: ") + e.what())) {
+         set_state(RxState::Lost, std::string("adapter lost during retune: ") + e.what());
+         break;
+       }
++      if (_s->relink(false)) {
++        std::lock_guard<std::mutex> l(_m);
++        _st.port_resets++;
++      }
+       if (++consecutive_faults >= 5) { // a retune that never succeeds is fatal, like a stream that never runs
+         set_state(RxState::Error, std::string("retune to channel ") + std::to_string(ch) + " keeps failing: " + e.what());
+         break;
+@@ -375,7 +382,10 @@ void Receiver::worker() {
+     {
+       std::lock_guard<std::mutex> l(_m);
+       _st.start_retries += ss.start_retries;
++      _st.port_resets += ss.port_reset;
+     }
++    if (ss.port_reset) // fpvDROID: tune again: a register write lost since is not told of (devourer)
++      _hw_channel = 0;
+     if (ss.error.empty() || _restart || !_active)
+       continue; // settings change or stop
+     // The count and the reason change together: a status() read between them would show a new
+@@ -383,7 +393,7 @@ void Receiver::worker() {
+     RxState next = RxState::Starting;
+     RxGaveUp gave_up = RxGaveUp::No;
+     std::string why = "stream fault (restarting): " + ss.error;
+-    if (!_s->reg().alive()) {
++    if (ss.lost || !_s->reg().alive()) {
+       next = RxState::Lost;
+       why = "adapter lost: " + ss.error;
+     } else if (ss.wedged && !unwedge_tried) {
+diff --git a/src/receiver.h b/src/receiver.h
+index 8fc1a12..a668e51 100644
+--- a/src/receiver.h
++++ b/src/receiver.h
+@@ -39,8 +39,8 @@ inline bool jaguar3_pid(uint16_t pid) { return pid == kPid8812cu || pid == kPid8
+ inline uint16_t model_pid(uint16_t vid, uint16_t pid) {
+   if (vid == 0x0bda)
+     return pid == kPid8812bu || jaguar3_pid(pid) ? pid : 0;
+-  // TP-Link Archer T4U v3, Archer T3U, Archer T3U Plus (RTL8812BU)
+-  if (vid == 0x2357 && (pid == 0x0115 || pid == 0x012d || pid == 0x0138))
++  // TP-Link Archer T4U v3, Archer T3U, Archer T3U Plus, Archer T5U Plus (RTL8812BU)
++  if (vid == 0x2357 && (pid == 0x0115 || pid == 0x012d || pid == 0x0138 || pid == 0x0116))
+     return kPid8812bu;
+   return 0;
+ }
+@@ -133,6 +133,7 @@ struct RxStatus {
+   // fpvDROID: wedges freed without that, since open(): by the onboard program inside the bank (nothing lost, or a
+   // bank), and by the pulse and new start after a wedge that got past it (a restart, counted there too).
+   uint64_t unwedged = 0;
++  uint64_t port_resets = 0; // fpvDROID: times the host reset the adapter's USB port and the Receiver went on with it open
+ };
+ 
+ class Receiver {
+diff --git a/src/rtlreg.h b/src/rtlreg.h
+index ee48658..b343ee0 100644
+--- a/src/rtlreg.h
++++ b/src/rtlreg.h
+@@ -13,10 +13,12 @@
+ 
+ #include <libusb.h>
+ 
++#include <chrono>
+ #include <cstddef>
+ #include <cstdint>
+ #include <stdexcept>
+ #include <string>
++#include <thread>
+ 
+ namespace wsdr {
+ 
+@@ -75,4 +77,24 @@ private:
+ 
+ std::string hex32(uint32_t v);
+ 
++// fpvDROID: how long a chip that has stopped answering is given to come back before its adapter counts as lost, and
++// how often it is asked meanwhile. A USB port that the host resets under the stream has the chip answering again within
++// 0.04 to 0.16 s, on the same handle (fpvDROID's patches/c2h-wedge.md). An adapter that was pulled out is reported that
++// much later.
++inline constexpr std::chrono::milliseconds kLinkBack{500}, kLinkAsk{10};
++
++// Ask `answers` (Reg::alive) until it says yes (true) or kLinkBack is over, and then once more: a question the chip
++// leaves open takes a second by itself (Reg's timeout), and the chip may be back by the end of it.
++template <class Answers> bool answers_again(const Answers &answers) {
++  const auto end = std::chrono::steady_clock::now() + kLinkBack;
++  for (;;) {
++    const bool last = std::chrono::steady_clock::now() >= end;
++    if (answers())
++      return true;
++    if (last)
++      return false;
++    std::this_thread::sleep_for(kLinkAsk);
++  }
++}
++
+ } // namespace wsdr
+diff --git a/src/session.cpp b/src/session.cpp
+index 2574ec5..c35bc7b 100644
+--- a/src/session.cpp
++++ b/src/session.cpp
+@@ -2,6 +2,7 @@
+ #include "session.h"
+ #include "receiver.h" // model_pid
+ 
++#include <chrono>
+ #include <cstdio>
+ #include <cstdlib>
+ #include <stdexcept>
+@@ -41,10 +42,22 @@ static ChannelWidth_t width_of(int bw) {
+ Session::Session(Logger_t logger) : _log(std::move(logger)), _s(_log) {}
+ 
+ Session::~Session() {
++  // fpvDROID: the USB 3 link may sleep again once the session is over (open()). Best effort: the adapter may be gone.
++  if (_reg) {
++    try {
++      allow_link_sleep(true);
++    } catch (...) {
++    }
++  }
+   _reg.reset();
+   _s.close();
+ }
+ 
++void Session::allow_link_sleep(bool allow) {
++  if (_ss && _chip == "RTL8822B")
++    _reg->m8(0xFF08, 0x18, allow ? 0x18 : 0);
++}
++
+ void Session::open(const OpenOpts &o) {
+   if (!o.pid)
+     throw std::invalid_argument("pid required");
+@@ -97,8 +110,8 @@ void Session::open(const OpenOpts &o) {
+       throw OpenError(OpenError::Other, std::string("libusb_open: ") + libusb_error_name(rc));
+   }
+   std::shared_ptr<devourer::UsbDeviceLock> lock;
+-  if (devourer::claim_interface_then_reset(h, devourer::find_wifi_interface(h), _log, o.reset,
+-                                           lock) != 0) {
++  _iface = devourer::find_wifi_interface(h);
++  if (devourer::claim_interface_then_reset(h, _iface, _log, o.reset, lock) != 0) {
+     _s.adopt_handle(h);
+     throw OpenError(OpenError::Busy, "claim failed (adapter busy?)");
+   }
+@@ -134,6 +147,10 @@ void Session::open(const OpenOpts &o) {
+                                      .ChannelOffset = static_cast<uint8_t>(o.bw > 20 ? 1 : 0),
+                                      .ChannelWidth = width_of(o.bw)});
+   _reg = std::make_unique<Reg>(h, _ss);
++  // fpvDROID (wifi-sdr's FINDINGS "USB 3 link sleep"): between two banks a USB 3 host may put the link to sleep (U1, U2).
++  // Waking it takes time out of the next bank, and one wake-up in ~2400 fails, which resets the port. With these
++  // bits clear the chip refuses and the link stays awake. (A USB reset sets them again: after the bring-up, every open.)
++  allow_link_sleep(false);
+ }
+ 
+ void Session::tune(int channel, int bw) {
+@@ -157,4 +174,38 @@ void Session::tune(int channel, int bw) {
+   }
+ }
+ 
++bool Session::link_back(const std::string &fault) {
++  const auto t0 = std::chrono::steady_clock::now();
++  const bool back = answers_again([&] { return _reg->alive(); });
++  const auto took = std::chrono::steady_clock::now() - t0;
++  if (took >= kLinkAsk) // (after most faults the chip answers at once: nothing to say)
++    std::fprintf(stderr, "session: %s: %s %lld ms\n", fault.c_str(),
++                 back ? "the chip answers after" : "no answer from the chip in",
++                 static_cast<long long>(std::chrono::duration_cast<std::chrono::milliseconds>(took).count()));
++  return back;
++}
++
++bool Session::port_reset() { return _ss && _chip == "RTL8822B" && (_reg->r8(0xFF08) & 0x18); }
++
++bool Session::relink(bool stalled) {
++  bool reset = false;
++  int rc;
++  try {
++    reset = port_reset();
++    allow_link_sleep(false);
++#ifdef _WIN32
++    if (!reset && !stalled)
++      return false;
++#else
++    (void)stalled;
++#endif
++    rc = libusb_set_interface_alt_setting(handle(), _iface, 0);
++  } catch (const UsbError &e) { // (it has failed again: the next start finds out)
++    rc = e.code;
++  }
++  std::fprintf(stderr, "session: %sinterface selected again (libusb %d)\n",
++               reset ? "the USB port was reset under the adapter; " : "", rc);
++  return reset;
++}
++
+ } // namespace wsdr
+diff --git a/src/session.h b/src/session.h
+index a0ea797..7df20a2 100644
+--- a/src/session.h
++++ b/src/session.h
+@@ -52,8 +52,27 @@ public:
+   std::string chip() const { return _chip; }
+   // Retune via devourer (full SetMonitorChannel path).
+   void tune(int channel, int bw = 20);
++  // fpvDROID: after a fault (`fault`, for the log): whether the chip answers, given kLinkBack to come back
++  // (answers_again). False: the adapter is lost.
++  bool link_back(const std::string &fault);
++  // fpvDROID: after a fault, once the chip answers: what open() set up on the link, set up again, with the adapter
++  // open. Only with no transfer posted.
++  // - The chip is told to refuse the link's sleep, which a port reset lets it do again.
++  // - The claimed interface is selected again (its alternate setting 0, the only one it has), which has the host set
++  //   up its end of the pipes anew. Play RX: on Windows only after a port reset or an RX-DMA stall (`stalled`): other
++  //   faults there start again without it.
++  // Returns port_reset(), as it was before.
++  bool relink(bool stalled = true);
++  // fpvDROID: whether the host has reset the adapter's port since open() or the last relink(). The chip says so
++  // itself: a USB reset sets the bits of 0xFF08 that both clear. Known of the 8822B on USB 3 only: false elsewhere.
++  // One register read; only between stream runs.
++  bool port_reset();
+ 
+ private:
++  // fpvDROID: 0xFF08 bits 3-4, the 8822B's acceptance of the host's U1 / U2 requests on a USB 3 link: refused by open()
++  // (why: there), allowed again by the destructor. Nothing on other chips or at USB 2.
++  void allow_link_sleep(bool allow);
++  int _iface = 0; // fpvDROID: the interface claimed at open (relink())
+   Logger_t _log;
+   devourer::DeviceSession _s;
+   std::unique_ptr<Reg> _reg;
+diff --git a/src/stream88xx.cpp b/src/stream88xx.cpp
+index 5f2c7cf..21c3017 100644
+--- a/src/stream88xx.cpp
++++ b/src/stream88xx.cpp
+@@ -653,16 +653,22 @@ StreamStats Stream8822b::run(const std::function<bool(const uint8_t *, const Ban
+     st.error = e.what();
+   }
+   st.wall_s = std::chrono::duration<double>(clk::now() - t0).count();
++  // fpvDROID: a run that failed waits for the chip before the chip is put back as it was, below: with the USB link
++  // down none of that would reach it, and the next run would take the registers this one leaves for the chip's own.
++  const bool failed = !st.error.empty();
++  st.lost = failed && !_s.link_back(st.error);
+   try {
+     cpu.halt();
+   } catch (...) {
+   }
+   rd.stop();
+-  if (st.wedged) { // fpvDROID: free the engine for the next start; the Receiver allows that start one try
+-    try {
+-      unwedge(r);
+-    } catch (...) {
+-    }
++  if (failed && !st.lost) { // fpvDROID: made ready for the next start, the reader's transfers all in by now
++    if (st.wedged) // (the Receiver allows that start one try)
++      try {
++        unwedge(r);
++      } catch (...) {
++      }
++    st.port_reset = _s.relink(st.wedged);
+   }
+   la.restore();
+   if (rx)
+diff --git a/src/stream88xx.h b/src/stream88xx.h
+index 232c688..fab3c15 100644
+--- a/src/stream88xx.h
++++ b/src/stream88xx.h
+@@ -76,6 +76,8 @@ struct StreamStats {
+   double late_max_us = 0, ship_max_us = 0, end_max_us = 0;
+   double wall_s = 0;
+   std::string error;       // empty unless the stream stopped on a fault
++  bool lost = false;       // fpvDROID: after the fault the chip did not answer for kLinkBack: the adapter is lost
++  bool port_reset = false; // fpvDROID: the host had reset the adapter's USB port under the run (Session::relink)
+   bool wedged = false;     // fpvDROID: the fault was the C2H wedge; run() has pulsed the RX DMA, so one new start
+                            // may bring the stream back, and if not, opening the adapter again does
+   unsigned rx_pulses = 0;  // fpvDROID: RX DMA pulses the onboard program gave to free a stuck request (unwedge_us)

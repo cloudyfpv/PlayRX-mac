@@ -13,15 +13,20 @@
 
 #include <libusb.h>
 
+#include <chrono>
 #include <cstddef>
 #include <cstdint>
 #include <stdexcept>
 #include <string>
+#include <thread>
 
 namespace wsdr {
 
 struct UsbError : std::runtime_error {
-  using std::runtime_error::runtime_error;
+  // Play RX (wifi-sdr-0016, after snokvist/wifi-sdr 0664576): the libusb error (LIBUSB_ERROR_*), 0 if none applies
+  // (a short transfer, a stuck DDMA)
+  explicit UsbError(const std::string &what, int code = 0) : std::runtime_error(what), code(code) {}
+  int code;
 };
 
 class Reg {
@@ -71,5 +76,25 @@ private:
 };
 
 std::string hex32(uint32_t v);
+
+// fpvDROID: how long a chip that has stopped answering is given to come back before its adapter counts as lost, and
+// how often it is asked meanwhile. A USB port that the host resets under the stream has the chip answering again within
+// 0.04 to 0.16 s, on the same handle (fpvDROID's patches/c2h-wedge.md). An adapter that was pulled out is reported that
+// much later.
+inline constexpr std::chrono::milliseconds kLinkBack{500}, kLinkAsk{10};
+
+// Ask `answers` (Reg::alive) until it says yes (true) or kLinkBack is over, and then once more: a question the chip
+// leaves open takes a second by itself (Reg's timeout), and the chip may be back by the end of it.
+template <class Answers> bool answers_again(const Answers &answers) {
+  const auto end = std::chrono::steady_clock::now() + kLinkBack;
+  for (;;) {
+    const bool last = std::chrono::steady_clock::now() >= end;
+    if (answers())
+      return true;
+    if (last)
+      return false;
+    std::this_thread::sleep_for(kLinkAsk);
+  }
+}
 
 } // namespace wsdr

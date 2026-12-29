@@ -72,9 +72,12 @@ struct StreamStats {
   unsigned start_retries = 0; // starts repeated because the first packet never came (issue #2)
   unsigned start_late_skips = 0; // AnalogRX: late banks dropped at the start of a run (behind a USB hub)
   unsigned mid_drops = 0;        // Play League: banks dropped mid-run (shipped late / overrun) instead of a restart
+  unsigned parts_off = 0;        // Play RX: banks whose parts' stamps were no times of the bank
   double late_max_us = 0, ship_max_us = 0, end_max_us = 0;
   double wall_s = 0;
   std::string error;       // empty unless the stream stopped on a fault
+  bool lost = false;       // fpvDROID: after the fault the chip did not answer for kLinkBack: the adapter is lost
+  bool port_reset = false; // fpvDROID: the host had reset the adapter's USB port under the run (Session::relink)
   bool wedged = false;     // fpvDROID: the fault was the C2H wedge; run() has pulsed the RX DMA, so one new start
                            // may bring the stream back, and if not, opening the adapter again does
   unsigned rx_pulses = 0;  // fpvDROID: RX DMA pulses the onboard program gave to free a stuck request (unwedge_us)

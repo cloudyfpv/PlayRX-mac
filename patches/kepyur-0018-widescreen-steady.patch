@@ -1,0 +1,105 @@
+diff --git a/native/dsp/video.cpp b/native/dsp/video.cpp
+index 37eb2cb..f33da7a 100644
+--- a/native/dsp/video.cpp
++++ b/native/dsp/video.cpp
+@@ -398,7 +398,8 @@ private:
+   uint64_t frames_out = 0, fields_seen = 0;
+   // AnalogRX widescreen signal (vbi_line): the shape the camera says it sends
+   std::atomic<int> wide_state{-1};  // -1 none heard, 0 4:3, 1 16:9 (squeezed into the 4:3 picture)
+-  int vbi_cand = -1, vbi_run = 0;
++  int64_t vbi_cand = -1;
++  int vbi_run = 0;
+   uint64_t vbi_done = ~0ull, vbi_heard = 0;
+   std::vector<uint32_t> hist;
+   double hlo = -8, hhi = 8;
+@@ -696,9 +697,11 @@ private:
+   // above the picture: PAL WSS (EN 300 294, line 23: run-in + start code at 5 MHz elements from ~11 us, then
+   // biphase bits; bits 0-3 = 1110 is "16:9 full format") or NTSC ID-1 (IEC 61880, line 20: reference bits 1 0 at
+   // fsc/8 from ~11.2 us, then 20 bits; bit 1 = 16:9, bit 2 = letterbox, bits 15-20 a CRC-6). The few lines around
+-  // the first picture line are tried once per field (timing searched +-1.5 us); three alike in a row set
+-  // wide_state, ~3 s without one clears it.
+-  void vbi_line(double ls) {
++  // the first picture line are tried once per field (timing searched +-1.5 us). Noise and picture detail pass ID-1's
++  // short check by luck now and then, so its bits have to be clean (two levels, at the right heights), and the same
++  // whole message has to come kVbiAlike times: that sets wide_state, ~3 s without it clears it.
++  static constexpr int kVbiAlike = 6;
++  void vbi_line(double ls, int k) {
+     const double us = 1e-6 * fs;
+     const float white = blank + 2.5f * (blank - tip), yscale = 1.f / (white - blank);
+     const auto y_at = [&](double t_us, float &y) {
+@@ -710,6 +713,7 @@ private:
+       return true;
+     };
+     int result = -1;
++    unsigned msg = 0;  // the whole message, and the line it was on
+     if (std_ == &kPal) {
+       static const char *kHead = "11111000111000111000111000111" "000111100011110000011111";  // run-in, start code
+       constexpr int kN = 53 + 4 * 6;
+@@ -737,6 +741,7 @@ private:
+           ones += bits[b];
+           clear = clear && std::fabs(s1 - s2) > 0.9f * (hi - lo);
+         }
++        for (int b = 0; b < 4; b++) msg = msg << 1 | static_cast<unsigned>(bits[b]);
+         if (clear && ones % 2 == 1) result = bits[0] && bits[1] && bits[2] && !bits[3] ? 1 : 0;  // odd parity
+       }
+     } else {
+@@ -746,11 +751,24 @@ private:
+       for (double off = -1.5; off <= 1.5 && result < 0; off += 0.1) {
+         float lo = 1e9f, hi = -1e9f;
+         bool ok = true;
+-        for (int i = 0; i < kN && ok; i++) ok = y_at(11.2 + off + (i + 0.5) * Tb, e[i]), lo = std::min(lo, e[i]), hi = std::max(hi, e[i]);
++        for (int i = 0; i < kN && ok; i++) {
++          e[i] = 0;
++          for (int j = 0; j < 7 && ok; j++) {  // the mean over the middle of the bit
++            float y = 0;
++            ok = y_at(11.2 + off + (i + 0.2 + 0.1 * j) * Tb, y), e[i] += y / 7;
++          }
++          lo = std::min(lo, e[i]), hi = std::max(hi, e[i]);
++        }
+         if (!ok || hi - lo < 0.3f) continue;
+         const float th = 0.5f * (lo + hi);
+-        int bit[kN];
+-        for (int i = 0; i < kN; i++) bit[i] = e[i] > th;
++        int bit[kN], ones = 0;
++        float m1 = 0, m0 = 0;
++        for (int i = 0; i < kN; i++) bit[i] = e[i] > th, ones += bit[i], (bit[i] ? m1 : m0) += e[i];
++        m1 /= ones, m0 /= kN - ones;  // (both levels are there: hi > th > lo)
++        if (std::fabs(m0) > 0.2f || m1 < 0.4f || m1 > 1.1f) continue;  // blanking and 70 IRE
++        bool clean = true;
++        for (int i = 0; i < kN && clean; i++) clean = std::fabs(e[i] - (bit[i] ? m1 : m0)) < 0.3f * (m1 - m0);
++        if (!clean) continue;
+         if (!bit[0] || bit[1]) continue;  // reference 1 0
+         unsigned crc = 0x3f;              // CRC-6, x^6 + x + 1, preset to ones, over bits 1-14
+         for (int i = 2; i < 16; i++) {
+@@ -760,21 +778,25 @@ private:
+         }
+         unsigned got = 0;
+         for (int i = 16; i < 22; i++) got = got << 1 | static_cast<unsigned>(bit[i]);
++        for (int i = 2; i < 22; i++) msg = msg << 1 | static_cast<unsigned>(bit[i]);
+         if (got == crc) result = bit[2] && !bit[3] ? 1 : 0;  // 16:9, not letterboxed
+       }
+     }
+     if (result < 0) return;
+-    vbi_done = fields_seen;
+-    vbi_heard = fields_seen;
+-    if (result == vbi_cand) vbi_run++;
+-    else vbi_cand = result, vbi_run = 1;
+-    if (vbi_run >= 3) wide_state.store(result, std::memory_order_relaxed);
++    const int64_t cand = static_cast<int64_t>(msg) << 4 | (k + 8);
++    if (cand == vbi_cand) {
++      vbi_done = vbi_heard = fields_seen;
++      vbi_run = std::min(vbi_run + 1, 2 * kVbiAlike);
++      if (vbi_run >= kVbiAlike) wide_state.store(result, std::memory_order_relaxed);
++    } else if (--vbi_run <= 0) {
++      vbi_cand = cand, vbi_run = 1;
++    }
+   }
+ 
+   void render_line(double ls, bool locked_line) {
+     if (cur_field < 0) return;
+     const int64_t k = static_cast<int64_t>(line_idx) - field_line0 - std_->skip;
+-    if (locked_line && k >= -4 && k <= 1 && vbi_done != fields_seen) vbi_line(ls);  // AnalogRX widescreen signal
++    if (locked_line && k >= -4 && k <= (std_ == &kPal ? 1 : -1) && vbi_done != fields_seen) vbi_line(ls, static_cast<int>(k));  // AnalogRX widescreen signal
+     if (k < 0 || k >= std_->active) return;
+     if (line_lost(ls)) return;  // AnalogRX: inside a bridged gap (gap_fill): the row keeps what it had
+     if (locked_line) measure_levels(ls);

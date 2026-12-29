@@ -32,19 +32,19 @@ constexpr float kCarrierRate = 1.0f / 64, kCarrierWorse = 1.5f;
 
 // The doubts of n cells of a picture symbol, added over their stream bits (and the same as the carrier's: those of
 // the carriers that run worse are CarrierNoise's to add). z: their equalized points (re, im pairs), from the lowest
-// carrier up, but for the scale k (FrontEnd::Equalized::scale); c: their stream bits from the highest carrier down, as
+// carrier up; c: their stream bits from the highest carrier down, as
 // FrontEnd::take_cells lays them out (z's first cell's at c[n - 1]). u: a / 2 s2, from the symbol's error (a sign
 // bit's t is 4 u |x|, a level bit's 2 u times its margin). No branches: vectorises.
-void add_doubts(const float *z, int n, float k, float u, uint8_t *c);
+void add_doubts(const float *z, int n, float u, uint8_t *c);
 
 // Each carrier's own noise against its symbols', and the carrier's doubts of the cells of those that run worse.
 class CarrierNoise {
  public:
   // After add_doubts, of a picture symbol's band (EqIn::NB carriers, -444 to 444): z as add_doubts takes them, the
-  // whole band, its centre carrier and those above it on scale[1]; cell: 1 for each carrier with a cell in the
+  // whole band; cell: 1 for each carrier with a cell in the
   // symbol's pilot phase (tables.h DATA_CELL); inv_mean: 1 over the symbol's squared error a cell (u = 0.447 of it);
   // c: as add_doubts has it. Every kCarrierEvery-th symbol it measures, the rest only add.
-  void add_doubts(const float *z, const float *scale, const uint8_t *cell, float inv_mean, float u, uint8_t *c);
+  void add_doubts(const float *z, const uint8_t *cell, float inv_mean, float u, uint8_t *c);
 
  private:
   std::vector<float> err_;        // per carrier of the band: its error against its symbols' (none yet: empty)

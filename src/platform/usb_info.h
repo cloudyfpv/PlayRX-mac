@@ -124,9 +124,11 @@ struct DriverProblem {
   std::string port;     // libusb's port path ("5.1"), as AdapterInfo::port
 };
 
-// Every RTL8812BU on the bus whose driver is not WinUSB (or libusbK / libusb0, which libusb also opens).
+// Every RTL8812BU plugged in (not one built into the PC) whose driver is not WinUSB (or libusbK / libusb0, which libusb also opens).
+// receivers: gets the driver files (oemNN.inf) of the ones that are right, never to be removed.
 inline std::vector<DriverProblem> adapter_driver_problems(
-    const std::vector<std::wstring> &ids = {L"VID_0BDA&PID_B812", L"VID_2357&PID_0115", L"VID_2357&PID_012D", L"VID_2357&PID_0138"}) {
+    std::vector<std::string> *receivers = nullptr,
+    const std::vector<std::wstring> &ids = {L"VID_0BDA&PID_B812", L"VID_2357&PID_0115", L"VID_2357&PID_0116", L"VID_2357&PID_012D", L"VID_2357&PID_0138"}) {
   using namespace usb_info_detail;
   std::vector<DriverProblem> out;
   HDEVINFO set = SetupDiGetClassDevsW(nullptr, L"USB", nullptr, DIGCF_PRESENT | DIGCF_ALLCLASSES);
@@ -141,7 +143,17 @@ inline std::vector<DriverProblem> adapter_driver_problems(
     std::wstring svc = prop(d.DevInst, DEVPKEY_Device_Service);
     std::wstring up = svc;
     for (auto &c : up) c = static_cast<wchar_t>(towupper(c));
-    if (up == L"WINUSB" || up == L"LIBUSBK" || up == L"LIBUSB0") continue;
+    if (up == L"WINUSB" || up == L"LIBUSBK" || up == L"LIBUSB0") {
+      std::string inf = narrow(prop(d.DevInst, DEVPKEY_Device_DriverInfPath).c_str());
+      for (auto &c : inf) c = static_cast<char>(tolower(static_cast<unsigned char>(c)));
+      if (receivers && !inf.empty() && std::find(receivers->begin(), receivers->end(), inf) == receivers->end()) receivers->push_back(inf);
+      continue;
+    }
+    // part of the PC itself (a laptop's own Wi-Fi card): its Wi-Fi driver is right, never point at it
+    DEVPROP_BOOLEAN inside = DEVPROP_FALSE;
+    DEVPROPTYPE pt = 0;
+    ULONG pn = sizeof(inside);
+    if (CM_Get_DevNode_PropertyW(d.DevInst, &DEVPKEY_Device_InLocalMachineContainer, &pt, reinterpret_cast<PBYTE>(&inside), &pn, 0) == CR_SUCCESS && pt == DEVPROP_TYPE_BOOLEAN && inside) continue;
     DriverProblem p;
     std::wstring name = prop(d.DevInst, DEVPKEY_Device_FriendlyName);
     if (name.empty()) name = prop(d.DevInst, DEVPKEY_Device_DeviceDesc);
@@ -205,7 +217,7 @@ inline std::string cpu_name() {  // "AMD Ryzen 7 5800X 8-Core Processor"
 struct DriverProblem {
   std::string name, inf, service, port;
 };
-inline std::vector<DriverProblem> adapter_driver_problems() { return {}; }
+inline std::vector<DriverProblem> adapter_driver_problems(std::vector<std::string> * = nullptr) { return {}; }
 inline std::string usb_controller(uint16_t, uint16_t, const std::string &) { return ""; }
 inline PowerInfo power_info() { return {}; }
 inline std::string cpu_name() { return ""; }

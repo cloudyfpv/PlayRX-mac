@@ -2,6 +2,7 @@
 #include "session.h"
 #include "receiver.h" // model_pid
 
+#include <chrono>
 #include <cstdio>
 #include <cstdlib>
 #include <stdexcept>
@@ -41,8 +42,20 @@ static ChannelWidth_t width_of(int bw) {
 Session::Session(Logger_t logger) : _log(std::move(logger)), _s(_log) {}
 
 Session::~Session() {
+  // fpvDROID: the USB 3 link may sleep again once the session is over (open()). Best effort: the adapter may be gone.
+  if (_reg) {
+    try {
+      allow_link_sleep(true);
+    } catch (...) {
+    }
+  }
   _reg.reset();
   _s.close();
+}
+
+void Session::allow_link_sleep(bool allow) {
+  if (_ss && _chip == "RTL8822B")
+    _reg->m8(0xFF08, 0x18, allow ? 0x18 : 0);
 }
 
 void Session::open(const OpenOpts &o) {
@@ -97,8 +110,8 @@ void Session::open(const OpenOpts &o) {
       throw OpenError(OpenError::Other, std::string("libusb_open: ") + libusb_error_name(rc));
   }
   std::shared_ptr<devourer::UsbDeviceLock> lock;
-  if (devourer::claim_interface_then_reset(h, devourer::find_wifi_interface(h), _log, o.reset,
-                                           lock) != 0) {
+  _iface = devourer::find_wifi_interface(h);
+  if (devourer::claim_interface_then_reset(h, _iface, _log, o.reset, lock) != 0) {
     _s.adopt_handle(h);
     throw OpenError(OpenError::Busy, "claim failed (adapter busy?)");
   }
@@ -134,6 +147,10 @@ void Session::open(const OpenOpts &o) {
                                      .ChannelOffset = static_cast<uint8_t>(o.bw > 20 ? 1 : 0),
                                      .ChannelWidth = width_of(o.bw)});
   _reg = std::make_unique<Reg>(h, _ss);
+  // fpvDROID (wifi-sdr's FINDINGS "USB 3 link sleep"): between two banks a USB 3 host may put the link to sleep (U1, U2).
+  // Waking it takes time out of the next bank, and one wake-up in ~2400 fails, which resets the port. With these
+  // bits clear the chip refuses and the link stays awake. (A USB reset sets them again: after the bring-up, every open.)
+  allow_link_sleep(false);
 }
 
 void Session::tune(int channel, int bw) {
@@ -155,6 +172,40 @@ void Session::tune(int channel, int bw) {
       _reg->w32(lssi, (0x18u << 20) | rf18);
     }
   }
+}
+
+bool Session::link_back(const std::string &fault) {
+  const auto t0 = std::chrono::steady_clock::now();
+  const bool back = answers_again([&] { return _reg->alive(); });
+  const auto took = std::chrono::steady_clock::now() - t0;
+  if (took >= kLinkAsk) // (after most faults the chip answers at once: nothing to say)
+    std::fprintf(stderr, "session: %s: %s %lld ms\n", fault.c_str(),
+                 back ? "the chip answers after" : "no answer from the chip in",
+                 static_cast<long long>(std::chrono::duration_cast<std::chrono::milliseconds>(took).count()));
+  return back;
+}
+
+bool Session::port_reset() { return _ss && _chip == "RTL8822B" && (_reg->r8(0xFF08) & 0x18); }
+
+bool Session::relink(bool stalled) {
+  bool reset = false;
+  int rc;
+  try {
+    reset = port_reset();
+    allow_link_sleep(false);
+#ifdef _WIN32
+    if (!reset && !stalled)
+      return false;
+#else
+    (void)stalled;
+#endif
+    rc = libusb_set_interface_alt_setting(handle(), _iface, 0);
+  } catch (const UsbError &e) { // (it has failed again: the next start finds out)
+    rc = e.code;
+  }
+  std::fprintf(stderr, "session: %sinterface selected again (libusb %d)\n",
+               reset ? "the USB port was reset under the adapter; " : "", rc);
+  return reset;
 }
 
 } // namespace wsdr

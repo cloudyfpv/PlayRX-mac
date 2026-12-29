@@ -1,6 +1,8 @@
 // AnalogRX app: shell (race bar, navigation) and views. Talks to the engine over the JSON API.
 import {$, $$, esc, get, post, toast, ask, copy, fit, cssVar, every, video, multiSelect, events} from './arx.js';
 import {logFor, cmpVer} from './changelog.js';
+import {view as analyserView} from './analyser.js';
+import {showDriverSteps, simpleSteps, driverFiles, copyText} from './driver.js';
 
 // ---------------------------------------------------------------- shared state
 const S = {state: null, race: null, channels: [], settings: {bands: ['R']}};
@@ -31,7 +33,8 @@ async function pollState() {
 
 const STATE_LABEL = {
   locked: ['已锁定', 'pill-good'], no_signal: ['无信号', 'pill-warn'], opening: ['正在打开网卡', 'pill-accent'],
-  no_adapter: ['未检测到网卡', 'pill-bad'], error: ['网卡错误', 'pill-bad'], closed: ['已关闭', ''],
+  no_adapter: ['未检测到网卡', 'pill-bad'], reconnecting: ['正在重连', 'pill-warn'], error: ['网卡错误', 'pill-bad'], closed: ['已关闭', ''],
+  analyser: ['信号分析器', 'pill-accent'],
   timing: ['仅计时', 'pill-good'], rotorhazard: ['RotorHazard', 'pill-good'],
   usb_live: ['USB 画面', 'pill-good'], usb_wait: ['USB：无画面', 'pill-warn'], usb_error: ['USB 画面错误', 'pill-bad'],
   net_live: ['转发节点', 'pill-good'], net_wait: ['转发节点：无画面', 'pill-warn'], net_error: ['无法连接转发节点', 'pill-bad'],
@@ -79,8 +82,8 @@ function abInfo(p) {
 // Record signal: how long. Analog at 20 MS/s gets more, to catch a picture breaking up; the rest is twice the data
 const recSecs = p => p.system === 'hdzero' || S.settings.msps === 40 ? 1 : 3;
 // How an adapter's two antennas are used (settings antennas): the Live page and Settings → Receivers
-const ANT_OPTIONS = '<option value="diversity">分集接收</option><option value="fusion">融合</option><option value="off">单天线</option>';
-const antToast = () => ({diversity: '分集接收：合并两根天线', fusion: '融合：两根天线分别降噪后再合并', off: '单天线：仅使用天线 A'})[S.settings.antennas]
+const ANT_OPTIONS = '<option value="diversity">分集接收</option><option value="fusion">融合</option><option value="fpvdroid">fpvDROID</option><option value="off">单天线</option>';
+const antToast = () => ({diversity: '分集接收：合并两根天线', fusion: '融合：两根天线分别降噪后再合并', fpvdroid: 'fpvDROID：独立解码器，专为弱信号设计', off: '单天线：仅使用天线 A'})[S.settings.antennas]
   + (S.settings.diversity && !isRx() ? '。计时使用 A/B 中较优信号' : '');
 const usedSlots = () => (S.state ? S.state.slots.filter(s => s.used) : []);
 const raceOf = n => S.race?.pilots[n - 1];
@@ -104,91 +107,18 @@ const chosen = select => ({channel: select.value, mhz: Number(select.selectedOpt
 
 
 // Windows Update can put Realtek's own Wi-Fi driver on a receiver adapter (it outranks WinUSB): the adapter then
-// shows at USB 2, "too slow", and never opens. A banner says so on every page; the steps are on the Adapters page.
-// The steps are README.md's "Adapter stopped working after a Windows update": change both together. inf: this PC's
-// driver file when the app has found it, else the placeholder oemNN.inf.
-const DRV_SEE = "Get-CimInstance Win32_PnPSignedDriver | Where-Object DeviceID -match 'VID_0BDA&PID_B812|VID_2357&PID_(0115|012D|0138)' | Format-List DeviceName, DriverProviderName, DriverVersion, InfName";
-const DRV_FIND = "pnputil /enum-drivers | Select-String -Context 1,5 'netrtwlanu'";
-const drvUses = inf => `Get-CimInstance Win32_PnPSignedDriver | Where-Object InfName -eq '${inf}' | Format-List DeviceName, DeviceID`;
-const drvDelete = inf => `pnputil /delete-driver ${inf} /uninstall /force`;
-const driverFiles = () => [...new Set((S.state?.driver_problems || []).map(p => p.inf).filter(f => /^oem\d+\.inf$/i.test(f)))];
+// shows at USB 2, "too slow", and never opens. A banner says so on every page; the steps (driver.js) are on the
+// Adapters page.
 const copyRow = c => `<div class="drv-cmd"><code class="mono">${esc(c)}</code><button class="btn btn-sm" data-copy="${esc(c)}">复制</button></div>`;
-async function copyClick(e) {
+function copyClick(e) {
   const b = e.target.closest('[data-copy]');
-  if (!b) return;
-  try { await navigator.clipboard.writeText(b.dataset.copy); toast('已复制'); } catch { prompt('请复制：', b.dataset.copy); }
+  if (b) copyText(b.dataset.copy);
 }
-function driverSteps() {
-  const app = esc(S.state?.product || 'Play RX-cn'), found = driverFiles(), infs = found.length ? found : ['oemNN.inf'];
-  const row = (k, good, bad) => `<tr><td>${k}</td><td class="mono">${good}</td><td class="mono">${bad}</td></tr>`;
-  return `
-    <p>Windows 更新可能会悄悄给网卡装上 Realtek 自己的 Wi-Fi 驱动，且 Windows 会优先使用它而不是 WinUSB。
-      此时网卡会显示 <b>USB 2 · 速率过慢</b> 或 <b>驱动错误</b>，无法出图，还可能不断重新枚举。
-      电脑自身的 Wi-Fi 使用不同驱动，不受以下步骤影响。</p>
-    ${found.length ? `<p class="drv-found">本机需要移除的驱动文件是 <b class="mono">${found.map(esc).join(', ')}</b>，已自动填入下方命令。</p>` : ''}
-    <ol class="drv-steps">
-      <li><b>检查每块网卡当前使用的驱动。</b> 插上网卡，打开 <b>终端</b>（右键点击开始按钮），运行：
-        ${copyRow(DRV_SEE)}
-        <table class="table drv-table"><thead><tr><th></th><th>正常（接收机驱动）</th><th>异常（Wi-Fi 驱动）</th></tr></thead><tbody>
-          ${row('DriverProviderName', 'libwdi', '其他值，通常是 Realtek')}
-          ${row('DriverVersion', '6.1.7600.16385', '其他版本号，例如 1030.52.1216.2025')}
-        </tbody></table>
-        <p><span class="mono">InfName</span> 是该驱动的文件名。如果每块网卡都正常，则问题不在驱动：请换一个 USB 3 端口试试。</p>
-        <p>不使用终端：在<b>设备管理器</b>中，正常的网卡位于<b>通用串行总线设备</b>下，异常的网卡位于<b>网络适配器</b>下，
-        名称类似 <i>Realtek 8812BU Wireless LAN 802.11ac USB NIC</i> 或 <i>TP-Link Wireless MU-MIMO USB Adapter</i>。
-        右键 → 属性 → <b>驱动程序</b>选项卡可查看提供程序与版本。</p></li>
-      <li><b>找到驱动文件。</b> 在同一终端窗口中运行：
-        ${copyRow(DRV_FIND)}
-        <pre class="drv-out mono">  <b>Published Name:     oemNN.inf</b>          ← 要移除的文件
-&gt; Original Name:      netrtwlanu.inf     ← Realtek 的 Wi-Fi 驱动
-  Provider Name:      Realtek ...
-  Driver Version:     (date) 1030.x</pre>
-        <p><b>NN 在每台电脑上都不一样</b>，而且可能变化：请务必使用现在看到的编号，不要照抄别人的电脑、截图或上次的编号。
-        如果没有输出任何内容，说明 Windows 没有这样的文件需要移除，请直接跳到第 5 步。</p>
-        <p class="drv-careful">切勿删除原始名称为 <span class="mono">rtl8812bu_winusb.inf</span> 或
-        <span class="mono">802.11ac_nic.inf</span>（提供程序为 libwdi）的文件：那些是接收机驱动。</p></li>
-      <li><b>确保只有这些网卡使用它</b>（少数笔记本内置了 USB Realtek Wi-Fi 芯片）${found.length ? '' : '（把 NN 换成你自己的编号）'}：
-        ${infs.map(f => copyRow(drvUses(f))).join('')}
-        <p>列出的每个 <span class="mono">DeviceID</span> 都应包含 <span class="mono">VID_0BDA&amp;PID_B812</span>，或
-        <span class="mono">VID_2357&amp;PID_</span> 搭配 <span class="mono">0115</span>、<span class="mono">012D</span>、<span class="mono">0138</span>。
-        没有列出任何设备也可以。若出现其他设备：请停止，不要删除。</p></li>
-      <li><b>移除它。</b> 打开 <b>终端（管理员）</b>（右键点击开始按钮），粘贴以下命令${found.length ? '' : '（带上你自己的编号）'}，先关闭 ${app}，再按回车：
-        ${infs.map(f => copyRow(drvDelete(f))).join('')}
-        <p>提示「驱动程序包已删除」即为成功。（从此处开始必须关闭本应用：<b>复制全部步骤</b>会把步骤放到剪贴板，方便粘贴到记事本中查看。）</p></li>
-      <li><b>重新装回收接机驱动。</b> 保持 ${app} 关闭、所有网卡插好，从开始菜单运行
-        <b>${app} - Set up adapters</b>。然后拔下网卡再插回，启动 ${app}。</li>
-      <li><b>重新检查。</b> 再次运行第 1 步的命令：每块网卡现在都应显示 <span class="mono">libwdi</span> 与
-        <span class="mono">6.1.7600.16385</span>。</li>
-    </ol>
-    <p><b>阻止它再次被安装</b>（Windows 专业版）：运行 <span class="mono">gpedit.msc</span> → 计算机配置 → 管理模板 → Windows
-      组件 → Windows 更新 → 管理 Windows 更新提供的更新 → <b>Windows 更新时不包含驱动程序</b> → 已启用。
-      这也会停止通过 Windows 更新安装其他驱动，请自行权衡。Windows 家庭版没有此设置：若问题重现请重复上述步骤。</p>`;
+function openDriverHelp() {
+  const d = $('#drv-help');
+  if (d) d.open = true, d.scrollIntoView({block: 'start'});
 }
-// The steps as plain text: the app has to be closed partway through them.
-function driverStepsText() {
-  const d = document.createElement('div');
-  d.innerHTML = driverSteps();
-  for (const b of d.querySelectorAll('button')) b.remove();
-  const line = n => n.textContent.replace(/\s+/g, ' ').trim();
-  const out = [];
-  const walk = (n, no) => {
-    let buf = '';
-    const flush = () => { const t = buf.replace(/\s+/g, ' ').trim(); if (t) out.push(no + t); if (t) no = ''; buf = ''; };
-    for (const c of n.childNodes) {
-      if (c.nodeType !== 1) { buf += c.textContent; continue; }
-      if (c.matches('p')) { flush(); out.push(line(c)); }
-      else if (c.matches('.drv-cmd')) { flush(); out.push('    ' + c.textContent.trim()); }
-      else if (c.matches('pre')) { flush(); out.push(c.textContent.replace(/^/gm, '    ')); }
-      else if (c.matches('table')) { flush(); for (const r of c.querySelectorAll('tbody tr')) out.push(`    ${r.cells[0].textContent}: 正常 = ${r.cells[1].textContent}；异常 = ${r.cells[2].textContent}`); }
-      else if (c.matches('ol')) { flush(); [...c.children].forEach((li, i) => { out.push(''); walk(li, `${i + 1}. `); }); out.push(''); }
-      else buf += c.textContent;
-    }
-    flush();
-  };
-  walk(d, '');
-  return out.join('\r\n').trim() + '\r\n';
-}
-$('#drv-warn').addEventListener('click', e => { if (e.target.closest('a')) $('#drv-help')?.scrollIntoView({block: 'start'}); });  // (already on that page)
+document.addEventListener('click', e => { if (e.target.closest('a[href="#/adapters/driver"]')) openDriverHelp(); });  // (already on that page)
 function renderDriverWarn() {
   const box = $('#drv-warn'), probs = S.state?.driver_problems || [];
   const sig = JSON.stringify(probs);
@@ -196,7 +126,7 @@ function renderDriverWarn() {
   box.dataset.sig = sig;
   box.classList.toggle('hidden', !probs.length);
   if (!probs.length) { box.innerHTML = ''; return; }
-  const infs = driverFiles();
+  const infs = driverFiles(S.state);
   const who = probs.map(p => `<b>${esc(p.name || 'RTL8812BU')}</b>${p.port ? ` <span class="faint">(端口 ${esc(p.port)})</span>` : ''}`).join(', ');
   box.innerHTML = `<div class="drv-row"><div><div class="drv-head">${probs.length > 1 ? `${probs.length} 块网卡` : '有一块网卡'} 被 Windows 装成了 Wi-Fi 驱动，而不是接收机驱动</div>
     <div>Windows 更新替换了 ${who} 的驱动，导致它显示为 USB 2 而无法使用。${infs.length ? `本机需要移除的驱动文件：<b class="mono">${infs.map(esc).join(', ')}</b>。` : ''}</div></div>
@@ -287,7 +217,7 @@ function route() {
   document.body.classList.toggle('node-mode', nodeMode);
   const name = name0 || (nodeMode ? 'node' : S.state?.edition === 'rx' ? 'live' : 'dash');  // Play League opens on the Dashboard; a feed node on its page
   const rxOff = false;  // the racing views are not in Play RX
-  const nodeOff = nodeMode && !['node', 'live', 'pilots', 'adapters', 'settings', 'log', 'news', 'timing'].includes(name);  // a feed node: no racing pages (Timing: view only)
+  const nodeOff = nodeMode && !['node', 'live', 'pilots', 'adapters', 'analyser', 'settings', 'log', 'news', 'timing'].includes(name);  // a feed node: no racing pages (Timing: view only)
   const view = nodeOff ? 'node' : views[name] && !rxOff ? name : 'live';
   $$('#nav .nav-item').forEach(a => a.classList.toggle('active', a.dataset.view === view));
   if (current?.unmount) current.unmount();
@@ -312,7 +242,8 @@ views.live = (el, arg) => {
       <span class="faint live-hint">点击画面单独显示 · F11 全屏</span>
       <button class="btn hidden" id="live-rec"><i class="rec-dot"></i><span></span></button>
       <button class="btn hidden" id="live-ll" title="低延迟：将点击的画面（或第一路）放到独立窗口，每收到一行就立即绘制，而不是等整幅画面。在该窗口按 F11 或双击可全屏，延迟最低。"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" style="vertical-align:-3px;margin-right:4px"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>低延迟</span></button>
-      <select class="select" id="live-ant" aria-label="天线模式" title="设置每块网卡的两根天线如何合成画面，适用于所有画面。&#10;分集接收：两路相加，信号较强的一路权重更高。&#10;融合：先分别降噪再合并，适合弱信号或墙面/地面反射场景，占用更多处理器性能。&#10;单天线：仅使用天线 A。">${ANT_OPTIONS}</select>
+      <select class="select" id="live-ant" aria-label="天线模式" title="设置每块网卡的两根天线如何合成画面，适用于所有画面。&#10;分集接收：两路相加，信号较强的一路权重更高。&#10;融合：先分别降噪再合并，适合弱信号或墙面/地面反射场景，占用更多处理器性能。&#10;fpvDROID：fpvDROID 应用的模拟解码器，自带双天线合成方式，专为弱信号设计，CPU 占用最低。&#10;单天线：仅使用天线 A。">${ANT_OPTIONS}</select>
+      <select class="select hidden" id="live-shape" aria-label="画面比例"><optgroup label="画面比例"><option value="0">自动</option><option value="1">4:3</option><option value="2">16:9</option></optgroup><option value="" hidden>混合</option></select>
       <button class="btn" id="live-hd" title="所有画面启用高清：画面更稳定（OSD 文字、天空等静止区域更干净），远距离噪点更少。不增加延迟。开启时高亮显示，每路约占用 1/5 个 CPU 核心。（锐化 OSD 在「设置 → 画面」中。）">HD</button>
       <span class="faint hidden" id="live-llstat" title="应用内延迟：从 USB 收到一行数据到交给显示器显示的时间（最近 1 秒平均 · 最大）。显示器自身扫描还需约半个刷新周期（60 Hz 约 8 ms，240 Hz 约 2 ms）。"></span>
       <label class="row tight hidden" id="live-llsolo" title="开启低延迟时，其他画面停止解码（包括计时与画面），让低延迟画面独占电脑性能；关闭低延迟后自动恢复。"><input type="checkbox" class="switch"><span class="faint">暂停其他画面</span></label>
@@ -355,6 +286,29 @@ views.live = (el, arg) => {
   function antUpdate() {
     antSel.classList.toggle('hidden', !!(S.settings.node_mode || S.settings.timing_only));  // no pictures here
     if (document.activeElement !== antSel && antSel.value !== S.settings.antennas) antSel.value = S.settings.antennas;
+  }
+  // Picture shape (each slot's own setting, also on its card): of the feed shown alone, else of every feed
+  const shapeSel = $('#live-shape', el);
+  const shapeSlots = () => usedSlots().filter(s => !focus || s.slot === focus);
+  shapeSel.onchange = async () => {
+    const v = Number(shapeSel.value), list = shapeSlots();
+    shapeSel.blur();
+    try {
+      for (const s of list) await post(`/api/pilots/${s.slot}`, {shape: v});
+      toast(`${focus && list[0] ? list[0].name || '通道 ' + focus : '所有画面'}：画面比例 ${['自动（相机标明时 16:9）', '4:3', '16:9'][v]}`);
+    } catch { toast('无法更改画面比例'); }
+    await pollState().catch(() => {});
+    shapeUpdate();
+  };
+  function shapeUpdate() {
+    const list = shapeSlots();
+    shapeSel.classList.toggle('hidden', !list.length || !!(S.settings.node_mode || S.settings.timing_only));
+    if (!list.length || document.activeElement === shapeSel) return;
+    const v = list.every(s => s.shape === list[0].shape) ? String(list[0].shape) : '';
+    if (shapeSel.value !== v) shapeSel.value = v;
+    const said = new Set(list.map(s => s.wide_signal)), w = said.size === 1 ? [...said][0] : -1;
+    const title = `${focus ? list[0].name || '此路画面' : list.length > 1 ? '所有画面（点击某一路画面可只改这一路）' : '此路画面'}的画面比例。\n自动：相机标明时按 16:9，否则 4:3${w < 0 ? '' : `（当前标明为 ${w ? '16:9' : '4:3'}）`}。\n很多 16:9 模拟相机不发送宽屏信号：若画面被拉伸，请手动选择 16:9。`;
+    if (shapeSel.title !== title) shapeSel.title = title;
   }
   // Record: starts and stops the DVR for every feed; while it records, the time recorded so far
   const recBtn = $('#live-rec', el);
@@ -521,7 +475,9 @@ views.live = (el, arg) => {
     llUpdate();
     hdUpdate();
     antUpdate();
-    $('#live-sub', el).textContent = slots.length ? `${slots.length} 路画面` : '';
+    shapeUpdate();
+$('#live-sub', el).textContent = slots.length ? `${slots.length} 路画面` : '';
+
     const want = new Set(slots.map(s => s.slot));
     for (const [n, t] of tiles) if (!want.has(n)) { t.remove(); tiles.delete(n); }
     const key = [...want].join(',');
@@ -563,7 +519,7 @@ views.live = (el, arg) => {
       t.querySelector('.tile-rec').classList.toggle('hidden', !S.state.dvr?.slots.includes(s.slot));
       t.querySelector('.tile-name').textContent = s.name;
       t.querySelector('.tile-ch').textContent = `${s.channel} ${Math.round(s.mhz)}`;
-      const msg = {paused: '已暂停 · 低延迟', no_signal: '无信号', opening: '正在打开网卡', no_adapter: '未检测到网卡', error: '网卡错误', timing: '仅计时', rotorhazard: 'RotorHazard 计时', usb_wait: 'USB 无画面', usb_error: 'USB 画面错误'}[s.state] || '';
+      const msg = {analyser: '已暂停 · 信号分析器', paused: '已暂停 · 低延迟', no_signal: '无信号', opening: '正在打开网卡', reconnecting: '正在重连', no_adapter: '未检测到网卡', error: '网卡错误', timing: '仅计时', rotorhazard: 'RotorHazard 计时', usb_wait: 'USB 无画面', usb_error: 'USB 画面错误'}[s.state] || '';
       // not locked, but pictures still arriving (a weak or breaking-up signal): don't cover them with "NO SIGNAL"
       const pics = performance.now() - Number(t.querySelector('canvas').dataset.at || -1e9) < 1500;
       const weak = s.state === 'no_signal' && pics;
@@ -679,7 +635,7 @@ views.pilots = el => {
             ${fld('频道', `<select class="select" data-k="mhz">${channelOptions(p.mhz, p.channel, p.system === 'hdzero')}</select>`)}
             ${fld('视频来源', `<select class="select" data-k="video">${videoOpts(p)}</select>`, '来自网卡，或来自 USB 视频接收机 / 采集卡（需在接收机上自行设定频道）。使用 USB 视频时网卡仅用于计时（Play RX-cn 无需计时）。')}
             ${fld('网卡', `<select class="select" data-k="adapter">${adapterOpts(p)}</select>`, '该通道使用的网卡。自动：使用任意空闲网卡。可在「网卡与扫描」页为网卡命名。')}
-            ${fld('<span data-k="abhow">分集接收</span>', '<span class="sl-val" data-k="abinfo"></span>', '同时使用两根天线：分集接收或融合，在实时画面页选择')}
+            ${fld('<span data-k="abhow">分集接收</span>', '<span class="sl-val" data-k="abinfo"></span>', '同时使用两根天线：分集接收、融合或 fpvDROID，在实时画面页选择')}
             ${fld('画面比例', `<select class="select" data-k="shape"><option value="0" ${p.shape ? '' : 'selected'}>自动</option><option value="1" ${p.shape === 1 ? 'selected' : ''}>4:3</option><option value="2" ${p.shape === 2 ? 'selected' : ''}>16:9</option></select>`, '摄像头的画面比例。16:9：16:9 相机把画面压进 4:3 帧内，此处按 16:9 显示并在上下加黑边，保持在同一画面框内。自动：当相机发送宽屏信号时按 16:9 显示（PAL WSS / NTSC ID-1；HDZero 图传总会标明），很多模拟 FPV 相机不发送，此时请手动选 16:9。')}
             ${rx ? fld('增益', `<div class="row tight" style="flex-wrap:nowrap"><input class="input num" data-k="gain" type="number" min="0" max="45" step="1" value="${p.gain_db < 0 ? 30 : p.gain_db}" style="width:64px"><span class="faint">dB</span><button class="btn btn-sm btn-ghost" data-act="autogain" title="根据最近 20 秒最强信号自动设置">自动</button></div>`) : ''}
           </div></section>
@@ -699,7 +655,7 @@ views.pilots = el => {
       const gl = p.glitches, gh = statePill(p) + (p.video_error || p.video_format ? `<div class="faint" style="font-size:var(--fs-xs);margin-top:2px;max-width:260px;white-space:normal">${esc(p.video_error || p.video_format)}</div>` : '') + (p.share_note ? `<div class="faint" style="font-size:var(--fs-xs);margin-top:2px;max-width:260px;white-space:normal">${esc(p.share_note)}</div>` : '') + (gl && (gl.restarts || gl.rephases || gl.lost) ? `<div class="faint" style="font-size:var(--fs-xs);margin-top:2px" title="自网卡打开以来。USB 重启：数据流暂停后重启。重新同步：画面跳帧后解码器重新跟上。丢帧恢复：画面丢失后重新找到。每种都会表现为短暂撕裂或滚动。">USB 重启 ${gl.restarts} 次 · 重新同步 ${gl.rephases} 次${gl.lost ? ` · 丢帧恢复 ${gl.lost} 次` : ''}</div>` : '');
       const sc = tr.querySelector('[data-k=state]');
       if (sc.innerHTML !== gh) sc.innerHTML = gh;
-      const how = tr.querySelector('[data-k=abhow]'), hw = S.settings.antennas === 'fusion' && p.system !== 'hdzero' ? '融合' : '分集接收';
+      const how = tr.querySelector('[data-k=abhow]'), hw = p.system === 'hdzero' ? '分集接收' : ({fusion: '融合', fpvdroid: 'fpvDROID'})[S.settings.antennas] || '分集接收';
       if (how.textContent !== hw) how.textContent = hw;
       const ai = tr.querySelector('[data-k=abinfo]'), h = abInfo(p);
       if (ai.innerHTML !== h) ai.innerHTML = h;
@@ -796,6 +752,8 @@ views.pilots = el => {
 function setHtml(box, html) { if (box.dataset.html !== html) { box.dataset.html = html; box.innerHTML = html; } }
 
 // ---- Adapters & scan
+views.analyser = el => analyserView(el, {S, onState, usedSlots, isRx, adapterName});
+
 views.adapters = (el, sub) => {
   const driverHelp = S.state?.platform === 'windows';
   el.innerHTML = `
@@ -808,19 +766,17 @@ views.adapters = (el, sub) => {
         <div class="card-b flush"><table class="table"><thead><tr><th>频道</th><th class="r">MHz</th><th>制式</th><th class="r">信噪比</th><th></th></tr></thead><tbody id="found"></tbody></table></div></div>
     </div><div class="card"><div class="card-h"><h3>网卡设置说明</h3></div><div class="card-b hint" style="line-height:1.7">
       <b style="color:var(--text)">仅支持 RTL8812BU 芯片</b>（如 TP-Link Archer T4U v3）。请插入 <b style="color:var(--text)">USB 3</b> 端口，每个 USB 控制器最多接两块。<br><br>
-      每块网卡都需要 <b style="color:var(--text)">WinUSB</b> 驱动。插上网卡后，从开始菜单运行 <b style="color:var(--text)">${esc(S.state?.product || 'Play RX-cn')} - Set up adapters</b>，然后拔下再插回网卡并点击「重新扫描 USB」。（也可手动操作：Zadig → Options → List All Devices，选中网卡，选 WinUSB，点 Replace Driver。）<br><br>
-      ${driverHelp ? `<b style="color:var(--text)">Windows 更新后停止工作了？</b> 如果网卡显示 <b style="color:var(--text)">驱动错误</b> 或 <b style="color:var(--text)">USB 2 · 速率过慢</b>，可能是 Windows 更新装成了 Realtek 的 Wi-Fi 驱动。<a href="#/adapters/driver">如何检查并修复</a><br><br>` : ''}
+      每块网卡都需要 <b style="color:var(--text)">WinUSB</b> 驱动。插上网卡后，从开始菜单运行 <b style="color:var(--text)">${esc(S.state?.product || 'Play RX-cn')} - Set up adapters</b>，它会列出找到的网卡并在改动驱动前询问；然后拔下再插回网卡并点击「重新扫描 USB」。（也可手动操作：Zadig → Options → List All Devices，选中网卡，选 WinUSB，点 Replace Driver。）<br><br>
+      ${driverHelp ? `<b style="color:var(--text)">网卡不工作？</b> 本页底部按现象提供了分步排查指南。<br><br>` : ''}
       天线 1（A 路）提供画面；开启分集接收（设置 → 接收机）后天线 2（B 路）会一起合并。<br><br>
       <b style="color:var(--text)">名称</b>（如「左侧桌面」）便于在「接收通道」页区分网卡。系统按 USB 端口区分网卡，因此名称与端口绑定：请固定每块网卡所插的端口。</div></div></div>
-    ${driverHelp ? `<div class="card" id="drv-help"><div class="card-h"><h3>Windows 更新后网卡停止工作</h3><div class="spacer"></div>
-      <button class="btn btn-sm" id="drv-copy" title="可粘贴到记事本：执行到中途需要关闭本应用">复制全部步骤</button></div><div class="card-b drv-help" id="drv-body"></div></div>` : ''}`;
-  if (driverHelp) {
-    $('#drv-help', el).addEventListener('click', copyClick);
-    $('#drv-copy', el).onclick = async () => {
-      const t = driverStepsText();
-      try { await navigator.clipboard.writeText(t); toast('步骤已复制：请粘贴到记事本'); } catch { prompt('请复制：', t); }
-    };
-  }
+    ${driverHelp ? `<div class="card"><div class="card-h"><h3>网卡不工作？</h3><span class="faint">找到你遇到的现象，然后按顺序执行步骤</span></div>
+      <div class="card-b flush" id="ad-help">
+        <details class="drv-sec"><summary>没有列出网卡</summary><div class="drv-help">${simpleSteps(S).none}</div></details>
+        <details class="drv-sec"><summary>USB 2 · 速率过慢，或黑屏</summary><div class="drv-help">${simpleSteps(S).slow}</div></details>
+        <details class="drv-sec" id="drv-help"><summary>驱动错误，或 Windows 更新后停止工作</summary><div class="drv-help" id="drv-body"></div></details></div></div>` : ''}`;
+  if (driverHelp) $('#ad-help', el).addEventListener('click', copyClick);
+
   $('#rescan', el).onclick = () => post('/api/adapters/rescan').then(pollState);
   // naming an adapter (a USB port: the name stays with the port, whichever adapter is plugged into it)
   $('#ad', el).addEventListener('change', async e => {
@@ -841,8 +797,7 @@ views.adapters = (el, sub) => {
   });
   function update() {
     const st = S.state;
-    const drv = $('#drv-body', el), drvSig = driverFiles().join();
-    if (drv && drv.dataset.sig !== drvSig) drv.dataset.sig = drvSig, drv.innerHTML = driverSteps();
+    if (driverHelp) showDriverSteps($('#drv-body', el), S);
     const adSig = JSON.stringify(st.adapters) + st.usb_busy;
     if ($('#ad', el).dataset.sig !== adSig && !editing($('#ad', el))) {
     $('#ad', el).dataset.sig = adSig;
@@ -866,7 +821,7 @@ views.adapters = (el, sub) => {
   }
   const off = onState(update);
   if (S.state) update();
-  if (sub === 'driver') $('#drv-help', el)?.scrollIntoView({block: 'start'});
+  if (sub === 'driver') openDriverHelp();
   return {unmount: off};
 };
 
@@ -966,9 +921,9 @@ views.settings = (el, arg) => {
         <div class="setting-d"><b>20 MS/s</b>（推荐）：模拟图传稳定传输，捕获频道周围约 18 MHz。
         <b>40 MS/s</b>：约 35 MHz，对频点偏移的图传容错更大，且为 HDZero 所需；但要求 USB 端口停顿不超过约 0.2 ms，部分电脑上会每秒断流。对所有接收机立即生效。</div></div>
         <select class="select" data-s="msps"><option value="20">20 MS/s</option><option value="40">40 MS/s</option></select></div>
-      <div class="setting"><div><div class="setting-t">分集接收 / 融合</div>
-        <div class="setting-d">同时使用每块网卡的两根天线取画面。<b>分集接收</b>：将天线 A、B 合并成更干净的一路画面，一根天线信号衰减时由另一根补上。<b>融合</b>：先对每根天线分别降噪再合并，有助于弱信号以及墙面/地面反射造成的重影；信号强时会自动减弱处理。<b>单天线</b>：仅使用天线 A。前两种模式请为每块网卡安装两根视频天线。HDZero 无论选择哪种，都会按自身方式合并两根天线。此选项在「实时画面」页也可切换。
-        每块网卡 CPU 占用：分集接收约 10% 单核，融合最高约 20%。对所有接收机立即生效。</div></div>
+      <div class="setting"><div><div class="setting-t">分集接收 / 融合 / fpvDROID</div>
+        <div class="setting-d">同时使用每块网卡的两根天线取画面。<b>分集接收</b>：将天线 A、B 合并成更干净的一路画面，一根天线信号衰减时由另一根补上。<b>融合</b>：先对每根天线分别降噪再合并，有助于弱信号以及墙面/地面反射造成的重影；信号强时会自动减弱处理。<b>fpvDROID</b>：采用 fpvDROID 应用（Auburn 编写）的模拟解码器，自带双天线合并方式，专为弱信号设计；其开关在「画面」分区。<b>单天线</b>：仅使用天线 A。除单天线外，请为每块网卡安装两根视频天线。HDZero 无论选择哪种，都会按自身方式合并两根天线。此选项在「实时画面」页也可切换。
+        每块网卡 CPU 占用：分集接收约 10% 单核，融合最高约 20%，fpvDROID 最低。对所有接收机立即生效。</div></div>
         <select class="select" data-s="antennas" data-t="str">${ANT_OPTIONS}</select></div>
       <div class="setting"><div><div class="setting-t">偏离频道中心调谐</div>
         <div class="setting-d">每块网卡在目标频道一侧偏移约 4 MHz 调谐。芯片会滤除调谐中心点，若正对频道就会滤掉画面黑电平，导致左侧条纹和淡淡的重影。开启（推荐）可避开该问题，立即重新调谐所有接收机。</div></div>
@@ -986,6 +941,18 @@ views.settings = (el, arg) => {
         <button class="btn btn-sm" id="usbcheck-copy" hidden>复制报告</button></div></div>
     </div></div>
     <div class="card" data-sec="picture"><div class="card-h"><h3>画面</h3><div class="spacer"></div><span class="faint">适用于每块接收网卡，立即生效，不增加延迟帧</span></div><div class="card-b" style="padding-top:0;padding-bottom:0">
+      <div class="setting"><div><div class="setting-t">弱信号恢复 <span class="pill">fpvDROID</span></div>
+        <div class="setting-d">逐行跟踪信号，从雪花中找回画面轮廓与线条。仅在信号较弱时生效，少量细节会随噪声一起被去掉。不增加延迟。这 4 个开关仅用于选择 <b>fpvDROID</b> 的模拟画面（在「接收机」分区或「实时画面」页选择），立即生效。</div></div>
+        <input type="checkbox" class="switch" data-s="fd_recover"></div>
+      <div class="setting"><div><div class="setting-t">噪点过滤 <span class="pill">fpvDROID</span></div>
+        <div class="setting-d">去除天空等平坦区域的彩色噪点与颗粒，边缘和 OSD 文字保持锐利，信号干净时不作处理。需要开启梳状滤波（下方）。</div></div>
+        <input type="checkbox" class="switch" data-s="fd_noise"></div>
+      <div class="setting"><div><div class="setting-t">隐藏雪花行 <span class="pill">fpvDROID</span></div>
+        <div class="setting-d">被突发干扰毁掉的一行画面，改为显示片刻之前的内容。</div></div>
+        <input type="checkbox" class="switch" data-s="fd_hold"></div>
+      <div class="setting"><div><div class="setting-t">自动电平 <span class="pill">fpvDROID</span></div>
+        <div class="setting-d">根据相机发出的信号设定黑、白电平，让画面发灰的相机获得更高对比度。关闭时保持相机原样。</div></div>
+        <input type="checkbox" class="switch" data-s="fd_levels"></div>
       <div class="setting"><div><div class="setting-t">锐化 OSD</div>
         <div class="setting-d">让 OSD 文字更清晰。画面静止处（主要是 OSD）使用来自另一半场的真实扫描线，而非插值填充，从而保留字符和数字的垂直细节；运动部分仍按原方式插值。同时去除字符周围的彩色镶边。只使用已显示的画面，不增加延迟，立即生效。</div></div>
         <input type="checkbox" class="switch" data-s="sharp_osd"></div>
@@ -1423,7 +1390,7 @@ views.setup = (el, arg) => {
       c.getContext('2d').clearRect(0, 0, c.width, c.height);
       offVideo = n ? video([n], () => $('.su-vid canvas', el)) : null;
     }
-    const m = {no_signal: '无信号', opening: '正在打开网卡', no_adapter: '未检测到网卡', error: '网卡错误', paused: '已暂停', timing: '仅计时', rotorhazard: 'RotorHazard 计时', usb_wait: 'USB 无画面', usb_error: 'USB 画面错误'};
+    const m = {no_signal: '无信号', opening: '正在打开网卡', reconnecting: '正在重连', no_adapter: '未检测到网卡', error: '网卡错误', paused: '已暂停', timing: '仅计时', rotorhazard: 'RotorHazard 计时', usb_wait: 'USB 无画面', usb_error: 'USB 画面错误'};
     $('.su-msg', el).textContent = S.state?.scan.running ? '正在搜索穿越机' : !s ? '尚未选择频道' : m[s.state] || '';
     const u = s ? `<b>${esc(s.channel)} ${Math.round(s.mhz)}</b> ${statePill(s)}${s.state === 'locked' ? `<span class="faint">${s.fps} fps</span>` : ''}` : '';
     const box = $('.su-under', el);
@@ -1455,10 +1422,11 @@ views.setup = (el, arg) => {
       if (!st.adapters.length && probs.length) h = item('bad', '驱动错误', 'Windows 给这块网卡装了自己的 Wi-Fi 驱动。请按下面的步骤装回接收机驱动。');
       else if (!st.adapters.length) h = st.usb_busy ? item('wait', '正在查找网卡…', '需要几秒钟。')
         : item('bad', '未找到网卡', `请插上网卡，然后点<b>重新查找</b>。${win ? ` 已经插上了？可能还没有安装接收机驱动。${setUp}` : ''}`);
-      const box = $('#su-ads', el), d = $('#su-drv', el), sig = probs.length ? 'on' + driverFiles().join() : '';
+      const box = $('#su-ads', el), d = $('#su-drv', el), on = probs.length > 0 || (!st.adapters.length && !d.classList.contains('hidden'));  // (the steps ask to unplug them)
       if (box.dataset.h !== h) box.dataset.h = h, box.innerHTML = h;
       $('#su-rescan', el).disabled = st.usb_busy;
-      if (d.dataset.sig !== sig) { d.dataset.sig = sig; d.classList.toggle('hidden', !sig); d.innerHTML = sig ? driverSteps() : ''; }
+      d.classList.toggle('hidden', !on);
+      if (on) showDriverSteps(d, S);
     },
   }, {
     t: '首次出图', h: '获取第一幅画面', vid: true,
@@ -1532,6 +1500,7 @@ views.setup = (el, arg) => {
       const tip = !s || sc.running ? '' : s.state === 'locked' ? '<b class="ok-t">这样可行。</b>已经出图了。'
         : s.state === 'no_signal' ? `<b>还没有画面？</b>请检查穿越机是否工作在 <b>${esc(s.channel)}</b>（${Math.round(s.mhz)} MHz）、未处于 pit 模式，且模拟/HDZero 制式与图传一致。${s.system === 'hdzero' ? 'HDZero 可能需要几秒才会出图。' : ''}`
         : s.state === 'opening' ? '正在启动网卡：首次启动需要几秒钟。'
+        : s.state === 'reconnecting' ? '网卡短暂掉线，正在重新连接。'
         : s.state === 'no_adapter' ? '没有可用的网卡接收该频点，请返回第 1 步。'
         : s.state === 'error' ? `网卡无法启动${s.error ? '：' + esc(s.error) : ''}。请拔下再插回，然后重新执行第 1 步。`
         : '';

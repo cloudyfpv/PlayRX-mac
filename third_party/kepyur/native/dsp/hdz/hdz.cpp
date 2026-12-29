@@ -5,7 +5,7 @@
 namespace hdz {
 
 Decoder::Decoder(Options o)
-    : fe_(o.offset_hz, o.avg_cycles, o.antennas, o.band, o.dc_corner_hz),
+    : fe_(o.offset_hz, o.antennas, o.band, o.dc_corner_hz),
       rgbx_(size_t(MAX_W) * MAX_H * 4),
       hidden_(o.hide > 0 ? std::optional<HideState>(std::in_place) : std::nullopt),
       hide_(o.hide),

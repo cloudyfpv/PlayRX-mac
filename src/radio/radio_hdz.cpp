@@ -30,7 +30,6 @@
 namespace kp {
 
 namespace {
-constexpr int kAvgCycles = 8;        // scattered-pilot cycles the front end's channel estimate averages
 constexpr int kGainBanks = 488;      // the gain controller's stretch: 100 ms at 40 MS/s
 constexpr double kGainStart = 12;    // dB a watch starts at (upstream)
 constexpr double kTarget = 150, kLow = 85, kHigh = 260;  // rms of the samples, 12-bit ADC units (upstream rules.h)
@@ -306,7 +305,7 @@ void Radio::hdz_frontend_loop() {
       const auto ta = std::chrono::steady_clock::now();
       const bool two = !blk.yb.empty();
       if (!fe || blk.watch != watch || fe->antennas() != (two ? 2 : 1)) {
-        fe = std::make_shared<hdz::FrontEnd>(blk.shift, kAvgCycles, two ? 2 : 1,
+        fe = std::make_shared<hdz::FrontEnd>(blk.shift, two ? 2 : 1,
                                              blk.narrow ? hdz::Band::Narrow : hdz::Band::Wide, hdz::kDcCornerHz);
         watch = blk.watch;
       }

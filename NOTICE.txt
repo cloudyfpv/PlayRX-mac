@@ -23,8 +23,11 @@ Built with
 ----------
 - kepyur (analog FPV video receiver for RTL8812BU adapters) - GPL-2.0
 - wifi-sdr (raw sample streaming from the adapter) - GPL-2.0-only
-- fpvDROID by Auburn, github.com/Auburn/fpvDROID (HDZero decoder, USB 3 recovery, antenna
-  alignment, steady fields in a weak signal; the last brought over by Uncle-Wade) - GPL-2.0
+- fpvDROID by Auburn, github.com/Auburn/fpvDROID (an analog decoder and antenna combining of its own,
+  third_party/fpvdroid; HDZero decoder, USB 3 recovery, antenna alignment, steady fields in a weak signal; the last
+  brought over by Uncle-Wade) - GPL-2.0
+- Uncle-Wade's fork of Play RX (https://github.com/Uncle-Wade/PlayRX): fast adapter start on Windows, reconnecting,
+  fewer stream restarts, the reset of a receiver gone deaf - GPL-2.0
 - devourer (userspace Realtek USB driver) - GPL-2.0 (licenses\GPL-2.0.txt)
 - libusb - LGPL-2.1 (licenses\LGPL-2.1-libusb.txt)
 - winpthreads (MinGW-w64 runtime) - MIT-style (licenses\winpthreads.txt)

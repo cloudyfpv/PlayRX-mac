@@ -83,6 +83,7 @@ bool g_headless = true;
 #include "capture.h"
 #include "net_feed.h"
 #include "timing.h"
+#include "bringup.h"  // short waits kept short while an adapter opens
 #include "usb_info.h"  // USB check: host controller, power source and plan
 #ifdef ANALOGRX_SIM
 #include "sim.h"
@@ -261,6 +262,8 @@ struct Settings {
   bool comb = true;         // picture: comb filter (no ringing) vs the classic notch (DecoderOpts::luma_filter via ARX_LUMA)
   int msps = 20;            // receiver sample rate while watching: 20 (robust on Windows USB) or 40 (wider, cleaner)
   bool diversity = true;    // video from both of each adapter's antennas (A + B combined), like diversity goggles
+  bool fpvd = false;        // ... or fpvDROID's decoder and its own way of combining them (radio/fpvd.h), with:
+  bool fd_recover = true, fd_noise = true, fd_hold = true, fd_levels = false;  // its picture switches (arx::FpvdOpts)
   bool fusion = false;      // ... through a filter each (radio/fuse.h) instead of one weight each
   // the DVR: every slot recorded while it is on (H.264 MP4), oldest deleted past the limit. Play League: on from the
   // start; Play RX: off at every start, until Record is pressed (load_settings)
@@ -460,7 +463,20 @@ struct Rx {
   std::string error;
   std::string status;   // Radio::status_json(), polled
   int64_t retry_ms = 0; // don't try to (re)open before this
+  // given up after a fault, or it would not open: opened again after reopen_delay_ms(), shown as "Reconnecting". Both
+  // reset once it has streamed for 2 s.
+  int reopens = 0;
+  bool reconnecting = false;
+  int64_t streaming_since = 0, lost_ms = 0;
 };
+
+// How long before an adapter is opened again after its reopens-th fault or failed open in a row: at once, then less
+// often. (After Uncle-Wade's fork of Play RX, as is adapter_settled() below. Before: 3 s after a fault, 5 s after a
+// failed open, every time.) The first wait lets the USB stack settle after the release.
+int64_t reopen_delay_ms(int reopens) {
+  static const int64_t k[] = {150, 1000, 2000, 3000};
+  return k[std::clamp(reopens, 0, 3)];
+}
 
 struct Slot {
   std::string name;
@@ -491,7 +507,9 @@ struct App {
   std::mutex adapters_m;
   std::vector<arx::AdapterInfo> adapters, adapters_new;
   std::vector<arx::DriverProblem> driver_problems, driver_problems_new;  // adapters Windows gave its Wi-Fi driver
+  std::vector<std::string> receiver_infs, receiver_infs_new;                 // the receiver driver's files on this PC
   std::string adapters_log;
+  bool adapters_new_switched = false;  // adapters_new came after a USB 3 switch and its wait (they have settled)
   std::thread usb_thread;
   std::atomic<bool> usb_busy{false};
 
@@ -655,7 +673,7 @@ void save_settings() {
   const Settings &s = g_settings;
   std::ostringstream f;
   f << "# AnalogRX settings\nbands=" << s.bands << "\nlan=" << s.lan << "\nguided=" << s.guided << "\nauto_gate=" << s.auto_gate << "\npasses=" << s.passes
-    << "\nvoice=" << s.voice << "\nvolume=" << s.volume << "\nrate=" << s.rate << "\npitch=" << s.pitch << "\nvoice_id=" << s.voice_id << "\nprecheck=" << s.precheck << "\ntiming_only=" << s.timing_only << "\nts_on=" << s.ts_on << "\nts_host=" << s.ts_host << "\nts_port=" << s.ts_port << "\nts_fps=" << s.ts_fps << "\nts_kbps=" << s.ts_kbps << "\nts_bars=" << s.ts_bars << "\nvcam_mask=" << s.vcam_mask << "\ntiming_wide=" << s.timing_wide << "\nportable=" << s.portable << "\ncall_laps=" << s.call_laps << "\nmsps=" << s.msps << "\ndiversity=" << s.diversity << "\nfusion=" << s.fusion << "\nrepair=" << s.repair << "\noffset_tune=" << s.offset_tune << "\nacomb=" << s.acomb << "\nsmooth_lines=" << s.smooth_lines << "\ntwo_core=" << s.two_core << "\nhd=" << s.hd << "\nsharp_osd=" << s.sharp_osd << "\nshow_static=" << s.show_static << "\nsharp_feeds=" << s.sharp_feeds << "\nhdz_clean=" << s.hdz_clean << "\nusb3_recovery=" << s.usb3_recovery << "\ncomb=" << s.comb << "\nquick_mode=" << s.quick_mode << "\nquick_laps=" << s.quick_laps
+    << "\nvoice=" << s.voice << "\nvolume=" << s.volume << "\nrate=" << s.rate << "\npitch=" << s.pitch << "\nvoice_id=" << s.voice_id << "\nprecheck=" << s.precheck << "\ntiming_only=" << s.timing_only << "\nts_on=" << s.ts_on << "\nts_host=" << s.ts_host << "\nts_port=" << s.ts_port << "\nts_fps=" << s.ts_fps << "\nts_kbps=" << s.ts_kbps << "\nts_bars=" << s.ts_bars << "\nvcam_mask=" << s.vcam_mask << "\ntiming_wide=" << s.timing_wide << "\nportable=" << s.portable << "\ncall_laps=" << s.call_laps << "\nmsps=" << s.msps << "\ndiversity=" << s.diversity << "\nfusion=" << s.fusion << "\nfpvd=" << s.fpvd << "\nfd_recover=" << s.fd_recover << "\nfd_noise=" << s.fd_noise << "\nfd_hold=" << s.fd_hold << "\nfd_levels=" << s.fd_levels << "\nrepair=" << s.repair << "\noffset_tune=" << s.offset_tune << "\nacomb=" << s.acomb << "\nsmooth_lines=" << s.smooth_lines << "\ntwo_core=" << s.two_core << "\nhd=" << s.hd << "\nsharp_osd=" << s.sharp_osd << "\nshow_static=" << s.show_static << "\nsharp_feeds=" << s.sharp_feeds << "\nhdz_clean=" << s.hdz_clean << "\nusb3_recovery=" << s.usb3_recovery << "\ncomb=" << s.comb << "\nquick_mode=" << s.quick_mode << "\nquick_laps=" << s.quick_laps
     << "\nquick_time=" << s.quick_time << "\nquick_cap=" << s.quick_cap << "\npin_league=" << s.pin_league << "\nobs_on=" << s.obs_on << "\nobs_sources=" << s.obs_sources << "\nobs_url=" << s.obs_url << "\nobs_pass=" << s.obs_pass
     << "\ndvr_on=" << s.dvr_on << "\ndvr_dir=" << s.dvr_dir << "\ndvr_max_gb=" << s.dvr_max_gb << "\ndvr_quality=" << s.dvr_quality << "\ndvr_mbps=" << s.dvr_mbps << "\ndvr_hold_s=" << s.dvr_hold_s << "\ndvr_nosignal=" << s.dvr_nosignal
     << "\nscene_pre=" << s.scene_pre << "\nscene_race=" << s.scene_race << "\nscene_results=" << s.scene_results
@@ -687,6 +705,16 @@ void load_settings() {
       g_settings.diversity = v == "1";
     } else if (k == "fusion") {
       g_settings.fusion = v == "1";
+    } else if (k == "fpvd") {
+      g_settings.fpvd = v == "1";
+    } else if (k == "fd_recover") {
+      g_settings.fd_recover = v == "1";
+    } else if (k == "fd_noise") {
+      g_settings.fd_noise = v == "1";
+    } else if (k == "fd_hold") {
+      g_settings.fd_hold = v == "1";
+    } else if (k == "fd_levels") {
+      g_settings.fd_levels = v == "1";
     } else if (k == "repair") {
       g_settings.repair = v == "1";
     } else if (k == "offset_tune") {
@@ -843,7 +871,7 @@ std::string settings_json() {
   o << "],\"lan\":" << b(s.lan) << ",\"lan_active\":" << b(g_app.lan) << ",\"port\":" << g_feeds.port()
     << ",\"guided\":" << b(s.guided) << ",\"auto_gate\":" << b(s.auto_gate)
     << ",\"passes\":" << s.passes << ",\"voice\":" << b(s.voice)
-    << ",\"volume\":" << s.volume << ",\"rate\":" << s.rate << ",\"pitch\":" << s.pitch << ",\"voice_id\":" << q(s.voice_id) << ",\"precheck\":" << q(s.precheck) << ",\"timing_only\":" << b(s.timing_only) << ",\"timing_wide\":" << b(s.timing_wide) << ",\"portable\":" << b(s.portable) << ",\"call_laps\":" << b(s.call_laps) << ",\"msps\":" << s.msps << ",\"diversity\":" << b(s.diversity) << ",\"antennas\":" << q(!s.diversity ? "off" : s.fusion ? "fusion" : "diversity") << ",\"repair\":" << b(s.repair) << ",\"offset_tune\":" << b(s.offset_tune) << ",\"acomb\":" << b(s.acomb) << ",\"smooth_lines\":" << b(s.smooth_lines) << ",\"two_core\":" << b(s.two_core) << ",\"hd\":" << b(s.hd) << ",\"sharp_osd\":" << b(s.sharp_osd) << ",\"show_static\":" << b(s.show_static) << ",\"sharp_feeds\":" << b(s.sharp_feeds) << ",\"hdz_clean\":" << b(s.hdz_clean) << ",\"usb3_recovery\":" << b(s.usb3_recovery) << ",\"comb\":" << b(s.comb) << ",\"quick_mode\":" << q(s.quick_mode)
+    << ",\"volume\":" << s.volume << ",\"rate\":" << s.rate << ",\"pitch\":" << s.pitch << ",\"voice_id\":" << q(s.voice_id) << ",\"precheck\":" << q(s.precheck) << ",\"timing_only\":" << b(s.timing_only) << ",\"timing_wide\":" << b(s.timing_wide) << ",\"portable\":" << b(s.portable) << ",\"call_laps\":" << b(s.call_laps) << ",\"msps\":" << s.msps << ",\"diversity\":" << b(s.diversity) << ",\"antennas\":" << q(!s.diversity ? "off" : s.fpvd ? "fpvdroid" : s.fusion ? "fusion" : "diversity") << ",\"fd_recover\":" << b(s.fd_recover) << ",\"fd_noise\":" << b(s.fd_noise) << ",\"fd_hold\":" << b(s.fd_hold) << ",\"fd_levels\":" << b(s.fd_levels) << ",\"repair\":" << b(s.repair) << ",\"offset_tune\":" << b(s.offset_tune) << ",\"acomb\":" << b(s.acomb) << ",\"smooth_lines\":" << b(s.smooth_lines) << ",\"two_core\":" << b(s.two_core) << ",\"hd\":" << b(s.hd) << ",\"sharp_osd\":" << b(s.sharp_osd) << ",\"show_static\":" << b(s.show_static) << ",\"sharp_feeds\":" << b(s.sharp_feeds) << ",\"hdz_clean\":" << b(s.hdz_clean) << ",\"usb3_recovery\":" << b(s.usb3_recovery) << ",\"comb\":" << b(s.comb) << ",\"quick_mode\":" << q(s.quick_mode)
     << ",\"quick_laps\":" << s.quick_laps << ",\"quick_time\":" << s.quick_time << ",\"quick_cap\":" << b(s.quick_cap) << ",\"pin_league\":" << s.pin_league << ",\"obs_on\":" << b(s.obs_on) << ",\"obs_sources\":" << b(s.obs_sources)
     << ",\"ts_on\":" << b(s.ts_on) << ",\"ts_host\":" << q(s.ts_host) << ",\"ts_port\":" << s.ts_port << ",\"ts_fps\":" << s.ts_fps << ",\"ts_kbps\":" << s.ts_kbps << ",\"ts_bars\":" << b(s.ts_bars) << ",\"vcam_mask\":" << s.vcam_mask
     << ",\"obs_url\":" << q(s.obs_url) << ",\"obs_pass_set\":" << b(!s.obs_pass.empty()) << ",\"scene_pre\":" << q(s.scene_pre)
@@ -932,12 +960,17 @@ void apply_settings(const std::string &body) {
     kp::set_repair(s.repair);
     KP_LOGI("sparkle repair %s", s.repair ? "on" : "off");
   }
-  if (jhas(body, "diversity") || jhas(body, "antennas")) {  // antennas: "off", "diversity" or "fusion"
+  if (jhas(body, "fd_recover")) s.fd_recover = jbool(body, "fd_recover");
+  if (jhas(body, "fd_noise")) s.fd_noise = jbool(body, "fd_noise");
+  if (jhas(body, "fd_hold")) s.fd_hold = jbool(body, "fd_hold");
+  if (jhas(body, "fd_levels")) s.fd_levels = jbool(body, "fd_levels");
+  if (jhas(body, "diversity") || jhas(body, "antennas")) {  // antennas: "off", "diversity", "fusion" or "fpvdroid"
     const bool was = s.diversity;
     if (jhas(body, "diversity")) s.diversity = jbool(body, "diversity");
     const std::string how = jstr(body, "antennas");
     if (how == "off") s.diversity = false;
-    else if (how == "diversity" || how == "fusion") s.diversity = true, s.fusion = how == "fusion";
+    else if (how == "diversity" || how == "fusion") s.diversity = true, s.fusion = how == "fusion", s.fpvd = false;
+    else if (how == "fpvdroid") s.diversity = s.fpvd = true;
     if (s.diversity && !was) {
       // B is now a video antenna, not a gate antenna: time on the stronger of A and B
       for (int i = 1; i <= kMaxSlots; i++) {
@@ -948,7 +981,7 @@ void apply_settings(const std::string &body) {
         }
       }
     }
-    KP_LOGI("diversity %s: video from %s", s.diversity ? "on" : "off", !s.diversity ? "antenna A" : s.fusion ? "both antennas (A + B, fusion)" : "both antennas (A + B combined)");
+    KP_LOGI("diversity %s: video from %s", s.diversity ? "on" : "off", !s.diversity ? "antenna A" : s.fpvd ? "both antennas (fpvDROID's decoder)" : s.fusion ? "both antennas (A + B, fusion)" : "both antennas (A + B combined)");
   }
   if (jhas(body, "passes")) s.passes = std::clamp(static_cast<int>(jnum(body, "passes")), 1, 5);
   if (jhas(body, "voice")) s.voice = jbool(body, "voice");
@@ -1254,15 +1287,18 @@ void update_wide(int n) {
     if (g_shape[n] == 2) w = true;
     else if (g_shape[n] == 0 && !ext_video(n) && s->rx.radio && !s->rx.opening) {
       // The camera's signal goes unheard on a weak or lost picture: the shape stays as it was until the picture has
-      // been back (locked) without it for 10 s, or the channel changes. (A change of shape changes the frame's size,
+      // been good (nearly every line locked) without it for 20 s in all, or the channel changes. (A change of shape changes the frame's size,
       // and the recorder starts a new file on that.)
       static double said_mhz[kMaxSlots + 1] = {};
-      static int64_t heard_ms[kMaxSlots + 1] = {};
+      static int64_t quiet_ms[kMaxSlots + 1] = {}, last_ms[kMaxSlots + 1] = {};
       const double sig = jnum(s->rx.status, "wide", -1);
       if (sig == 1) said_mhz[n] = s->mhz;
       else if (sig == 0) said_mhz[n] = 0;
-      if (sig == 1 || !jbool(s->rx.status, "locked")) heard_ms[n] = now_ms();
-      w = said_mhz[n] == s->mhz && now_ms() - heard_ms[n] < 10000;
+      const int64_t t = now_ms(), dt = std::min<int64_t>(t - last_ms[n], 1000);
+      last_ms[n] = t;
+      if (sig == 1) quiet_ms[n] = 0;
+      else if (jbool(s->rx.status, "locked") && jnum(s->rx.status, "lock", 0) >= 0.9) quiet_ms[n] += dt;
+      w = said_mhz[n] == s->mhz && quiet_ms[n] < 20000;
       if (!w) said_mhz[n] = 0;
     }
   }
@@ -1310,6 +1346,67 @@ kp::LineSink line_sink(std::shared_ptr<std::atomic<int>> to) {
 #endif
 }
 
+// ---------------------------------------------------------------- signal analyser
+// The Analyser page borrows one adapter (its radio goes on running, in the analyser's mode: no fresh bring-up), and it
+// goes back to its feed when the page stops asking (closed, another page), a race starts or the user stops it.
+// Kept by adapter, not slot: a radio can move between slots.
+struct AnalyserRun {
+  std::shared_ptr<arx::Analyser> an = std::make_shared<arx::Analyser>();
+  std::string adapter;     // "" = not running
+  int64_t asked_ms = 0;    // the page's last question
+  std::string note;        // why it stopped by itself
+} g_an;
+
+// Settings -> Diversity / Fusion / fpvDROID, and its picture switches
+void set_antennas(kp::Radio &r) {
+  const Settings &s = g_settings;
+  r.set_combine(s.diversity, s.fusion);
+  r.set_fpvd(s.diversity && s.fpvd, {s.comb, s.smooth_lines, s.fd_recover, s.fd_noise, s.fd_hold, s.fd_levels});
+}
+
+bool analysing(int n) { return !g_an.adapter.empty() && g_app.slots[n] && g_app.slots[n]->rx.adapter == g_an.adapter; }
+int analyser_slot() {
+  for (int i = 1; i <= kMaxSlots; i++)
+    if (analysing(i)) return i;
+  return 0;
+}
+void analyser_stop(const std::string &why) {
+  if (g_an.adapter.empty()) return;
+  const int n = analyser_slot();
+  KP_LOGI("signal analyser: stopped%s%s", why.empty() ? "" : ", ", why.c_str());
+  g_an.adapter.clear();
+  g_an.note = why;
+  if (n) tune_slot(n);  // back to its feed
+}
+// "" = started, else why not
+std::string analyser_start(const std::string &id, arx::Analyser::Band band) {
+  Slot *s = nullptr;
+  for (int i = 1; i <= kMaxSlots; i++)
+    if (g_app.slots[i] && g_app.slots[i]->rx.adapter == id) s = g_app.slots[i].get();
+  if (!s || !s->rx.radio) return "This adapter is not running. Check it on the Adapters & scan page.";
+  if (s->rx.opening || !s->rx.radio->is_open()) return "This adapter is still starting. Try again in a few seconds.";
+  if (!s->rx.radio->superspeed()) return "This adapter is on USB 2, which is too slow for this. Use a USB 3 port.";
+  if (g_an.adapter != id) analyser_stop("");
+  g_an.an->start(band);
+  g_an.adapter = id;
+  g_an.asked_ms = now_ms();
+  g_an.note.clear();
+  s->rx.radio->analyse(g_an.an);
+  KP_LOGI("signal analyser: adapter %s", adapter_label(id).c_str());
+  return "";
+}
+void analyser_tick() {
+  if (g_an.adapter.empty()) return;
+  if (!analyser_slot()) return analyser_stop("the adapter was unplugged");
+  if (now_ms() - g_an.asked_ms > 8000) analyser_stop("");  // nobody is looking any more
+}
+std::string analyser_json(uint64_t since) {
+  g_an.asked_ms = now_ms();
+  const int n = analyser_slot();
+  return "{\"running\":" + std::string(g_an.adapter.empty() ? "false" : "true") + ",\"adapter\":" + q(g_an.adapter) + ",\"slot\":" +
+         std::to_string(n && active(n) ? n : 0) + ",\"note\":" + q(g_an.note) + "," + g_an.an->json(since) + "}";
+}
+
 // Low latency upkeep (every 250 ms): the shown pilot's radio runs in low latency (see Radio::set_low_latency),
 // every other radio normally; with "pause other feeds" the other radios idle (no demodulating or decoding: their
 // CPU to the low latency pilot) and go back to their channels when it ends.
@@ -1323,7 +1420,7 @@ void lowlat_tick() {
     Slot *s = g_app.slots[i].get();
     kp::Radio *r = s && s->rx.radio && !s->rx.opening && s->rx.radio->is_open() ? s->rx.radio.get() : nullptr;
     if (r) r->set_low_latency(i == L);
-    const bool pause = L && g_settings.lowlat_solo && i != L && r;
+    const bool pause = L && g_settings.lowlat_solo && i != L && r && !analysing(i);
     if (pause) {
       if (!r->is_idle()) r->idle();
       if (!g_solo_idled[i]) KP_LOGI("low latency: pilot %d paused", i);
@@ -1517,10 +1614,25 @@ std::set<std::string> adapters_in_use() {
 }
 
 // A free adapter for slot `for_slot` (0: a spare or the scanner): never one another active slot has chosen
+// An adapter is left alone for kSettleMs after it comes back on the bus (plugged in again) or after its radio lost it:
+// opened before that, it is slow to start or fails. Not for the first list at start-up, nor after a USB 3 switch, whose
+// own wait is as long. Engine thread.
+constexpr int64_t kSettleMs = 2000;
+std::map<std::string, int64_t> g_settle_until;  // adapter id: not opened before this (now_ms)
+bool adapter_settled(const std::string &id) {
+  const auto it = g_settle_until.find(id);
+  return it == g_settle_until.end() || now_ms() >= it->second;
+}
+void settle_adapter(const std::string &id, const char *why) {
+  if (id.empty()) return;
+  g_settle_until[id] = now_ms() + kSettleMs;
+  KP_LOGI("adapter %s %s: opened once it has settled, in %.1f s", id.c_str(), why, kSettleMs / 1000.0);
+}
+
 const arx::AdapterInfo *free_adapter(int for_slot = 0) {
   const auto used = adapters_in_use();
   for (const auto &a : g_app.adapters)
-    if (!used.count(a.id()) && !pinned_by_other(a.id(), for_slot)) return &a;
+    if (!used.count(a.id()) && !pinned_by_other(a.id(), for_slot) && adapter_settled(a.id())) return &a;
   return nullptr;
 }
 const arx::AdapterInfo *adapter_by_id(const std::string &id) {
@@ -1540,16 +1652,18 @@ void refresh_adapters() {
     static std::set<std::string> tried;
     // adapters Windows has given its own Wi-Fi driver (Windows Update): they list at USB 2 and cannot be opened,
     // so the USB 3 switch is not tried on them; the UI says what to do instead
-    auto problems = g_app.sim ? std::vector<arx::DriverProblem>{} : arx::adapter_driver_problems();
+    std::vector<std::string> receivers;
+    auto problems = g_app.sim ? std::vector<arx::DriverProblem>{} : arx::adapter_driver_problems(&receivers);
     const auto now_list = arx::list_adapters();
     if (g_app.sim && std::getenv("ARX_SIM_WRONG_DRIVER") && !now_list.empty())  // try the warning in the simulator
-      problems.push_back({"Realtek 8812BU Wireless LAN 802.11ac USB NIC", "oem106.inf", "RtlWlanu", now_list[0].port});
+      problems.push_back({"Realtek 8812BU Wireless LAN 802.11ac USB NIC", "oem106.inf", "RtlWlanu", now_list[0].port}), receivers = {"oem104.inf"};
     const size_t before = now_list.size();
     // a port whose adapter is gone is asked again next time: a replug brings the adapter back at USB 2
     for (auto it = tried.begin(); it != tried.end();)
       it = std::none_of(now_list.begin(), now_list.end(), [&](const arx::AdapterInfo &a) { return a.id() == *it; })
                ? tried.erase(it) : std::next(it);
     int asked = 0;
+    std::set<std::string> asked_ids;  // asked to switch, speed known: not back until listed at USB 3
     for (const auto &a : now_list) {
       // speed unknown (Apple silicon): ask anyway; the switch checks the chip's own mode and leaves USB 3 alone
       if ((a.superspeed && a.speed_known) || tried.count(a.id())) continue;
@@ -1566,26 +1680,40 @@ void refresh_adapters() {
         r = wsdr::request_usb3(wsdr::kPid8812bu, a.bus, a.port, &detail, true);
         log += a.id() + ": usb3 switch (forced) " + wsdr::usb3_switch_name(r) + (detail.empty() ? "" : " - " + detail) + "\n";
       }
-      if (r == wsdr::Usb3Switch::Requested) asked++;
+      if (r == wsdr::Usb3Switch::Requested) {
+        asked++;
+        if (a.speed_known) asked_ids.insert(a.id());
+      }
     }
     std::vector<arx::AdapterInfo> list;
     if (asked > 0) {
       // the switched adapters drop off the bus and come back as SuperSpeed devices on a new port number; on
       // some controllers that takes well over 4 s. Wait until they are all back (or ~12 s), then list.
+      // One that has not dropped off yet is still listed, at USB 2: it is not back, and opened now the switch would take
+      // it away in the middle of its bring-up. Nor is one that came back only a moment ago ready: it must have been
+      // back for 1 s. (A port that never switches ends at the 12 s, once per port: `tried`, and is opened at USB 2.)
+      int back_at = -1;
       for (int i = 0; i < 24; i++) {
         std::this_thread::sleep_for(std::chrono::milliseconds(500));
         list = arx::list_adapters();
-        if (i >= 3 && list.size() >= before) break;
+        const bool still_usb2 = std::any_of(list.begin(), list.end(), [&](const arx::AdapterInfo &a) { return !a.superspeed && asked_ids.count(a.id()); });
+        if (list.size() < before || still_usb2) back_at = -1;
+        else if (back_at < 0) back_at = i;
+        if (i >= 3 && back_at >= 0 && i - back_at >= 2) break;
       }
       log += "adapters back after the USB 3 switch: " + std::to_string(list.size()) + " of " + std::to_string(before) + "\n";
     } else {
-      list = arx::list_adapters();
+      // the list the switch looked at: an adapter that came on the bus a moment after it, at USB 2, waits for the next
+      // pass, which switches it first, instead of being opened just before it drops off for its switch
+      list = now_list;
     }
     {
       std::lock_guard<std::mutex> l(g_app.adapters_m);
       g_app.adapters_new = std::move(list);
       g_app.driver_problems_new = std::move(problems);
+      g_app.receiver_infs_new = std::move(receivers);
       g_app.adapters_log = log;
+      g_app.adapters_new_switched = asked > 0;
     }
     PostMessage(g_engine, WM_APP_ADAPTERS, 0, 0);
   });
@@ -1601,6 +1729,7 @@ void start_open(Rx &rx, const arx::AdapterInfo &a, kp::FrameSink sink, int which
   const int bus = a.bus;
   const std::string port = a.port;
   rx.opener = std::thread([&rx, bus, port, which] {
+    arx::BringUp quick;  // Windows: 10.5 s -> 2.1 s
     try {
       rx.radio->open(bus, port);
     } catch (const std::exception &e) {
@@ -1734,7 +1863,7 @@ void assign_adapters() {
     if (warm_into(i)) continue;  // a running spare first: no bring-up wait
     if (!g_pin[i].empty()) {  // its chosen adapter only: wait while it is not plugged in or still busy
       const arx::AdapterInfo *a = adapter_by_id(g_pin[i]);
-      if (!a || adapters_in_use().count(a->id())) continue;
+      if (!a || adapters_in_use().count(a->id()) || !adapter_settled(a->id())) continue;
       KP_LOGI("pilot %d (%s): its chosen adapter %s", i, s->name.c_str(), adapter_label(a->id()).c_str());
       s->sink->store(i);
       start_open(s->rx, *a, frame_sink(s->sink), i, line_sink(s->sink), static_sink(s->sink));
@@ -1951,6 +2080,7 @@ void timing_regroup();
 const std::string &pilot_name(int n);
 void poll_status() {
   node_tick();
+  analyser_tick();
   timing_regroup();
   // streams for pilots with video (not spares, not timing-only mode)
   for (int i = 1; i <= kMaxSlots; i++) g_live.set_active(i, active(i) && (!g_settings.timing_only || ext_video(i)));
@@ -1964,10 +2094,14 @@ void poll_status() {
   lowlat_tick();
 #endif
   capture_tick();
-  // look for newly plugged (or unplugged) adapters every 5 s: there is no USB hotplug notice on Windows here
+  // look for newly plugged (or unplugged) adapters every 5 s, every second while a pilot waits for one to come back:
+  // there is no USB hotplug notice on Windows here
   static int64_t next_scan = 0;
   if (now_ms() >= next_scan) {
-    next_scan = now_ms() + 5000;
+    bool reconnecting = false;
+    for (int i = 1; i <= kMaxSlots && !reconnecting; i++)
+      reconnecting = g_app.slots[i] && active(i) && g_app.slots[i]->rx.reconnecting;
+    next_scan = now_ms() + (reconnecting ? 1000 : 5000);
     refresh_adapters();  // no-op while one is still running
   }
   wsdr::set_usb3_recovery(g_settings.usb3_recovery);  // read by each receiver at its next stream start
@@ -1986,10 +2120,26 @@ void poll_status() {
       // the adapter went away (unplugged): give it up and look again
       const std::string st = jstr(s->rx.status, "rx_state");
       if (st == "lost" || st == "error") {
-        KP_LOGW("pilot %d: adapter %s %s, releasing it", i, s->rx.adapter.c_str(), st.c_str());
+        const int64_t wait = reopen_delay_ms(s->rx.reopens);
+        const std::string why = jstr(s->rx.status, "rx_error");
+        KP_LOGW("pilot %d: adapter %s %s (%s), releasing it (opened again in %.2f s)", i, s->rx.adapter.c_str(), st.c_str(), why.c_str(),
+                (st == "lost" ? std::max(wait, kSettleMs) : wait) / 1000.0);
+        if (st == "lost") settle_adapter(s->rx.adapter, "lost at the USB level");
         release(s->rx);
-        s->rx.retry_ms = now_ms() + 3000;
+        s->rx.retry_ms = now_ms() + wait;
+        s->rx.reopens++;
+        s->rx.reconnecting = true;
+        s->rx.lost_ms = now_ms();
+        s->rx.streaming_since = 0;
         refresh_adapters();
+      } else if (st != "streaming") {
+        s->rx.streaming_since = 0;
+      } else if (!s->rx.streaming_since) {
+        s->rx.streaming_since = now_ms();
+      } else if ((s->rx.reopens || s->rx.reconnecting) && now_ms() - s->rx.streaming_since > 2000) {
+        if (s->rx.reconnecting) KP_LOGI("pilot %d: adapter %s streaming again", i, s->rx.adapter.c_str());
+        s->rx.reopens = 0;
+        s->rx.reconnecting = false;
       }
     }
     update_wide(i);
@@ -2058,7 +2208,7 @@ void feed_timing() {
       s->spec_seq = sp.seq;
       g_timing.set_spectrum(i, sp.centre_hz, sp.fs, sp.db, s->mhz * 1e6);
     }
-    if (!timed) r.set_combine(g_settings.diversity, g_settings.fusion);  // Settings -> Diversity (takes effect at once)
+    if (!timed) set_antennas(r);  // Settings -> Diversity (takes effect at once)
     if (r.set_offset_tuning(g_settings.offset_tune)) tune_slot(i);  // Settings -> Tune beside the channel: retune
     // gate settings changed (on the tuning view): apply the gain
     const uint64_t v = g_timing.config_version(i);
@@ -2097,6 +2247,7 @@ std::vector<double> timed_channels(int n) {
 void tune_slot(int n) {
   Slot *s = g_app.slots[n].get();
   if (!s || !s->rx.radio || s->rx.opening || !s->rx.radio->is_open()) return;
+  if (analysing(n)) return s->rx.radio->analyse(g_an.an);  // the Analyser page has it
   if ((g_settings.timing_only || ext_video(n)) && !parked(n)) {
     if (s->lead != 0 && s->lead != n) return;  // timed by another slot's radio
     s->rx.radio->time_channels(timed_channels(n));  // (USB video pilot: just its own channel)
@@ -2250,6 +2401,12 @@ int slot_no(const Slot &s) {
     if (g_app.slots[i].get() == &s) return i;
   return 0;
 }
+// A slot without a radio: waiting to open its adapter again after a fault (for 15 s), else none to be had, or it would not open
+std::string no_radio_state(const Rx &rx) {
+  if (rx.reconnecting && !g_app.adapters.empty() && now_ms() - rx.lost_ms < 15000) return "reconnecting";  // else it is gone
+  return rx.error.empty() ? "no_adapter" : "error";
+}
+
 std::string slot_state(const Slot &s) {
   if (const int n = slot_no(s); n && net_video(n)) {  // video and timing from a feed node
     if (!g_net[n].connected()) return "net_error";
@@ -2261,17 +2418,18 @@ std::string slot_state(const Slot &s) {
     return now_ms() - c.last_frame_ms() < 1500 ? "usb_live" : "usb_wait";
   }
   if (const int n = slot_no(s); n && g_solo_idled[n]) return "paused";  // low latency: "pause other feeds"
+  if (const int n = slot_no(s); n && analysing(n)) return "analyser";
   if (rh_only()) return "rotorhazard";
   if (g_settings.timing_only && s.lead > 0 && g_app.slots[s.lead] && g_app.slots[s.lead].get() != &s) {
     const Slot &l = *g_app.slots[s.lead];  // timed by another slot's adapter
-    if (l.rx.opening) return "opening";
-    if (!l.rx.radio) return "no_adapter";
+    if (l.rx.opening) return l.rx.reconnecting ? "reconnecting" : "opening";
+    if (!l.rx.radio) return no_radio_state(l.rx);
     return jbool(l.rx.status, "open") && jstr(l.rx.status, "rx_state") == "streaming" ? "timing" : "closed";
   }
   const std::string &j = s.rx.status;
-  if (s.rx.opening) return "opening";
+  if (s.rx.opening) return s.rx.reconnecting ? "reconnecting" : "opening";
   if (g_settings.timing_only && s.rx.radio && jbool(j, "open") && jstr(j, "rx_state") == "streaming") return "timing";
-  if (!s.rx.radio) return s.rx.error.empty() ? "no_adapter" : "error";
+  if (!s.rx.radio) return no_radio_state(s.rx);
   if (!jbool(j, "open")) return "closed";
   if (jbool(j, "locked")) return "locked";
   return jstr(j, "rx_state") == "streaming" ? "no_signal" : jstr(j, "rx_state");
@@ -2472,6 +2630,8 @@ std::string state_json() {
     o << (k ? "," : "") << "{\"name\":" << q(p.name) << ",\"inf\":" << q(p.inf) << ",\"service\":" << q(p.service)
       << ",\"port\":" << q(p.port) << "}";
   }
+  o << "],\"receiver_infs\":[";
+  for (size_t k = 0; k < g_app.receiver_infs.size(); k++) o << (k ? "," : "") << q(g_app.receiver_infs[k]);
   o << "],\"slots\":[";
   for (int i = 1; i <= kMaxSlots; i++) {
     const Slot *s = g_app.slots[i].get();
@@ -2986,6 +3146,22 @@ bool api(const std::string &method, const std::string &full, const std::string &
       refresh_adapters();
       out = "{}";
     };
+  } else if (path == "/api/analyser") {
+    // GET ?since=seq: what it has found (asking keeps it running); POST {"do": "start", "adapter", "band": check | fpv |
+    // 5g | 2g}, {"do": "band", "band"}, {"do": "stop"}
+    fn = [&, post] {
+      std::string err;
+      if (post) {
+        const std::string what = jstr(body, "do");
+        const auto band = arx::Analyser::band_of(jstr(body, "band"));
+        if (what == "start") err = analyser_start(jstr(body, "adapter"), band);
+        else if (what == "band") g_an.an->set_band(band);
+        else analyser_stop("");
+      }
+      const size_t p = query.find("since=");
+      out = analyser_json(p == std::string::npos ? 0 : std::strtoull(query.c_str() + p + 6, nullptr, 10));
+      if (!err.empty()) status = "409 Conflict", out = "{\"error\":" + q(err) + "}";
+    };
   } else if (post && path == "/api/scan") {
     fn = [&] {
       start_scan();
@@ -3019,11 +3195,14 @@ LRESULT CALLBACK engine_proc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     if (g_app.usb_thread.joinable()) g_app.usb_thread.join();
     g_app.usb_busy = false;
     std::string log, ids_before, ids_after;
-    for (const auto &a : g_app.adapters) ids_before += a.id() + (a.superspeed ? "/3 " : "/2 ");
+    std::set<std::string> had;
+    for (const auto &a : g_app.adapters) ids_before += a.id() + (a.superspeed ? "/3 " : "/2 "), had.insert(a.id());
+    bool switched = false;
     {
       std::lock_guard<std::mutex> l(g_app.adapters_m);
       g_app.adapters = g_app.adapters_new;
       log.swap(g_app.adapters_log);
+      switched = g_app.adapters_new_switched;
       std::string was, now;
       for (const auto &p : g_app.driver_problems) was += p.port + p.inf + p.service + ";";
       for (const auto &p : g_app.driver_problems_new) now += p.port + p.inf + p.service + ";";
@@ -3034,7 +3213,13 @@ LRESULT CALLBACK engine_proc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                   p.service.empty() ? "no" : p.service.c_str(), p.inf.c_str(), p.inf.c_str());
       if (now != was && now.empty()) KP_LOGI("adapters: every adapter is on WinUSB again");
       g_app.driver_problems = g_app.driver_problems_new;
+      g_app.receiver_infs = g_app.receiver_infs_new;
     }
+    static bool first_list = true;
+    for (const auto &a : g_app.adapters)
+      if (!first_list && !switched && !had.count(a.id())) settle_adapter(a.id(), "plugged in");
+    first_list = false;
+    std::erase_if(g_settle_until, [](const auto &p) { return now_ms() >= p.second; });
     for (const auto &a : g_app.adapters) ids_after += a.id() + (a.superspeed ? "/3 " : "/2 ");
     std::istringstream ls(log);
     for (std::string line; std::getline(ls, line);) KP_LOGI("%s", line.c_str());
@@ -3054,7 +3239,7 @@ LRESULT CALLBACK engine_proc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
       const std::string err = rx->error;
       release(*rx);
       rx->error = err;
-      rx->retry_ms = now_ms() + 5000;
+      rx->retry_ms = now_ms() + reopen_delay_ms(rx->reopens++);
       if (n == 0) g_app.scan_running = false;
     } else if (n == 0) {
       rx->radio->scan();
@@ -3064,7 +3249,7 @@ LRESULT CALLBACK engine_proc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
       s.cfg_seen = g_timing.config_version(n);
       s.level_t = 0;
       rx->radio->set_gain(s.gain_applied);
-      rx->radio->set_combine(g_settings.diversity, g_settings.fusion);
+      set_antennas(*rx->radio);
       rx->radio->set_offset_tuning(g_settings.offset_tune);
       rx->radio->set_watch_rate(g_settings.msps == 40 ? 1 : 2);
       tune_slot(n);
@@ -3174,6 +3359,7 @@ int main(int argc_in, char **argv_in) {
   LocalFree(argv);
 #endif
   kp::set_log_sink(log_sink);
+  arx::set_fpvd_log([](int l, const char *line) { kp::logf(static_cast<kp::LogLevel>(l), "%s", line); });
 #ifdef __linux__
   {
     const auto lf = data_dir() / "log.txt";

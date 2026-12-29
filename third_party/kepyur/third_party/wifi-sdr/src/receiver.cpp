@@ -201,6 +201,12 @@ void Receiver::set(const RxSettings &s) {
   _restart = true;
 }
 
+// Play RX (Uncle-Wade): the channel tuned afresh and the stream restarted, for an RX path gone deaf
+void Receiver::reprogram() {
+  _retune = true;
+  _restart = true;
+}
+
 RxSettings Receiver::settings() const {
   std::lock_guard<std::mutex> l(_m);
   return _set;
@@ -254,16 +260,23 @@ void Receiver::worker() {
     const double fs = rate_of(cur.rate_sel);
     const double centre = centre_of(ch, width);
     try {
-      if (ch != _hw_channel || width != _hw_width) {
+      if (_retune.exchange(false) || ch != _hw_channel || width != _hw_width) {
         _s->tune(ch, width);
+        // fpvDROID: devourer does not say when a register write is lost, nor that one waited a reset out
+        if (_s->port_reset())
+          throw std::runtime_error("the USB port was reset as it tuned");
         _hw_channel = ch;
         _hw_width = width;
       }
     } catch (const std::exception &e) {
       _hw_channel = 0; // devourer may have half-programmed the new channel: tune again next time
-      if (!_s->reg().alive()) {
+      if (!_s->link_back(std::string("retune: ") + e.what())) {
         set_state(RxState::Lost, std::string("adapter lost during retune: ") + e.what());
         break;
+      }
+      if (_s->relink(false)) {
+        std::lock_guard<std::mutex> l(_m);
+        _st.port_resets++;
       }
       if (++consecutive_faults >= 5) { // a retune that never succeeds is fatal, like a stream that never runs
         set_state(RxState::Error, std::string("retune to channel ") + std::to_string(ch) + " keeps failing: " + e.what());
@@ -369,7 +382,10 @@ void Receiver::worker() {
     {
       std::lock_guard<std::mutex> l(_m);
       _st.start_retries += ss.start_retries;
+      _st.port_resets += ss.port_reset;
     }
+    if (ss.port_reset) // fpvDROID: tune again: a register write lost since is not told of (devourer)
+      _hw_channel = 0;
     if (ss.error.empty() || _restart || !_active)
       continue; // settings change or stop
     // The count and the reason change together: a status() read between them would show a new
@@ -377,7 +393,7 @@ void Receiver::worker() {
     RxState next = RxState::Starting;
     RxGaveUp gave_up = RxGaveUp::No;
     std::string why = "stream fault (restarting): " + ss.error;
-    if (!_s->reg().alive()) {
+    if (ss.lost || !_s->reg().alive()) {
       next = RxState::Lost;
       why = "adapter lost: " + ss.error;
     } else if (ss.wedged && !unwedge_tried) {

@@ -16,7 +16,6 @@ namespace hdz {
 // delivered (the caller keeps showing its last frame).
 struct DecoderOptions {  // outside Decoder: GCC rejects `= {}` of a nested struct with member initializers
   double offset_hz = -1.98e6;  // where the carrier sits in the input
-  int avg_cycles = 8;          // scattered-pilot cycles the channel estimate averages
   int antennas = 1;            // 2: push takes the second antenna's samples too (FrontEnd)
   Band band = Band::Wide;      // the band (FrontEnd): the narrow is 540p60's
   float hide = 0;              // blocks received badly are shown as they were before (blocks.h Hide: its limit); 0: none

@@ -1,0 +1,6 @@
+# Windows scripts: always CRLF (cmd can miss a goto label in a file with LF only)
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# Shell scripts and patches: always LF
+*.sh text eol=lf
+*.patch -text

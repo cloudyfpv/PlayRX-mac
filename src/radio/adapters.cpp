@@ -35,7 +35,7 @@ std::vector<AdapterInfo> list_adapters() {
     // power-up) never streams, and the switch reads the chip's own mode first (0xff = 0x20: already USB 3).
     if (speed == LIBUSB_SPEED_UNKNOWN) a.superspeed = true, a.speed_known = false;
 #endif
-    a.name = dd.idVendor != 0x2357 ? "RTL8812BU" : dd.idProduct == 0x0115 ? "TP-Link Archer T4U v3" : dd.idProduct == 0x0138 ? "TP-Link Archer T3U Plus" : "TP-Link Archer T3U";
+    a.name = dd.idVendor != 0x2357 ? "RTL8812BU" : dd.idProduct == 0x0115 ? "TP-Link Archer T4U v3" : dd.idProduct == 0x0138 ? "TP-Link Archer T3U Plus" : dd.idProduct == 0x0116 ? "TP-Link Archer T5U Plus" : "TP-Link Archer T3U";
     out.push_back(a);
   }
   if (list) libusb_free_device_list(list, 1);

@@ -27,7 +27,7 @@ done
 extra=()
 if [ -f "$WDI" ]; then
   mkdir -p "$stage/driver"
-  cp "$WDI" "$ROOT/installer/setup-adapters.cmd" "$stage/driver/"
+  cp "$WDI" "$ROOT/installer/setup-adapters.cmd" "$ROOT/installer/find-adapters.ps1" "$stage/driver/"
   cp "$ROOT/build/libwdi-src/COPYING-LGPL" "$stage/licenses/LGPL-3.0-libwdi.txt"
   cp "$ROOT/build/libwdi-src/COPYING" "$stage/licenses/GPL-3.0.txt"  # (LGPL-3.0 adds to GPL-3.0)
   extra+=(-DDRIVER)

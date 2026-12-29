@@ -18,8 +18,9 @@ OBS, in FPV Trackside and (on Windows) as webcams for other programs, and it can
 ## At a glance
 
 - Up to **8 feeds** at once, analog or **HDZero**, each with its own adapter
-- **Diversity or Fusion:** both antennas of each adapter combined into one cleaner picture. Fusion also cleans up each
-  antenna first, for a weak signal or one that reflects off walls and the ground
+- **Diversity, Fusion or fpvDROID:** both antennas of each adapter combined into one cleaner picture. Fusion also cleans up
+  each antenna first, for a weak signal or one that reflects off walls and the ground; fpvDROID is the analog decoder of
+  the [fpvDROID](https://github.com/Auburn/fpvDROID) app, made for weak signals and light on the processor
 - **Low latency mode:** each line drawn the moment it arrives (Windows)
 - **Recording** to MP4 with one button
 - Ready for **OBS** and **FPV Trackside**, and as **webcams** for Discord, Zoom and others
@@ -103,7 +104,9 @@ The usual choices are already set. None of these adds a frame of delay.
 | Setting | Where | What it does | At first |
 |---|---|---|---|
 | **HD** | Live page | A steadier picture, with less noise near the edge of range. About a fifth of a core per feed | Off |
-| **Diversity / Fusion** | Live page, Settings → Receivers | Combines both antennas of each adapter. Fusion helps more in a weak or reflected signal and uses up to a fifth of a core per adapter; Diversity about a tenth. Or one antenna | Diversity |
+| **Diversity / Fusion / fpvDROID** | Live page, Settings → Receivers | Combines both antennas of each adapter. Fusion helps more in a weak or reflected signal and uses up to a fifth of a core per adapter; Diversity about a tenth. fpvDROID decodes analog video with the fpvDROID app's own decoder: strong in a weak signal, and the least processor of all. Or one antenna | Diversity |
+| **Weak signal recovery**, **Noise filter**, **Hide static rows** | Settings → Picture | Only with fpvDROID chosen: shapes brought back out of the static, less speckle in plain parts, rows wrecked by interference kept as they were | On |
+| **Auto levels** | Settings → Picture | Only with fpvDROID chosen: more contrast from a dull camera | Off |
 | **Sharp OSD**, **Clean OSD edges** | Settings → Picture | Crisper on-screen text without coloured fringes | On |
 | **Smooth lines** | Settings → Picture | Smooth diagonals, no shimmer | On |
 | **Sharper feeds** | Settings → Picture | Less compression to the app and to OBS on the same PC | On |
@@ -131,24 +134,75 @@ The usual choices are already set. None of these adds a frame of delay.
 
 - **Adapters:** RTL8812BU dongles. Known to work: **TP-Link Archer T4U v3** (USB id `2357:0115`), **Cudy AC1300**
   ([Amazon UK](https://www.amazon.co.uk/dp/B084DNWSXK), not an affiliate link), and others with Realtek's own id (`0bda:b812`). **TP-Link Archer T3U Plus** (`2357:0138`) is reported working by a
-  user; the T3U (`2357:012d`) has the same chip and is set up too, but nobody has reported on it yet. The
+  user; the T3U (`2357:012d`) and the T5U Plus (`2357:0116`) have the same chip and are set up too, but nobody has reported on them yet. The
   RTL8812AU (T4U v1/v2, many AC1200 sticks), Wi-Fi 6/7 dongles and combo Wi-Fi/Bluetooth dongles do **not** work.
 - **USB 3**, one port per adapter. At USB 2 an adapter cannot stream fast enough for video. Each needs up to about
   160 MB/s, so plan on at most about two adapters per USB 3 controller. On a Mac or with a hub, use a good
   USB 3 hub: a marginal one drops the adapter back to USB 2 (a black picture).
-- **Antennas:** fit a 5.8 GHz antenna to both connectors of each adapter, as Diversity and Fusion use both.
+- **Antennas:** fit a 5.8 GHz antenna to both connectors of each adapter, as Diversity, Fusion and fpvDROID use both.
 
 ## Troubleshooting
 
-| What you see | Try this |
-|---|---|
-| **USB 2 · too slow**, or a black picture | Move the adapter to a USB 3 port (usually blue), straight into the PC rather than through a hub or a long cable |
-| **Wrong driver**, or an adapter that stopped working after a Windows update | [Remove the Wi-Fi driver](#adapter-stopped-working-after-a-windows-update) |
-| No adapter listed (Windows) | Plug it in, close Play RX and run **Play RX - Set up adapters** from the Start menu |
-| No signal, but the quad is on | **Adapters & scan** finds its channel. Check the feed's System too: analog or HDZero |
-| The receiver stops every 7 minutes or so (`deadline` in the log) | Update: fixed in 0.9.3.65 |
-| The picture stutters or breaks up | [Slower PCs](#slower-pcs-intel-n100-celeron-older-laptops); with several adapters, spread them over more USB controllers |
-| Windows or an antivirus program warns about the installer | It isn't code-signed, so warnings are possible. Download it only from this page's [Releases](../../releases), or [build it yourself](#build-from-source-windows) |
+Find what you see, then do the steps in order. Stop as soon as it works.
+
+- [No adapter is listed](#no-adapter-is-listed)
+- [USB 2 · too slow, or a black picture](#usb-2--too-slow-or-a-black-picture)
+- [Wrong driver, or it stopped working after a Windows update](#adapter-stopped-working-after-a-windows-update)
+- [No signal, but the quad is on](#no-signal-but-the-quad-is-on)
+- [The picture stutters or breaks up](#the-picture-stutters-or-breaks-up)
+- [The receiver stops every 7 minutes or so](#the-receiver-stops-every-7-minutes-or-so)
+- [Windows or an antivirus program warns about the installer](#windows-or-an-antivirus-program-warns-about-the-installer)
+
+These are for Windows. The [Linux](docs/INSTALL-LINUX.md#troubleshooting) and [macOS](docs/INSTALL-MAC.md#troubleshooting)
+guides have their own.
+
+### No adapter is listed
+
+1. Plug the adapter straight into a **USB 3** port (usually blue), not through a hub.
+2. Close Play RX.
+3. Open the **Start** menu, type **Set up adapters** and open **Play RX - Set up adapters**. Click **Yes** when Windows
+   asks.
+4. It lists the adapters it found. Press **Y**. If it warns that one looks like this PC's own Wi-Fi, press **Enter** to
+   leave everything as it is.
+5. When it says **Done**, unplug the adapter, plug it back in and start Play RX.
+6. If the tool found **none**, try another USB port. Still none: the adapter probably has another chip. Only **RTL8812BU**
+   works, see [Hardware](#hardware).
+
+### USB 2 · too slow, or a black picture
+
+1. Plug the adapter straight into a **USB 3** port (usually blue): no hub, no long cable.
+2. Open **Adapters & scan**, press **Rescan USB** and look at the **Link** column.
+3. Still **USB 2**? Try every other USB 3 port, one at a time, and rescan after each.
+4. **USB 2** in every port? Windows may have changed the driver: do
+   [these steps](#adapter-stopped-working-after-a-windows-update).
+
+### No signal, but the quad is on
+
+1. Check that the quad's video transmitter is on, with its antenna fitted, and not in pit mode.
+2. Check that both antennas on the adapter are screwed on, and are for 5.8 GHz.
+3. Check that the feed is on the same channel as the quad. Not sure? With a spare adapter, open **Adapters & scan** and
+   press **Scan the bands** to find it.
+4. On the **Feeds** page, check the feed's **System**: analog or HDZero.
+5. Bring the quad within a few metres, but not closer than 2 m. A picture now means the signal was too weak.
+
+### The picture stutters or breaks up
+
+1. Bring the quad closer. If the picture is clean now, it was the signal, not the PC.
+2. On a laptop, plug in the charger and set Windows **Power mode** to **Best performance**.
+3. In **Settings → Receivers**, turn on **Spread decoding over more cores** and turn off **HD**.
+4. With several adapters, spread them over more USB ports: at most two per USB controller.
+5. Still not good: see [Slower PCs](#slower-pcs-intel-n100-celeron-older-laptops).
+
+### The receiver stops every 7 minutes or so
+
+The **Log** page says `deadline`. This was fixed in 0.9.3.65: install the newest version from [Releases](../../releases).
+
+### Windows or an antivirus program warns about the installer
+
+1. Check that you downloaded it from this page's [Releases](../../releases). If not, delete it and download it there.
+2. The installer isn't code-signed, so a warning is possible. In the blue **Windows protected your PC** window, click
+   **More info → Run anyway**.
+3. Don't want to run it? You can [build it yourself](#build-from-source-windows).
 
 Still stuck? Ask on the [Discord](https://discord.gg/CyraVUs38j) or open an [issue](../../issues), with the text of the
 **Log** page and your Play RX version.
@@ -161,7 +215,7 @@ up or the log shows `decode` near 100%:
 - **Settings → Receivers → Spread decoding over more cores:** each feed's work shared across more of the
   processor's cores instead of one doing most of it. The same picture.
 - A laptop: keep it on its **charger**, and set Windows **Power mode** to **Best performance**.
-- Turn off **HD**, then change **Fusion** to **Diversity**, or to **One antenna**, if it still struggles (each takes processor time). HDZero feeds take the most: about
+- Turn off **HD**, then change **Fusion** to **fpvDROID** (the lightest for analog) or **Diversity**, if it still struggles (each takes processor time). HDZero feeds take the most: about
   a core each.
 - **The processor's power limit.** Many small PCs and laptops let the processor boost for the first half minute
   or so, then hold it to a low long-term power limit: an Intel N100 mini PC, for example, drops from 15 W to 9 W
@@ -180,10 +234,10 @@ Windows 10 or 11, 64-bit, with the Microsoft Edge WebView2 Runtime (part of Wind
    **More info → Run anyway**.
 3. Plug the adapters in **before** installing and leave **Set up the USB adapters now** ticked. Play RX drives
    the adapters itself through libusb, so they need Windows' generic **WinUSB** driver instead of their Wi-Fi
-   driver. The installer sets that up for every RTL8812BU plugged in. A new adapter later: Start menu →
-   **Play RX - Set up adapters**. (By hand instead: [Zadig](https://zadig.akeo.ie/) → Options → List All Devices,
-   pick the adapter, WinUSB, Replace Driver.) An adapter set to WinUSB no longer works as a Wi-Fi card until its
-   vendor driver is reinstalled in Device Manager. If an adapter stops working after a Windows update, see
+   driver. The installer lists every RTL8812BU plugged in and asks before it changes them; it warns when one looks
+   like the PC's own Wi-Fi (then choose No). A new adapter later: Start menu → **Play RX - Set up adapters**. An
+   adapter set to WinUSB no longer works as a Wi-Fi card until its Wi-Fi driver is reinstalled. Don't use Zadig for
+   this: with every device listed, one wrong pick replaces the driver of the PC's own Wi-Fi, Bluetooth or keyboard. If an adapter stops working after a Windows update, see
    [below](#adapter-stopped-working-after-a-windows-update).
 4. Start Play RX. The first time, a short guided setup checks the adapter and helps you get a picture (Settings →
    **Guided setup** opens it again). Then add a feed per transmitter on the **Feeds** page, and the pictures appear on
@@ -195,79 +249,117 @@ Settings, feeds and adapter names are kept in `%APPDATA%\Play RX`. Uninstalling 
 
 ## Adapter stopped working after a Windows update
 
-Windows Update can quietly install Realtek's own Wi-Fi driver on the adapters, which Windows then prefers
-over WinUSB. The adapter shows **USB 2 · too slow** or **Wrong driver**, gives no picture, and may seem to
-keep resetting. The PC's own Wi-Fi uses a different driver and is not affected by these steps.
+Windows Update sometimes puts a normal Wi-Fi driver on a receiver adapter. The adapter then shows **Wrong driver** or
+**USB 2 · too slow** and gives no picture. These steps remove that driver and put the receiver driver back. They take
+about 5 minutes.
 
-The same steps are in the app, on the **Adapters & scan** page, with this PC's own driver file filled in when
-Play RX has found it (a red banner says so).
+**Easier in the app:** open **Adapters & scan** → **Adapter not working?** → **Wrong driver**. It has the same steps, with
+a box for your driver file that fills in the commands for you.
 
-1. **Check which driver each adapter has.** Plug the adapters in, open **Terminal** (right-click the Start
-   button) and run:
+### Step 1: Open Terminal as administrator
 
-   ```powershell
-   Get-CimInstance Win32_PnPSignedDriver | Where-Object DeviceID -match 'VID_0BDA&PID_B812|VID_2357&PID_(0115|012D|0138)' | Format-List DeviceName, DriverProviderName, DriverVersion, InfName
-   ```
+1. Right-click the **Start** button.
+2. Click **Terminal (Admin)**. On Windows 10 it is called **Windows PowerShell (Admin)**.
+3. Click **Yes** when Windows asks. Keep this window open: every command below goes into it.
 
-   | | Good (receiver) | Bad (Wi-Fi) |
-   |---|---|---|
-   | `DriverProviderName` | `libwdi` | anything else, usually Realtek |
-   | `DriverVersion` | `6.1.7600.16385` | any other, for example `1030.52.1216.2025` |
+### Step 2: Check which driver the adapter has
 
-   `InfName` is the driver's file. Every adapter good? Then the driver is not the problem: try another USB 3 port.
-
-   Without Terminal: in **Device Manager** a good adapter is under **Universal Serial Bus devices**, a bad one
-   under **Network adapters**, as *Realtek 8812BU Wireless LAN 802.11ac USB NIC* or *TP-Link Wireless MU-MIMO USB
-   Adapter*. Right-click it → Properties → **Driver** tab shows its provider and version.
-
-2. **Find the driver file.** In the same window:
+1. Plug in all your receiver adapters.
+2. Copy this, paste it into Terminal and press **Enter**:
 
    ```powershell
-   pnputil /enum-drivers | Select-String -Context 1,5 'netrtwlanu'
+   Get-CimInstance Win32_PnPSignedDriver | Where-Object DeviceID -match 'VID_0BDA&PID_B812|VID_2357&PID_(0115|0116|012D|0138)' | Format-List DeviceName, DriverProviderName, DriverVersion, InfName
    ```
 
-   ```text
-     Published Name:     oemNN.inf          ← the file to remove
-   > Original Name:      netrtwlanu.inf     ← Realtek's Wi-Fi driver
-     Provider Name:      Realtek ...
-     Driver Version:     (date) 1030.x
-   ```
+3. Look at **DriverProviderName** for each adapter:
 
-   **NN is different on every PC**, and can change: use the number you see now, never one from someone else's PC,
-   a screenshot or last time. Nothing printed: Windows has no such file to remove, so go straight to step 5.
+   | You see | What to do |
+   |---|---|
+   | `libwdi` | This adapter has the right driver. If they all say libwdi, the driver is not the problem: stop here and try another USB 3 port |
+   | Anything else, usually `Realtek` | This adapter has the wrong driver. Find its **InfName**, for example `oem106.inf`, and go to step 3 |
+   | Nothing at all | Windows does not see an RTL8812BU adapter. Plug it into another USB port and run the command again |
 
-   **Never delete** a file whose Original Name is `rtl8812bu_winusb.inf` or `802.11ac_nic.inf` (provider
-   libwdi): those are the receiver drivers.
+### Step 3: Write down the driver file
 
-3. **Make sure only the adapters use it** (a few laptops have a USB Realtek Wi-Fi chip inside), with your own
-   number in place of NN:
+Write down the **InfName** of the adapter with the wrong driver. The number is different on every PC, so don't use one
+from a video or from someone else. In steps 4 and 5, put yours in place of `oemNN.inf`.
+
+- **Never** use the InfName of an adapter that says `libwdi`: that is the receiver driver.
+- If the InfName does not start with `oem`, it is Windows' own copy and can't be removed: go to step 6.
+
+### Step 4: Check that nothing else uses it
+
+**Don't skip this on a laptop.** A few laptops have Wi-Fi inside that uses the same driver.
+
+1. **Unplug every receiver adapter.** Leave everything else plugged in.
+2. Put your file in place of `oemNN.inf`, then run this in Terminal:
 
    ```powershell
    Get-CimInstance Win32_PnPSignedDriver | Where-Object InfName -eq 'oemNN.inf' | Format-List DeviceName, DeviceID
    ```
 
-   Every `DeviceID` listed should contain `VID_0BDA&PID_B812`, or `VID_2357&PID_` and `0115`, `012D` or `0138`. Nothing listed is fine
-   too. Anything else: stop, don't delete it.
+   | You see | What to do |
+   |---|---|
+   | Nothing at all | Only your receivers use this driver. **Plug them back in** and go to step 5 |
+   | Any device | **Stop. Don't do step 5.** That device needs this driver: it is this PC's own Wi-Fi or another Wi-Fi adapter. Plug the receivers back in and go to step 6 |
 
-4. **Remove it.** Open **Terminal (Admin)** (right-click the Start button), paste this with your own number,
-   close Play RX, then press Enter:
+### Step 5: Remove the wrong driver
+
+1. Close Play RX.
+2. Put your file in place of `oemNN.inf`, then run this in Terminal:
 
    ```powershell
    pnputil /delete-driver oemNN.inf /uninstall /force
    ```
 
-   It should say the driver package was deleted.
+   | You see | What to do |
+   |---|---|
+   | Driver package deleted | Go to step 6 |
+   | Access is denied | Terminal was not opened as administrator. Do step 1 again, then this step |
+   | The file can't be found | The number is wrong or has changed. Do steps 2 and 3 again |
 
-5. **Put the receiver driver back.** With Play RX closed and every adapter plugged in, run
-   **Play RX - Set up adapters** from the Start menu. Then unplug the adapters, plug them back in and start
-   Play RX.
+### Step 6: Put the receiver driver back
 
-6. **Check again.** Run the command from step 1: every adapter should now say `libwdi` and `6.1.7600.16385`.
+1. Check that Play RX is closed and your receiver adapters are plugged in.
+2. Open the **Start** menu, type **Set up adapters** and open **Play RX - Set up adapters**. Click **Yes** when Windows
+   asks.
+3. It lists the adapters it found. Press **Y**. If it warns that one looks like this PC's own Wi-Fi, press **Enter** to
+   leave everything as it is.
+4. When it says **Done**, unplug the adapters and plug them back in.
 
-**Stop it coming back** (Windows Pro): run `gpedit.msc` → Computer Configuration → Administrative Templates →
-Windows Components → Windows Update → Manage updates offered from Windows Update → **Do not include drivers
-with Windows Updates** → Enabled. This also stops other driver updates through Windows Update; it's your
-choice. Windows Home has no such setting: repeat the steps if it happens again.
+### Step 7: Check that it worked
+
+1. Start Play RX and open **Adapters & scan**.
+2. Look at the **Link** column:
+
+   | You see | What to do |
+   |---|---|
+   | USB 3 | Fixed |
+   | Wrong driver | Windows had a second copy of the Wi-Fi driver. Do the steps again from step 2: the InfName will be a different one |
+   | USB 2 · too slow | The driver is right now, but the port is too slow. Plug the adapter straight into another USB 3 port |
+
+### If it keeps coming back
+
+Windows Update may install the driver again. On **Windows Pro** you can stop that. It also stops all other driver updates
+from Windows Update, so it is your choice. Windows Home has no such setting: do the steps again if it happens.
+
+1. Open the **Start** menu, type **gpedit.msc** and press **Enter**.
+2. Open **Computer Configuration → Administrative Templates → Windows Components → Windows Update → Manage updates offered
+   from Windows Update**.
+3. Open **Do not include drivers with Windows Updates**, choose **Enabled** and click **OK**.
+
+### If this PC's own Wi-Fi stopped working
+
+Nothing is broken: it only needs its driver back.
+
+1. Get online another way: a network cable, or a phone on a USB cable with **USB tethering** on.
+2. Unplug the receiver adapters.
+3. Right-click the **Start** button and open **Device Manager**.
+4. Look under **Universal Serial Bus devices**. If the Wi-Fi card is there, right-click it, choose **Uninstall device**,
+   tick the box that also removes its driver, and click **Uninstall**.
+5. Click **Action → Scan for hardware changes**. Windows often finds the Wi-Fi driver by itself.
+6. Still no Wi-Fi? Open **Settings → Windows Update → Advanced options → Optional updates → Driver updates**, or get the
+   Wi-Fi driver from the laptop maker's support page.
 
 ## Build from source (Windows)
 
@@ -282,7 +374,7 @@ scripts/build-libusb.sh           # libusb with WinUSB RAW_IO, needed for 40 MS/
 # kepyur is used unchanged upstream plus the patches in patches/ (see patches/README.md):
 (cd third_party/kepyur && git apply ../../patches/kepyur-00*.patch)
 (cd third_party/kepyur/third_party/wifi-sdr && git fetch -q origin && git checkout -q 9433c1f && git apply ../../../../patches/wifi-sdr-000*.patch)
-(cd third_party/kepyur/third_party/wifi-sdr/external/devourer && git apply ../../../../../../patches/devourer-0001-windows-usb.patch)
+(cd third_party/kepyur/third_party/wifi-sdr/external/devourer && git apply ../../../../../../patches/devourer-000*.patch)
 (cd third_party/kepyur/third_party/libusb && git apply ../../../../patches/libusb-0001-winusb-raw-io.patch)
 cmake -S . -B build -G Ninja
 cmake --build build
@@ -311,6 +403,7 @@ much of its USB 3 recovery come from [fpvDROID](https://github.com/Auburn/fpvDRO
 Thank you to [gilankpam](https://github.com/gilankpam) (kepyur), [snokvist](https://github.com/snokvist) (most of wifi-sdr,
 the adapter's raw signal), [OpenIPC](https://github.com/OpenIPC) (devourer), [Auburn](https://github.com/Auburn) (fpvDROID) and
 [Uncle-Wade](https://github.com/Uncle-Wade), who brought fpvDROID's steady fields in a weak signal to Play RX.
+The fast adapter start, the quicker reconnects and the fewer stream restarts come from Uncle-Wade's own fork.
 
 Play RX is free software under the **GNU General Public License, version 2** ([LICENSE](LICENSE)), as required by
 wifi-sdr and devourer, which it is built on. It comes with no warranty. Built with:
@@ -319,7 +412,7 @@ wifi-sdr and devourer, which it is built on. It comes with no warranty. Built wi
 |---|---|
 | [kepyur](https://github.com/gilankpam/kepyur) (decoder, radio) | GPL-2.0 |
 | [wifi-sdr](https://github.com/gilankpam/wifi-sdr) (raw samples from the adapter) | GPL-2.0-only |
-| [fpvDROID](https://github.com/Auburn/fpvDROID) (HDZero decoder, USB 3 recovery, antenna alignment, steady fields in a weak signal) | GPL-2.0 |
+| [fpvDROID](https://github.com/Auburn/fpvDROID) (the analog decoder behind the fpvDROID choice, HDZero decoder, USB 3 recovery, antenna alignment, steady fields in a weak signal) | GPL-2.0 |
 | [devourer](https://github.com/OpenIPC/devourer) (userspace Realtek USB driver) | GPL-2.0 |
 | [libusb](https://libusb.info) | LGPL-2.1 |
 | [libwdi](https://github.com/pbatard/libwdi) (driver setup in the Windows installer) | LGPL-3.0 |

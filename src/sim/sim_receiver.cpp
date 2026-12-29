@@ -27,6 +27,7 @@
 #include "adapters.h"
 #include "receiver.h"
 #include "sim.h"
+#include "sim_room.h"
 #include "stream88xx.h"
 
 namespace arx::sim {
@@ -99,10 +100,21 @@ void set_two_antennas(bool on, double snr_db) {
   st().snr_db = snr_db;
 }
 
+// for tests: adapter 1 is unplugged while the file named by ARX_SIM_UNPLUG exists
+bool unplugged(int n) {
+  static const char *f = std::getenv("ARX_SIM_UNPLUG");
+  std::error_code ec;
+  return f && n == 1 && std::filesystem::exists(f, ec);
+}
+// for tests: adapter 1 goes deaf when the file named by ARX_SIM_DEAF appears, until it is reprogrammed or opened again
+// (the file is then removed); a file with "stubborn" in its name: only opening it again helps
+std::atomic<bool> g_deaf_cured{false};
+
 std::vector<AdapterInfo> list_adapters() {
   std::lock_guard<std::mutex> l(st().m);
   std::vector<AdapterInfo> v;
   for (int i = 1; i <= st().adapters; i++) {
+    if (unplugged(i)) continue;
     AdapterInfo a;
     a.bus = kSimBus;
     a.port = std::to_string(i);
@@ -157,7 +169,8 @@ void Receiver::open(uint16_t pid, const RxSettings &initial, int bus, const std:
       n = std::atoi(port.c_str());
       if (n < 1 || n > S.adapters) n = -1;
     }
-    if (n < 0) throw std::runtime_error("adapter not found");
+    if (n < 0 || arx::sim::unplugged(n)) throw std::runtime_error("adapter not found");
+    if (n == 1) arx::sim::g_deaf_cured = true;
     if (S.busy.count(n)) throw std::runtime_error("adapter busy");
     S.busy.insert(n);
     S.owner[this] = n;
@@ -207,6 +220,12 @@ void Receiver::set(const RxSettings &s) {
   if (!gain_only) _restart = true;
 }
 
+void Receiver::reprogram() {
+  const char *f = std::getenv("ARX_SIM_DEAF");
+  if (f && !std::strstr(f, "stubborn")) arx::sim::g_deaf_cured = true;
+  _restart = true;
+}
+
 RxSettings Receiver::settings() const {
   std::lock_guard<std::mutex> l(_m);
   return _set;
@@ -250,6 +269,7 @@ void Receiver::worker() {
   for (size_t r = 0; r < recs.size(); r++) pos[r] = (static_cast<size_t>(me) * 977777 * 2) % recs[r]->iq.size();
   std::vector<std::complex<float>> acc(N);
   bool lost = false;
+  static bool deaf = false;  // adapter 1 only; outlives the radio, as on the real thing
   // two video antennas: each path a Rayleigh fading channel (Jakes: 8 rays, ~4 Hz Doppler, a quad at speed),
   // independent of the other; the signal at amplitude kAmp, noise set by snr_db
   struct Ray { double f, ph; };
@@ -269,6 +289,13 @@ void Receiver::worker() {
   const float sig_scale = recs.empty() ? 1.f : static_cast<float>(kAmp / recs[0]->rms);
   const float noise_scale = static_cast<float>(kAmp / std::sqrt(2.0 * std::pow(10.0, snr_db / 10)) / 3.0);  // table sigma 3
   if (two) std::fprintf(stderr, "sim adapter %d: two video antennas, mean SNR %.0f dB\n", me, snr_db);
+  // for tests: ARX_SIM_ROOM adds what a busy room has on 5 and 2.4 GHz (the signal analyser)
+  std::unique_ptr<arx::sim::Room> room;
+  if (std::getenv("ARX_SIM_ROOM")) {
+    using K = arx::sim::RoomItem;
+    room = std::make_unique<arx::sim::Room>(std::vector<K>{{K::Wifi, 5180, 40, 0}, {K::Wifi, 5745, 60, .25}, {K::Wifi, 5765, 60, .25},
+                                                           {K::Wifi, 2412, 60, .15}, {K::Wifi11b, 2437, 40, 0}, {K::Bluetooth, 0, 50, 0}});
+  }
   uint64_t seq = 0;
   auto t_next = std::chrono::steady_clock::now();
   RxSettings s;
@@ -288,7 +315,8 @@ void Receiver::worker() {
       m = {};
       m.gen = ++_gen;
       m.fs = s.rate_sel == 0 ? 40e6 : rate_of(s.rate_sel);  // 80 MS/s (gapped, timing only): the sim tops out at 40
-      m.centre_hz = std::lround((s.centre > 0 ? s.centre : s.freq) / 5e6) * 5e6;
+      const double want = s.centre > 0 ? s.centre : s.freq;  // the 5 MHz grid: at 2.4 GHz it runs 2412, 2417 ...
+      m.centre_hz = want < 3e9 ? 2412e6 + std::lround((want - 2412e6) / 5e6) * 5e6 : std::lround(want / 5e6) * 5e6;
       m.shift_hz = s.freq - m.centre_hz;
       seq = 0;
       t_next = std::chrono::steady_clock::now();
@@ -333,6 +361,7 @@ void Receiver::worker() {
       ph[r] = std::arg(lo);
       pos[r] = p;
     }
+    if (room && m.fs == 40e6) room->add(acc.data(), N, std::chrono::duration<double>(t_next.time_since_epoch()).count(), m.centre_hz / 1e6);
     // path B is a gate antenna: the same signal ~26 dB down, rising to full strength for ~0.3 s as the quad
     // flies through the gate once a lap. Each virtual adapter's pilot laps at their own pace, +-1 s per lap.
     const double t_now = std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count();
@@ -373,6 +402,20 @@ void Receiver::worker() {
       const uint64_t w = q12(acc[i].real() * gate_a + na) | (q12(acc[i].imag() * gate_a + nb) << 12) |
                          (q12(acc[i].real() * gate + nc) << 24) | (q12(acc[i].imag() * gate + nd) << 36);
       std::memcpy(bank.data() + 8 * i, &w, 8);
+    }
+    static const char *deaf_file = std::getenv("ARX_SIM_DEAF");
+    if (deaf_file && me == 1) {
+      std::error_code ec;
+      if (arx::sim::g_deaf_cured.exchange(false) && deaf) deaf = false, std::filesystem::remove(deaf_file, ec);
+      else if (!deaf && seq % 100 == 0) deaf = std::filesystem::exists(deaf_file, ec);
+      if (deaf) {  // a standing level, nothing moving
+        const uint64_t w = q12(18) | (q12(-7) << 12) | (q12(-14) << 24) | (q12(9) << 36);
+        for (size_t i = 0; i < N; i++) std::memcpy(bank.data() + 8 * i, &w, 8);
+      }
+    }
+    if (seq % 100 == 0 && arx::sim::unplugged(me)) {
+      set_state(RxState::Lost, "adapter lost (simulated)");
+      break;
     }
     m.seq = seq++;
     // for tests: ARX_SIM_LOSE percent of the banks never arrive, as on a PC that falls behind

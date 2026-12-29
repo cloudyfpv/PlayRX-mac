@@ -9,6 +9,7 @@
 #include <functional>
 #include <vector>
 
+#include "channel.h"
 #include "datalink.h"
 #include "doubt.h"
 #include "lost_runs.h"
@@ -27,7 +28,8 @@ struct Status {
   double evm_db;      // constellation error, as ofdm.py prints it
   uint64_t frames, dropped;  // whole frames; frames begun and lost
   uint64_t held;  // of `frames`, those not given: the VTX said it was in a mode the decoder does not take (mode.h)
-  float ant_snr_db[2];  // per antenna: channel power over the noise on the empty carriers (0: none yet, or unlocked)
+  // per antenna: channel power over the noise on the empty carriers (0: none yet, unlocked, or under the noise)
+  float ant_snr_db[2];
   int ants;             // 1 or 2: how many of ant_snr_db are set
   const Mode *mode = &k720p60;  // the VTX's mode, as its frames settled it (VtxMode; never null)
 };
@@ -39,27 +41,31 @@ struct Profile {
   double resample = 0, sync_fft = 0, equalize = 0, blocks = 0, colour = 0;
 };
 
-// What the equalizer takes per symbol (FrontEnd::push_sync -> FrontEnd::equalize): the band of symbol `sym`, as the
-// sync side wrote it, and for the symbol half a channel window before it, which is the one equalized now (its band
-// is in the EqIn made for it then): the scattered pilots' sums over the window around it, its pilot phase. Or a
-// lock / unlock, in order with the symbols; or the window moved onto the symbols again after missing samples (`sym`:
-// the how-manyth time, FrontEnd::move_window).
-// With two antennas the second one's band and sums as well (the fields after `band`; unset with one).
+// The symbols whose pilots the channel comes from. MEASURED (docs/development.md, HDZero, "The scattered pilots"): more is
+// a little better standing still and much worse where an echo moves.
+inline constexpr int kWindow = 16;
+// The symbols that share one working-out of the channel's gains (a pilot cycle): the middle ones of the window ...
+inline constexpr int kGainSymbols = 4;
+// ... so a symbol is equalized so many after it came: from the first of those to the window's end.
+inline constexpr int kLook = (kWindow + kGainSymbols) / 2 - 1;
+
+// What the equalizer takes per symbol (FrontEnd::push_sync -> FrontEnd::equalize): symbol `sym` as the sync side wrote it.
+// Or a lock / unlock, in order with the symbols; or the window moved onto the symbols again after missing samples
+// (`sym`: the how-manyth time, FrontEnd::move_window). All but kind and sym are a Symbol's; band_b is unset with one
+// antenna.
 struct EqIn {
   enum Kind : uint8_t { Symbol, Lock, Unlock, Moved };
-  static constexpr int NB = 889, NC = 112;  // carriers -444 .. 444, comb carriers
+  static constexpr int NB = 889;  // carriers -444 .. 444
   Kind kind;
-  uint8_t ph;
-  uint8_t lost;  // (Symbol) its samples are placeholders (FrontEnd::push_lost)
+  uint8_t ph;     // its pilot phase: the quarter of the comb its scattered pilots are on
+  uint8_t heard;  // by antenna (bit 0: the first), whether it was received (FrontEnd::kHeard); 0: it is lost
   uint64_t sym;  // which symbol since the lock `band` is of
-  float h2r[NC], h2i[NC], cnt[NC];
+  float power;    // of `band` (and band_b): the carriers' powers summed
   union { std::complex<float> band[NB]; };  // (a union: EqIn())
-  uint8_t ants;    // 1 or 2 (Symbol only)
   float dc;        // the samples' 0 Hz (the adapter's DC) as a carrier of the band, by the tuning and the carrier loop
   float noise[2];  // per antenna: power on the empty centre carriers, a running mean
-  float h2r_b[NC], h2i_b[NC];
   union { std::complex<float> band_b[NB]; };
-  // Nothing set: 8.5 kB (17 kB with two antennas), 25 600 a second. The bands are each a union's member because an
+  // Nothing set: 14 kB, 25 600 a second. The bands are each a union's member because an
   // array of std::complex is zeroed when it is made (its constructor's), and a union's member is not made at all: as
   // plain members they were 14 kB of zeros for every symbol the sync side made, 3 to 6 % of its thread on an LG G7.
   EqIn() {}
@@ -86,16 +92,14 @@ class FrontEnd {
   // first (mode.row_cells() a row; fewer than the rows have only where a fade cut the frame's stream short, at its
   // end). A whole frame at once (rows 0 to mode.rows: its picture stream), or in strips (set_strips).
   using FrameFn = std::function<void(const uint8_t *cells, size_t n_cells, const Mode &mode, int row0, int row1)>;
-  // offset_hz: where the carrier sits in the input; avg_cycles: scattered-pilot cycles (4 symbols each) the
-  // channel estimate averages, centred on the symbol it equalizes. antennas: 1, or 2 for the adapter's two paths
+  // offset_hz: where the carrier sits in the input. antennas: 1, or 2 for the adapter's two paths
   // combined carrier by carrier (every push then takes the second antenna's samples too, as AntennaPrep leaves
   // them: same count, lined up with the first's).
   // band: the wide (every mode but one) or the narrow (540p60), as band.h tells it.
   // dc_corner_hz: the corner of the DC filter the samples came through, which the equalizer takes out of the carriers
   // near the samples' 0 Hz (channel.h AdapterDc): the adapter's is kDcCornerHz; 0: none to take out (samples that never
   // went through the adapter).
-  explicit FrontEnd(double offset_hz = -1.98e6, int avg_cycles = 8, int antennas = 1, Band band = Band::Wide,
-                    double dc_corner_hz = 0);
+  explicit FrontEnd(double offset_hz = -1.98e6, int antennas = 1, Band band = Band::Wide, double dc_corner_hz = 0);
   // on_frame gets one byte per cell, its four stream bits (thumb.stream_bits, XOR pattern applied; doubt.h kCellBits)
   // and above them whether they are to be doubted (kSignDoubt, kLevelDoubt; set_doubt), only for frames whose preamble and
   // whole picture were received while locked, and the VTX's mode (mode.h), which says how the cells make a
@@ -118,7 +122,7 @@ class FrontEnd {
   void push_resampled(const std::complex<float> *y, size_t n, const FrameFn &on_frame, const std::complex<float> *y_b = nullptr);
   // push_resampled's two halves, for two threads: push_sync does everything up to the channel window and appends
   // each symbol to `out` instead of equalizing it; equalize takes the batches in the same order (on one other
-  // thread) and gives the frames. It reads a symbol's band again half a window later, so it keeps the batch until
+  // thread) and gives the frames. It reads a symbol's band again until kWindow more have come, so it keeps the batch until
   // then; the batches it is done with are appended to `done`, for reuse. equalize_gap: batches were lost on the way.
   // A front end fed by push_sync is only ever fed that way; status() belongs to push_sync's thread.
   // lost: the samples are placeholders for lost ones (push_lost; the caller made them, through its resampler).
@@ -171,23 +175,15 @@ class FrontEnd {
   // and a carrier (the transmitter's centre is one carrier above ours: ofdm.K)
   double carrier_hz() const { return offset_hz_ + cfo_ + sp_; }
   void equalize_in(const EqIn &in, const FrameFn &on_frame, bool timed);  // timed: its time goes to prof_
-  // Symbol s equalized, into eq_ but for its scale. sec: the second antenna's band and sums and both antennas'
-  // noise, or null; dc: EqIn::dc
-  struct SecondIn {
-    const cf *band;
-    const float *h2r, *h2i, *noise;
-  };
   struct Equalized {
-    float scale[2];  // what eq_'s carriers below and above the centre are still to be multiplied by (its sign: the
-                     // half's 180 degrees)
     float err;       // of the cells every pilot phase carries: their squared error to the nearest point, summed ...
     SymbolKinds::Shares shares;  // ... and where they lie, which tells the symbol's kind
-    float t_own;     // the inner points' bound after the scale by the symbol's own power (own_share)
   };
-  Equalized equalize_symbol(uint64_t s, const cf *band, const float *h2r, const float *h2i, const float *cnt, const SecondIn *sec, float dc);
+  void work_out_gains(const EqIn &last);
+  Equalized equalize_symbol(const EqIn &in);  // into eq_: its cells as they were sent, their mean power 1
   // The share on the inner points by its own power of the symbol equalize_symbol left in eq_, for picture_cells, which
   // asks for it of few symbols
-  float own_share(const Equalized &e) const;
+  float own_share() const;
   void count_unread(uint64_t s, const SymbolKinds::Shares &c);  // the equalizer's word to track(): s could not be read
   // What that symbol is to the frames: it may begin one (start_frame), say its mode, bring cells of its picture
   // (take_cells) and complete rows of it. Those of the frame's picture rows that are final with it and to be given:
@@ -195,9 +191,9 @@ class FrontEnd {
   struct Rows {
     int from = 0, to = 0;
   };
-  Rows frame_symbol(uint64_t s, int ph, const Equalized &e, bool lost);
+  Rows frame_symbol(const EqIn &in, const Equalized &e);
   // frame_symbol's steps, for a symbol from the mode's picture_from on (k: which of its frame's): one the equalizer
-  // read, its cells onto the frame's if it brings any; a lost one (push_lost), its cells taken and every one doubted
+  // read, its cells onto the frame's if it brings any; a lost one (not received), its cells taken and every one doubted
   // (false: the frame ends with it); and a frame that ends before its stream is whole
   void seen_cells(uint64_t s, int k, int ph, const Equalized &e, bool picture);
   bool lost_cells(int k, int ph, const Equalized &e);
@@ -208,7 +204,7 @@ class FrontEnd {
   bool told_by_status();                       // the VTX's status packets name its mode
   void mode_changed();                         // the frames go by another mode (vtx_mode_'s) from now on
   template <bool DOUBT>
-  void take_cells(int ph, const float *scale, float err);  // DOUBT: with each cell's doubts (set_doubt)
+  void take_cells(int ph, float err);  // DOUBT: with each cell's doubts (set_doubt)
   // Room for the frame's cells: its stream's, and SLACK more until its count of symbols passed over is settled
   size_t room() const { return vtx_mode_.mode().stream() + SLACK; }
   // sync side: a lock, an unlock or a move (n: its number), to the equalizer in order with the symbols
@@ -219,14 +215,18 @@ class FrontEnd {
   static constexpr uint64_t RING = 1 << 19;  // samples kept: 19 ms (31 narrow), more than the 200 symbols acquire reads
   static constexpr int BACK = 8;             // the FFT window starts this many samples inside the prefix
   static constexpr int ACQ_SYMS = 200;       // symbols a lock's cp_start averages (ofdm.symbols)
+  // A symbol was not received when its samples are push_lost's, or when it has less signal than noise (its carriers'
+  // mean power is under so many times that of the empty ones) because the signal fell (it is under so much of what the
+  // symbols received lately had): it says nothing, and its pilots would only shrink the channel they are averaged into
+  // (at a fade's edge, or beside samples that were lost). The empty carriers alone are not asked: another transmitter
+  // on those few, a bare carrier 20 dB under the VTX, has them over the signal while every other carrier is clean.
+  static constexpr float kHeard = 2, kFallen = 0.5f;
   static constexpr uint64_t NO_FRAME = 12800;  // symbols (0.5 s, 30 frames) locked without a picture: unlock
 
   const Band band_;
   const double fs_, sp_;         // its sample rate and carrier spacing, Hz
   const double offset_hz_;
-  const int avg_;                // symbols in the channel window (4 x avg_cycles)
   const int ants_;               // antennas: per-antenna state below is [antenna]
-  const int look_;               // symbols between one's band and its equalizing: those after it in the window
   Resampler rs_, rs_b_;
   std::vector<cf> rs_out_, rs_out_b_, ring_[2];
   uint64_t ny_ = 0;              // samples received (after the resampler)
@@ -245,28 +245,20 @@ class FrontEnd {
   int bad_ = 0;                  // symbols in a row with incoherent pilots
   uint64_t sym_in_ = 0;          // symbols taken in since lock
 
-  // channel window: the sums of E^2 over the scattered pilots of the last avg_ symbols (E: a symbol after phase and
-  // slope correction). Kept of each symbol: its 28 squares, to take them out of the sums again (sq_). E itself is
-  // written once, into the EqIn the equalizer gets (a window of E here and a copy out of it when the symbol was
-  // the window's centre was a seventh of the two-antenna front end)
-  std::vector<EqIn> own_;        // without push_sync: the last look_ + 1 symbols' EqIn
-  std::vector<cf> sq_[2];        // avg_ x 28
-  std::vector<uint8_t> win_ph_;  // pilot phase per symbol
+  std::vector<EqIn> own_;        // without push_sync: the last kWindow symbols' EqIn
   float ph_votes_[4] = {};       // votes for the pilot cycle's offset
-  std::vector<std::complex<double>> h2_sum_[2];
-  std::vector<int> h2_cnt_;
   float noise_[2] = {};          // power on the empty centre carriers, a running mean
+  float level_[2] = {};          // power over the band of the symbols received, a running mean
   std::vector<cf> fft_buf_, eq_;
   std::vector<float> fr_, fi_, tr_[2], ti_[2];  // one symbol, real and imaginary parts apart: before and after the FFT
   std::vector<float> cr_, ci_;            // a ramp of rotations
   std::vector<double> pow_bins_;
-  double pow_avg_ = 0;           // mean data power after the channel, running
 
   uint64_t last_frame_sym_ = 0;  // symbol that completed the last frame the sync side saw counted (or 0 at lock)
   uint64_t seen_frames_ = 0;     // frames_ then
   std::vector<EqIn> *eq_out_ = nullptr;  // push_sync: where the symbols go
 
-  // the equalizer's side from here on (under push_sync, equalize's thread), with eq_ and pow_avg_ above
+  // the equalizer's side from here on (under push_sync, equalize's thread), with eq_ above
   // frames
   SymbolKinds kinds_;    // which symbols are picture symbols, which of the header's kind
   int special_run_ = 0;  // symbols of the header's kind in a row
@@ -274,9 +266,9 @@ class FrontEnd {
     const EqIn *in;  // null: none (since a lock, an unlock or a gap)
     uint64_t sym;
   };
-  std::vector<Seen> seen_;                  // the last look_ + 1 symbols' EqIn, by sym
+  Seen seen_[kWindow] = {};                 // the last kWindow symbols' EqIn, by sym: the channel window
   std::deque<std::vector<EqIn>> held_;      // equalize: the batches those are in
-  bool gain_ok_ = false;                    // gain_ is of this run of symbols
+  uint64_t gains_to_ = 0;                   // the first symbol chan_ (and mrc_) is not for
   bool in_frame_ = false;
   bool doubt_ = false;                      // set_doubt (in what was padding: the members after it stay where they were)
   uint64_t frame_start_ = 0;
@@ -299,9 +291,8 @@ class FrontEnd {
   uint64_t told_packets_ = 0;           // the data link's packets when the VTX's status was last looked at
   uint64_t last_start_ = 0;
   bool seen_start_ = false;
-  struct Gain {  // one antenna's channel as channel_gain leaves it, kept between the symbols that share it
-    float amp[113], ur[112], ui[112], g_re[896], g_im[896], a2[896];
-  } gain_[2];
+  // each antenna's, as channel_gain leaves it, kept between the symbols that share it (zeros until it is first heard)
+  Channel chan_[2] = {};
   std::vector<uint8_t> cells_;
   size_t n_cells_ = 0;
   // Cells past the stream's end a frame may hold until count_ has settled it: a symbol too many taken puts as many
@@ -340,7 +331,7 @@ class FrontEnd {
   CarrierNoise carriers_;
   // Two antennas: the gains with the antennas' weights in them, worked out with the gains (equalizer's side; here at
   // the end, so that the members above stay where they were)
-  Mrc mrc_;
+  Mrc mrc_ = {};
   // The runs of placeholders lately pushed (samples()), in samples as ny_ counts them (sync side; here at the end, as
   // the two above)
   LostRuns lost_;

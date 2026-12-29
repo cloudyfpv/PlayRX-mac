@@ -39,8 +39,8 @@ inline bool jaguar3_pid(uint16_t pid) { return pid == kPid8812cu || pid == kPid8
 inline uint16_t model_pid(uint16_t vid, uint16_t pid) {
   if (vid == 0x0bda)
     return pid == kPid8812bu || jaguar3_pid(pid) ? pid : 0;
-  // TP-Link Archer T4U v3, Archer T3U, Archer T3U Plus (RTL8812BU)
-  if (vid == 0x2357 && (pid == 0x0115 || pid == 0x012d || pid == 0x0138))
+  // TP-Link Archer T4U v3, Archer T3U, Archer T3U Plus, Archer T5U Plus (RTL8812BU)
+  if (vid == 0x2357 && (pid == 0x0115 || pid == 0x012d || pid == 0x0138 || pid == 0x0116))
     return kPid8812bu;
   return 0;
 }
@@ -133,6 +133,7 @@ struct RxStatus {
   // fpvDROID: wedges freed without that, since open(): by the onboard program inside the bank (nothing lost, or a
   // bank), and by the pulse and new start after a wedge that got past it (a restart, counted there too).
   uint64_t unwedged = 0;
+  uint64_t port_resets = 0; // fpvDROID: times the host reset the adapter's USB port and the Receiver went on with it open
 };
 
 class Receiver {
@@ -159,6 +160,10 @@ public:
   // of gain_db alone on an 8812BU that streams continuously at fixed gain: the stream applies it while it runs,
   // about 6 banks later (1.2 ms at 40 MS/s).
   void set(const RxSettings &s);
+  // Play RX (Uncle-Wade): the radio set up again with the settings it has: the channel tuned afresh (the RF synth made
+  // to re-latch, Session::tune) and the stream restarted. For an RX path that has gone deaf while streaming, which a
+  // stream restart alone leaves as it is.
+  void reprogram();
   RxSettings settings() const;
   RxStatus status() const;
 
@@ -194,6 +199,7 @@ private:
   int _hw_channel = 0, _hw_width = 20;
   BankSink _sink;
   std::atomic<bool> _active{false}, _restart{false}, _open{false};
+  std::atomic<bool> _retune{false}; // reprogram(): tune at the next start even if the channel is the same
   // Play League live gain: the stream run for these settings follows _live_igi (StreamCfg::live_igi)
   bool live_gain(const RxSettings &x) const { return !_caps.cu && !x.agc && x.rate_sel >= _caps.min_rate_sel; }
   std::atomic<int> _live_igi{0}; // IGI of _set.gain_db, for the running stream

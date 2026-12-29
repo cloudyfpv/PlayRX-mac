@@ -1,0 +1,19 @@
+diff --git a/src/jaguar2/HalmacJaguar2Fw.cpp b/src/jaguar2/HalmacJaguar2Fw.cpp
+index 07c1bba..c19472a 100644
+--- a/src/jaguar2/HalmacJaguar2Fw.cpp
++++ b/src/jaguar2/HalmacJaguar2Fw.cpp
+@@ -391,9 +391,13 @@ bool HalmacJaguar2Fw::dlfw_end_flow() {
+   wlan_cpu_en(true);
+   _logger->info("Jaguar2 DLFW: download OK, CPU enabled — polling FW boot");
+ 
++  /* Play RX (Uncle-Wade): bounded by the clock as well (2 s). On Windows each 50 us sleep lasts until the next
++   * timer tick, so a chip whose firmware never came up held its open for ~30 s before it failed. Firmware that
++   * boots is ready in a few ms; a failed open is tried again by the caller. */
++  const auto boot_t0 = std::chrono::steady_clock::now();
+   uint32_t cnt = 5000;
+   while (r16(REG_MCUFW_CTRL) != 0xC078) {
+-    if (cnt == 0) {
++    if (cnt == 0 || std::chrono::steady_clock::now() - boot_t0 > std::chrono::seconds(2)) {
+       if ((r32(REG_FW_DBG7) & 0xFFFFFF00) == ILLEGAL_KEY_GROUP)
+         _logger->error("Jaguar2 DLFW: illegal key");
+       _logger->error("Jaguar2 DLFW: FW ready check failed (0x80 != 0xC078)");
