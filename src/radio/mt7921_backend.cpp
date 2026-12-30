@@ -345,29 +345,48 @@ struct Mt7921Stream::Impl {
   uint32_t birria_rate(int rate_sel) const { return rate_sel <= 1 ? 40000000u : 20000000u; }
   double wanted_centre(const wsdr::RxSettings &s) const { return s.centre > 0 ? s.centre : s.freq; }
 
-  void apply_gain(const wsdr::RxSettings &s) {
-    if (!dev) return;
+  // Non-throwing hardware operations: the DSP thread calls set() on every
+  // analyser sweep step / retune, and an uncaught C++ exception there aborts
+  // the whole process. Only open() (called from the adapter thread inside a
+  // try/catch) is allowed to throw.
+  int set_gain(const wsdr::RxSettings &s) {
+    if (!dev) return 0;
     for (int attempt = 0; attempt < 10; ++attempt) {
       int rc = birriasdr_set_tuner_gain_mode(dev, s.agc ? 0 : 1);
       if (rc >= 0 && !s.agc)
         rc = birriasdr_set_tuner_gain(dev, int(std::clamp(std::lround(s.gain_db * 10.0), 0L, 900L)));
-      if (rc != BIRRIASDR_ERROR_BUSY || attempt == 9) {
-        check(rc, "设置增益");
-        return;
-      }
+      if (rc != BIRRIASDR_ERROR_BUSY || attempt == 9) return rc;
       std::this_thread::sleep_for(std::chrono::milliseconds(10));
     }
+    return BIRRIASDR_ERROR_BUSY;
   }
 
-  void apply_tune(double hz) {
-    if (!dev) return;
-    for (int attempt = 0; attempt < 6; ++attempt) {
+  int tune(double hz) {
+    if (!dev) return 0;
+    for (int attempt = 0; attempt < 10; ++attempt) {
       const int rc = birriasdr_set_center_freq(dev, uint64_t(std::llround(hz)));
-      if (rc != BIRRIASDR_ERROR_BUSY || attempt == 5) {
-        check(rc, "调谐中心频点");
-        return;
-      }
+      if (rc != BIRRIASDR_ERROR_BUSY || attempt == 9) return rc;
       std::this_thread::sleep_for(std::chrono::milliseconds(25));
+    }
+    return BIRRIASDR_ERROR_BUSY;
+  }
+
+  void apply_gain(const wsdr::RxSettings &s) { check(set_gain(s), "设置增益"); }
+  void apply_tune(double hz) { check(tune(hz), "调谐中心频点"); }
+
+  // Report a failed live operation. Fatal firmware/USB states go up to the
+  // application layer so it releases and reopens the adapter; transient BUSY
+  // or UNSUPPORTED steps are logged and simply skipped (the next sweep step
+  // or retune will try again).
+  void live_error(int rc, const char *stage) {
+    if (rc >= 0) return;
+    KP_LOGW("mt7921: %s 失败 (%d)：%s", stage, rc, explain(rc).c_str());
+    if (rc != BIRRIASDR_ERROR_BUSY && rc != BIRRIASDR_ERROR_UNSUPPORTED) {
+      std::lock_guard<std::mutex> l(m);
+      error = replug_hint();
+      st.error = error;
+      st.running = false;
+      st.state = (rc == BIRRIASDR_ERROR_NO_DEVICE) ? wsdr::RxState::Lost : wsdr::RxState::Error;
     }
   }
 
@@ -593,42 +612,51 @@ void Mt7921Stream::set(const wsdr::RxSettings &s) {
     im.st.cfg = im.cfg;
   }
   const bool was_active = im.active.load();
+  int fatal = 0;
+  const auto fail = [&](int rc, const char *stage) {
+    im.live_error(rc, stage);
+    if (rc < 0 && rc != BIRRIASDR_ERROR_BUSY && rc != BIRRIASDR_ERROR_UNSUPPORTED) fatal = rc;
+  };
   if (chain_changed || rate_changed) im.stop_reader();
   if (chain_changed) {
     // Switching the receive chain is an idle-only BirriaSDR operation (stream stopped above).
     bool both = want_both;
     if (both) {
-      check(birriasdr_set_sample_rate(im.dev, 40000000u), "设置采样率");
+      fail(birriasdr_set_sample_rate(im.dev, 40000000u), "设置采样率");
       const int rc = birriasdr_set_receive_chain(im.dev, BIRRIASDR_CHAIN_BOTH);
       if (rc < 0) {
         KP_LOGW("mt7921: 切换双链失败 (%d)：%s，改用 A 单链", rc, explain(rc).c_str());
         both = false;
-        check(birriasdr_set_receive_chain(im.dev, BIRRIASDR_CHAIN_0), "选择接收链");
-        check(birriasdr_set_sample_rate(im.dev, im.birria_rate(n.rate_sel)), "设置采样率");
+        fail(birriasdr_set_receive_chain(im.dev, BIRRIASDR_CHAIN_0), "选择接收链");
+        fail(birriasdr_set_sample_rate(im.dev, im.birria_rate(n.rate_sel)), "设置采样率");
       }
     } else {
-      check(birriasdr_set_receive_chain(im.dev, BIRRIASDR_CHAIN_0), "选择接收链");
-      check(birriasdr_set_sample_rate(im.dev, im.birria_rate(n.rate_sel)), "设置采样率");
+      fail(birriasdr_set_receive_chain(im.dev, BIRRIASDR_CHAIN_0), "选择接收链");
+      fail(birriasdr_set_sample_rate(im.dev, im.birria_rate(n.rate_sel)), "设置采样率");
     }
     im.two_paths = both;
     im.host_decim = false;
     im.fs = both ? 40e6 : im.rate_of(n.rate_sel);
     im.caps.paths = both ? 2 : 1;
     _caps.paths = im.caps.paths;
-    im.apply_tune(want_centre);
-    im.centre_hz = want_centre;
+    const int rc = im.tune(want_centre);
+    fail(rc, "调谐中心频点");
+    if (rc >= 0) im.centre_hz = want_centre;
   } else if (rate_changed) {
     if (want_both) {
       im.host_decim = want_decim;
     } else {
-      check(birriasdr_set_sample_rate(im.dev, im.birria_rate(n.rate_sel)), "设置采样率");
+      fail(birriasdr_set_sample_rate(im.dev, im.birria_rate(n.rate_sel)), "设置采样率");
     }
     im.fs = want_fs;
   } else if (want_centre != im.centre_hz) {
-    im.apply_tune(want_centre);
-    im.centre_hz = want_centre;
+    const int rc = im.tune(want_centre);
+    fail(rc, "调谐中心频点");
+    // Only advance the recorded centre when the radio accepted the tune;
+    // otherwise the next set()/status() would think it is already there.
+    if (rc >= 0) im.centre_hz = want_centre;
   }
-  if (chain_changed || agc_changed || (!n.agc && gain_changed)) im.apply_gain(n);
+  if (chain_changed || agc_changed || (!n.agc && gain_changed)) fail(im.set_gain(n), "设置增益");
   im.agc = n.agc;
   if (chain_changed || rate_changed || agc_changed) {
     im.level_a.reset();
@@ -636,7 +664,7 @@ void Mt7921Stream::set(const wsdr::RxSettings &s) {
     im.hb_a.reset();
     im.hb_b.reset();
   }
-  if ((chain_changed || rate_changed) && was_active) im.start_reader();
+  if (!fatal && (chain_changed || rate_changed) && was_active) im.start_reader();
   {
     std::lock_guard<std::mutex> l(im.m);
     im.st.centre_hz = im.centre_hz;
@@ -647,7 +675,7 @@ void Mt7921Stream::set(const wsdr::RxSettings &s) {
 void Mt7921Stream::reprogram() {
   auto &im = *_p;
   if (!im.dev) return;
-  im.apply_tune(im.centre_hz);
+  im.live_error(im.tune(im.centre_hz), "调谐中心频点");
   im.level_a.cut();
   im.level_b.cut();
   im.hb_a.reset();
